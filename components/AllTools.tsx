@@ -1,12 +1,21 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { ToolIcon } from "@/components/ToolIcon";
 import { toolCategories, toolCount, tools, toolUrl } from "@/lib/tools";
 
 export function AllTools() {
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("All");
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const cat = params.get("category");
+    if (cat && (toolCategories as readonly string[]).includes(cat)) {
+      setCategory(cat);
+    }
+  }, []);
 
   const counts = useMemo(() => {
     const map = new Map<string, number>();
@@ -75,7 +84,10 @@ export function AllTools() {
           <div className="tools-grid">
             {visible.map((tool) => (
               <Link key={tool.slug} href={toolUrl(tool.slug)} className="tool-card">
-                <span className="tool-cat-badge">{tool.category}</span>
+                <div className="tool-card-top">
+                  <ToolIcon category={tool.category} />
+                  <span className="tool-cat-badge">{tool.category}</span>
+                </div>
                 <h2>{tool.name}</h2>
                 <p>{tool.description}</p>
                 <span className="tool-open">Open Tool →</span>

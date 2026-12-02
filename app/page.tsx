@@ -5,8 +5,10 @@ import { JsonLd } from "@/components/JsonLd";
 import { QuickBriefCard } from "@/components/QuickBriefCard";
 import { ServiceIcon, type ServiceIconKind } from "@/components/ServiceIcon";
 import { SolutionsShowcase } from "@/components/SolutionsShowcase";
+import { ToolIcon } from "@/components/ToolIcon";
 import { demoCount, nicheCount } from "@/lib/demos";
 import { site, whatsappLink } from "@/lib/site";
+import { toolCategories, toolCount, tools, toolUrl } from "@/lib/tools";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -251,6 +253,69 @@ export default function HomePage() {
             <p>{demoCount} live demo websites across {nicheCount} business niches — open any demo to see the experience.</p>
           </div>
           <HomeDemos />
+        </div>
+      </section>
+
+      <section id="tools" className="alt-band" aria-labelledby="tools-heading">
+        <div className="container">
+          <div className="section-head center">
+            <span className="kicker">Free utility suite</span>
+            <h2 id="tools-heading">
+              {toolCount}+ Free Online Tools<span className="dot">.</span>
+            </h2>
+            <p>All {toolCategories.length} categories — Image, PDF, Calculators, Developer, SEO, AI, Video, Audio, Student &amp; India-specific tools, running fast in your browser.</p>
+          </div>
+
+          <div className="tool-cats-grid">
+            {toolCategories.map((cat) => {
+              const count = tools.filter((t) => t.category === cat).length;
+              return (
+                <Link key={cat} href={`/tools/?category=${encodeURIComponent(cat)}`} className="tool-cat-card">
+                  <ToolIcon category={cat} size="sm" />
+                  <div>
+                    <strong>{cat}</strong>
+                    <span>{count} tools</span>
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+
+          <div className="tools-grid" style={{ marginTop: 28 }}>
+            {[
+              "image-to-pdf",
+              "merge-pdf",
+              "gst-calculator",
+              "emi-calculator",
+              "json-formatter",
+              "upi-qr-generator",
+              "passport-size-photo-maker",
+              "photo-under-20kb",
+              "youtube-thumbnail-downloader",
+              "ai-text-summarizer",
+              "word-counter",
+              "screen-recorder",
+            ]
+              .map((slug) => tools.find((t) => t.slug === slug))
+              .filter((t): t is NonNullable<typeof t> => Boolean(t))
+              .map((tool) => (
+                <Link key={tool.slug} href={toolUrl(tool.slug)} className="tool-card">
+                  <div className="tool-card-top">
+                    <ToolIcon category={tool.category} />
+                    <span className="tool-cat-badge">{tool.category}</span>
+                  </div>
+                  <h3>{tool.name}</h3>
+                  <p>{tool.description}</p>
+                  <span className="tool-open">Open Tool →</span>
+                </Link>
+              ))}
+          </div>
+
+          <div className="demos-more-wrap">
+            <Link className="btn btn-solid" href="/tools/">
+              Explore All {toolCount} Tools →
+            </Link>
+          </div>
         </div>
       </section>
 
