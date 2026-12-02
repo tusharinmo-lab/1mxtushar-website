@@ -1,0 +1,1013 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Dental Care Plus — friendly, painless dentistry in B Block Market, Noida. Cleaning, root canals, braces, implants and more." />
+<link rel="icon" href="data:," />
+<title>Dental Care Plus — Gentle Dentistry in Noida</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+  :root{
+    --teal:#0E7C86;
+    --teal-deep:#0A5F67;
+    --teal-ink:#083F45;
+    --aqua:#7FD1D9;
+    --aqua-soft:#E3F4F5;
+    --aqua-pale:#F2FAFB;
+    --bg:#FFFFFF;
+    --surface:#FFFFFF;
+    --surface-alt:#F2FAFB;
+    --ink:#1E293B;
+    --slate:#334155;
+    --slate-soft:#5B6B7F;
+    --line:#DCE9EA;
+    --wa:#1FA855;
+    --wa-deep:#178A45;
+    --gold:#E8A33D;
+    --shadow-soft:0 10px 30px rgba(14,124,134,.10);
+    --shadow-card:0 4px 18px rgba(8,63,69,.07);
+    --radius-lg:22px;
+    --radius-md:16px;
+    --radius-sm:12px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --teal:#2FB3BE;
+      --teal-deep:#7FD1D9;
+      --teal-ink:#D8F2F4;
+      --aqua:#2B6E75;
+      --aqua-soft:#123B40;
+      --aqua-pale:#0D2A2E;
+      --bg:#0B1F22;
+      --surface:#10292D;
+      --surface-alt:#0E2529;
+      --ink:#EAF4F4;
+      --slate:#CBDCE0;
+      --slate-soft:#9DB6BC;
+      --line:#1E3F44;
+      --shadow-soft:0 10px 30px rgba(0,0,0,.35);
+      --shadow-card:0 4px 18px rgba(0,0,0,.30);
+    }
+  }
+
+  *{ box-sizing:border-box; }
+  html{
+    scroll-behavior:smooth;
+    overflow-x:hidden;
+    overflow-x:clip;
+    max-width:100%;
+  }
+  body{
+    margin:0;
+    overflow-x:hidden;
+    overflow-x:clip;
+    max-width:100%;
+    background:var(--bg);
+    color:var(--slate);
+    font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg,video{ max-width:100%; }
+  h1,h2,h3{ font-family:'Poppins','Inter',sans-serif; color:var(--ink); margin:0; line-height:1.2; }
+  p{ margin:0; }
+  a{ color:var(--teal); }
+  :focus-visible{ outline:3px solid var(--aqua); outline-offset:2px; border-radius:6px; }
+
+  .wrap{ width:100%; max-width:1140px; margin:0 auto; padding:0 20px; }
+
+  /* ---------- Sticky nav ---------- */
+  .nav{
+    position:sticky; top:0; z-index:50;
+    background:color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{ display:flex; align-items:center; gap:18px; padding:12px 0; }
+  .brand{ display:flex; align-items:center; gap:11px; text-decoration:none; flex:none; }
+  .brand-mark{
+    width:42px; height:42px; flex:none;
+    border-radius:13px;
+    background:linear-gradient(140deg, var(--teal), var(--teal-deep));
+    display:grid; place-items:center;
+    box-shadow:var(--shadow-card);
+  }
+  .brand-name{ font-family:'Poppins',sans-serif; font-weight:700; font-size:1.13rem; color:var(--ink); line-height:1.1; }
+  .brand-name span{ color:var(--teal); }
+  .brand-tag{ font-size:.68rem; letter-spacing:.08em; text-transform:uppercase; color:var(--slate-soft); font-weight:600; }
+  .nav-links{ display:flex; gap:26px; margin-left:auto; }
+  .nav-links a{ text-decoration:none; color:var(--slate); font-weight:500; font-size:.95rem; }
+  .nav-links a:hover{ color:var(--teal); }
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:9px;
+    font-family:'Poppins',sans-serif; font-weight:600; font-size:.95rem;
+    text-decoration:none; border:none; cursor:pointer;
+    padding:13px 24px; border-radius:999px;
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+  }
+  .btn:active{ transform:scale(.98); }
+  .btn-teal{ background:var(--teal); color:#fff; box-shadow:0 8px 20px rgba(14,124,134,.28); }
+  .btn-teal:hover{ background:var(--teal-deep); }
+  .btn-wa{ background:var(--wa); color:#fff; box-shadow:0 8px 20px rgba(31,168,85,.25); }
+  .btn-wa:hover{ background:var(--wa-deep); }
+  .btn-ghost{ background:var(--surface); color:var(--teal); border:1.5px solid var(--teal); }
+  .btn-ghost:hover{ background:var(--aqua-soft); }
+  .nav-book{ margin-left:26px; padding:10px 20px; font-size:.9rem; }
+  .nav-toggle{
+    display:none; margin-left:auto; flex:none;
+    width:44px; height:44px; border-radius:12px;
+    border:1px solid var(--line); background:var(--surface); cursor:pointer;
+    align-items:center; justify-content:center;
+  }
+  .nav-toggle svg{ display:block; }
+  .mobile-menu{ display:none; border-top:1px solid var(--line); padding:10px 0 16px; }
+  .mobile-menu.open{ display:block; }
+  .mobile-menu a{
+    display:block; padding:10px 4px; text-decoration:none;
+    color:var(--slate); font-weight:500; border-bottom:1px dashed var(--line);
+  }
+  .mobile-menu a:last-of-type{ border-bottom:none; }
+  .mobile-menu .btn{ width:100%; margin-top:10px; }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:
+      radial-gradient(560px 380px at 88% -60px, var(--aqua-soft), transparent 70%),
+      linear-gradient(180deg, var(--aqua-pale), var(--bg) 78%);
+    padding:56px 0 64px;
+    overflow:hidden;
+  }
+  .hero-grid{ display:grid; grid-template-columns:1.05fr .95fr; gap:44px; align-items:center; }
+  .hero-eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    background:var(--surface); border:1px solid var(--line);
+    color:var(--teal-deep); font-weight:600; font-size:.82rem;
+    padding:7px 14px; border-radius:999px; box-shadow:var(--shadow-card);
+  }
+  .hero-eyebrow .dot{ width:8px; height:8px; border-radius:50%; background:var(--wa); flex:none; }
+  .hero h1{ font-size:clamp(2rem, 4.6vw, 3.15rem); font-weight:700; margin:20px 0 16px; letter-spacing:-.01em; }
+  .hero h1 .hl{ color:var(--teal); position:relative; white-space:nowrap; }
+  .hero h1 .hl svg{ position:absolute; left:0; right:0; bottom:-6px; width:100%; height:8px; }
+  .hero-sub{ font-size:1.08rem; color:var(--slate-soft); max-width:34rem; }
+  .hero-ctas{ display:flex; flex-wrap:wrap; gap:14px; margin:28px 0 30px; }
+  .hero-points{ display:flex; flex-wrap:wrap; gap:10px 22px; padding:0; margin:0; list-style:none; }
+  .hero-points li{ display:flex; align-items:center; gap:8px; font-size:.92rem; font-weight:500; color:var(--slate); }
+  .hero-points .tick{
+    width:20px; height:20px; flex:none; border-radius:50%;
+    background:var(--aqua-soft); display:grid; place-items:center;
+  }
+  .hero-art{ position:relative; display:flex; justify-content:center; }
+  .hero-art .blob{
+    position:absolute; inset:6% 2% auto; height:88%;
+    background:linear-gradient(150deg, var(--aqua-soft), transparent 75%);
+    border-radius:46% 54% 52% 48% / 44% 46% 54% 56%;
+  }
+  .hero-art svg.main{ position:relative; width:min(430px, 92%); height:auto; }
+  .float-chip{
+    position:absolute; display:flex; align-items:center; gap:9px;
+    background:var(--surface); border:1px solid var(--line);
+    border-radius:14px; padding:9px 13px; box-shadow:var(--shadow-soft);
+    font-size:.8rem; font-weight:600; color:var(--ink); line-height:1.25;
+  }
+  .float-chip small{ display:block; font-weight:500; color:var(--slate-soft); font-size:.72rem; }
+  .chip-stars{ top:6%; left:-2%; }
+  .chip-painless{ bottom:8%; right:-2%; }
+  @media (prefers-reduced-motion: no-preference){
+    .float-chip{ animation:bob 5s ease-in-out infinite; }
+    .chip-painless{ animation-delay:2.2s; }
+    @keyframes bob{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-7px);} }
+  }
+
+  /* ---------- Trust strip ---------- */
+  .trust{ background:var(--teal-ink); }
+  @media (prefers-color-scheme: dark){ .trust{ background:#0A3438; } }
+  .trust-grid{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:8px;
+    padding:26px 0;
+  }
+  .trust-item{ display:flex; align-items:center; gap:13px; padding:6px 10px; }
+  .trust-ico{
+    width:46px; height:46px; flex:none; border-radius:14px;
+    background:rgba(127,209,217,.16); display:grid; place-items:center;
+  }
+  .trust-item h3{ color:#fff; font-size:.98rem; font-weight:600; }
+  .trust-item p{ color:#BFE3E6; font-size:.83rem; line-height:1.45; }
+
+  /* ---------- Sections ---------- */
+  section{ padding:72px 0; }
+  .section-head{ max-width:640px; margin-bottom:38px; }
+  .section-head.center{ margin-left:auto; margin-right:auto; text-align:center; }
+  .kicker{
+    font-family:'Poppins',sans-serif; font-weight:600; font-size:.8rem;
+    letter-spacing:.14em; text-transform:uppercase; color:var(--teal);
+    display:flex; align-items:center; gap:10px; margin-bottom:12px;
+  }
+  .section-head.center .kicker{ justify-content:center; }
+  .kicker::after{ content:""; height:2px; width:34px; background:var(--aqua); border-radius:2px; }
+  .section-head.center .kicker::before{ content:""; height:2px; width:34px; background:var(--aqua); border-radius:2px; }
+  .section-head h2{ font-size:clamp(1.55rem, 3.2vw, 2.15rem); font-weight:700; margin-bottom:12px; }
+  .section-head p{ color:var(--slate-soft); font-size:1.02rem; }
+
+  /* ---------- Treatments ---------- */
+  .treatments{ background:var(--surface-alt); }
+  .treat-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+  .treat-card{
+    background:var(--surface); border:1px solid var(--line);
+    border-radius:var(--radius-lg); padding:24px 22px;
+    display:flex; flex-direction:column; gap:8px;
+    box-shadow:var(--shadow-card);
+  }
+  .treat-top{ display:flex; align-items:flex-start; justify-content:space-between; gap:12px; }
+  .treat-ico{
+    width:50px; height:50px; flex:none; border-radius:15px;
+    background:var(--aqua-soft); display:grid; place-items:center;
+  }
+  .price{
+    font-family:'Poppins',sans-serif; font-weight:700; color:var(--teal);
+    font-size:1.12rem; white-space:nowrap; text-align:right; line-height:1.15;
+  }
+  .price small{ display:block; font-family:'Inter',sans-serif; font-weight:500; font-size:.68rem; color:var(--slate-soft); letter-spacing:.04em; text-transform:uppercase; }
+  .treat-card h3{ font-size:1.06rem; font-weight:600; }
+  .treat-card p{ font-size:.92rem; color:var(--slate-soft); flex:1; }
+  .treat-meta{ display:flex; align-items:center; gap:7px; font-size:.8rem; font-weight:600; color:var(--teal-deep); padding-top:6px; border-top:1px dashed var(--line); }
+  .treat-note{ margin-top:22px; font-size:.9rem; color:var(--slate-soft); text-align:center; }
+  .treat-note strong{ color:var(--teal-deep); }
+
+  /* ---------- Gallery ---------- */
+  .gallery-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+  .g-card{
+    border-radius:var(--radius-lg); min-height:190px; padding:20px;
+    display:flex; flex-direction:column; justify-content:flex-end; gap:4px;
+    position:relative; overflow:hidden; color:#fff;
+  }
+  .g-card svg.motif{ position:absolute; top:16px; right:16px; opacity:.9; }
+  .g-card h3{ color:#fff; font-size:1rem; font-weight:600; position:relative; }
+  .g-card p{ font-size:.83rem; color:rgba(255,255,255,.88); position:relative; line-height:1.45; }
+  .g-1{ background:linear-gradient(150deg,#0E7C86,#0A5F67); }
+  .g-2{ background:linear-gradient(150deg,#15919D,#0E7C86); }
+  .g-3{ background:linear-gradient(150deg,#0A5F67,#083F45); }
+  .g-4{ background:linear-gradient(150deg,#2AA5AF,#12707B); }
+  .g-5{ background:linear-gradient(150deg,#12707B,#0A4E55); }
+  .g-6{ background:linear-gradient(150deg,#1B8A94,#0E7C86); }
+  .g-7{ background:linear-gradient(150deg,#0E7C86,#2AA5AF); }
+  .g-8{ background:linear-gradient(150deg,#083F45,#0E7C86); }
+  .g-card::before{
+    content:""; position:absolute; width:150px; height:150px; border-radius:50%;
+    background:rgba(255,255,255,.10); top:-70px; left:-50px;
+  }
+
+  /* ---------- Why us / steps ---------- */
+  .why{ background:var(--surface-alt); }
+  .why-grid{ display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:start; }
+  .step{ display:flex; gap:16px; padding:18px 0; border-bottom:1px dashed var(--line); }
+  .step:last-child{ border-bottom:none; }
+  .step-num{
+    width:44px; height:44px; flex:none; border-radius:50%;
+    background:var(--teal); color:#fff; font-family:'Poppins',sans-serif;
+    font-weight:700; display:grid; place-items:center; font-size:1.02rem;
+    box-shadow:0 6px 14px rgba(14,124,134,.3);
+  }
+  .step h3{ font-size:1.02rem; font-weight:600; margin-bottom:4px; }
+  .step p{ font-size:.93rem; color:var(--slate-soft); }
+  .why-card{
+    background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-lg);
+    padding:28px; box-shadow:var(--shadow-soft);
+  }
+  .why-card h3{ font-size:1.15rem; font-weight:600; margin-bottom:16px; }
+  .why-list{ list-style:none; margin:0; padding:0; display:grid; gap:14px; }
+  .why-list li{ display:flex; gap:11px; font-size:.95rem; align-items:flex-start; }
+  .why-list .tick{
+    width:22px; height:22px; flex:none; border-radius:50%; margin-top:1px;
+    background:var(--aqua-soft); display:grid; place-items:center;
+  }
+  .why-list strong{ color:var(--ink); font-weight:600; }
+
+  /* ---------- Testimonials ---------- */
+  .testi-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+  .testi{
+    background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-lg);
+    padding:26px 24px; box-shadow:var(--shadow-card); display:flex; flex-direction:column; gap:14px;
+    position:relative;
+  }
+  .testi::before{
+    content:"\201C"; position:absolute; top:2px; right:20px;
+    font-family:'Poppins',serif; font-size:4.4rem; color:var(--aqua-soft); line-height:1; font-weight:700;
+  }
+  .stars{ display:flex; gap:2px; }
+  .testi blockquote{ margin:0; font-size:.97rem; color:var(--slate); flex:1; }
+  .testi-who{ display:flex; align-items:center; gap:12px; }
+  .avatar{
+    width:44px; height:44px; flex:none; border-radius:50%;
+    display:grid; place-items:center; color:#fff;
+    font-family:'Poppins',sans-serif; font-weight:600; font-size:.95rem;
+  }
+  .av-1{ background:#0E7C86; } .av-2{ background:#15919D; } .av-3{ background:#0A5F67; }
+  .testi-who h3{ font-size:.96rem; font-weight:600; }
+  .testi-who p{ font-size:.8rem; color:var(--slate-soft); }
+
+  /* ---------- FAQ ---------- */
+  .faq{ background:var(--surface-alt); }
+  .faq-list{ max-width:760px; margin:0 auto; display:grid; gap:12px; }
+  .faq-item{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-md); overflow:hidden; }
+  .faq-q{
+    width:100%; display:flex; align-items:center; justify-content:space-between; gap:16px;
+    background:none; border:none; cursor:pointer; text-align:left;
+    padding:18px 20px; font-family:'Poppins',sans-serif; font-weight:600;
+    font-size:.99rem; color:var(--ink);
+  }
+  .faq-q .chev{
+    width:30px; height:30px; flex:none; border-radius:50%;
+    background:var(--aqua-soft); display:grid; place-items:center;
+    transition:transform .25s ease;
+  }
+  .faq-item.open .faq-q .chev{ transform:rotate(180deg); }
+  .faq-a{ max-height:0; overflow:hidden; transition:max-height .3s ease; }
+  .faq-a p{ padding:0 20px 18px; font-size:.94rem; color:var(--slate-soft); }
+
+  /* ---------- Visit ---------- */
+  .visit-grid{ display:grid; grid-template-columns:1.05fr .95fr; gap:20px; align-items:stretch; }
+  .visit-card{
+    border-radius:var(--radius-lg); padding:30px; border:1px solid var(--line);
+    background:var(--surface); box-shadow:var(--shadow-card);
+  }
+  .visit-card h3{ font-size:1.14rem; font-weight:600; margin-bottom:18px; display:flex; align-items:center; gap:10px; }
+  .visit-row{ display:flex; gap:13px; padding:11px 0; border-bottom:1px dashed var(--line); font-size:.96rem; }
+  .visit-row:last-of-type{ border-bottom:none; }
+  .visit-row .v-ico{ width:38px; height:38px; flex:none; border-radius:11px; background:var(--aqua-soft); display:grid; place-items:center; }
+  .visit-row strong{ color:var(--ink); display:block; font-weight:600; font-size:.86rem; letter-spacing:.02em; }
+  .visit-row a{ font-weight:600; text-decoration:none; }
+  .visit-row a:hover{ text-decoration:underline; }
+  .hours-card{
+    border-radius:var(--radius-lg); padding:30px; color:#fff;
+    background:linear-gradient(155deg,#0E7C86,#083F45);
+    display:flex; flex-direction:column;
+  }
+  .hours-card h3{ color:#fff; font-size:1.14rem; font-weight:600; margin-bottom:18px; display:flex; align-items:center; gap:10px; }
+  .hours-row{ display:flex; justify-content:space-between; gap:14px; padding:11px 0; border-bottom:1px dashed rgba(255,255,255,.25); font-size:.95rem; }
+  .hours-row:last-of-type{ border-bottom:none; }
+  .hours-row span:last-child{ font-weight:600; text-align:right; }
+  .hours-card .btn{ margin-top:auto; }
+  .hours-note{ font-size:.86rem; color:#BFE3E6; margin:14px 0 20px; }
+
+  /* ---------- Footer ---------- */
+  footer{ background:var(--teal-ink); color:#C4DEE1; }
+  @media (prefers-color-scheme: dark){ footer{ background:#07191C; } }
+  .foot-grid{ display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:36px; padding:48px 0 34px; }
+  .foot-grid h3{ color:#fff; font-size:1rem; font-weight:600; margin-bottom:14px; }
+  .foot-grid p, .foot-grid a{ font-size:.92rem; }
+  .foot-grid a{ color:#C4DEE1; text-decoration:none; display:block; padding:4px 0; }
+  .foot-grid a:hover{ color:#fff; text-decoration:underline; }
+  .foot-brand .brand-name{ color:#fff; }
+  .foot-brand .brand-tag{ color:#8FB8BC; }
+  .foot-bar{ border-top:1px solid rgba(255,255,255,.14); padding:20px 0 26px; text-align:center; }
+  .foot-bar .demo-line{ font-size:.9rem; color:#A9CDD1; max-width:560px; margin:0 auto 10px; }
+  .foot-badge{
+    display:inline-block; font-family:'Poppins',sans-serif; font-weight:600; font-size:.9rem;
+    color:#fff; background:rgba(127,209,217,.14); border:1px solid rgba(127,209,217,.35);
+    padding:9px 18px; border-radius:999px;
+  }
+
+  /* ---------- Floating WhatsApp ---------- */
+  .wa-float{
+    position:fixed; right:18px; bottom:18px; z-index:60;
+    width:56px; height:56px; border-radius:50%;
+    background:var(--wa); display:grid; place-items:center;
+    box-shadow:0 10px 26px rgba(31,168,85,.45);
+    text-decoration:none;
+  }
+  .wa-float:hover{ background:var(--wa-deep); }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 980px){
+    .hero-grid{ grid-template-columns:1fr; gap:36px; }
+    .hero{ padding:40px 0 52px; }
+    .hero-art{ order:2; }
+    .treat-grid{ grid-template-columns:repeat(2,1fr); }
+    .gallery-grid{ grid-template-columns:repeat(2,1fr); }
+    .trust-grid{ grid-template-columns:repeat(2,1fr); gap:14px 8px; }
+    .why-grid{ grid-template-columns:1fr; gap:8px; }
+    .testi-grid{ grid-template-columns:1fr; }
+    .visit-grid{ grid-template-columns:1fr; }
+    .foot-grid{ grid-template-columns:1fr; gap:26px; }
+  }
+  @media (max-width: 860px){
+    .nav-links{ display:none; }
+    .nav-book{ display:none; }
+    .nav-toggle{ display:inline-flex; }
+  }
+  @media (max-width: 560px){
+    section{ padding:54px 0; }
+    .treat-grid{ grid-template-columns:1fr; }
+    .gallery-grid{ grid-template-columns:1fr; }
+    .g-card{ min-height:150px; }
+    .trust-grid{ grid-template-columns:1fr; }
+    .hero-ctas .btn{ flex:1 1 100%; }
+    .chip-stars{ left:0; }
+    .chip-painless{ right:0; }
+    .float-chip{ font-size:.74rem; padding:8px 11px; }
+    .visit-card,.hours-card{ padding:24px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="nav">
+  <div class="wrap">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="Dental Care Plus — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3.2c-1.5-1.3-3.4-2-5-1.6C4.6 2.2 3.4 4.4 3.8 7c.3 2 1.2 3.6 1.8 5.4.5 1.7.8 3.6 1.2 5.4.2 1 .5 2.2 1.6 2.2 1.4 0 1.5-1.9 1.9-3 .2-.7.5-1.3.7-1.3s.5.6.7 1.3c.4 1.1.5 3 1.9 3 1.1 0 1.4-1.2 1.6-2.2.4-1.8.7-3.7 1.2-5.4.6-1.8 1.5-3.4 1.8-5.4.4-2.6-.8-4.8-3.2-5.4-1.6-.4-3.5.3-5 1.6Z" fill="#fff"/></svg>
+        </span>
+        <span>
+          <span class="brand-name">Dental Care <span>Plus</span></span><br />
+          <span class="brand-tag">B Block Market · Noida</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#treatments">Treatments</a>
+        <a href="#gallery">Clinic</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQs</a>
+        <a href="#visit">Visit Us</a>
+      </nav>
+
+      <a class="btn btn-teal nav-book" href="https://wa.me/918860966751" target="_blank" rel="noopener">Book Appointment</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <a href="#treatments">Treatments</a>
+      <a href="#gallery">Clinic</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQs</a>
+      <a href="#visit">Visit Us</a>
+      <a class="btn btn-teal" href="https://wa.me/918860966751" target="_blank" rel="noopener">Book Appointment</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-eyebrow"><span class="dot"></span> Now accepting new patients in Noida</span>
+        <h1>A Healthier Smile, Right in Your <span class="hl">Neighbourhood<svg viewBox="0 0 120 8" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6 Q 30 1 60 4 T 118 3" stroke="#7FD1D9" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg></span></h1>
+        <p class="hero-sub">Dental Care Plus is your friendly family dental clinic at B Block Market, Noida. Gentle, painless treatments, honest pricing in rupees, and a dentist who explains everything before starting — no surprises, ever.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-teal" href="tel:+918860966751">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+            Call Now
+          </a>
+          <a class="btn btn-wa" href="https://wa.me/918860966751" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88Zm8.42-18.3A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41Z"/></svg>
+            WhatsApp Us
+          </a>
+        </div>
+        <ul class="hero-points">
+          <li><span class="tick"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Painless, gentle treatments</li>
+          <li><span class="tick"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Transparent ₹ pricing</li>
+          <li><span class="tick"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Same-week appointments</li>
+        </ul>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="blob"></div>
+        <svg class="main" viewBox="0 0 420 400" fill="none" role="img" aria-label="Illustration of a smiling tooth protected by a shield">
+          <!-- shield -->
+          <path d="M210 26 L322 66 V178 C322 262 272 322 210 356 C148 322 98 262 98 178 V66 Z" fill="#E3F4F5" stroke="#7FD1D9" stroke-width="3"/>
+          <path d="M210 44 L304 78 V178 C304 250 262 302 210 332 C158 302 116 250 116 178 V78 Z" fill="#FFFFFF"/>
+          <!-- tooth -->
+          <path d="M210 108c-13.5-11.5-30.5-17.5-45-13.5-21.5 6-32 25.5-28.5 49 2.7 18 10.8 32.5 16.2 48.5 4.5 15.3 7.2 32.4 10.8 48.6 1.8 9 4.5 19.8 14.4 19.8 12.6 0 13.5-17.1 17.1-27 1.8-6.3 4.5-11.7 6.3-11.7s4.5 5.4 6.3 11.7c3.6 9.9 4.5 27 17.1 27 9.9 0 12.6-10.8 14.4-19.8 3.6-16.2 6.3-33.3 10.8-48.6 5.4-16 13.5-30.5 16.2-48.5 3.5-23.5-7-43-28.5-49-14.5-4-31.5 2-45 13.5Z" fill="#0E7C86"/>
+          <path d="M210 108c-13.5-11.5-30.5-17.5-45-13.5-21.5 6-32 25.5-28.5 49 2.7 18 10.8 32.5 16.2 48.5 4.5 15.3 7.2 32.4 10.8 48.6 1.8 9 4.5 19.8 14.4 19.8 12.6 0 13.5-17.1 17.1-27 1.8-6.3 4.5-11.7 6.3-11.7s4.5 5.4 6.3 11.7c3.6 9.9 4.5 27 17.1 27 9.9 0 12.6-10.8 14.4-19.8 3.6-16.2 6.3-33.3 10.8-48.6 5.4-16 13.5-30.5 16.2-48.5 3.5-23.5-7-43-28.5-49-14.5-4-31.5 2-45 13.5Z" fill="url(#toothShade)"/>
+          <defs>
+            <linearGradient id="toothShade" x1="140" y1="90" x2="280" y2="260" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#2AA5AF"/>
+              <stop offset="1" stop-color="#0A5F67"/>
+            </linearGradient>
+          </defs>
+          <!-- smile + eyes -->
+          <circle cx="182" cy="168" r="6.5" fill="#fff"/>
+          <circle cx="238" cy="168" r="6.5" fill="#fff"/>
+          <path d="M186 196c7 9 15 13.5 24 13.5S227 205 234 196" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+          <!-- sparkles -->
+          <path d="M322 96l3.4 8.6L334 108l-8.6 3.4L322 120l-3.4-8.6L310 108l8.6-3.4Z" fill="#E8A33D"/>
+          <path d="M88 128l2.6 6.4L97 137l-6.4 2.6L88 146l-2.6-6.4L79 137l6.4-2.6Z" fill="#7FD1D9"/>
+          <path d="M330 236l2.2 5.4 5.4 2.2-5.4 2.2-2.2 5.4-2.2-5.4-5.4-2.2 5.4-2.2Z" fill="#0E7C86" opacity=".55"/>
+          <!-- plus signs -->
+          <path d="M104 66h16M112 58v16" stroke="#0E7C86" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+          <path d="M306 300h14M313 293v14" stroke="#E8A33D" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+        </svg>
+        <div class="float-chip chip-stars">
+          <span>
+            <svg width="62" height="12" viewBox="0 0 62 12" fill="#E8A33D" aria-hidden="true"><path d="M6 0l1.8 3.7L12 4.3 9 7.2l.7 4.1L6 9.4 2.3 11.3 3 7.2 0 4.3l4.2-.6Z"/><path d="M18.5 0 20.3 3.7l4.2.6-3 2.9.7 4.1-3.7-1.9-3.7 1.9.7-4.1-3-2.9 4.2-.6Z"/><path d="M31 0l1.8 3.7 4.2.6-3 2.9.7 4.1L31 9.4l-3.7 1.9.7-4.1-3-2.9 4.2-.6Z"/><path d="M43.5 0l1.8 3.7 4.2.6-3 2.9.7 4.1-3.7-1.9-3.7 1.9.7-4.1-3-2.9 4.2-.6Z"/><path d="M56 0l1.8 3.7L62 4.3l-3 2.9.7 4.1L56 9.4l-3.7 1.9.7-4.1-3-2.9 4.2-.6Z"/></svg>
+            <small>Loved by families nearby</small>
+          </span>
+        </div>
+        <div class="float-chip chip-painless">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10Z"/><path d="m9 11.5 2 2 4-4.5"/></svg>
+          <span>Painless First<small>Gentle techniques, always</small></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= TRUST STRIP ================= -->
+  <div class="trust">
+    <div class="wrap trust-grid">
+      <div class="trust-item">
+        <span class="trust-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7FD1D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10Z"/><path d="m9 11.5 2 2 4-4.5"/></svg></span>
+        <div><h3>100% Sterilised</h3><p>Sealed, autoclaved instruments for every single patient.</p></div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7FD1D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14s1.2 2 3.5 2 3.5-2 3.5-2"/><path d="M9 9.5h.01M15 9.5h.01" stroke-width="2.6"/></svg></span>
+        <div><h3>Painless Treatments</h3><p>Gentle anaesthesia and a calm, unhurried chairside manner.</p></div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7FD1D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c.8-3.6 3.8-5.5 7.5-5.5s6.7 1.9 7.5 5.5"/></svg></span>
+        <div><h3>Experienced Dentist</h3><p>Years of hands-on experience across all age groups.</p></div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7FD1D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 8h12M9 13c4 0 6 1.6 6 4s-2 4-6 4M6 13h3l6 8"/></svg></span>
+        <div><h3>Honest Pricing</h3><p>Clear estimates in ₹ before we begin. No hidden charges.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= TREATMENTS ================= -->
+  <section class="treatments" id="treatments">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Treatments &amp; Prices</p>
+        <h2>Complete dental care, priced honestly</h2>
+        <p>From a routine six-monthly cleaning to full smile makeovers — here is what we do and what it typically costs. Your exact estimate is always confirmed after a quick examination.</p>
+      </div>
+
+      <div class="treat-grid">
+        <article class="treat-card">
+          <div class="treat-top">
+            <span class="treat-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c-1.5-1.3-3.4-2-5-1.6C4.6 2.2 3.4 4.4 3.8 7c.3 2 1.2 3.6 1.8 5.4.5 1.7.8 3.6 1.2 5.4.2 1 .5 2.2 1.6 2.2 1.4 0 1.5-1.9 1.9-3 .2-.7.5-1.3.7-1.3s.5.6.7 1.3c.4 1.1.5 3 1.9 3 1.1 0 1.4-1.2 1.6-2.2.4-1.8.7-3.7 1.2-5.4.6-1.8 1.5-3.4 1.8-5.4.4-2.6-.8-4.8-3.2-5.4-1.6-.4-3.5.3-5 1.6Z"/><path d="M17.5 3.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8Z" fill="#0E7C86" stroke="none"/></svg></span>
+            <p class="price">₹800<small>per session</small></p>
+          </div>
+          <h3>Dental Cleaning &amp; Polishing</h3>
+          <p>Ultrasonic scaling to remove plaque, tartar and tea–coffee stains, finished with a smooth polish for fresh breath.</p>
+          <p class="treat-meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 30–40 mins · Every 6 months</p>
+        </article>
+
+        <article class="treat-card">
+          <div class="treat-top">
+            <span class="treat-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c-1.5-1.3-3.4-2-5-1.6C4.6 2.2 3.4 4.4 3.8 7c.3 2 1.2 3.6 1.8 5.4.5 1.7.8 3.6 1.2 5.4.2 1 .5 2.2 1.6 2.2 1.4 0 1.5-1.9 1.9-3 .2-.7.5-1.3.7-1.3s.5.6.7 1.3c.4 1.1.5 3 1.9 3 1.1 0 1.4-1.2 1.6-2.2.4-1.8.7-3.7 1.2-5.4.6-1.8 1.5-3.4 1.8-5.4.4-2.6-.8-4.8-3.2-5.4-1.6-.4-3.5.3-5 1.6Z"/><path d="M8.5 8.5a4 4 0 0 1 5-1" stroke-dasharray="2.5 2.5"/></svg></span>
+            <p class="price">₹1,200<small>per tooth</small></p>
+          </div>
+          <h3>Tooth Filling</h3>
+          <p>Tooth-coloured composite fillings that blend in naturally and stop small cavities from turning into big problems.</p>
+          <p class="treat-meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Single visit · 30 mins</p>
+        </article>
+
+        <article class="treat-card">
+          <div class="treat-top">
+            <span class="treat-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c-1.5-1.3-3.4-2-5-1.6C4.6 2.2 3.4 4.4 3.8 7c.3 2 1.2 3.6 1.8 5.4.5 1.7.8 3.6 1.2 5.4.2 1 .5 2.2 1.6 2.2 1.4 0 1.5-1.9 1.9-3 .2-.7.5-1.3.7-1.3s.5.6.7 1.3c.4 1.1.5 3 1.9 3 1.1 0 1.4-1.2 1.6-2.2.4-1.8.7-3.7 1.2-5.4.6-1.8 1.5-3.4 1.8-5.4.4-2.6-.8-4.8-3.2-5.4-1.6-.4-3.5.3-5 1.6Z"/><path d="M12 8v6M10 17.5c.6-1 .9-2 .9-3M13.1 14.5c0 1 .3 2 .9 3"/></svg></span>
+            <p class="price">₹5,500<small>starting</small></p>
+          </div>
+          <h3>Root Canal Treatment (RCT)</h3>
+          <p>Painless single-visit RCT for most cases — we clean the infection, seal the canal and save your natural tooth.</p>
+          <p class="treat-meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 1–2 visits · Rotary technique</p>
+        </article>
+
+        <article class="treat-card">
+          <div class="treat-top">
+            <span class="treat-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5c-1 3-1.6 6-2 9-.2 1.2-1.8 1.2-2.2 0L14 13H10l-1.8 6c-.4 1.2-2 1.2-2.2 0-.4-3-1-6-2-9Z"/><path d="M4 10h16"/></svg></span>
+            <p class="price">₹6,000<small>per crown</small></p>
+          </div>
+          <h3>Dental Crowns &amp; Bridges</h3>
+          <p>Strong ceramic and zirconia crowns that protect a treated tooth and look just like the real thing.</p>
+          <p class="treat-meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 2 visits · Lab warranty</p>
+        </article>
+
+        <article class="treat-card">
+          <div class="treat-top">
+            <span class="treat-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c-1.5-1.3-3.4-2-5-1.6C4.6 2.2 3.4 4.4 3.8 7c.3 2 1.2 3.6 1.8 5.4.5 1.7.8 3.6 1.2 5.4.2 1 .5 2.2 1.6 2.2 1.4 0 1.5-1.9 1.9-3 .2-.7.5-1.3.7-1.3s.5.6.7 1.3c.4 1.1.5 3 1.9 3 1.1 0 1.4-1.2 1.6-2.2.4-1.8.7-3.7 1.2-5.4.6-1.8 1.5-3.4 1.8-5.4.4-2.6-.8-4.8-3.2-5.4-1.6-.4-3.5.3-5 1.6Z"/><path d="M17 15l4-4M21 15l-4-4" stroke="#E8A33D"/></svg></span>
+            <p class="price">₹1,500<small>per tooth</small></p>
+          </div>
+          <h3>Tooth Extraction</h3>
+          <p>Safe, gentle removal of badly damaged or painful teeth, with clear after-care instructions for quick healing.</p>
+          <p class="treat-meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 20–30 mins · Same-day relief</p>
+        </article>
+
+        <article class="treat-card">
+          <div class="treat-top">
+            <span class="treat-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4.5C7 3.6 4.9 3.7 3.8 5.2 2.5 7 3.4 9.6 4.3 12c.7 2 1 4.2 1.3 6.3.1 1 .4 2 1.3 2 1.2 0 1.3-1.6 1.7-2.6.3-.9.7-1.6 1.4-1.6" transform="rotate(18 12 12)"/><path d="M16.5 20.5c2.5-.6 4-2.8 3.6-5.4" stroke-dasharray="2.5 2.5"/></svg></span>
+            <p class="price">₹4,000<small>starting</small></p>
+          </div>
+          <h3>Wisdom Tooth Extraction</h3>
+          <p>Surgical removal of impacted or tilted wisdom teeth under proper anaesthesia — most patients are back to routine in 2–3 days.</p>
+          <p class="treat-meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 45 mins · X-ray guided</p>
+        </article>
+
+        <article class="treat-card">
+          <div class="treat-top">
+            <span class="treat-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13c3 2.5 6 3.5 9 3.5S18 15.5 21 13"/><path d="M3 13c3-2.5 6-3.5 9-3.5s6 1 9 3.5" stroke-dasharray="2.5 2.5"/><rect x="6" y="10.5" width="3.4" height="3.4" rx="1"/><rect x="10.3" y="9.6" width="3.4" height="3.4" rx="1"/><rect x="14.6" y="10.5" width="3.4" height="3.4" rx="1"/></svg></span>
+            <p class="price">₹28,000<small>metal · full course</small></p>
+          </div>
+          <h3>Braces (Metal &amp; Ceramic)</h3>
+          <p>Straighten crowded or spaced teeth with fixed braces. Easy monthly plans available so treatment never feels heavy.</p>
+          <p class="treat-meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 12–18 months · EMI options</p>
+        </article>
+
+        <article class="treat-card">
+          <div class="treat-top">
+            <span class="treat-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5C6.5 7 9.2 5.8 12 5.8s5.5 1.2 8 3.7c-.6 4.8-2 8.3-4 10.7-1 1.2-2.9 1.2-4 0-1-.9-3-.9-4 0-1.1 1.2-3 1.2-4 0C6 17.8 4.6 14.3 4 9.5Z" opacity=".45"/><path d="M8 12.5c1.2 1 2.6 1.5 4 1.5s2.8-.5 4-1.5"/></svg></span>
+            <p class="price">₹65,000<small>starting · full course</small></p>
+          </div>
+          <h3>Clear Aligners</h3>
+          <p>Nearly invisible, removable trays that straighten teeth without wires — eat, brush and smile without restrictions.</p>
+          <p class="treat-meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Free smile scan · EMI options</p>
+        </article>
+
+        <article class="treat-card">
+          <div class="treat-top">
+            <span class="treat-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l-1 4H9L8 3Z"/><path d="M9.5 7h5l-.6 3h-3.8L9.5 7Z"/><path d="M10.4 10h3.2l-.5 3h-2.2l-.5-3Z"/><path d="M10.9 13h2.2l-1.1 7-1.1-7Z"/></svg></span>
+            <p class="price">₹24,999<small>per implant</small></p>
+          </div>
+          <h3>Dental Implants</h3>
+          <p>A permanent, natural-feeling replacement for a missing tooth — eat everything, smile confidently, no removable plates.</p>
+          <p class="treat-meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Crown included plan · EMI</p>
+        </article>
+
+        <article class="treat-card">
+          <div class="treat-top">
+            <span class="treat-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.5c-1.2-1-2.7-1.6-4-1.3-1.9.5-2.8 2.2-2.5 4.3.2 1.6.9 2.9 1.4 4.3.4 1.4.6 2.9.9 4.3.2.8.4 1.8 1.3 1.8 1.1 0 1.2-1.5 1.5-2.4.2-.6.4-1 .6-1s.4.4.6 1c.3.9.4 2.4 1.5 2.4.9 0 1.1-1 1.3-1.8.3-1.4.5-2.9.9-4.3.5-1.4 1.2-2.7 1.4-4.3.3-2.1-.6-3.8-2.5-4.3-1.3-.3-2.8.3-4 1.3Z" transform="translate(1.5 2) scale(.88)"/><circle cx="18.5" cy="6" r="1.4" fill="#E8A33D" stroke="none"/></svg></span>
+            <p class="price">₹500<small>checkup</small></p>
+          </div>
+          <h3>Kids Dentistry</h3>
+          <p>Friendly checkups, fluoride application and milk-tooth fillings in a relaxed setting children actually enjoy visiting.</p>
+          <p class="treat-meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Ages 3+ · No fear, no tears</p>
+        </article>
+
+        <article class="treat-card">
+          <div class="treat-top">
+            <span class="treat-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c-1.5-1.3-3.4-2-5-1.6C4.6 2.2 3.4 4.4 3.8 7c.3 2 1.2 3.6 1.8 5.4.5 1.7.8 3.6 1.2 5.4.2 1 .5 2.2 1.6 2.2 1.4 0 1.5-1.9 1.9-3 .2-.7.5-1.3.7-1.3s.5.6.7 1.3c.4 1.1.5 3 1.9 3 1.1 0 1.4-1.2 1.6-2.2.4-1.8.7-3.7 1.2-5.4.6-1.8 1.5-3.4 1.8-5.4.4-2.6-.8-4.8-3.2-5.4-1.6-.4-3.5.3-5 1.6Z"/><path d="M18 2.8l.6 1.6 1.6.6-1.6.6L18 7.2l-.6-1.6-1.6-.6 1.6-.6Z" fill="#E8A33D" stroke="none"/><path d="M20.5 8.5l.4 1.1 1.1.4-1.1.4-.4 1.1-.4-1.1-1.1-.4 1.1-.4Z" fill="#0E7C86" stroke="none"/></svg></span>
+            <p class="price">₹6,500<small>per session</small></p>
+          </div>
+          <h3>Teeth Whitening</h3>
+          <p>Safe professional whitening that lifts years of stains in one sitting — popular before weddings and big events.</p>
+          <p class="treat-meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 60 mins · Visible in 1 visit</p>
+        </article>
+
+        <article class="treat-card">
+          <div class="treat-top">
+            <span class="treat-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5C6 6 9 4.8 12 4.8s6 1.2 8.5 3.7c-.3 2.4-1 4.6-2 6.5H5.5c-1-1.9-1.7-4.1-2-6.5Z"/><path d="M8.5 15v2.2M12 15v2.5M15.5 15v2.2"/></svg></span>
+            <p class="price">₹12,000<small>starting</small></p>
+          </div>
+          <h3>Dentures</h3>
+          <p>Comfortable, well-fitting complete and partial dentures that restore chewing, speech and a natural smile.</p>
+          <p class="treat-meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 3–4 visits · Free adjustments</p>
+        </article>
+      </div>
+
+      <p class="treat-note">Not sure what you need? <strong>Book a consultation on WhatsApp</strong> — send us a photo of the problem tooth and we will guide you honestly, even if the answer is "no treatment needed".</p>
+    </div>
+  </section>
+
+  <!-- ================= GALLERY ================= -->
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Inside the Clinic</p>
+        <h2>A clean, calm space you can trust</h2>
+        <p>Everything at Dental Care Plus is designed around one idea — dentistry that feels safe, hygienic and unhurried.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="g-card g-1">
+          <svg class="motif" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c-1.5-1.3-3.4-2-5-1.6C4.6 2.2 3.4 4.4 3.8 7c.3 2 1.2 3.6 1.8 5.4.5 1.7.8 3.6 1.2 5.4.2 1 .5 2.2 1.6 2.2 1.4 0 1.5-1.9 1.9-3 .2-.7.5-1.3.7-1.3s.5.6.7 1.3c.4 1.1.5 3 1.9 3 1.1 0 1.4-1.2 1.6-2.2.4-1.8.7-3.7 1.2-5.4.6-1.8 1.5-3.4 1.8-5.4.4-2.6-.8-4.8-3.2-5.4-1.6-.4-3.5.3-5 1.6Z"/></svg>
+          <h3>Modern Dental Chair</h3>
+          <p>A comfortable, fully adjustable chair with digital X-ray support for accurate diagnosis.</p>
+        </div>
+        <div class="g-card g-2">
+          <svg class="motif" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10Z"/><path d="m9 11.5 2 2 4-4.5"/></svg>
+          <h3>Sterilisation First</h3>
+          <p>Autoclaved, sealed instrument pouches opened right in front of you, every time.</p>
+        </div>
+        <div class="g-card g-3">
+          <svg class="motif" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14.5s1.4 2.3 4 2.3 4-2.3 4-2.3"/><path d="M9 9.5h.01M15 9.5h.01" stroke-width="2.6"/></svg>
+          <h3>Smiles of All Ages</h3>
+          <p>From a child's first checkup to complete dentures for grandparents — one clinic for the whole family.</p>
+        </div>
+        <div class="g-card g-4">
+          <svg class="motif" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 3.5 20.5 8.5c1 1 1 2.6 0 3.6l-1.8 1.8-5-5 1.8-1.8c1-1 2.6-1 3.6 0Z" transform="rotate(45 12 12)"/><path d="M9 15 4 20M6.5 12.5 11.5 17.5M4 14.5 9.5 20" stroke-linecap="round"/></svg>
+          <h3>Daily Oral Care</h3>
+          <p>We teach correct brushing and flossing technique at every cleaning visit — prevention beats cure.</p>
+        </div>
+        <div class="g-card g-5">
+          <svg class="motif" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.4L12 15l-1.9-4.6L5.5 9l4.6-1.4Z"/><path d="M18.5 15l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9Z"/></svg>
+          <h3>Bright, White Smiles</h3>
+          <p>Professional polishing and whitening for a smile that looks as healthy as it feels.</p>
+        </div>
+        <div class="g-card g-6">
+          <svg class="motif" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <h3>Morning &amp; Evening Hours</h3>
+          <p>Open before office and after office, so treatment never has to wait for a holiday.</p>
+        </div>
+        <div class="g-card g-7">
+          <svg class="motif" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 8.6a5.5 5.5 0 0 0-9.8-3.4L12 6.2l1-1a5.5 5.5 0 0 1 7.8 3.4Z" opacity="0"/><path d="M12 20.5C7 16.5 3.5 13.3 3.5 9.6A4.6 4.6 0 0 1 8.1 5c1.6 0 3 .8 3.9 2A4.9 4.9 0 0 1 15.9 5a4.6 4.6 0 0 1 4.6 4.6c0 3.7-3.5 6.9-8.5 10.9Z"/></svg>
+          <h3>Care Beyond the Chair</h3>
+          <p>We call to check on you after every major procedure. Recovery matters to us too.</p>
+        </div>
+        <div class="g-card g-8">
+          <svg class="motif" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-3-.4-4.2-1.1L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.5 10.5c.8 2 3 4.2 5 5l1.8-1.8 2.7 1.3c-.3 1.5-1.6 2.3-3 2-3.9-1-7.4-4.5-8.4-8.4-.3-1.4.5-2.7 2-3L7.3 8.3 8.5 11Z" fill="#fff" stroke="none" opacity=".35"/></svg>
+          <h3>Easy on WhatsApp</h3>
+          <p>Book, reschedule or ask a quick question on WhatsApp — most queries answered within the hour.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HOW IT WORKS ================= -->
+  <section class="why" id="why">
+    <div class="wrap why-grid">
+      <div>
+        <div class="section-head" style="margin-bottom:10px;">
+          <p class="kicker">Your First Visit</p>
+          <h2>Simple, from booking to smile</h2>
+        </div>
+        <div class="step">
+          <span class="step-num">1</span>
+          <div><h3>Book on call or WhatsApp</h3><p>Pick a morning or evening slot that suits you. Walk-ins are accommodated whenever the chair is free.</p></div>
+        </div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <div><h3>Examination &amp; honest advice</h3><p>We examine, take an X-ray only if truly needed, and explain your options in simple words — with prices upfront.</p></div>
+        </div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <div><h3>Gentle, painless treatment</h3><p>Treatment begins only when you are fully comfortable and numb. Raise a hand anytime and we pause.</p></div>
+        </div>
+        <div class="step">
+          <span class="step-num">4</span>
+          <div><h3>After-care &amp; follow-up</h3><p>You leave with written care instructions and our number. We check in on WhatsApp the next day.</p></div>
+        </div>
+      </div>
+
+      <div class="why-card">
+        <h3>Why neighbours choose Dental Care Plus</h3>
+        <ul class="why-list">
+          <li><span class="tick"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><p><strong>No unnecessary treatment.</strong> If a tooth can be saved with a filling, we will never push a costlier option.</p></li>
+          <li><span class="tick"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><p><strong>Prices quoted before we start.</strong> The estimate we give is the bill you pay — in easy instalments for braces, aligners and implants.</p></li>
+          <li><span class="tick"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><p><strong>Strict hygiene protocol.</strong> Fresh gloves, masks and sterilised instruments for every patient, no exceptions.</p></li>
+          <li><span class="tick"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><p><strong>Right in your market.</strong> Two minutes from home at B Block Market — no long drives across Noida for a filling.</p></li>
+          <li><span class="tick"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><p><strong>Family friendly.</strong> Children, parents and grandparents treated under one roof, with patience for nervous patients.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="kicker">Patient Stories</p>
+        <h2>What our patients say</h2>
+        <p>Real experiences from families in and around B Block Market, Noida.</p>
+      </div>
+
+      <div class="testi-grid">
+        <article class="testi">
+          <div class="stars" aria-label="5 out of 5 stars">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#E8A33D"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#E8A33D"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#E8A33D"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#E8A33D"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#E8A33D"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+          </div>
+          <blockquote>I was terrified of getting a root canal, but I honestly did not feel any pain. The doctor explained each step before doing it, and the whole RCT finished in one visit. Best dental experience I have had.</blockquote>
+          <div class="testi-who">
+            <span class="avatar av-1" aria-hidden="true">RS</span>
+            <div><h3>Ritu Sharma</h3><p>Root Canal Treatment · B Block</p></div>
+          </div>
+        </article>
+
+        <article class="testi">
+          <div class="stars" aria-label="5 out of 5 stars">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#E8A33D"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#E8A33D"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#E8A33D"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#E8A33D"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#E8A33D"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+          </div>
+          <blockquote>Took my 6-year-old for her first filling and she came out smiling — no crying at all. The clinic is spotless, prices were told clearly before starting, and booking on WhatsApp took two minutes.</blockquote>
+          <div class="testi-who">
+            <span class="avatar av-2" aria-hidden="true">AV</span>
+            <div><h3>Amit Verma</h3><p>Kids Dentistry · Sector 62</p></div>
+          </div>
+        </article>
+
+        <article class="testi">
+          <div class="stars" aria-label="5 out of 5 stars">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#E8A33D"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#E8A33D"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#E8A33D"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#E8A33D"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#E8A33D"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+          </div>
+          <blockquote>At my age I was worried about getting dentures made, but the doctor was so patient. Three sittings, perfect fitting, and I can eat everything again. They even called next day to ask how I was feeling.</blockquote>
+          <div class="testi-who">
+            <span class="avatar av-3" aria-hidden="true">SD</span>
+            <div><h3>Sunita Devi</h3><p>Complete Dentures · B Block</p></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="kicker">Common Questions</p>
+        <h2>Before you visit</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Do I need an appointment, or can I walk in?
+            <span class="chev"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="faq-a"><p>Appointments are preferred so you do not have to wait — book in two minutes on WhatsApp or by phone. Walk-ins are welcome too, and dental emergencies like severe tooth pain are always seen the same day.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Will my root canal hurt?
+            <span class="chev"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="faq-a"><p>No. With proper local anaesthesia and modern rotary instruments, most patients feel nothing during the procedure — many are surprised at how quick it is. Mild sensitivity for a day or two afterwards is normal and settles with simple medication.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How often should I get my teeth cleaned?
+            <span class="chev"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="faq-a"><p>Every six months is ideal for most people. Regular cleaning removes tartar that brushing cannot, keeps gums healthy and catches small problems — like early cavities — while they are still cheap and painless to fix.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Do you offer instalments for bigger treatments?
+            <span class="chev"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="faq-a"><p>Yes. Braces, clear aligners, implants and dentures can all be paid in easy monthly instalments, with the full plan explained before treatment begins. There are no hidden charges — the estimate we give is final.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What should I do in a dental emergency?
+            <span class="chev"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="faq-a"><p>Call us right away on +91 88609 66751. For a knocked-out tooth, hold it by the crown (not the root), keep it in milk or in your cheek, and reach the clinic within an hour — it can often be saved. For swelling, a cold compress helps until you arrive.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VISIT ================= -->
+  <section id="visit">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Visit Us</p>
+        <h2>Find us at B Block Market</h2>
+        <p>We are on the first floor of the market — easy to reach, easy to park, and always happy to see you.</p>
+      </div>
+
+      <div class="visit-grid">
+        <div class="visit-card">
+          <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Clinic Details</h3>
+          <div class="visit-row">
+            <span class="v-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <p><strong>ADDRESS</strong> Shop No 5, 1st Floor, B Block Market, Noida, Uttar Pradesh</p>
+          </div>
+          <div class="visit-row">
+            <span class="v-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></span>
+            <p><strong>CALL THE CLINIC</strong> <a href="tel:+918860966751">+91 88609 66751</a></p>
+          </div>
+          <div class="visit-row">
+            <span class="v-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="#0E7C86"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88Zm8.42-18.3A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41Z"/></svg></span>
+            <p><strong>WHATSAPP</strong> Chat with us anytime — appointments, questions, price queries.</p>
+          </div>
+          <div class="visit-row">
+            <span class="v-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0E7C86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <p><strong>BEST TIME TO VISIT</strong> Mornings are usually quieter — evenings fill up fast, so booking ahead helps.</p>
+          </div>
+        </div>
+
+        <div class="hours-card">
+          <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7FD1D9" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Opening Hours</h3>
+          <div class="hours-row"><span>Monday – Saturday</span><span>10 AM – 2 PM</span></div>
+          <div class="hours-row"><span>Monday – Saturday</span><span>5 PM – 9 PM</span></div>
+          <div class="hours-row"><span>Sunday</span><span>Closed</span></div>
+          <p class="hours-note">Mon–Sat: 10 AM – 2 PM &amp; 5 PM – 9 PM, Sunday: Closed. Dental emergencies on Sundays — call us and we will do our best to help.</p>
+          <a class="btn btn-wa" href="https://wa.me/918860966751" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88Zm8.42-18.3A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41Z"/></svg>
+            Free WhatsApp Consultation
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top" style="margin-bottom:14px;">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3.2c-1.5-1.3-3.4-2-5-1.6C4.6 2.2 3.4 4.4 3.8 7c.3 2 1.2 3.6 1.8 5.4.5 1.7.8 3.6 1.2 5.4.2 1 .5 2.2 1.6 2.2 1.4 0 1.5-1.9 1.9-3 .2-.7.5-1.3.7-1.3s.5.6.7 1.3c.4 1.1.5 3 1.9 3 1.1 0 1.4-1.2 1.6-2.2.4-1.8.7-3.7 1.2-5.4.6-1.8 1.5-3.4 1.8-5.4.4-2.6-.8-4.8-3.2-5.4-1.6-.4-3.5.3-5 1.6Z" fill="#fff"/></svg>
+          </span>
+          <span>
+            <span class="brand-name">Dental Care <span style="color:#7FD1D9;">Plus</span></span><br />
+            <span class="brand-tag">B Block Market · Noida</span>
+          </span>
+        </a>
+        <p>Gentle, honest dentistry for the whole family — right here in your neighbourhood market. Walk in for a checkup, walk out with a healthier smile.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#treatments">Treatments &amp; Prices</a>
+        <a href="#gallery">Inside the Clinic</a>
+        <a href="#reviews">Patient Reviews</a>
+        <a href="#faq">FAQs</a>
+        <a href="#visit">Visit Us</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Shop No 5, 1st Floor, B Block Market, Noida, Uttar Pradesh</p>
+        <a href="tel:+918860966751">Call: +91 88609 66751</a>
+        <a href="https://wa.me/918860966751" target="_blank" rel="noopener">WhatsApp the clinic</a>
+        <p style="margin-top:8px;">Mon–Sat: 10 AM – 2 PM &amp; 5 PM – 9 PM<br />Sunday: Closed</p>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <p class="demo-line">This is a free demo website built to show what a professional site for your clinic could look like.</p>
+      <span class="foot-badge">Demo website crafted by Tushar Sharma • @1mxtushar</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a class="wa-float" href="https://wa.me/918860966751" target="_blank" rel="noopener" aria-label="Chat with Dental Care Plus on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88Zm8.42-18.3A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41Z"/></svg>
+</a>
+
+<script>
+  // Mobile menu toggle
+  (function () {
+    var toggle = document.getElementById('navToggle');
+    var menu = document.getElementById('mobileMenu');
+    if (!toggle || !menu) return;
+    toggle.addEventListener('click', function () {
+      var open = menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    });
+    menu.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        menu.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  })();
+
+  // FAQ accordion — one open at a time
+  (function () {
+    var items = document.querySelectorAll('.faq-item');
+    items.forEach(function (item) {
+      var btn = item.querySelector('.faq-q');
+      var panel = item.querySelector('.faq-a');
+      btn.addEventListener('click', function () {
+        var isOpen = item.classList.contains('open');
+        items.forEach(function (other) {
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight = null;
+          other.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen) {
+          item.classList.add('open');
+          panel.style.maxHeight = panel.scrollHeight + 'px';
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+  })();
+</script>
+</body>
+</html>

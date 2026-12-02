@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Dental Plus Aesthetic Clinic — Najafgarh, New Delhi</title>
+<meta name="description" content="Dental Plus Aesthetic Clinic in Najafgarh, New Delhi. Professional dental care for a confident smile!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6fbf9; --surface:#ffffff; --surface2:#e6f4ef; --ink:#12312e; --muted:#5a736e; --line:#d7e8e1;
+  --teal:#0e7c6f; --teal-dark:#0a5e54; --teal-light:#d9f0e9; --mint:#eaf7f2; --coral:#e86a4a; --coral-bg:#fff0ea;
+  --gold:#e9a23b; --shadow:0 10px 30px rgba(14,90,80,.10); --radius:20px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0c1a18; --surface:#132622; --surface2:#1a332e; --ink:#e6f2ee; --muted:#a8c2ba; --line:#27473f; --teal:#2ec4b0; --teal-dark:#5eead4; --teal-light:#1e3d37; --mint:#142e2a; --coral-bg:#2e211c; --shadow:0 10px 30px rgba(0,0,0,.35); }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+@media(max-width:560px){.wrap{width:calc(100% - 32px)}}
+
+/* Header */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand-mark{width:44px;height:44px;border-radius:12px;background:var(--teal);display:grid;place-items:center;flex:none}
+.brand-mark svg{width:26px;height:26px}
+.brand strong{font-size:15.5px;line-height:1.15;display:block;letter-spacing:-.02em}
+.brand span{font-size:12px;color:var(--muted);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.nav-links{display:flex;gap:6px;align-items:center}
+.nav-links a{text-decoration:none;font-weight:600;font-size:14px;padding:10px 14px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+.nav-links a:hover{background:var(--surface2)}
+.nav-call{background:var(--teal)!important;color:#fff!important}
+@media(max-width:700px){.nav-links a:not(.nav-call){display:none}}
+
+/* Hero */
+.hero{padding:52px 0 28px}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:36px;align-items:center}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.hero{padding-top:32px}}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:13px;font-weight:700;color:var(--teal-dark)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#22c55e;display:inline-block}
+h1{font-family:"Fraunces",serif;font-size:clamp(38px,6vw,62px);line-height:.98;letter-spacing:-.02em;margin:18px 0 14px;font-weight:700}
+h1 em{font-style:normal;color:var(--teal)}
+.lead{font-size:clamp(17px,2.4vw,20px);color:var(--muted);max-width:540px;margin:0}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:13px 22px;border-radius:999px;font-weight:800;font-size:15px;text-decoration:none;border:1px solid transparent}
+.btn-call{background:var(--teal);color:#fff;box-shadow:0 10px 22px rgba(14,124,111,.28)}
+.btn-wa{background:#1faa55;color:#fff}
+.btn-ghost{background:var(--surface);border-color:var(--line);color:var(--ink)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px;font-size:14px;color:var(--muted);font-weight:600}
+.hero-meta a{color:var(--teal-dark);text-decoration:none}
+.hero-art{background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:18px;box-shadow:var(--shadow)}
+.hero-art-caption{display:flex;justify-content:space-between;gap:12px;padding:14px 6px 2px;font-size:13.5px}
+.hero-art-caption strong{font-size:14px}
+.hero-art-caption span{color:var(--muted)}
+
+/* Sections */
+section{padding:44px 0}
+.sec-head{max-width:640px;margin-bottom:26px}
+.sec-head h2{font-family:"Fraunces",serif;font-size:clamp(28px,4vw,38px);line-height:1.05;margin:0 0 10px;letter-spacing:-.02em}
+.sec-head p{color:var(--muted);margin:0;font-size:16px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--teal);margin-bottom:10px}
+
+/* Services */
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:960px){.services{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.services{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card:hover{border-color:var(--teal)}
+.icon{width:48px;height:48px;border-radius:14px;background:var(--mint);display:grid;place-items:center;margin-bottom:14px}
+.icon svg{width:26px;height:26px;stroke:var(--teal);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{margin:0 0 7px;font-size:16.5px;line-height:1.25}
+.card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.55}
+
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:960px){.gallery{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.gallery{grid-template-columns:1fr}}
+.g-item{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
+.g-item figcaption{padding:14px 16px 16px}
+.g-item figcaption strong{display:block;font-size:15px}
+.g-item figcaption span{font-size:13.5px;color:var(--muted)}
+.g-art{aspect-ratio:4/3;display:grid;place-items:center;padding:18px}
+.g1{background:#d9f0e9}.g2{background:#fff0ea}.g3{background:#e0f2fe}.g4{background:#fef3c7}
+@media (prefers-color-scheme: dark){.g1,.g2,.g3,.g4{background:#1a332e}}
+
+/* Trust */
+.trust{background:var(--teal);color:#fff;border-radius:28px;padding:32px}
+@media(max-width:560px){.trust{padding:24px 20px}}
+.trust h2{font-family:"Fraunces",serif;font-size:clamp(26px,3.5vw,34px);margin:0 0 8px;line-height:1.1}
+.trust>p{opacity:.88;margin:0 0 24px;max-width:560px}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:860px){.trust-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.trust-grid{grid-template-columns:1fr}}
+.trust-item{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:18px}
+.trust-item strong{display:block;margin-bottom:6px;font-size:15px}
+.trust-item p{margin:0;font-size:14px;opacity:.88;line-height:1.5}
+
+/* Visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+@media(max-width:800px){.visit{grid-template-columns:1fr}}
+.visit-card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:26px}
+.visit-card h3{margin:0 0 6px;font-size:20px}
+.visit-card p{color:var(--muted);margin:0 0 18px}
+.contact-row{display:flex;align-items:center;gap:14px;padding:14px 0;border-top:1px solid var(--line);text-decoration:none;min-height:52px}
+.contact-row:first-of-type{border-top:0}
+.contact-row small{display:block;color:var(--muted);font-weight:600;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.contact-row strong{font-size:16px}
+.c-icon{width:44px;height:44px;border-radius:12px;background:var(--mint);display:grid;place-items:center;flex:none;font-size:20px}
+.map-art{border-radius:24px;overflow:hidden;border:1px solid var(--line);background:var(--surface2);min-height:280px;display:flex;flex-direction:column}
+.map-art svg{flex:1;width:100%}
+.map-foot{padding:16px 20px;background:var(--surface);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.map-foot strong{font-size:15px}
+.map-foot span{color:var(--muted);font-size:13.5px}
+
+/* CTA + Footer */
+.cta{margin:8px 0 44px;background:var(--coral-bg);border:1px solid var(--line);border-radius:24px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.cta h2{font-family:"Fraunces",serif;margin:0 0 6px;font-size:26px}
+.cta p{margin:0;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:26px 0 90px}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.badge{font-weight:700;color:var(--ink)}
+.sticky-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none;gap:10px}
+.sticky-bar a{flex:1;min-height:52px}
+@media(max-width:700px){.sticky-bar{display:flex} footer{padding-bottom:86px}}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Dental Plus Aesthetic Clinic home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3C9.5 3 8.6 4.6 6.8 4.6 4.9 4.6 3.5 6.2 3.5 8.6c0 3.8 1.9 5.3 2.6 8.2.3 1.4.6 3.2 1.9 3.2 1.5 0 1.2-2.4 4-2.4s2.5 2.4 4 2.4c1.3 0 1.6-1.8 1.9-3.2.7-2.9 2.6-4.4 2.6-8.2 0-2.4-1.4-4-3.3-4C15.4 4.6 14.5 3 12 3Z" fill="#fff"/></svg></span>
+      <span><strong>Dental Plus</strong><span>Aesthetic Clinic</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit Us</a>
+      <a class="nav-call" href="tel:+918750414414">📞 Call Now</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <span class="pill"><i></i> Najafgarh, New Delhi</span>
+        <h1>Dental Plus<br>Aesthetic <em>Clinic</em></h1>
+        <p class="lead">Professional dental care for a confident smile!</p>
+        <p style="color:var(--muted);max-width:520px;margin-top:14px">From everyday check-ups and clean, gentle general dentistry to smile makeovers, implants and emergency care — all under one roof in Najafgarh.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-call" href="tel:+918750414414">📞 Call +91 87504 14414</a>
+          <a class="btn btn-wa" href="https://wa.me/918750414414" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+        </div>
+        <div class="hero-meta">
+          <span>✉️ <a href="mailto:dentalplus1987@gmail.com">dentalplus1987@gmail.com</a></span>
+          <span>📍 Najafgarh, New Delhi 110043</span>
+        </div>
+      </div>
+      <figure class="hero-art" style="margin:0">
+        <!-- Hero illustration: bright smile -->
+        <svg viewBox="0 0 520 360" role="img" aria-label="Illustration of a bright, healthy smile with a tooth character" xmlns="http://www.w3.org/2000/svg">
+          <rect width="520" height="360" rx="18" fill="#eaf7f2"/>
+          <circle cx="90" cy="70" r="28" fill="#fde68a" opacity=".7"/><circle cx="440" cy="60" r="18" fill="#99f6e4"/><circle cx="460" cy="290" r="34" fill="#fed7aa" opacity=".7"/>
+          <ellipse cx="260" cy="300" rx="150" ry="18" fill="#0e7c6f" opacity=".12"/>
+          <!-- Tooth character -->
+          <path d="M260 62c-26 0-33 14-52 14-18 0-32 14-32 36 0 34 16 46 22 74 4 16 6 34 20 34 16 0 13-26 42-26s26 26 42 26c14 0 16-18 20-34 6-28 22-40 22-74 0-22-14-36-32-36-19 0-26-14-52-14Z" fill="#fff" stroke="#0e7c6f" stroke-width="5"/>
+          <circle cx="232" cy="128" r="7" fill="#12312e"/><circle cx="288" cy="128" r="7" fill="#12312e"/>
+          <path d="M236 152q24 18 48 0" fill="none" stroke="#12312e" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="212" cy="146" r="10" fill="#fda4af" opacity=".55"/><circle cx="308" cy="146" r="10" fill="#fda4af" opacity=".55"/>
+          <path d="M172 96l-14-18M348 96l14-18M260 44V24" stroke="#e9a23b" stroke-width="5" stroke-linecap="round"/>
+          <!-- Sparkles -->
+          <path d="M118 170l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#e9a23b"/>
+          <path d="M398 168l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#0e7c6f"/>
+          <path d="M150 250q60 28 110 28t110-28" fill="none" stroke="#e86a4a" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+        </svg>
+        <figcaption class="hero-art-caption"><strong>A brighter, healthier smile</strong><span>Gentle care, modern techniques</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services"><div class="wrap">
+    <div class="sec-head"><div class="kicker">Our Services</div><h2>Complete care for your teeth &amp; smile</h2><p>Clear, everyday dental care — explained simply, with no jargon. Call or WhatsApp to ask about any treatment.</p></div>
+    <div class="services">
+      <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6M11 8v6"/></svg></div><h3>General Dentistry</h3><p>Everyday dental care including examinations, cleaning, fillings and advice to keep your teeth and gums healthy.</p></article>
+      <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg></div><h3>Aesthetic Dentistry</h3><p>Treatments focused on the appearance of your teeth — helping your smile look cleaner, brighter and more even.</p></article>
+      <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 14c2 4 5 6 8 6s6-2 8-6c-2.5 1.2-5.2 1.8-8 1.8S6.5 15.2 4 14Z"/><path d="M7 10c1-2 3-3 5-3s4 1 5 3"/></svg></div><h3>Smile Makeovers</h3><p>A planned combination of treatments designed around the smile you want — shape, colour and alignment together.</p></article>
+      <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M7 3h10v5H7zM9 8l1 4 1-3 1 4 1-4 1 3 1-4M9.5 13L11 21h2l1.5-8"/></svg></div><h3>Dental Implants</h3><p>A long-term way to replace a missing tooth with a fixed post and crown that looks and works like a natural tooth.</p></article>
+      <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3C9.8 3 9 4.4 7.4 4.4 5.6 4.4 4 5.9 4 8.2c0 3.4 1.7 4.8 2.4 7.4.3 1.3.5 2.9 1.7 2.9 1.4 0 1.1-2.2 3.9-2.2s2.5 2.2 3.9 2.2c1.2 0 1.4-1.6 1.7-2.9.7-2.6 2.4-4 2.4-7.4 0-2.3-1.6-3.8-3.4-3.8C15 4.4 14.2 3 12 3Z"/><path d="M12 8v6M9.5 11h5"/></svg></div><h3>Root Canal Treatment (RCT)</h3><p>Treatment to relieve pain from an infected or damaged tooth by cleaning inside it and sealing it to save the tooth.</p></article>
+      <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Emergency Dental Care</h3><p>Prompt help for sudden tooth pain, a broken tooth, swelling or a dental injury — call first so you can be guided quickly.</p></article>
+      <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg></div><h3>Tooth-Sensitivity Treatment</h3><p>Care for teeth that hurt with hot, cold or sweet foods — finding the cause and helping reduce that sharp, sudden pain.</p></article>
+      <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4M9 16l2 2 4-4"/></svg></div><h3>Dental Check-ups</h3><p>Regular examinations to spot small problems early, keep gums healthy and plan any treatment you may need.</p></article>
+    </div>
+  </div></section>
+
+  <!-- GALLERY -->
+  <section id="gallery" style="padding-top:8px"><div class="wrap">
+    <div class="sec-head"><div class="kicker">Inside the Clinic</div><h2>A calm space, a confident smile</h2><p>A little look at the themes behind our care — illustrated for this demo page.</p></div>
+    <div class="gallery">
+      <figure class="g-item" style="margin:0"><div class="g-art g1"><svg viewBox="0 0 200 150" width="170" aria-label="Bright smile illustration"><path d="M30 55q70 70 140 0-18 52-70 52T30 55Z" fill="#fff" stroke="#0e7c6f" stroke-width="4"/><path d="M30 55q70 22 140 0" fill="none" stroke="#0e7c6f" stroke-width="4"/><path d="M55 30l3 9 9 3-9 3-3 9-3-9-9-3 9-3zM145 22l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#e9a23b"/></svg></div><figcaption><strong>The Bright Smile</strong><span>Healthy, natural-looking results</span></figcaption></figure>
+      <figure class="g-item" style="margin:0"><div class="g-art g2"><svg viewBox="0 0 200 150" width="170" aria-label="Healthy tooth illustration"><path d="M100 18c-18 0-22 10-36 10-13 0-24 11-24 27 0 26 13 35 18 56 3 11 4 23 14 23 11 0 9-18 28-18s17 18 28 18c10 0 11-12 14-23 5-21 18-30 18-56 0-16-11-27-24-27-14 0-18-10-36-10Z" fill="#fff" stroke="#e86a4a" stroke-width="4"/><path d="M72 62q10 8 20 0M108 62q10 8 20 0" stroke="#12312e" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M82 84q18 12 36 0" stroke="#12312e" stroke-width="4" fill="none" stroke-linecap="round"/></svg></div><figcaption><strong>Healthy Teeth</strong><span>Prevention first, always</span></figcaption></figure>
+      <figure class="g-item" style="margin:0"><div class="g-art g3"><svg viewBox="0 0 200 150" width="180" aria-label="Dental chair illustration"><path d="M38 108h96M52 108V78q0-10 10-10h28q10 0 14 8l10 20" fill="none" stroke="#0369a1" stroke-width="6" stroke-linecap="round"/><path d="M104 68l28-28M132 40h18M138 32v16" stroke="#0369a1" stroke-width="6" stroke-linecap="round"/><circle cx="150" cy="40" r="10" fill="#fde68a" stroke="#0369a1" stroke-width="4"/><path d="M60 122h80" stroke="#0369a1" stroke-width="6" stroke-linecap="round"/></svg></div><figcaption><strong>Comfortable Treatment</strong><span>A relaxed chair, a gentle approach</span></figcaption></figure>
+      <figure class="g-item" style="margin:0"><div class="g-art g4"><svg viewBox="0 0 200 150" width="180" aria-label="Clinic interior illustration"><rect x="28" y="28" width="144" height="96" rx="10" fill="#fff" stroke="#b45309" stroke-width="4"/><path d="M28 58h144M62 28v96M138 28v96" stroke="#b45309" stroke-width="3" opacity=".5"/><circle cx="100" cy="42" r="7" fill="#e9a23b"/><path d="M86 96h28M93 96v-14h14v14" fill="none" stroke="#b45309" stroke-width="4" stroke-linecap="round"/></svg></div><figcaption><strong>Our Clinic Space</strong><span>Clean, welcoming and organised</span></figcaption></figure>
+    </div>
+  </div></section>
+
+  <!-- TRUST -->
+  <section style="padding-top:8px"><div class="wrap">
+    <div class="trust">
+      <h2>Why patients choose Dental Plus</h2>
+      <p>Simple, honest dental care in your own neighbourhood — focused on comfort, clarity and a smile you can feel good about.</p>
+      <div class="trust-grid">
+        <div class="trust-item"><strong>🦷 Professional Care</strong><p>Thoughtful, professional treatment for everyday dental needs, explained in plain language.</p></div>
+        <div class="trust-item"><strong>✨ Modern Aesthetic Dentistry</strong><p>A special focus on how your smile looks — from aesthetic treatments to complete smile makeovers.</p></div>
+        <div class="trust-item"><strong>🚑 Emergency Care Available</strong><p>In pain or had an accident? Emergency dental care is available — call us first for quick guidance.</p></div>
+        <div class="trust-item"><strong>📍 Local to Najafgarh</strong><p>Based right here in Najafgarh, New Delhi — easy to reach for families across the area.</p></div>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- VISIT -->
+  <section id="visit" style="padding-top:8px"><div class="wrap">
+    <div class="sec-head"><div class="kicker">Visit Us</div><h2>Find us in Najafgarh</h2><p>Call, WhatsApp or email to book a visit or ask a question — we’ll be happy to help.</p></div>
+    <div class="visit">
+      <div class="visit-card">
+        <h3>Get in touch</h3>
+        <p>Dental Plus Aesthetic Clinic — Najafgarh, New Delhi</p>
+        <a class="contact-row" href="tel:+918750414414"><span class="c-icon">📞</span><span><small>Call us</small><strong>+91 87504 14414</strong></span></a>
+        <a class="contact-row" href="tel:+911142175384"><span class="c-icon">☎️</span><span><small>Landline</small><strong>011-42175384</strong></span></a>
+        <a class="contact-row" href="https://wa.me/918750414414" target="_blank" rel="noopener"><span class="c-icon">💬</span><span><small>WhatsApp</small><strong>Chat on WhatsApp</strong></span></a>
+        <a class="contact-row" href="mailto:dentalplus1987@gmail.com"><span class="c-icon">✉️</span><span><small>Email</small><strong>dentalplus1987@gmail.com</strong></span></a>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+          <a class="btn btn-call" href="tel:+918750414414" style="flex:1">Call Now</a>
+          <a class="btn btn-wa" href="https://wa.me/918750414414" target="_blank" rel="noopener" style="flex:1">WhatsApp</a>
+        </div>
+      </div>
+      <div class="map-art" aria-label="Illustrated map showing Najafgarh, New Delhi">
+        <svg viewBox="0 0 520 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <rect width="520" height="300" fill="#e6f4ef"/>
+          <path d="M0 210 C120 180 200 240 320 205 S480 170 520 190 L520 300 L0 300Z" fill="#cdeee2"/>
+          <path d="M-10 90 C120 60 260 120 530 70" stroke="#fff" stroke-width="22" fill="none"/>
+          <path d="M80 -10 C110 90 90 200 130 310" stroke="#fff" stroke-width="16" fill="none"/>
+          <path d="M330 -10 C310 80 360 190 340 310" stroke="#fff" stroke-width="14" fill="none"/>
+          <path d="M-10 90 C120 60 260 120 530 70" stroke="#fbbf24" stroke-width="3" stroke-dasharray="14 12" fill="none"/>
+          <circle cx="260" cy="138" r="52" fill="#0e7c6f" opacity=".12"/>
+          <path d="M260 92c-16 0-26 11-26 24 0 18 26 40 26 40s26-22 26-40c0-13-10-24-26-24Z" fill="#e86a4a"/>
+          <circle cx="260" cy="117" r="10" fill="#fff"/>
+          <rect x="168" y="228" width="184" height="34" rx="17" fill="#12312e"/>
+          <text x="260" y="250" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="15" font-weight="700">Najafgarh, New Delhi</text>
+        </svg>
+        <div class="map-foot"><div><strong>Najafgarh, New Delhi 110043</strong><br><span>Call or WhatsApp for directions to the clinic.</span></div><a class="btn btn-ghost" href="https://wa.me/918750414414" target="_blank" rel="noopener" style="min-height:44px;padding:10px 16px">Ask on WhatsApp</a></div>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- CTA -->
+  <div class="wrap"><div class="cta">
+    <div><h2>Ready for a confident smile?</h2><p>Book a check-up or ask about any treatment — one call is all it takes.</p></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-call" href="tel:+918750414414">📞 +91 87504 14414</a><a class="btn btn-wa" href="https://wa.me/918750414414" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+  </div></div>
+</main>
+
+<footer><div class="wrap foot">
+  <div><strong style="color:var(--ink)">Dental Plus Aesthetic Clinic</strong> · Najafgarh, New Delhi 110043<br><a href="tel:+918750414414">+91 87504 14414</a> · <a href="mailto:dentalplus1987@gmail.com">dentalplus1987@gmail.com</a></div>
+  <div class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</div>
+</div></footer>
+
+<div class="sticky-bar" aria-label="Quick contact">
+  <a class="btn btn-call" href="tel:+918750414414">📞 Call Now</a>
+  <a class="btn btn-wa" href="https://wa.me/918750414414" target="_blank" rel="noopener">💬 WhatsApp</a>
+</div>
+</body>
+</html>

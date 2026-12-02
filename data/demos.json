@@ -1,0 +1,1038 @@
+[
+  {
+    "city": "Lajpat Nagar, Delhi",
+    "name": "The Corner Stop",
+    "niche": "Café",
+    "slug": "the-corner-stop",
+    "tagline": "Warm, inviting café site with menu showcase and WhatsApp ordering."
+  },
+  {
+    "city": "Sector 20, Noida",
+    "name": "Nawab Men's Hair Creation Salon",
+    "niche": "Salon",
+    "slug": "nawab-mens-hair-creation-salon",
+    "tagline": "Bold black-and-gold salon site with services, pricing and booking CTA."
+  },
+  {
+    "city": "Delhi",
+    "name": "Dentoaesthetics",
+    "niche": "Clinic",
+    "slug": "dentoaesthetics",
+    "tagline": "Clean, trustworthy dental clinic site with treatments and appointment booking."
+  },
+  {
+    "city": "Noida",
+    "name": "Angrezi Akhada Gym",
+    "niche": "Gym",
+    "slug": "angrezi-akhada-gym",
+    "tagline": "High-energy gym site with membership plans and online joining flow."
+  },
+  {
+    "city": "Sector 18, Noida",
+    "name": "ZOCA Cafe",
+    "niche": "Café",
+    "slug": "zoca-cafe",
+    "tagline": "Vibrant café experience with menu highlights and instant WhatsApp orders."
+  },
+  {
+    "city": "Noida",
+    "name": "The Paddy's Cafe",
+    "niche": "Café",
+    "slug": "the-paddys-cafe",
+    "tagline": "Cozy neighbourhood café site with warm tones and easy table booking."
+  },
+  {
+    "city": "Delhi",
+    "name": "Hollywood Unisex Salon and Spa",
+    "niche": "Salon",
+    "slug": "hollywood-unisex-salon-and-spa",
+    "tagline": "Luxe black-and-gold salon & spa site with service menu and booking."
+  },
+  {
+    "city": "Delhi",
+    "name": "Elegant Smiles Dental Clinic",
+    "niche": "Clinic",
+    "slug": "elegant-smiles-dental-clinic",
+    "tagline": "Fresh teal-and-white dental site that builds patient trust instantly."
+  },
+  {
+    "city": "Delhi",
+    "name": "Gorilla Gains",
+    "niche": "Gym",
+    "slug": "gorilla-gains",
+    "tagline": "Dark, aggressive gym site with programs, trainers and join-now flow."
+  },
+  {
+    "city": "Delhi",
+    "name": "Saffron Trail",
+    "niche": "Restaurant",
+    "slug": "saffron-trail",
+    "tagline": "Fine-dining restaurant site with menu, reservations and chef's specials."
+  },
+  {
+    "city": "Noida",
+    "name": "Crumb Culture",
+    "niche": "Bakery",
+    "slug": "crumb-culture",
+    "tagline": "Artisan bakery site with fresh-baked menu and custom cake orders."
+  },
+  {
+    "city": "Delhi",
+    "name": "Box & Bite",
+    "niche": "Cloud Kitchen",
+    "slug": "box-and-bite",
+    "tagline": "Cloud kitchen site with combo deals and lightning-fast ordering."
+  },
+  {
+    "city": "Noida",
+    "name": "Slice Society",
+    "niche": "Pizzeria",
+    "slug": "slice-society",
+    "tagline": "Pizzeria site with build-your-own pizza and live order tracking."
+  },
+  {
+    "city": "Delhi",
+    "name": "Sugar Canvas",
+    "niche": "Dessert Studio",
+    "slug": "sugar-canvas",
+    "tagline": "Dessert studio site with signature sweets and festive gifting."
+  },
+  {
+    "city": "Noida",
+    "name": "Squeeze Daily",
+    "niche": "Juice Bar",
+    "slug": "squeeze-daily",
+    "tagline": "Juice bar site with detox plans and subscription packs."
+  },
+  {
+    "city": "Delhi",
+    "name": "Highway Tadka",
+    "niche": "Dhaba",
+    "slug": "highway-tadka",
+    "tagline": "Rustic dhaba site with thali specials and highway location guide."
+  },
+  {
+    "city": "Delhi",
+    "name": "Fade Theory",
+    "niche": "Barbershop",
+    "slug": "fade-theory",
+    "tagline": "Modern barbershop site with chair booking and style gallery."
+  },
+  {
+    "city": "Noida",
+    "name": "Lacquer Lab",
+    "niche": "Nail Studio",
+    "slug": "lacquer-lab",
+    "tagline": "Nail studio site with design catalogue and slot booking."
+  },
+  {
+    "slug": "ink-doctrine",
+    "name": "Ink Doctrine",
+    "niche": "Tattoo Studio",
+    "city": "Delhi",
+    "tagline": "Tattoo studio site with artist portfolios and consultation booking."
+  },
+  {
+    "slug": "glow-by-aisha",
+    "name": "Glow by Aisha",
+    "niche": "Makeup Artist",
+    "city": "Noida",
+    "tagline": "Makeup artist portfolio with bridal packages and trial booking."
+  },
+  {
+    "slug": "veda-spa-retreat",
+    "name": "Veda Spa Retreat",
+    "niche": "Spa",
+    "city": "Delhi",
+    "tagline": "Ayurvedic spa site with therapy menu and serene booking flow."
+  },
+  {
+    "slug": "movewell-physio",
+    "name": "MoveWell Physio",
+    "niche": "Physiotherapy",
+    "city": "Noida",
+    "tagline": "Physiotherapy clinic site with treatment plans and appointment booking."
+  },
+  {
+    "slug": "veda-roots-ayurveda",
+    "name": "Veda Roots Ayurveda",
+    "niche": "Ayurveda",
+    "city": "Delhi",
+    "tagline": "Ayurveda clinic site with dosha quiz and consultation booking."
+  },
+  {
+    "slug": "dawadash-pharmacy",
+    "name": "DawaDash Pharmacy",
+    "niche": "Pharmacy",
+    "city": "Noida",
+    "tagline": "Pharmacy site with prescription upload and 30-min delivery."
+  },
+  {
+    "slug": "precision-labs",
+    "name": "Precision Labs",
+    "niche": "Diagnostic Lab",
+    "city": "Delhi",
+    "tagline": "Diagnostic lab site with test booking and home sample collection."
+  },
+  {
+    "slug": "prana-yoga-shala",
+    "name": "Prana Yoga Shala",
+    "niche": "Yoga Studio",
+    "city": "Noida",
+    "tagline": "Yoga studio site with batch timings and membership plans."
+  },
+  {
+    "slug": "iron-yodha-crossfit",
+    "name": "Iron Yodha CrossFit",
+    "niche": "CrossFit",
+    "city": "Delhi",
+    "tagline": "CrossFit box site with WOD board and trial class booking."
+  },
+  {
+    "city": "Noida",
+    "name": "FitWithArjun",
+    "niche": "Personal Trainer",
+    "slug": "fitwitharjun",
+    "tagline": "Personal trainer site with transformation stories and plan booking."
+  },
+  {
+    "city": "Delhi",
+    "name": "Dojo Warriors MMA",
+    "niche": "Martial Arts",
+    "slug": "dojo-warriors-mma",
+    "tagline": "MMA academy site with discipline tracks and free trial booking."
+  },
+  {
+    "city": "Delhi",
+    "name": "ThreadStory",
+    "niche": "Fashion Store",
+    "slug": "threadstory",
+    "tagline": "Boutique fashion store with lookbook and WhatsApp ordering."
+  },
+  {
+    "city": "Noida",
+    "name": "VoltEdge Electronics",
+    "niche": "Electronics Store",
+    "slug": "voltedge-electronics",
+    "tagline": "Electronics store with product showcase and EMI options."
+  },
+  {
+    "city": "Delhi",
+    "name": "Heer Jewels",
+    "niche": "Jewellery",
+    "slug": "heer-jewels",
+    "tagline": "Jewellery house site with collections and appointment-only viewing."
+  },
+  {
+    "city": "Noida",
+    "name": "SoleMates",
+    "niche": "Footwear",
+    "slug": "solemates",
+    "tagline": "Footwear store with size guide and new-drop alerts."
+  },
+  {
+    "city": "Delhi",
+    "name": "GharSajja Furniture",
+    "niche": "Furniture",
+    "slug": "gharsajja-furniture",
+    "tagline": "Furniture studio with room ideas and custom-order flow."
+  },
+  {
+    "city": "Noida",
+    "name": "Chapter & Verse",
+    "niche": "Bookstore",
+    "slug": "chapter-and-verse",
+    "tagline": "Indie bookstore with curated shelves and reading clubs."
+  },
+  {
+    "city": "Delhi",
+    "name": "UrbanJungle Nursery",
+    "niche": "Plant Nursery",
+    "slug": "urbanjungle-nursery",
+    "tagline": "Plant nursery with care guides and home-delivery greens."
+  },
+  {
+    "city": "Noida",
+    "name": "FreshKart Daily",
+    "niche": "Grocery Store",
+    "slug": "freshkart-daily",
+    "tagline": "Daily grocery store with fresh stock list and quick ordering."
+  },
+  {
+    "city": "Delhi",
+    "name": "GharDekho Estates",
+    "niche": "Real Estate",
+    "slug": "ghardekho-estates",
+    "tagline": "Real-estate site with property listings and site-visit booking."
+  },
+  {
+    "city": "Noida",
+    "name": "SpaceKraft Interiors",
+    "niche": "Interior Designer",
+    "slug": "spacekraft-interiors",
+    "tagline": "Interior studio portfolio with project gallery and free consultation."
+  },
+  {
+    "city": "Delhi",
+    "name": "ShaadiSaga",
+    "niche": "Wedding Planner",
+    "slug": "shaadisaga",
+    "tagline": "Wedding planner site with décor themes and package builder."
+  },
+  {
+    "city": "Noida",
+    "name": "Lenswala Photography",
+    "niche": "Photographer",
+    "slug": "lenswala-photography",
+    "tagline": "Photographer portfolio with packages and date-availability check."
+  },
+  {
+    "city": "Delhi",
+    "name": "TaamJhaam Events",
+    "niche": "Event Management",
+    "slug": "taamjhaam-events",
+    "tagline": "Event company site with past events and quote request flow."
+  },
+  {
+    "city": "Noida",
+    "name": "YatraWheels Rentals",
+    "niche": "Car Rental",
+    "slug": "yatrawheels-rentals",
+    "tagline": "Car rental site with fleet showcase and instant booking."
+  },
+  {
+    "city": "Delhi",
+    "name": "ShiftKaro Packers",
+    "niche": "Packers & Movers",
+    "slug": "shiftkaro-packers",
+    "tagline": "Packers & movers site with instant quote calculator."
+  },
+  {
+    "city": "Noida",
+    "name": "SparkleSquad",
+    "niche": "Cleaning Services",
+    "slug": "sparklesquad",
+    "tagline": "Home-cleaning service with plan picker and slot booking."
+  },
+  {
+    "city": "Delhi",
+    "name": "Verma & Associates",
+    "niche": "Law Firm",
+    "slug": "verma-and-associates",
+    "tagline": "Law firm site with practice areas and confidential consultation."
+  },
+  {
+    "city": "Noida",
+    "name": "LedgerLine CA",
+    "niche": "CA / Tax",
+    "slug": "ledgerline-ca",
+    "tagline": "CA firm site with services, tax calendar and appointment booking."
+  },
+  {
+    "city": "Delhi",
+    "name": "RankUp Academy",
+    "niche": "Coaching Institute",
+    "slug": "rankup-academy",
+    "tagline": "Coaching institute with courses, results wall and demo class booking."
+  },
+  {
+    "city": "Noida",
+    "name": "SurSadhna Music",
+    "niche": "Music Academy",
+    "slug": "sursadhna-music",
+    "tagline": "Music academy with instrument courses and trial lesson booking."
+  },
+  {
+    "city": "Delhi",
+    "name": "BeatStreet Dance",
+    "niche": "Dance Studio",
+    "slug": "beatstreet-dance",
+    "tagline": "Dance studio with batch schedule and first-class-free offer."
+  },
+  {
+    "city": "Noida",
+    "name": "Pawsh Pets",
+    "niche": "Pet Grooming",
+    "slug": "pawsh-pets",
+    "tagline": "Pet grooming salon with service menu and pamper-package booking."
+  },
+  {
+    "city": "Delhi",
+    "name": "Pawsome Vet Clinic",
+    "niche": "Veterinary",
+    "slug": "pawsome-vet-clinic",
+    "tagline": "Vet clinic site with emergency helpline and visit booking."
+  },
+  {
+    "city": "Noida",
+    "name": "GlossGarage",
+    "niche": "Car Detailing",
+    "slug": "glossgarage",
+    "tagline": "Car detailing studio with packages and doorstep service booking."
+  },
+  {
+    "city": "Delhi",
+    "name": "DhobiLite",
+    "niche": "Laundry",
+    "slug": "dhobilite",
+    "tagline": "Laundry service with price list and pickup scheduling."
+  },
+  {
+    "city": "Noida",
+    "name": "Casa Blanca B&B",
+    "niche": "Hotel / B&B",
+    "slug": "casa-blanca-bnb",
+    "tagline": "Boutique B&B site with room tour and direct booking."
+  },
+  {
+    "city": "Delhi",
+    "name": "WanderLoop Travel",
+    "niche": "Travel Agency",
+    "slug": "wanderloop-travel",
+    "tagline": "Travel agency with curated itineraries and trip-planner form."
+  },
+  {
+    "city": "Noida",
+    "name": "PixelPandit",
+    "niche": "Content Creator",
+    "slug": "pixelpandit",
+    "tagline": "Tech creator hub with latest videos, collab form and merch."
+  },
+  {
+    "city": "Delhi",
+    "name": "Chatori Chachi",
+    "niche": "Food Blogger",
+    "slug": "chatori-chachi",
+    "tagline": "Food blogger site with recipes, city guides and brand collabs."
+  },
+  {
+    "city": "Noida",
+    "name": "BulkWithBunty",
+    "niche": "Fitness Influencer",
+    "slug": "bulkwithbunty",
+    "tagline": "Fitness influencer site with programs and coaching enquiries."
+  },
+  {
+    "city": "Delhi",
+    "name": "MicDrop Tales",
+    "niche": "Podcaster",
+    "slug": "micdrop-tales",
+    "tagline": "Podcast site with episodes, guests and sponsor slots."
+  },
+  {
+    "city": "Noida",
+    "name": "DJ Nyra",
+    "niche": "Musician / DJ",
+    "slug": "dj-nyra",
+    "tagline": "DJ booking site with mixes, event calendar and enquiries."
+  },
+  {
+    "city": "Delhi",
+    "name": "PixelPioneers",
+    "niche": "Digital Agency",
+    "slug": "pixelpioneers",
+    "tagline": "Digital agency site with services, case studies and quote form."
+  },
+  {
+    "city": "Noida",
+    "name": "FlowBoard SaaS",
+    "niche": "SaaS Product",
+    "slug": "flowboard-saas",
+    "tagline": "SaaS landing page with features, pricing and free-trial CTA."
+  },
+  {
+    "city": "Delhi",
+    "name": "SteerRight Driving",
+    "niche": "Driving School",
+    "slug": "steerright-driving",
+    "tagline": "Driving school with course plans and lesson booking."
+  },
+  {
+    "city": "Noida",
+    "name": "Advanced Dental Care by Dr. Sanjana",
+    "niche": "Clinic",
+    "slug": "advanced-dental-care-by-dr-sanjana",
+    "tagline": "Advanced Dental Care by Dr. Sanjana — gentle, modern dentistry in Noida. Checkups, braces, implants, root canals, kids dentistry &."
+  },
+  {
+    "city": "Sector 6, Dwarka, Delhi",
+    "name": "Anand Hair Beauty Salon",
+    "niche": "Salon",
+    "slug": "anand-hair-beauty-salon",
+    "tagline": "Anand Hair Beauty Salon, Sector 6 Dwarka, Delhi — haircuts, colour, smoothening, facials, bridal & party makeup. Open daily 10 AM –."
+  },
+  {
+    "city": "Pitampura, Delhi | Since 1991",
+    "name": "Ashu Relax Unisex Salon",
+    "niche": "Salon",
+    "slug": "ashu-relax-unisex-salon",
+    "tagline": "Ashu Relax Unisex Salon, Pitampura, Delhi — hair, grooming, facials, massage & makeup since 1991. Look Good, Feel Great."
+  },
+  {
+    "city": "Uttam Nagar, New Delhi",
+    "name": "Avtar Multi-Speciality Dental Clinic",
+    "niche": "Clinic",
+    "slug": "avtar-multi-speciality-dental-clinic",
+    "tagline": "Avtar Multi-Speciality Dental Clinic in Uttam Nagar, New Delhi. Dental check-ups, fillings, scaling, whitening, extractions and."
+  },
+  {
+    "city": "Delhi NCR",
+    "name": "Ayush Dental Care",
+    "niche": "Clinic",
+    "slug": "ayush-dental-care",
+    "tagline": "Ayush Dental Care — multi-speciality dental clinic & implant centre in Gaur City, Greater Noida West. Implants, invisible braces."
+  },
+  {
+    "city": "Farm Cafe, Nursery & Restaurant · Sector 135, Noida",
+    "name": "Baagh Bagicha",
+    "niche": "Café",
+    "slug": "baagh-bagicha",
+    "tagline": "Baagh Bagicha — a family-run farm cafe, plant nursery and restaurant in Sector 135, Noida. Home-cooked food, pet-friendly lawns."
+  },
+  {
+    "city": "Inderpuri, New Delhi | Est. 2005",
+    "name": "Black's Gym",
+    "niche": "Gym",
+    "slug": "black-s-gym",
+    "tagline": "Black"
+  },
+  {
+    "city": "Unisex Salon, Noida",
+    "name": "Blowouts & Beyond",
+    "niche": "Salon",
+    "slug": "blowouts-beyond-unisex-salon",
+    "tagline": "Blowouts & Beyond Unisex Salon, Noida — hair botox, hair spa, colouring, party makeup and bridal packages. Open daily 10 AM – 9 PM."
+  },
+  {
+    "city": "Old Rajendra Nagar, Delhi",
+    "name": "Brewtilla Artisan Cafe",
+    "niche": "Café",
+    "slug": "brewtilla-artisan-cafe",
+    "tagline": "Brewtilla Artisan Cafe — slow-brewed coffee, fresh bakes and a cosy corner in Old Rajendra Nagar, Delhi. Open daily 11 AM – 11 PM."
+  },
+  {
+    "city": "Café in Noida",
+    "name": "Cafe Jask",
+    "niche": "Café",
+    "slug": "cafe-jask",
+    "tagline": "Cafe Jask — a fresh, student-friendly café behind Amity, Noida. Slow coffee, masala chai, shakes, bites and bakes. Open 10 AM – 11."
+  },
+  {
+    "city": "Delhi NCR",
+    "name": "CHAI PUFF",
+    "niche": "Café",
+    "slug": "chai-puff",
+    "tagline": "CHAI PUFF — a cozy chai & café stop in Noida. Kulhad chai, coffee, bun maska and more. Demo website."
+  },
+  {
+    "city": "Chai, Snacks & Good Adda in Sector 3",
+    "name": "Chaiholic Rohini",
+    "niche": "Café",
+    "slug": "chaiholic-rohini",
+    "tagline": "Chaiholic Rohini — cozy pure-veg chai café near JIMS College, Sector 3 Rohini. Kulhad chai, tandoori chai, pasta, pizza, waffles &."
+  },
+  {
+    "city": "Delhi | Stop Making Excuses. Start Making Gains.",
+    "name": "Challengers Unisex Gym",
+    "niche": "Gym",
+    "slug": "challengers-unisex-gym",
+    "tagline": "Challengers Unisex Gym, E4/37, Delhi. Strength training, cardio, Zumba and personal coaching. Open 5 AM – 10 PM, Monday–Saturday."
+  },
+  {
+    "city": "Coffeehouse in Delhi",
+    "name": "COFFEE n MUCHOS",
+    "niche": "Café",
+    "slug": "coffee-n-muchos",
+    "tagline": "COFFEE n MUCHOS — a cozy neighbourhood coffeehouse at E-139, opposite Tagore Public School, Delhi. Fresh brews, bakes and bites, 9."
+  },
+  {
+    "city": "Cozy Cafe in Connaught Place, New Delhi",
+    "name": "Cottage cafe by La Polo",
+    "niche": "Café",
+    "slug": "cottage-cafe-by-la-polo",
+    "tagline": "Cottage cafe by La Polo — a cozy cottage-style cafe inside Cottage Emporium, Janpath, Connaught Place, New Delhi. Fresh bakes."
+  },
+  {
+    "city": "Hair, Beauty & Bridal Studio, Delhi",
+    "name": "Creative Salon",
+    "niche": "Salon",
+    "slug": "creative-salon",
+    "tagline": "Creative Salon — hair, beauty & bridal studio at Sankar Chowk, Delhi. Cuts, colour, facials, styling and bridal packages."
+  },
+  {
+    "city": "Delhi",
+    "name": "Curewell Multispeciality Dental Clinic",
+    "niche": "Clinic",
+    "slug": "curewell-multispeciality-dental-clinic",
+    "tagline": "Curewell Multispeciality Dental Clinic, Delhi — root canal, braces, implants, crowns, laser dentistry & dentures. Open Mon–Sat, 11."
+  },
+  {
+    "city": "Dental Clinic & Implant Centre, Noida",
+    "name": "Dent Care 32",
+    "niche": "Clinic",
+    "slug": "dent-care-32-dental-clinic",
+    "tagline": "Demo website for Dent Care 32 Dental Clinic and Implant Centre, Sector 110, Noida — implants, root canals, braces, whitening and."
+  },
+  {
+    "city": "Delhi",
+    "name": "Dental Art Dental Clinic",
+    "niche": "Clinic",
+    "slug": "dental-art-dental-clinic",
+    "tagline": "Dental Art Dental Clinic, Delhi — gentle, modern dentistry. Checkups, cleaning, braces, root canals, implants and smile designing."
+  },
+  {
+    "city": "Gentle Dentistry in Noida",
+    "name": "Dental Care Plus",
+    "niche": "Clinic",
+    "slug": "dental-care-plus",
+    "tagline": "Dental Care Plus — friendly, painless dentistry in B Block Market, Noida. Cleaning, root canals, braces, implants and more."
+  },
+  {
+    "city": "Delhi | Check-ups, Cleaning, Braces, Implants & Kids Dentistry",
+    "name": "Dental Clinic",
+    "niche": "Clinic",
+    "slug": "dental-clinic",
+    "tagline": "Dental Clinic in Delhi — check-ups, cleaning, fillings, root canal treatment, braces and aligners, implants, kids dentistry and."
+  },
+  {
+    "city": "Your Complete Dental Care Destination | Sanjay Nagar, Ghaziabad",
+    "name": "Dental One",
+    "niche": "Clinic",
+    "slug": "dental-one",
+    "tagline": "Dental One, Sanjay Nagar, Ghaziabad. Dr. Harsh Vardhan Rastogi, BDS, Dental Surgeon. Implants, root canal, Invisalign aligners."
+  },
+  {
+    "city": "Najafgarh, New Delhi",
+    "name": "Dental Plus Aesthetic Clinic",
+    "niche": "Clinic",
+    "slug": "dental-plus-aesthetic-clinic",
+    "tagline": "Dental Plus Aesthetic Clinic in Najafgarh, New Delhi. Professional dental care for a confident smile!"
+  },
+  {
+    "city": "Affordable Dental Care in Karol Bagh, Delhi",
+    "name": "Dental Shack",
+    "niche": "Clinic",
+    "slug": "dental-shack",
+    "tagline": "Dental Shack — affordable dental care in Karol Bagh, New Delhi. Root canal, implants, smile makeover, whitening, braces and more."
+  },
+  {
+    "city": "Gentle, Modern Dentistry in Delhi",
+    "name": "Dentalia Dental Clinic",
+    "niche": "Clinic",
+    "slug": "dentalia-dental-clinic",
+    "tagline": "Dentalia Dental Clinic, B-7/11, Delhi — painless root canals, braces & clear aligners, dental implants, teeth whitening and gentle."
+  },
+  {
+    "city": "Dental Clinic, Sector 39, Gurgaon",
+    "name": "Dentiza",
+    "niche": "Clinic",
+    "slug": "dentiza",
+    "tagline": "Dentiza — dental clinic in Sector 39, Gurgaon. Smile makeovers, braces, implants, root canal treatment and more by Dr. Priyanka."
+  },
+  {
+    "city": "Delhi NCR",
+    "name": "Devine Dental",
+    "niche": "Clinic",
+    "slug": "devine-dental",
+    "tagline": "Devine Dental — Multi-Speciality Family Dental Clinic in Indirapuram, Ghaziabad. Open all days, 9 AM–9 PM."
+  },
+  {
+    "city": "Sector 22, Noida",
+    "name": "Divine Dental and Aesthetic Clinic",
+    "niche": "Clinic",
+    "slug": "divine-dental-and-aesthetic-clinic",
+    "tagline": "Divine Dental and Aesthetic Clinic, Sector 22 Noida — dental care, skin rejuvenation, anti-aging and advanced facials by Dr. Priya."
+  },
+  {
+    "city": "Shahdara, Delhi",
+    "name": "Dr Lal Multispeciality Dental & Implant Clinic",
+    "niche": "Clinic",
+    "slug": "dr-lal-multispeciality-dental-clinic",
+    "tagline": "Dr Lal Multispeciality Dental & Implant Clinic, Shahdara, Delhi — Dr. Sumit Lal, Dental Surgeon. Implants, root canal, braces."
+  },
+  {
+    "city": "Uttam Nagar, Delhi",
+    "name": "Dr. Pankaj Best Physiotherapy",
+    "niche": "Physiotherapy",
+    "slug": "dr-pankaj-best-physiotherapy",
+    "tagline": "Dr. Pankaj Best Physiotherapy, Uttam Nagar, Delhi — physiotherapy & rehabilitation for back pain, joint pain, sports injuries."
+  },
+  {
+    "city": "Dental Clinic, Sector 88, Greater Faridabad",
+    "name": "Dr. Pankaj Sharma's Dental Destination",
+    "niche": "Clinic",
+    "slug": "dr-pankaj-sharma-s-dental-destination",
+    "tagline": "Dr. Pankaj Sharma"
+  },
+  {
+    "city": "Faridabad",
+    "name": "Dr. Shetal Gupta Dental Clinic",
+    "niche": "Clinic",
+    "slug": "dr-shetal-gupta-dental-clinic",
+    "tagline": "Dr. Shetal Gupta Dental Clinic, Sector 22, Faridabad — gum care, dental implants, invisible aligners, root canal, cosmetic and."
+  },
+  {
+    "city": "Pratap Vihar, Ghaziabad",
+    "name": "Ek Dant Charitable Dental Clinic",
+    "niche": "Clinic",
+    "slug": "ek-dant-charitable-dental-clinic",
+    "tagline": "Ek Dant Charitable Dental Clinic in Pratap Vihar, Ghaziabad — honest, affordable dental care for every family. RCT, crowns."
+  },
+  {
+    "city": "Delhi NCR",
+    "name": "Elegant Smiles Dental Clinic",
+    "niche": "Clinic",
+    "slug": "elegant-smiles-dental-clinic-demo-website-2",
+    "tagline": "Elegant Smiles Dental Clinic, Shahabad Daulatpur, Delhi — gentle, honest dentistry: cleaning, root canals, implants, braces, kids."
+  },
+  {
+    "city": "Delhi NCR",
+    "name": "Elio Cafe Noida",
+    "niche": "Café",
+    "slug": "elio-cafe-noida",
+    "tagline": "Elio Cafe Noida — a calm, modern cafe at GIP Office, Noida. Specialty coffee, all-day brunch and fresh bakes, open daily 10:00 AM –."
+  },
+  {
+    "city": "Uttam Nagar, Delhi | Train Hard. Stay Anatomical.",
+    "name": "Fit Anatomy Gym",
+    "niche": "Gym",
+    "slug": "fit-anatomy-gym",
+    "tagline": "Fit Anatomy Gym, Uttam Nagar, Delhi — strength training, personal coaching, functional fitness and more. Open Mon–Sat, morning &."
+  },
+  {
+    "city": "Noida | Train Hard. Stay Humble.",
+    "name": "Fitness Point Gym",
+    "niche": "Gym",
+    "slug": "fitness-point-gym",
+    "tagline": "Fitness Point Gym — Sadarpur Colony, Noida. Weight training, cardio, functional training, personal coaching and diet plans."
+  },
+  {
+    "city": "Delhi | Train. Transform. Thrive.",
+    "name": "Fitness Station Gym",
+    "niche": "Gym",
+    "slug": "fitness-station-gym",
+    "tagline": "Fitness Station Gym — a modern fitness club in Delhi. Membership plans, class schedule, certified trainers and a free trial. Open 6."
+  },
+  {
+    "city": "Delhi NCR",
+    "name": "Gloss 32 Dental Care",
+    "niche": "Clinic",
+    "slug": "gloss-32-dental-care",
+    "tagline": "Gloss 32 Dental Care — dental clinic in Karawal Nagar, Delhi. Dr. Disha Arora, BDS. Kids dentistry, teeth cleaning, dental X-ray."
+  },
+  {
+    "city": "Where Smiles Shine… | Kalu Sarai, New Delhi",
+    "name": "GlowBite Dental",
+    "niche": "Clinic",
+    "slug": "glowbite-dental",
+    "tagline": "GlowBite Dental — multispecialty dental clinic in Kalu Sarai, New Delhi. Cosmetic dentistry, implants, braces & aligners, pediatric."
+  },
+  {
+    "city": "Dentist in Delhi",
+    "name": "Glowing Gums Dental Care",
+    "niche": "Clinic",
+    "slug": "glowing-gums-dental-care",
+    "tagline": "Glowing Gums Dental Care — gentle, modern dentistry in Delhi. Checkups, cleaning, braces, implants & whitening. Call +91 92203 77513."
+  },
+  {
+    "city": "Laxmi Nagar, Delhi",
+    "name": "Godkey Unisex Salon",
+    "niche": "Salon",
+    "slug": "godkey-unisex-salon",
+    "tagline": "Godkey Unisex Salon — hair, beauty & nails in Laxmi Nagar, Delhi. Rated 4.7★ on Justdial. Open daily 11 AM – 9 PM at V3S Mall, near."
+  },
+  {
+    "city": "Hardcore Strength Gym, Delhi",
+    "name": "Gorilla Gains",
+    "niche": "Gym",
+    "slug": "gorilla-gains-demo-website-2",
+    "tagline": "Gorilla Gains — hardcore strength-training gym in Delhi. Powerlifting, strength, cardio and weight-loss coaching. Open 5 AM – 10."
+  },
+  {
+    "city": "Sector 50, Noida",
+    "name": "Hair Line Unisex Salon",
+    "niche": "Salon",
+    "slug": "hair-line-unisex-salon",
+    "tagline": "Modern, mobile-friendly salon website with services and instant WhatsApp booking."
+  },
+  {
+    "city": "Vivek Vihar, Delhi",
+    "name": "Hairport Unisex Salon",
+    "niche": "Salon",
+    "slug": "hairport-unisex-salon",
+    "tagline": "Hairport Unisex Salon — hair, beauty and makeup in Vivek Vihar, East Delhi. Newly opened July 2026."
+  },
+  {
+    "city": "Dental Clinic in Janakpuri, New Delhi",
+    "name": "Hetika Dental Villa",
+    "niche": "Clinic",
+    "slug": "hetika-dental-villa",
+    "tagline": "Hetika Dental Villa — dental clinic in Janakpuri, New Delhi. Implants, root canal, cosmetic dentistry, orthodontics and gentle."
+  },
+  {
+    "city": "Delhi",
+    "name": "Hollywood Unisex Salon and Spa",
+    "niche": "Salon",
+    "slug": "hollywood-unisex-salon-and-spa-demo",
+    "tagline": "Hollywood Unisex Salon and Spa — premium hair, skin and spa services on Desh Bandhu Gupta Road, Delhi. Open 10 AM – 9 PM, all days."
+  },
+  {
+    "city": "Lajpat Nagar, New Delhi",
+    "name": "Hot Black Cafe",
+    "niche": "Café",
+    "slug": "hot-black-cafe-lajpat-nagar",
+    "tagline": "Hot Black Cafe — a cosy neighbourhood café in Lajpat Nagar, New Delhi. Espresso, thick shakes and café snacks, served fresh all day."
+  },
+  {
+    "city": "Delhi",
+    "name": "IM Trendz Unisex Salon",
+    "niche": "Salon",
+    "slug": "im-trendz-unisex-salon",
+    "tagline": "IM Trendz Unisex Salon, Delhi — haircuts, hair colour, keratin, bridal packages, nail extensions, waxing, kids haircuts and."
+  },
+  {
+    "city": "Skin, Hair & Laser Clinic, Noida",
+    "name": "Ishaura Aesthetic",
+    "niche": "Clinic",
+    "slug": "ishaura-aesthetic",
+    "tagline": "Modern, mobile-friendly clinic website with services and instant WhatsApp booking."
+  },
+  {
+    "city": "Noida Sec-15 | Coffee, Coolers & Good Vibes",
+    "name": "Kabana Cafe",
+    "niche": "Café",
+    "slug": "kabana-cafe",
+    "tagline": "Kabana Cafe — a modern coffee spot above Metro Station Road, near Noida Sector 15. Espresso, cold brews, coolers and cafe bites."
+  },
+  {
+    "city": "Central Market, Delhi",
+    "name": "KG's Cafe",
+    "niche": "Café",
+    "slug": "kg-s-cafe",
+    "tagline": "KG"
+  },
+  {
+    "city": "Delhi NCR",
+    "name": "M Dental Clinique",
+    "niche": "Clinic",
+    "slug": "m-dental-clinique",
+    "tagline": "M Dental Clinique — Precision & Laser Dentistry in Hauz Khas, New Delhi. Root canals, dental implants, crowns, whitening and."
+  },
+  {
+    "city": "Aya Nagar, New Delhi",
+    "name": "Neeraj Pepsu Fitness",
+    "niche": "Gym",
+    "slug": "neeraj-pepsu-fitness",
+    "tagline": "Neeraj Pepsu Fitness — gym in Aya Nagar, New Delhi. MMA, power training, Zumba, cardio, bodybuilding, CrossFit, personal training."
+  },
+  {
+    "city": "Greater Noida",
+    "name": "Nikola Dental Clinic",
+    "niche": "Clinic",
+    "slug": "nikola-dental-clinic",
+    "tagline": "Nikola Dental Clinic, Greater Noida — gentle dental checkups, cleaning, fillings, root canal, braces, implants and kids dentistry."
+  },
+  {
+    "city": "Greater Noida",
+    "name": "Nurture Smile Dental & Implant Clinic",
+    "niche": "Clinic",
+    "slug": "nurture-smile-dental-clinic",
+    "tagline": "Nurture Smile Dental & Implant Clinic, AS Galleria, Tech Zone IV, Greater Noida. Dr. Neetu Pal — Prosthodontist & Implantologist."
+  },
+  {
+    "city": "Train Hard. Stay Next-Level. | DDA Market, Delhi",
+    "name": "Nxgen Gym",
+    "niche": "Gym",
+    "slug": "nxgen-gym",
+    "tagline": "Nxgen Gym at DDA Market, Delhi — strength training, cardio, group classes, personal training and nutrition coaching. Call 070119 70632."
+  },
+  {
+    "city": "Karawal Nagar, Delhi",
+    "name": "Raftaar Cafe",
+    "niche": "Café",
+    "slug": "raftaar-cafe",
+    "tagline": "Raftaar Cafe, Karawal Nagar Main Road, Delhi — coffee, tea, patties, snacks, momos, sandwiches and shakes. Open daily, 11:00 AM –."
+  },
+  {
+    "city": "Delhi",
+    "name": "Rainbow Unisex Salon",
+    "niche": "Salon",
+    "slug": "rainbow-unisex-salon",
+    "tagline": "Rainbow Unisex Salon, Delhi — advance hair cuts, colour, facials, straightening and styling for everyone. Open daily 10 AM – 9 PM."
+  },
+  {
+    "city": "Greater Noida West",
+    "name": "Rootcare Dental Clinic",
+    "niche": "Clinic",
+    "slug": "rootcare-dental-clinic",
+    "tagline": "Rootcare Dental Clinic, led by Dr. Akanksha Singh, at Gaur World Smart Street, Greater Noida West. General dentistry, root canals."
+  },
+  {
+    "city": "Delhi",
+    "name": "Rose Unisex Salon & Spa",
+    "niche": "Salon",
+    "slug": "rose-unisex-salon-spa",
+    "tagline": "Rose Unisex Salon & Spa, Delhi — hair, skin, spa and bridal services for him & her. Open Tuesday to Sunday, 11 AM – 8 PM."
+  },
+  {
+    "city": "Yamuna Vihar, Delhi",
+    "name": "Royal Dental Care",
+    "niche": "Clinic",
+    "slug": "royal-dental-care",
+    "tagline": "Royal Dental Care, Yamuna Vihar, Delhi. Comfortable, ethical, patient-centered dental care by Dr. M. Hasnain (BDS, MIDA)."
+  },
+  {
+    "city": "Surajpur, Greater Noida | Your Smile, Our Priority",
+    "name": "SAI Dental Care",
+    "niche": "Clinic",
+    "slug": "sai-dental-care",
+    "tagline": "SAI Dental Care, Surajpur, Greater Noida. Complete dental care under one roof — implants, root canal, braces, whitening & more."
+  },
+  {
+    "city": "Delhi",
+    "name": "Sanjeevani Dental Clinic",
+    "niche": "Clinic",
+    "slug": "sanjeevani-dental-clinic",
+    "tagline": "Sanjeevani Dental Clinic, Delhi — gentle, modern dental care. House No 140, opposite Arya Samaj Mandir, Delhi. Call +91 98994 25114."
+  },
+  {
+    "city": "Hair Salon in Rohini, Delhi",
+    "name": "Scissors Hair Solution",
+    "niche": "Salon",
+    "slug": "scissors-hair-solution",
+    "tagline": "Scissors Hair Solution — premium haircuts, colour, keratin, head massage and bridal packages at E-1/73 Shankar Chowk, Rohini, Delhi."
+  },
+  {
+    "city": "Hair, Colour & Makeup, Delhi",
+    "name": "Scissors The Salon",
+    "niche": "Salon",
+    "slug": "scissors-the-salon",
+    "tagline": "Scissors The Salon — hair, colour, makeup and grooming in Delhi. Open daily 10 AM – 9 PM. Book on WhatsApp."
+  },
+  {
+    "city": "Parwana Road, Delhi",
+    "name": "Shimla Cafe",
+    "niche": "Café",
+    "slug": "shimla-cafe",
+    "tagline": "Shimla Cafe — a cozy neighborhood cafe on Parwana Road, Delhi. Chai, coffee, fresh bakes and hearty plates, served all day."
+  },
+  {
+    "city": "Delhi NCR",
+    "name": "Shrivastava's Dental and Cardiac Centre",
+    "niche": "Clinic",
+    "slug": "shrivastava-s-dental-and-cardiac-centre",
+    "tagline": "Shrivastava"
+  },
+  {
+    "city": "Raj Nagar, Ghaziabad",
+    "name": "Smile Craft Dental Care",
+    "niche": "Clinic",
+    "slug": "smile-craft-dental-care",
+    "tagline": "Smile Craft Dental Care, Raj Nagar, Ghaziabad. Dr. Shubhangi Srivastava, MDS Prosthodontics & Implantologist. Crafting Healthy."
+  },
+  {
+    "city": "Tigaon, Faridabad",
+    "name": "Smilosis Dental & Implant Centre",
+    "niche": "Clinic",
+    "slug": "smilosis-dental-implant-centre",
+    "tagline": "Smilosis Dental & Implant Centre, Tigaon, Faridabad. Healthy Smiles. Brighter Lives. Dr. Neha Bidhuri (Nagar), BDS, MIDA, Dental."
+  },
+  {
+    "city": "Noida | Train Like a Warrior",
+    "name": "Spartan Gym",
+    "niche": "Spa",
+    "slug": "spartan-gym",
+    "tagline": "Spartan Gym, Noida — Strength training, cardio, weight loss, personal training & Zumba. Train like a warrior."
+  },
+  {
+    "city": "B1/35, Noida",
+    "name": "The Sun-Moon Cafe & Restaurant",
+    "niche": "Café",
+    "slug": "sun-moon-cafe",
+    "tagline": "The Sun-Moon Cafe & Restaurant, B1/35 Noida — coffee, all-day kitchen and bakes from sunrise to moonlight."
+  },
+  {
+    "city": "Bridal & Party Makeover Studio, Delhi",
+    "name": "Sunita Luxury Makeover",
+    "niche": "Salon",
+    "slug": "sunita-luxury-makeover",
+    "tagline": "Sunita Luxury Makeover — luxury bridal & party makeover studio in Delhi. Bridal HD makeup, engagement looks, party makeup."
+  },
+  {
+    "city": "Café in DDA Market, Delhi",
+    "name": "TEE CAFE",
+    "niche": "Café",
+    "slug": "tee-cafe",
+    "tagline": "TEE CAFE — a neighbourhood café in DDA Market, Delhi. Coffee, chai, snacks and all-day bites. Demo website."
+  },
+  {
+    "city": "Delhi NCR",
+    "name": "The Health Point",
+    "niche": "Clinic",
+    "slug": "the-health-point",
+    "tagline": "The Health Point — gym near DTU, Delhi. Strength training, cardio, Zumba, personal training and diet guidance. Punjab National Bank."
+  },
+  {
+    "city": "Noida",
+    "name": "The Paddy's Cafe",
+    "niche": "Café",
+    "slug": "the-paddy-s-cafe-demo-website-2",
+    "tagline": "The Paddy"
+  },
+  {
+    "city": "Unisex Salon, Vivek Vihar, Delhi",
+    "name": "The Room",
+    "niche": "Salon",
+    "slug": "the-room-unisex-salon",
+    "tagline": "The Room — a boutique unisex salon in Vivek Vihar, Delhi. Hair, nails, makeup and skin treatments for him & her. Open daily 10:00."
+  },
+  {
+    "city": "Dental Clinic, Sector 57, Gurgaon",
+    "name": "The Tooth Studio by Dr Jatinder Kaur",
+    "niche": "Clinic",
+    "slug": "the-tooth-studio",
+    "tagline": "The Tooth Studio by Dr Jatinder Kaur — dental clinic in Sector 57, Gurugram. Root canals, implants, braces & aligners, kids."
+  },
+  {
+    "city": "Authentic Turkish Tea House in Delhi",
+    "name": "Turkish Tea Point",
+    "niche": "Café",
+    "slug": "turkish-tea-point",
+    "tagline": "Turkish Tea Point, Delhi — tulip glasses of çay, saffron tea, kahwa, Turkish coffee, baklava and kunafa, served the Ottoman way."
+  },
+  {
+    "city": "Gym in Noida",
+    "name": "Unity Fitness Club UFC",
+    "niche": "Gym",
+    "slug": "unity-fitness-club-ufc",
+    "tagline": "Unity Fitness Club UFC — strength, cardio, functional training and personal coaching in Dharam Vihar, Noida. Open Mon–Sat, 5:00 AM."
+  },
+  {
+    "city": "Delhi NCR",
+    "name": "Venus Hair Beauty Salon",
+    "niche": "Salon",
+    "slug": "venus-hair-beauty-salon",
+    "tagline": "Venus Hair Beauty Salon — a unisex beauty salon in Delhi. Hair, facials, spa, manicure, pedicure and bridal make-up. Open all days."
+  },
+  {
+    "city": "Noida | Train Hard. Stay Strong.",
+    "name": "Workoutz Gym",
+    "niche": "Gym",
+    "slug": "workoutz-gym",
+    "tagline": "Workoutz Gym, Noida — strength training, cardio, personal training and diet guidance. Open Mon–Sat, 6 AM – 10 PM."
+  },
+  {
+    "city": "Gym in Delhi | Strength, Cardio & Group Workouts",
+    "name": "Xtreme Fitness",
+    "niche": "Gym",
+    "slug": "xtreme-fitness",
+    "tagline": "Xtreme Fitness in Delhi — strength training, cardio, personal training, weight loss, muscle gain and group workouts. Open Monday to."
+  },
+  {
+    "city": "Delhi NCR",
+    "name": "Zivya Unisex Salon",
+    "niche": "Salon",
+    "slug": "zivya-unisex-salon",
+    "tagline": "Zivya Unisex Salon, Greater Noida West — Your One-Stop Beauty Destination. Hair, skin, nails, bridal makeover & home service."
+  }
+]

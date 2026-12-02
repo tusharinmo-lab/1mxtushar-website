@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>The Room — Unisex Salon, Vivek Vihar, Delhi</title>
+    <meta name="description" content="The Room — a boutique unisex salon in Vivek Vihar, Delhi. Hair, nails, makeup and skin treatments for him & her. Open daily 10:00 AM–8:30 PM." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --cream: #f7f1e5;
+        --cream-2: #f1e8d8;
+        --paper: #fdfaf3;
+        --ink: #1d2420;
+        --ink-soft: #4a554e;
+        --green: #1e4634;
+        --green-deep: #143325;
+        --green-soft: #2c5c46;
+        --gold: #b98a2f;
+        --gold-soft: #d9b264;
+        --line: #ddd0b8;
+        --card: #fffdf8;
+        --shadow: 0 18px 40px rgba(30, 70, 52, 0.10);
+        --radius: 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --cream: #101b15;
+          --cream-2: #16241c;
+          --paper: #0c150f;
+          --ink: #f0e9d8;
+          --ink-soft: #b9c2b4;
+          --green: #dcebe0;
+          --green-deep: #0a120d;
+          --green-soft: #8fb8a2;
+          --gold: #d9b264;
+          --gold-soft: #e8cd8d;
+          --line: #2c4034;
+          --card: #152219;
+          --shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Jost", system-ui, sans-serif;
+        background: var(--cream);
+        color: var(--ink);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3, .serif { font-family: "Cormorant Garamond", Georgia, serif; }
+      a { color: inherit; }
+      img, svg { display: block; }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Top bar ---------- */
+      .topbar {
+        position: sticky; top: 0; z-index: 50;
+        background: color-mix(in srgb, var(--cream) 88%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .topbar-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 10px; padding-bottom: 10px; }
+      .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+      .brand-mark {
+        width: 42px; height: 42px; flex: none;
+        border: 1px solid var(--gold); border-radius: 50%;
+        display: grid; place-items: center;
+        font-family: "Cormorant Garamond", serif; font-weight: 700; font-size: 20px;
+        color: var(--green); letter-spacing: .02em;
+      }
+      @media (prefers-color-scheme: dark) { .brand-mark { color: var(--gold-soft); } }
+      .brand-name { font-family: "Cormorant Garamond", serif; font-size: 24px; font-weight: 700; line-height: 1; letter-spacing: .01em; }
+      .brand-sub { font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: var(--gold); font-weight: 500; }
+      .topnav { display: none; gap: 26px; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
+      .topnav a { text-decoration: none; padding: 10px 2px; color: var(--ink-soft); }
+      .topnav a:hover { color: var(--green); }
+      .topcall {
+        display: inline-flex; align-items: center; gap: 8px;
+        background: var(--green); color: #f7f1e5; text-decoration: none;
+        padding: 10px 18px; border-radius: 999px; font-size: 14px; font-weight: 500;
+        min-height: 40px; white-space: nowrap; flex: none;
+      }
+      @media (max-width: 520px) {
+        .brand { gap: 9px; }
+        .brand-mark { width: 36px; height: 36px; font-size: 17px; }
+        .brand-name { font-size: 20px; white-space: nowrap; }
+        .brand-sub { font-size: 9.5px; letter-spacing: .18em; white-space: nowrap; }
+        .topcall { padding: 9px 13px; font-size: 13px; gap: 6px; }
+      }
+      @media (prefers-color-scheme: dark) { .topcall { background: var(--gold); color: #14231a; } }
+      @media (min-width: 860px) { .topnav { display: flex; } }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background:
+          radial-gradient(900px 480px at 85% -10%, rgba(185, 138, 47, .16), transparent 60%),
+          linear-gradient(160deg, var(--cream) 0%, var(--cream-2) 100%);
+        border-bottom: 1px solid var(--line);
+        overflow: hidden;
+      }
+      .hero-in { display: grid; gap: 36px; padding-top: 56px; padding-bottom: 64px; align-items: center; }
+      @media (min-width: 900px) { .hero-in { grid-template-columns: 1.05fr .95fr; padding-top: 84px; padding-bottom: 96px; } }
+      .hero-eyebrow { font-size: 12px; letter-spacing: .32em; text-transform: uppercase; color: var(--gold); font-weight: 600; margin: 0 0 14px; }
+      .hero h1 { font-size: clamp(52px, 9vw, 88px); line-height: .98; margin: 0 0 6px; font-weight: 600; color: var(--green); }
+      @media (prefers-color-scheme: dark) { .hero h1 { color: var(--ink); } }
+      .hero h1 em { font-style: italic; color: var(--gold); }
+      .hero-tag { font-family: "Cormorant Garamond", serif; font-size: clamp(22px, 3.4vw, 30px); font-style: italic; color: var(--ink-soft); margin: 10px 0 18px; }
+      .hero p.lede { max-width: 52ch; color: var(--ink-soft); font-size: 17px; margin: 0 0 28px; font-weight: 300; }
+      .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+        min-height: 50px; padding: 13px 26px; border-radius: 999px;
+        font-size: 15px; font-weight: 500; letter-spacing: .03em; text-decoration: none;
+        border: 1px solid transparent; cursor: pointer;
+      }
+      .btn-call { background: var(--green); color: #f7f1e5; }
+      .btn-call:hover { background: var(--green-deep); }
+      @media (prefers-color-scheme: dark) { .btn-call { background: var(--gold); color: #14231a; } }
+      .btn-wa { background: transparent; color: var(--green); border-color: var(--green); }
+      .btn-wa:hover { background: rgba(30, 70, 52, .07); }
+      @media (prefers-color-scheme: dark) { .btn-wa { color: var(--gold-soft); border-color: var(--gold-soft); } }
+      .hero-meta { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 26px; font-size: 14px; color: var(--ink-soft); }
+      .hero-meta span { display: inline-flex; align-items: center; gap: 7px; }
+      .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--gold); flex: none; }
+
+      /* Hero art — pure SVG peacock feather motif */
+      .hero-art {
+        position: relative; border-radius: 26px; overflow: hidden;
+        background: linear-gradient(165deg, #1e4634 0%, #143325 78%);
+        box-shadow: var(--shadow); min-height: 380px;
+        display: grid; place-items: center; padding: 34px 20px;
+      }
+      .hero-art::after {
+        content: ""; position: absolute; inset: 14px; border: 1px solid rgba(217, 178, 100, .45);
+        border-radius: 18px; pointer-events: none;
+      }
+      .hero-art figcaption {
+        position: absolute; left: 0; right: 0; bottom: 26px; text-align: center;
+        color: #e9dcbc; font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 19px; padding: 0 30px;
+      }
+
+      /* ---------- Sections ---------- */
+      section { padding: 72px 0; }
+      .sec-head { max-width: 640px; margin-bottom: 40px; }
+      .sec-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+      .kicker { font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: var(--gold); font-weight: 600; margin: 0 0 10px; }
+      .sec-head h2 { font-size: clamp(34px, 5vw, 48px); line-height: 1.08; margin: 0 0 12px; font-weight: 600; color: var(--green); }
+      @media (prefers-color-scheme: dark) { .sec-head h2 { color: var(--ink); } }
+      .sec-head p { color: var(--ink-soft); margin: 0; font-weight: 300; font-size: 17px; }
+
+      /* About */
+      .about-grid { display: grid; gap: 36px; align-items: start; }
+      @media (min-width: 900px) { .about-grid { grid-template-columns: 1fr 1fr; gap: 56px; } }
+      .about-copy p { color: var(--ink-soft); font-weight: 300; font-size: 17px; margin: 0 0 16px; }
+      .about-copy p strong { color: var(--ink); font-weight: 500; }
+      .about-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 28px; }
+      .stat { border-top: 2px solid var(--gold); padding-top: 12px; }
+      .stat b { font-family: "Cormorant Garamond", serif; font-size: 30px; font-weight: 700; color: var(--green); display: block; line-height: 1; }
+      @media (prefers-color-scheme: dark) { .stat b { color: var(--gold-soft); } }
+      .stat span { font-size: 13px; color: var(--ink-soft); letter-spacing: .04em; }
+      .about-panel {
+        background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 30px; box-shadow: var(--shadow);
+      }
+      .about-panel h3 { margin: 0 0 6px; font-size: 26px; font-weight: 600; color: var(--green); }
+      @media (prefers-color-scheme: dark) { .about-panel h3 { color: var(--ink); } }
+      .about-panel p { color: var(--ink-soft); font-weight: 300; margin: 0 0 18px; }
+      .about-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+      .about-list li { display: flex; gap: 12px; align-items: flex-start; font-size: 15.5px; }
+      .about-list .tick {
+        flex: none; width: 22px; height: 22px; border-radius: 50%; margin-top: 2px;
+        background: var(--green); color: #f7f1e5; display: grid; place-items: center; font-size: 12px;
+      }
+      @media (prefers-color-scheme: dark) { .about-list .tick { background: var(--gold); color: #14231a; } }
+
+      /* Services */
+      .services { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .tabs { display: inline-flex; background: var(--cream-2); border: 1px solid var(--line); border-radius: 999px; padding: 5px; gap: 4px; margin-bottom: 34px; }
+      .tab {
+        border: 0; background: transparent; cursor: pointer; font: inherit;
+        padding: 11px 30px; min-height: 44px; border-radius: 999px; font-size: 15px; font-weight: 500;
+        color: var(--ink-soft); letter-spacing: .04em;
+      }
+      .tab[aria-selected="true"] { background: var(--green); color: #f7f1e5; }
+      @media (prefers-color-scheme: dark) { .tab[aria-selected="true"] { background: var(--gold); color: #14231a; } }
+      .svc-grid { display: grid; gap: 20px; }
+      @media (min-width: 760px) { .svc-grid { grid-template-columns: 1fr 1fr; } }
+      .svc-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
+      .svc-card h3 { font-size: 27px; margin: 0 0 4px; font-weight: 600; color: var(--green); display: flex; align-items: center; gap: 12px; }
+      @media (prefers-color-scheme: dark) { .svc-card h3 { color: var(--ink); } }
+      .svc-card h3 .ic { color: var(--gold); flex: none; }
+      .svc-card > p { color: var(--ink-soft); font-weight: 300; margin: 0 0 18px; font-size: 15.5px; }
+      .price-list { list-style: none; margin: 0; padding: 0; }
+      .price-list li { display: flex; align-items: baseline; gap: 10px; padding: 9px 0; border-bottom: 1px dashed var(--line); font-size: 15.5px; }
+      .price-list li:last-child { border-bottom: 0; }
+      .price-list .dots { flex: 1; }
+      .price-list .from { color: var(--ink-soft); font-size: 12.5px; letter-spacing: .05em; white-space: nowrap; }
+      .price-list .amt { font-weight: 600; color: var(--green); white-space: nowrap; }
+      @media (prefers-color-scheme: dark) { .price-list .amt { color: var(--gold-soft); } }
+      .price-note { margin-top: 22px; font-size: 13.5px; color: var(--ink-soft); font-style: italic; }
+      [hidden] { display: none !important; }
+
+      /* Packages */
+      .pkg-grid { display: grid; gap: 20px; }
+      @media (min-width: 900px) { .pkg-grid { grid-template-columns: repeat(3, 1fr); } }
+      .pkg {
+        border-radius: var(--radius); padding: 32px 28px; position: relative;
+        background: var(--card); border: 1px solid var(--line); display: flex; flex-direction: column;
+      }
+      .pkg.featured { background: linear-gradient(170deg, #1e4634, #143325); color: #f3ecd9; border-color: #1e4634; box-shadow: var(--shadow); }
+      .pkg .pkg-tag { font-size: 11.5px; letter-spacing: .26em; text-transform: uppercase; color: var(--gold); font-weight: 600; margin: 0 0 8px; }
+      .pkg h3 { font-size: 30px; margin: 0 0 6px; font-weight: 600; }
+      .pkg .pkg-for { font-size: 14px; opacity: .75; margin: 0 0 18px; font-weight: 300; }
+      .pkg ul { list-style: none; margin: 0 0 24px; padding: 0; display: grid; gap: 10px; font-size: 15px; font-weight: 300; }
+      .pkg ul li { display: flex; gap: 10px; align-items: flex-start; }
+      .pkg ul li::before { content: "—"; color: var(--gold); flex: none; }
+      .pkg .pkg-price { margin-top: auto; }
+      .pkg .pkg-price .from { font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; opacity: .7; display: block; }
+      .pkg .pkg-price b { font-family: "Cormorant Garamond", serif; font-size: 40px; font-weight: 700; line-height: 1; }
+      .pkg:not(.featured) .pkg-price b { color: var(--green); }
+      @media (prefers-color-scheme: dark) { .pkg:not(.featured) .pkg-price b { color: var(--gold-soft); } }
+      .pkg .btn { margin-top: 18px; }
+      .pkg:not(.featured) .btn { background: transparent; border-color: var(--green); color: var(--green); }
+      @media (prefers-color-scheme: dark) { .pkg:not(.featured) .btn { border-color: var(--gold-soft); color: var(--gold-soft); } }
+      .pkg.featured .btn { background: var(--gold); color: #14231a; }
+
+      /* Why us */
+      .why { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .why-grid { display: grid; gap: 18px; }
+      @media (min-width: 700px) { .why-grid { grid-template-columns: 1fr 1fr; } }
+      @media (min-width: 1000px) { .why-grid { grid-template-columns: repeat(4, 1fr); } }
+      .why-card { padding: 26px 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
+      .why-card .ic { color: var(--gold); margin-bottom: 14px; }
+      .why-card h3 { font-size: 23px; margin: 0 0 6px; font-weight: 600; color: var(--green); }
+      @media (prefers-color-scheme: dark) { .why-card h3 { color: var(--ink); } }
+      .why-card p { margin: 0; color: var(--ink-soft); font-weight: 300; font-size: 15px; }
+
+      /* Gallery — CSS/SVG only */
+      .gal-grid { display: grid; gap: 16px; grid-template-columns: repeat(2, 1fr); }
+      @media (min-width: 860px) { .gal-grid { grid-template-columns: repeat(4, 1fr); } }
+      .tile { border-radius: var(--radius); overflow: hidden; position: relative; aspect-ratio: 4 / 5; border: 1px solid var(--line); }
+      .tile svg { width: 100%; height: 100%; }
+      .tile figcaption {
+        position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 16px 13px;
+        background: linear-gradient(transparent, rgba(16, 32, 24, .82));
+        color: #f3ecd9; font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 18px;
+      }
+
+      /* Testimonials */
+      .testi { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .demo-label {
+        display: inline-block; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; font-weight: 600;
+        color: var(--gold); border: 1px solid var(--gold); border-radius: 999px; padding: 6px 14px; margin-bottom: 18px;
+      }
+      .t-grid { display: grid; gap: 20px; }
+      @media (min-width: 860px) { .t-grid { grid-template-columns: repeat(3, 1fr); } }
+      .t-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
+      .stars { color: var(--gold); letter-spacing: 3px; font-size: 15px; margin-bottom: 12px; }
+      .t-card blockquote { margin: 0 0 18px; font-family: "Cormorant Garamond", serif; font-size: 20.5px; font-style: italic; line-height: 1.45; }
+      .t-card .who { font-size: 14px; color: var(--ink-soft); }
+      .t-card .who b { color: var(--ink); font-weight: 600; display: block; font-size: 15px; }
+
+      /* Visit */
+      .visit-grid { display: grid; gap: 24px; }
+      @media (min-width: 900px) { .visit-grid { grid-template-columns: 1.1fr .9fr; } }
+      .visit-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 32px; box-shadow: var(--shadow); }
+      .visit-card h3 { font-size: 27px; margin: 0 0 18px; font-weight: 600; color: var(--green); }
+      @media (prefers-color-scheme: dark) { .visit-card h3 { color: var(--ink); } }
+      .visit-rows { display: grid; gap: 18px; }
+      .v-row { display: flex; gap: 14px; align-items: flex-start; }
+      .v-row .ic { color: var(--gold); flex: none; margin-top: 3px; }
+      .v-row b { display: block; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); font-weight: 600; margin-bottom: 2px; }
+      .v-row p { margin: 0; font-size: 16.5px; }
+      .v-row a { color: var(--green); font-weight: 500; text-decoration: none; border-bottom: 1px solid var(--gold-soft); }
+      @media (prefers-color-scheme: dark) { .v-row a { color: var(--gold-soft); } }
+      .map-card {
+        border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line);
+        background: linear-gradient(160deg, #1e4634, #143325); color: #f3ecd9;
+        padding: 32px; display: flex; flex-direction: column; justify-content: space-between; gap: 28px; min-height: 300px;
+      }
+      .map-card .pin-art { align-self: flex-start; }
+      .map-card h3 { font-size: 28px; margin: 0 0 8px; font-weight: 600; }
+      .map-card p { margin: 0; opacity: .82; font-weight: 300; }
+      .map-card .btn { background: var(--gold); color: #14231a; align-self: flex-start; }
+
+      /* Footer */
+      footer { background: var(--green-deep); color: #e9e2cf; padding: 46px 0 110px; }
+      @media (min-width: 760px) { footer { padding-bottom: 46px; } }
+      .foot-in { display: flex; flex-wrap: wrap; gap: 22px; justify-content: space-between; align-items: flex-start; }
+      .foot-brand { font-family: "Cormorant Garamond", serif; font-size: 30px; font-weight: 700; }
+      .foot-sub { font-size: 12px; letter-spacing: .26em; text-transform: uppercase; color: var(--gold-soft); }
+      .foot-links { display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: 15px; }
+      .foot-links a { text-decoration: none; padding: 8px 0; opacity: .9; }
+      .foot-links a:hover { opacity: 1; color: var(--gold-soft); }
+      .badge {
+        margin-top: 30px; padding-top: 22px; border-top: 1px solid rgba(233, 226, 207, .18);
+        font-size: 14px; letter-spacing: .04em; color: #cfc7ab; text-align: center;
+      }
+
+      /* Mobile sticky action bar */
+      .stickybar {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+        display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+        padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+        background: color-mix(in srgb, var(--cream) 92%, transparent);
+        backdrop-filter: blur(10px); border-top: 1px solid var(--line);
+      }
+      .stickybar .btn { min-height: 48px; padding: 10px 12px; font-size: 14.5px; }
+      @media (min-width: 760px) { .stickybar { display: none; } }
+
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ======= Top bar ======= -->
+    <header class="topbar">
+      <div class="wrap topbar-in">
+        <a class="brand" href="#top" aria-label="The Room — Unisex Salon, home">
+          <span class="brand-mark">R</span>
+          <span>
+            <span class="brand-name">The Room</span><br />
+            <span class="brand-sub">Unisex Salon</span>
+          </span>
+        </a>
+        <nav class="topnav" aria-label="Sections">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#packages">Packages</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#visit">Visit Us</a>
+        </nav>
+        <a class="topcall" href="tel:+918058000630">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +91 80580 00630
+        </a>
+      </div>
+    </header>
+
+    <!-- ======= Hero ======= -->
+    <div class="hero" id="top">
+      <div class="wrap hero-in">
+        <div>
+          <p class="hero-eyebrow">Vivek Vihar · Delhi · Est. Feb 2026</p>
+          <h1>The <em>Room</em></h1>
+          <p class="hero-tag">“One-stop makeover station for him &amp; her.”</p>
+          <p class="lede">A brand-new boutique unisex salon in the heart of Vivek Vihar — precision hair, polished nails, occasion makeup and glow-up skin treatments, all under one calm, beautifully designed roof.</p>
+          <div class="cta-row">
+            <a class="btn btn-call" href="tel:+918058000630">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Call to Book
+            </a>
+            <a class="btn btn-wa" href="https://wa.me/918058000630" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+              WhatsApp Us
+            </a>
+          </div>
+          <div class="hero-meta">
+            <span><span class="dot"></span> Open · 10:00 AM – 8:30 PM</span>
+            <span><span class="dot"></span> D-210, Vivek Vihar, Delhi 110095</span>
+            <span><span class="dot"></span> Hair · Nails · Makeup · Skin</span>
+          </div>
+        </div>
+
+        <figure class="hero-art" aria-label="Illustrated peacock feather, the signature motif of The Room's interior">
+          <svg width="230" height="290" viewBox="0 0 230 290" role="img" aria-label="Stylised peacock feather illustration">
+            <g fill="none" stroke="#d9b264" stroke-width="2">
+              <path d="M115 282 C112 200 112 120 115 40" stroke-linecap="round"/>
+              <g stroke-width="1.4" opacity="0.85">
+                <path d="M115 250 C90 235 74 214 68 188"/>
+                <path d="M115 250 C140 235 156 214 162 188"/>
+                <path d="M115 218 C86 202 68 178 62 148"/>
+                <path d="M115 218 C144 202 162 178 168 148"/>
+                <path d="M115 186 C88 168 74 142 70 112"/>
+                <path d="M115 186 C142 168 156 142 160 112"/>
+                <path d="M115 154 C94 136 84 112 82 84"/>
+                <path d="M115 154 C136 136 146 112 148 84"/>
+              </g>
+            </g>
+            <ellipse cx="115" cy="86" rx="34" ry="46" fill="#143325" stroke="#d9b264" stroke-width="2"/>
+            <ellipse cx="115" cy="90" rx="24" ry="34" fill="#1e4634"/>
+            <ellipse cx="115" cy="96" rx="14" ry="21" fill="#b98a2f"/>
+            <ellipse cx="115" cy="100" rx="7" ry="11" fill="#0e2a1e"/>
+            <g fill="#d9b264">
+              <circle cx="52" cy="52" r="2.4"/><circle cx="178" cy="52" r="2.4"/>
+              <circle cx="38" cy="120" r="2"/><circle cx="192" cy="120" r="2"/>
+              <circle cx="60" cy="196" r="2"/><circle cx="170" cy="196" r="2"/>
+            </g>
+          </svg>
+          <figcaption>Inspired by the hand-painted peacock mural inside the salon</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <!-- ======= About ======= -->
+    <section id="about">
+      <div class="wrap">
+        <div class="about-grid">
+          <div class="about-copy">
+            <div class="sec-head" style="margin-bottom:22px">
+              <p class="kicker">About the Salon</p>
+              <h2>A new boutique salon, designed to slow you down</h2>
+            </div>
+            <p>The Room opened its doors in <strong>February 2026</strong> in Vivek Vihar, East Delhi — a boutique unisex salon built around one simple idea: great grooming should feel unhurried, personal and quietly luxurious.</p>
+            <p>Step inside and the city noise drops away. The interiors pair <strong>warm beige tones, soft lighting and deep-green accents</strong>, anchored by a hand-painted peacock mural that has quickly become the salon's signature backdrop. Every chair, mirror and corner is designed for comfort — whether you're here for a quick trim or a full makeover.</p>
+            <p>From sharp men's cuts and beard sculpting to bridal makeup, global colour and glow facials, our stylists work across <strong>hair, nails, makeup and skin</strong> — for him and for her, in one room.</p>
+            <div class="about-stats">
+              <div class="stat"><b>2026</b><span>Newly opened, Feb 2026</span></div>
+              <div class="stat"><b>4</b><span>Hair · Nails · Makeup · Skin</span></div>
+              <div class="stat"><b>10–8:30</b><span>Salon hours — book ahead to reserve your slot</span></div>
+            </div>
+          </div>
+          <aside class="about-panel">
+            <h3>The Room experience</h3>
+            <p>What a visit looks like, from the moment you walk in:</p>
+            <ul class="about-list">
+              <li><span class="tick">✓</span><span><strong>A proper consultation first</strong> — we understand your hair, skin and the look you want before anything begins.</span></li>
+              <li><span class="tick">✓</span><span><strong>One chair, full attention</strong> — your stylist stays with you through the entire service.</span></li>
+              <li><span class="tick">✓</span><span><strong>Premium, skin-safe products</strong> — professional ranges chosen for Indian hair and skin.</span></li>
+              <li><span class="tick">✓</span><span><strong>Honest pricing</strong> — the quote you're given before we start is the price you pay.</span></li>
+              <li><span class="tick">✓</span><span><strong>Easy booking</strong> — call or WhatsApp, pick your slot, walk in and relax.</span></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Services ======= -->
+    <section class="services" id="services">
+      <div class="wrap">
+        <div class="sec-head center">
+          <p class="kicker">Services &amp; Price Guide</p>
+          <h2>For him. For her. For the occasion.</h2>
+          <p>Pick your side — every service starts with a consultation, and every price below is a transparent “starting at” guide.</p>
+        </div>
+
+        <div style="text-align:center">
+          <div class="tabs" role="tablist" aria-label="Services for him or her">
+            <button class="tab" role="tab" id="tab-him" aria-selected="true" aria-controls="panel-him">For Him</button>
+            <button class="tab" role="tab" id="tab-her" aria-selected="false" aria-controls="panel-her">For Her</button>
+          </div>
+        </div>
+
+        <!-- FOR HIM -->
+        <div id="panel-him" role="tabpanel" aria-labelledby="tab-him">
+          <div class="svc-grid">
+            <article class="svc-card">
+              <h3><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg></span>Hair</h3>
+              <p>Precision cuts, colour and styling tailored to your face shape and routine.</p>
+              <ul class="price-list">
+                <li><span>Signature Haircut</span><span class="dots"></span><span class="from">from</span><span class="amt">₹299</span></li>
+                <li><span>Beard Trim &amp; Sculpt</span><span class="dots"></span><span class="from">from</span><span class="amt">₹199</span></li>
+                <li><span>Haircut + Beard Combo</span><span class="dots"></span><span class="from">from</span><span class="amt">₹449</span></li>
+                <li><span>Global Colour / Grey Coverage</span><span class="dots"></span><span class="from">from</span><span class="amt">₹999</span></li>
+                <li><span>Keratin / Smoothening</span><span class="dots"></span><span class="from">from</span><span class="amt">₹2,499</span></li>
+                <li><span>Head Massage &amp; Spa</span><span class="dots"></span><span class="from">from</span><span class="amt">₹599</span></li>
+              </ul>
+            </article>
+            <article class="svc-card">
+              <h3><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg></span>Skin &amp; Grooming</h3>
+              <p>Facials and clean-ups that reset tired, city-stressed skin.</p>
+              <ul class="price-list">
+                <li><span>Express Clean-Up</span><span class="dots"></span><span class="from">from</span><span class="amt">₹499</span></li>
+                <li><span>Signature Facial</span><span class="dots"></span><span class="from">from</span><span class="amt">₹999</span></li>
+                <li><span>De-Tan Treatment</span><span class="dots"></span><span class="from">from</span><span class="amt">₹699</span></li>
+                <li><span>Manicure</span><span class="dots"></span><span class="from">from</span><span class="amt">₹449</span></li>
+                <li><span>Pedicure</span><span class="dots"></span><span class="from">from</span><span class="amt">₹599</span></li>
+                <li><span>Full-Body Waxing (Rica)</span><span class="dots"></span><span class="from">from</span><span class="amt">₹1,499</span></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- FOR HER -->
+        <div id="panel-her" role="tabpanel" aria-labelledby="tab-her" hidden>
+          <div class="svc-grid">
+            <article class="svc-card">
+              <h3><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg></span>Hair</h3>
+              <p>Cuts, colour and treatments designed around your hair texture and lifestyle.</p>
+              <ul class="price-list">
+                <li><span>Signature Haircut &amp; Styling</span><span class="dots"></span><span class="from">from</span><span class="amt">₹499</span></li>
+                <li><span>Blowout / Iron Styling</span><span class="dots"></span><span class="from">from</span><span class="amt">₹599</span></li>
+                <li><span>Global Colour</span><span class="dots"></span><span class="from">from</span><span class="amt">₹2,999</span></li>
+                <li><span>Balayage / Highlights</span><span class="dots"></span><span class="from">from</span><span class="amt">₹3,499</span></li>
+                <li><span>Keratin / Nanoplastia</span><span class="dots"></span><span class="from">from</span><span class="amt">₹3,999</span></li>
+                <li><span>Hair Spa Ritual</span><span class="dots"></span><span class="from">from</span><span class="amt">₹899</span></li>
+              </ul>
+            </article>
+            <article class="svc-card">
+              <h3><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5S12 2 12 2 9.5 7.5 8 9.5 5 13 5 15a7 7 0 0 0 7 7z"/></svg></span>Nails, Makeup &amp; Skin</h3>
+              <p>Polished nails, occasion-ready makeup and glow treatments for every event.</p>
+              <ul class="price-list">
+                <li><span>Classic Manicure / Pedicure</span><span class="dots"></span><span class="from">from</span><span class="amt">₹449</span></li>
+                <li><span>Gel Nail Extensions</span><span class="dots"></span><span class="from">from</span><span class="amt">₹1,299</span></li>
+                <li><span>Nail Art (per set)</span><span class="dots"></span><span class="from">from</span><span class="amt">₹299</span></li>
+                <li><span>Party Makeup</span><span class="dots"></span><span class="from">from</span><span class="amt">₹1,999</span></li>
+                <li><span>Bridal Makeup</span><span class="dots"></span><span class="from">from</span><span class="amt">₹9,999</span></li>
+                <li><span>Glow Facial / HydraGlow</span><span class="dots"></span><span class="from">from</span><span class="amt">₹1,199</span></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <p class="price-note">Prices shown are an illustrative “starting at” guide for this demo — final quotes depend on hair length, product and service customisation, and are confirmed at the salon before your service begins.</p>
+      </div>
+    </section>
+
+    <!-- ======= Packages ======= -->
+    <section id="packages">
+      <div class="wrap">
+        <div class="sec-head center">
+          <p class="kicker">Makeover Packages</p>
+          <h2>One visit. Head-to-toe reset.</h2>
+          <p>Bundled rituals that combine our signature services — perfect before a big day, or simply because you deserve one.</p>
+        </div>
+        <div class="pkg-grid">
+          <article class="pkg">
+            <p class="pkg-tag">The Refresh</p>
+            <h3>Grooming Essentials</h3>
+            <p class="pkg-for">For him or her · approx. 90 minutes</p>
+            <ul>
+              <li>Signature haircut &amp; styling</li>
+              <li>Express clean-up or de-tan</li>
+              <li>Classic manicure or pedicure</li>
+              <li>Head massage finish</li>
+            </ul>
+            <div class="pkg-price"><span class="from">Starting at</span><b>₹1,499</b></div>
+            <a class="btn" href="https://wa.me/918058000630?text=Hi%20The%20Room!%20I%27d%20like%20to%20book%20the%20Grooming%20Essentials%20package." target="_blank" rel="noopener">Book on WhatsApp</a>
+          </article>
+          <article class="pkg featured">
+            <p class="pkg-tag">Featured</p>
+            <h3>Signature Glow-Up</h3>
+            <p class="pkg-for">For her · approx. 2.5 hours</p>
+            <ul>
+              <li>Haircut, spa ritual &amp; blowout</li>
+              <li>HydraGlow facial</li>
+              <li>Gel manicure + pedicure</li>
+              <li>Eyebrow shaping &amp; upper-lip threading</li>
+            </ul>
+            <div class="pkg-price"><span class="from">Starting at</span><b>₹3,499</b></div>
+            <a class="btn" href="https://wa.me/918058000630?text=Hi%20The%20Room!%20I%27d%20like%20to%20book%20the%20Signature%20Glow-Up%20package." target="_blank" rel="noopener">Book on WhatsApp</a>
+          </article>
+          <article class="pkg">
+            <p class="pkg-tag">The Full Works</p>
+            <h3>Complete Makeover</h3>
+            <p class="pkg-for">For him or her · half-day ritual</p>
+            <ul>
+              <li>Colour or keratin consultation + service</li>
+              <li>Signature facial &amp; full grooming</li>
+              <li>Party makeup or occasion styling</li>
+              <li>Mani-pedi with nail art</li>
+            </ul>
+            <div class="pkg-price"><span class="from">Starting at</span><b>₹5,999</b></div>
+            <a class="btn" href="https://wa.me/918058000630?text=Hi%20The%20Room!%20I%27d%20like%20to%20book%20the%20Complete%20Makeover%20package." target="_blank" rel="noopener">Book on WhatsApp</a>
+          </article>
+        </div>
+        <p class="price-note" style="text-align:center">Package prices are illustrative “starting at” figures for this demo website. Custom packages for weddings and events are quoted at the salon.</p>
+      </div>
+    </section>
+
+    <!-- ======= Why choose us ======= -->
+    <section class="why" id="why">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="kicker">Why Choose Us</p>
+          <h2>The little things, done properly</h2>
+        </div>
+        <div class="why-grid">
+          <article class="why-card">
+            <div class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+            <h3>Truly Unisex</h3>
+            <p>One address for the whole family — men's grooming, women's styling and everything in between, by specialists in each craft.</p>
+          </article>
+          <article class="why-card">
+            <div class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3>Hygiene, Non-Negotiable</h3>
+            <p>Freshly sterilised tools, single-use essentials and spotless stations — checked before every single appointment.</p>
+          </article>
+          <article class="why-card">
+            <div class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+            <h3>Unhurried Appointments</h3>
+            <p>Booked slots with real breathing room. No rushed chairs, no assembly line — your time at The Room is yours.</p>
+          </article>
+          <article class="why-card">
+            <div class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.9 6.26 6.6.57-5 4.4 1.5 6.47L12 16.9 5.99 19.7 7.5 13.23l-5-4.4 6.6-.57L12 2z"/></svg></div>
+            <h3>Premium Products</h3>
+            <p>Professional salon ranges for colour, care and skin — chosen for Indian hair textures and skin tones.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Gallery (CSS/SVG only) ======= -->
+    <section id="gallery">
+      <div class="wrap">
+        <div class="sec-head center">
+          <p class="kicker">Inside The Room</p>
+          <h2>A space that feels as good as it looks</h2>
+          <p>Warm beige walls, deep-green accents and the peacock mural everyone photographs — illustrated here in the salon's own palette.</p>
+        </div>
+        <div class="gal-grid">
+          <figure class="tile" style="margin:0">
+            <svg viewBox="0 0 200 250" role="img" aria-label="Illustration of the peacock mural wall">
+              <rect width="200" height="250" fill="#efe6d2"/>
+              <rect x="18" y="18" width="164" height="214" fill="none" stroke="#b98a2f" stroke-width="2"/>
+              <g fill="none" stroke="#1e4634" stroke-width="2.4">
+                <path d="M100 218 C98 160 98 110 100 62"/>
+                <g stroke-width="1.5" opacity=".8">
+                  <path d="M100 196 C80 184 68 166 64 146"/><path d="M100 196 C120 184 132 166 136 146"/>
+                  <path d="M100 168 C78 154 64 134 60 110"/><path d="M100 168 C122 154 136 134 140 110"/>
+                  <path d="M100 140 C84 126 74 106 72 86"/><path d="M100 140 C116 126 126 106 128 86"/>
+                </g>
+              </g>
+              <ellipse cx="100" cy="66" rx="19" ry="26" fill="#143325"/>
+              <ellipse cx="100" cy="69" rx="12.5" ry="18" fill="#1e4634"/>
+              <ellipse cx="100" cy="72" rx="7" ry="10.5" fill="#b98a2f"/>
+            </svg>
+            <figcaption>The peacock mural wall</figcaption>
+          </figure>
+          <figure class="tile" style="margin:0">
+            <svg viewBox="0 0 200 250" role="img" aria-label="Illustration of a styling station with mirror and bulbs">
+              <rect width="200" height="250" fill="#1e4634"/>
+              <rect x="52" y="30" width="96" height="140" rx="48" fill="#f7f1e5"/>
+              <rect x="62" y="40" width="76" height="120" rx="38" fill="#dfe9e0"/>
+              <g fill="#d9b264">
+                <circle cx="52" cy="52" r="4"/><circle cx="52" cy="84" r="4"/><circle cx="52" cy="116" r="4"/><circle cx="52" cy="148" r="4"/>
+                <circle cx="148" cy="52" r="4"/><circle cx="148" cy="84" r="4"/><circle cx="148" cy="116" r="4"/><circle cx="148" cy="148" r="4"/>
+              </g>
+              <rect x="38" y="186" width="124" height="10" rx="5" fill="#b98a2f"/>
+              <rect x="70" y="196" width="8" height="26" fill="#b98a2f"/><rect x="122" y="196" width="8" height="26" fill="#b98a2f"/>
+              <circle cx="84" cy="180" r="5" fill="#f7f1e5"/><rect x="104" y="168" width="5" height="18" fill="#f7f1e5" transform="rotate(18 106 177)"/>
+            </svg>
+            <figcaption>Styling stations</figcaption>
+          </figure>
+          <figure class="tile" style="margin:0">
+            <svg viewBox="0 0 200 250" role="img" aria-label="Illustration of a salon chair">
+              <rect width="200" height="250" fill="#efe6d2"/>
+              <circle cx="100" cy="88" r="52" fill="none" stroke="#b98a2f" stroke-width="2"/>
+              <path d="M64 84 a36 40 0 0 1 72 0 l0 26 a10 10 0 0 1 -10 10 l-52 0 a10 10 0 0 1 -10 -10 z" fill="#1e4634"/>
+              <rect x="56" y="104" width="14" height="34" rx="7" fill="#143325"/>
+              <rect x="130" y="104" width="14" height="34" rx="7" fill="#143325"/>
+              <rect x="72" y="128" width="56" height="14" rx="7" fill="#143325"/>
+              <rect x="96" y="142" width="8" height="30" fill="#8a6d2f"/>
+              <path d="M70 186 h60 M100 172 v14" stroke="#8a6d2f" stroke-width="5" stroke-linecap="round"/>
+              <rect x="34" y="216" width="132" height="4" fill="#b98a2f" opacity=".55"/>
+            </svg>
+            <figcaption>The styling chairs</figcaption>
+          </figure>
+          <figure class="tile" style="margin:0">
+            <svg viewBox="0 0 200 250" role="img" aria-label="Illustration of nail polish bottles">
+              <rect width="200" height="250" fill="#1e4634"/>
+              <g>
+                <rect x="42" y="118" width="30" height="66" rx="7" fill="#b98a2f"/>
+                <rect x="51" y="86" width="12" height="34" rx="3" fill="#0e2a1e"/>
+                <rect x="88" y="102" width="30" height="82" rx="7" fill="#f7f1e5"/>
+                <rect x="97" y="70" width="12" height="34" rx="3" fill="#0e2a1e"/>
+                <rect x="134" y="118" width="30" height="66" rx="7" fill="#7d9b8a"/>
+                <rect x="143" y="86" width="12" height="34" rx="3" fill="#0e2a1e"/>
+              </g>
+              <rect x="30" y="196" width="140" height="5" rx="2.5" fill="#d9b264"/>
+              <g fill="#d9b264"><circle cx="52" cy="52" r="2.4"/><circle cx="100" cy="38" r="2.4"/><circle cx="150" cy="52" r="2.4"/></g>
+            </svg>
+            <figcaption>The nail studio</figcaption>
+          </figure>
+          <figure class="tile" style="margin:0">
+            <svg viewBox="0 0 200 250" role="img" aria-label="Illustration of scissors and comb">
+              <rect width="200" height="250" fill="#efe6d2"/>
+              <g stroke="#1e4634" stroke-width="3.4" fill="none" stroke-linecap="round">
+                <circle cx="70" cy="168" r="13"/>
+                <circle cx="70" cy="120" r="13"/>
+                <path d="M82 158 L148 66"/>
+                <path d="M82 130 L148 196"/>
+              </g>
+              <circle cx="104" cy="144" r="4.5" fill="#b98a2f"/>
+              <g stroke="#b98a2f" stroke-width="3.4" stroke-linecap="round">
+                <path d="M150 44 v96"/>
+                <path d="M150 58 h22 M150 76 h22 M150 94 h22 M150 112 h22 M150 130 h22"/>
+              </g>
+            </svg>
+            <figcaption>Tools of the craft</figcaption>
+          </figure>
+          <figure class="tile" style="margin:0">
+            <svg viewBox="0 0 200 250" role="img" aria-label="Illustration of a makeup palette and brush">
+              <rect width="200" height="250" fill="#1e4634"/>
+              <rect x="36" y="86" width="128" height="96" rx="12" fill="#f7f1e5"/>
+              <g>
+                <circle cx="64" cy="112" r="13" fill="#d9a066"/><circle cx="100" cy="112" r="13" fill="#b98a2f"/>
+                <circle cx="136" cy="112" r="13" fill="#8a5a3b"/>
+                <circle cx="64" cy="152" r="13" fill="#c97b5a"/><circle cx="100" cy="152" r="13" fill="#7d9b8a"/>
+                <circle cx="136" cy="152" r="13" fill="#5c4632"/>
+              </g>
+              <path d="M158 40 l10 44" stroke="#d9b264" stroke-width="6" stroke-linecap="round"/>
+              <path d="M154 30 q8 -10 14 2 q-6 8 -14 -2z" fill="#f7f1e5"/>
+            </svg>
+            <figcaption>Makeup artistry</figcaption>
+          </figure>
+          <figure class="tile" style="margin:0">
+            <svg viewBox="0 0 200 250" role="img" aria-label="Illustration of a facial treatment with leaves">
+              <rect width="200" height="250" fill="#efe6d2"/>
+              <circle cx="100" cy="112" r="46" fill="#f3d9c8"/>
+              <path d="M62 96 a46 46 0 0 1 76 -18 q-30 4 -44 16 q-16 -6 -32 2z" fill="#143325"/>
+              <circle cx="84" cy="116" r="4" fill="#143325"/><circle cx="116" cy="116" r="4" fill="#143325"/>
+              <path d="M88 140 q12 8 24 0" stroke="#143325" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <g fill="#1e4634">
+                <path d="M34 190 q16 -22 34 -20 q-6 20 -22 26 q-10 3 -12 -6z"/>
+                <path d="M166 190 q-16 -22 -34 -20 q6 20 22 26 q10 3 12 -6z"/>
+              </g>
+              <g fill="#b98a2f"><circle cx="100" cy="46" r="2.6"/><circle cx="52" cy="66" r="2.2"/><circle cx="148" cy="66" r="2.2"/></g>
+              <rect x="34" y="216" width="132" height="4" fill="#b98a2f" opacity=".55"/>
+            </svg>
+            <figcaption>Skin &amp; glow rituals</figcaption>
+          </figure>
+          <figure class="tile" style="margin:0">
+            <svg viewBox="0 0 200 250" role="img" aria-label="Illustration of the salon storefront">
+              <rect width="200" height="250" fill="#1e4634"/>
+              <rect x="34" y="66" width="132" height="118" fill="#f7f1e5"/>
+              <path d="M26 66 h148 l-10 -22 H36 z" fill="#b98a2f"/>
+              <g fill="#143325"><rect x="30" y="52" width="12" height="14"/><rect x="58" y="52" width="12" height="14"/><rect x="86" y="52" width="12" height="14"/><rect x="114" y="52" width="12" height="14"/><rect x="142" y="52" width="12" height="14"/></g>
+              <rect x="48" y="92" width="40" height="58" fill="#dfe9e0" stroke="#b98a2f" stroke-width="2"/>
+              <rect x="112" y="92" width="40" height="92" fill="#143325"/>
+              <circle cx="146" cy="140" r="3" fill="#d9b264"/>
+              <text x="100" y="86" text-anchor="middle" font-family="Georgia, serif" font-size="14" letter-spacing="3" fill="#143325">THE ROOM</text>
+              <rect x="22" y="196" width="156" height="4" fill="#d9b264" opacity=".6"/>
+              <g fill="#d9b264"><circle cx="40" cy="222" r="2.4"/><circle cx="100" cy="228" r="2.4"/><circle cx="160" cy="222" r="2.4"/></g>
+            </svg>
+            <figcaption>D-210, Vivek Vihar</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Testimonials ======= -->
+    <section class="testi" id="reviews">
+      <div class="wrap">
+        <div class="sec-head center">
+          <p class="kicker">Kind Words</p>
+          <h2>Loved by the neighbourhood</h2>
+          <span class="demo-label">Sample reviews — shown for demo purposes</span>
+          <p>The Room is newly opened, so its review wall is still filling up. The notes below are sample reviews included to show how this section will look.</p>
+        </div>
+        <div class="t-grid">
+          <article class="t-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“Finally a salon in Vivek Vihar that doesn't rush you. My haircut and beard sculpt were spot on — the consultation before they started made all the difference.”</blockquote>
+            <p class="who"><b>Sample review — Rohan M.</b>Haircut + Beard Combo</p>
+          </article>
+          <article class="t-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“Booked the glow-up package before my sister's engagement. The facial, the blowout, the nails — I walked out feeling like the best version of myself.”</blockquote>
+            <p class="who"><b>Sample review — Priya S.</b>Signature Glow-Up Package</p>
+          </article>
+          <article class="t-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“Beautiful, calm space — that peacock wall is gorgeous. My balayage came out exactly like the reference photo I showed them. Already booked my next visit.”</blockquote>
+            <p class="who"><b>Sample review — Ananya K.</b>Balayage &amp; Hair Spa</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Visit us ======= -->
+    <section id="visit">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="kicker">Visit Us</p>
+          <h2>Find your way to The Room</h2>
+        </div>
+        <div class="visit-grid">
+          <div class="visit-card">
+            <h3>Salon details</h3>
+            <div class="visit-rows">
+              <div class="v-row">
+                <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                <div><b>Address</b><p>The Room — Unisex Salon<br />D-210, Vivek Vihar,<br />Delhi 110095</p></div>
+              </div>
+              <div class="v-row">
+                <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+                <div><b>Opening Hours</b><p>10:00 AM – 8:30 PM<br />Call or WhatsApp ahead to reserve your slot.</p></div>
+              </div>
+              <div class="v-row">
+                <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+                <div><b>Call to Book</b><p><a href="tel:+918058000630">+91 80580 00630</a></p></div>
+              </div>
+              <div class="v-row">
+                <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span>
+                <div><b>WhatsApp</b><p><a href="https://wa.me/918058000630" target="_blank" rel="noopener">Chat &amp; book on WhatsApp</a> — fastest way to grab a slot.</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="map-card">
+            <div>
+              <svg class="pin-art" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#d9b264" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <h3>In the heart of Vivek Vihar</h3>
+              <p>Easy to reach from anywhere in East Delhi — Anand Vihar, Preet Vihar, Dilshad Garden and Shahdara are all a short ride away.</p>
+            </div>
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=The+Room+Unisex+Salon+D-210+Vivek+Vihar+Delhi+110095" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+              Get Directions on Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Footer ======= -->
+    <footer>
+      <div class="wrap">
+        <div class="foot-in">
+          <div>
+            <div class="foot-brand">The Room</div>
+            <div class="foot-sub">Unisex Salon · Vivek Vihar, Delhi</div>
+          </div>
+          <nav class="foot-links" aria-label="Footer">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#packages">Packages</a>
+            <a href="#gallery">Gallery</a>
+            <a href="tel:+918058000630">Call: +91 80580 00630</a>
+            <a href="https://wa.me/918058000630" target="_blank" rel="noopener">WhatsApp</a>
+          </nav>
+        </div>
+        <p class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</p>
+      </div>
+    </footer>
+
+    <!-- ======= Mobile sticky bar ======= -->
+    <div class="stickybar">
+      <a class="btn btn-call" href="tel:+918058000630">Call Now</a>
+      <a class="btn btn-wa" href="https://wa.me/918058000630" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+
+    <script>
+      (function () {
+        var tabHim = document.getElementById('tab-him');
+        var tabHer = document.getElementById('tab-her');
+        var panelHim = document.getElementById('panel-him');
+        var panelHer = document.getElementById('panel-her');
+        function select(which) {
+          var him = which === 'him';
+          tabHim.setAttribute('aria-selected', him ? 'true' : 'false');
+          tabHer.setAttribute('aria-selected', him ? 'false' : 'true');
+          panelHim.hidden = !him;
+          panelHer.hidden = him;
+        }
+        tabHim.addEventListener('click', function () { select('him'); });
+        tabHer.addEventListener('click', function () { select('her'); });
+      })();
+    </script>
+  </body>
+</html>

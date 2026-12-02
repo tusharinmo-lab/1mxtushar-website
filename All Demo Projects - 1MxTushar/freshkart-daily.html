@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FreshKart Daily — Fresh Groceries in Noida | Same-Day Delivery</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--green:#1a8a3c;--dark:#0d5c25;--light:#f2fbf4;--accent:#ffb703;--ink:#1e2930}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+nav{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.08);display:flex;align-items:center;justify-content:space-between;padding:14px 5%}
+.logo{font-weight:800;font-size:1.4rem;color:var(--green)}
+.logo span{color:var(--accent)}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a{text-decoration:none;color:var(--ink);font-weight:500;font-size:.95rem}
+nav a:hover{color:var(--green)}
+.btn{display:inline-block;background:var(--green);color:#fff;padding:12px 26px;border-radius:30px;text-decoration:none;font-weight:600;border:none;cursor:pointer;transition:.25s}
+.btn:hover{background:var(--dark);transform:translateY(-2px)}
+.btn-w{background:#25d366}
+.hero{display:flex;align-items:center;gap:40px;padding:70px 5%;background:linear-gradient(120deg,#f2fbf4 55%,#e2f3e6 100%)}
+.hero-txt{flex:1}
+.hero-txt .tag{display:inline-block;background:#dff5e3;color:var(--dark);padding:6px 16px;border-radius:20px;font-size:.85rem;font-weight:600;margin-bottom:16px}
+.hero-txt h1{font-size:2.8rem;font-weight:800;line-height:1.2;color:#123}
+.hero-txt h1 em{font-style:normal;color:var(--green)}
+.hero-txt p{margin:18px 0 26px;color:#555;max-width:480px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-stats{display:flex;gap:34px;margin-top:30px}
+.hero-stats div strong{font-size:1.5rem;color:var(--green)}
+.hero-stats div small{color:#777}
+.hero-art{flex:1;min-width:280px}
+.basket{position:relative;height:340px;background:linear-gradient(160deg,#bde3c4,#7fbf8b);border-radius:26px;display:flex;align-items:center;justify-content:center;font-size:9rem;box-shadow:0 20px 50px rgba(26,138,60,.25);overflow:hidden}
+.basket::before{content:'';position:absolute;top:-60px;right:-60px;width:220px;height:220px;background:rgba(255,255,255,.25);border-radius:50%}
+.basket::after{content:'FRESH TODAY';position:absolute;bottom:22px;background:#fff;padding:8px 22px;border-radius:20px;font-weight:700;color:var(--dark);font-size:.9rem;letter-spacing:2px}
+section{padding:70px 5%}
+h2.sec{font-size:2rem;font-weight:700;text-align:center;margin-bottom:8px}
+p.sub{text-align:center;color:#777;margin-bottom:40px;max-width:640px;margin-left:auto;margin-right:auto}
+.search{max-width:520px;margin:0 auto 26px;display:flex;gap:10px}
+.search input{flex:1;padding:13px 18px;border:2px solid #dfeee2;border-radius:30px;font-family:inherit;font-size:1rem;outline:none}
+.search input:focus{border-color:var(--green)}
+table{width:100%;max-width:900px;margin:0 auto;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.07)}
+th{background:var(--green);color:#fff;padding:14px;text-align:left}
+td{padding:13px 14px;border-bottom:1px solid #eef5f0}
+tr:nth-child(even) td{background:#f8fdf9}
+.price{font-weight:700;color:var(--green)}
+.stock-ok{color:var(--green);font-weight:600}.stock-low{color:#d97706;font-weight:600}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;max-width:1000px;margin:0 auto}
+.cat{background:var(--light);border-radius:16px;padding:30px 10px;text-align:center;transition:.25s;border:2px solid transparent}
+.cat:hover{border-color:var(--green);transform:translateY(-4px)}
+.cat .ic{font-size:2.6rem}.cat h3{margin-top:10px;font-size:1.02rem}
+.steps{display:flex;gap:20px;max-width:1000px;margin:0 auto;flex-wrap:wrap}
+.step{flex:1;min-width:220px;background:#fff;border:2px solid #e6f3e9;border-radius:16px;padding:28px;text-align:center}
+.step .n{width:46px;height:46px;background:var(--green);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;margin:0 auto 14px;font-size:1.2rem}
+.testis{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;max-width:1000px;margin:0 auto}
+.testi{background:#fff;border-radius:16px;padding:26px;box-shadow:0 8px 26px rgba(0,0,0,.07);border-top:4px solid var(--green)}
+.testi .stars{color:var(--accent);letter-spacing:3px}
+.testi p{margin:12px 0;color:#555;font-size:.95rem}
+.testi strong{display:block}.testi small{color:#888}
+.del{background:var(--light);border-radius:20px;max-width:900px;margin:0 auto;padding:40px;display:flex;gap:30px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.del ul{list-style:none;color:#444}
+.del li{margin:10px 0}.del li b{color:var(--dark)}
+.contact{background:#12301b;color:#eaf5ec;text-align:center}
+.contact h2{color:#fff}
+.cbtns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.cbtns .btn-t{background:transparent;border:2px solid #fff;color:#fff}
+footer{background:#0a2012;color:#9db8a3;text-align:center;padding:26px;font-size:.9rem}
+footer .badge{display:inline-block;margin-top:8px;background:rgba(255,255,255,.08);padding:6px 18px;border-radius:20px;font-size:.8rem}
+@media(max-width:768px){nav ul{display:none}.hero{flex-direction:column;padding:50px 5%}.hero-txt h1{font-size:2.1rem}.basket{height:260px;width:100%}}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">🥬 FreshKart<span>Daily</span></div>
+<ul><li><a href="#stock">Today's Stock</a></li><li><a href="#cats">Categories</a></li><li><a href="#delivery">Delivery</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li></ul>
+<a class="btn" href="#stock">Order Now</a>
+</nav>
+
+<header class="hero">
+<div class="hero-txt">
+<span class="tag">🌿 Serving Noida since 2019</span>
+<h1>Fresh sabzi & groceries, <em>delivered in 60 minutes</em></h1>
+<p>Farm-fresh fruits, vegetables, dairy and staples sourced every morning from Noida mandis — at prices lower than your local kirana.</p>
+<div class="hero-cta">
+<a class="btn" href="#stock">See Today's Stock</a>
+<a class="btn btn-w" href="https://wa.me/917060398511?text=Hi%20FreshKart!%20I%20want%20to%20order%20groceries." target="_blank">Order on WhatsApp</a>
+</div>
+<div class="hero-stats">
+<div><strong>12k+</strong><br><small>Happy families</small></div>
+<div><strong>60 min</strong><br><small>Avg delivery</small></div>
+<div><strong>4.8★</strong><br><small>Google rating</small></div>
+</div>
+</div>
+<div class="hero-art"><div class="basket">🧺</div></div>
+</header>
+
+<section id="stock">
+<h2 class="sec">🥦 Today's Fresh Stock</h2>
+<p class="sub">Updated this morning at 6 AM. Prices in ₹. Type to search — tap WhatsApp order to send us your list.</p>
+<div class="search"><input id="q" placeholder="Search items — try 'tomato' or 'milk'…"></div>
+<table><thead><tr><th>Item</th><th>Unit</th><th>Price</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table>
+<div style="text-align:center;margin-top:24px"><a class="btn btn-w" href="https://wa.me/917060398511?text=Hi%20FreshKart!%20I%20want%20to%20order:%20" target="_blank">📲 Send My Order List</a></div>
+</section>
+
+<section id="cats" style="background:#fafdfb">
+<h2 class="sec">Shop by Category</h2>
+<p class="sub">500+ products across everyday essentials</p>
+<div class="cats">
+<div class="cat"><div class="ic">🍎</div><h3>Fruits</h3></div>
+<div class="cat"><div class="ic">🥕</div><h3>Vegetables</h3></div>
+<div class="cat"><div class="ic">🥛</div><h3>Dairy & Eggs</h3></div>
+<div class="cat"><div class="ic">🌾</div><h3>Staples & Atta</h3></div>
+<div class="cat"><div class="ic">🍪</div><h3>Snacks</h3></div>
+<div class="cat"><div class="ic">🧴</div><h3>Household</h3></div>
+</div>
+</section>
+
+<section>
+<h2 class="sec">How It Works</h2>
+<p class="sub">From mandi to your kitchen in 3 steps</p>
+<div class="steps">
+<div class="step"><div class="n">1</div><h3>Browse & List</h3><p style="color:#666">Check today's stock or WhatsApp us your list — no app needed.</p></div>
+<div class="step"><div class="n">2</div><h3>We Pick Fresh</h3><p style="color:#666">Our team hand-picks every item like it's for our own home.</p></div>
+<div class="step"><div class="n">3</div><h3>60-Min Delivery</h3><p style="color:#666">Pay on delivery via UPI, cash or card. Fresh, guaranteed.</p></div>
+</div>
+</section>
+
+<section id="delivery">
+<h2 class="sec">Delivery Info</h2>
+<p class="sub">Sector 18, 27, 62, 63, 137 & all of Noida Extension</p>
+<div class="del">
+<div><ul>
+<li>🛵 <b>Delivery fee:</b> ₹29 flat — <b>FREE above ₹499</b></li>
+<li>⏰ <b>Slots:</b> 8–10 AM, 12–2 PM, 5–7 PM, 7–9 PM</li>
+<li>💰 <b>Payment:</b> UPI, cards & cash on delivery</li>
+</ul></div>
+<div><ul>
+<li>🔄 <b>Easy returns:</b> not fresh? instant refund, no questions</li>
+<li>📦 <b>Eco packing:</b> paper bags, zero plastic</li>
+<li>🏪 <b>Visit us:</b> Shop 12, Ganga Shopping Complex, Sector 18, Noida</li>
+</ul></div>
+</div>
+</section>
+
+<section id="reviews" style="background:#fafdfb">
+<h2 class="sec">What Noida Says</h2>
+<p class="sub">2,400+ Google reviews and counting</p>
+<div class="testis">
+<div class="testi"><div class="stars">★★★★★</div><p>"Tomatoes actually smell like tomatoes again! Delivery is always under an hour. My kirana guy is officially jealous."</p><strong>Priya Sharma</strong><small>Sector 62, Noida</small></div>
+<div class="testi"><div class="stars">★★★★★</div><p>"Ordered at 8 AM before office, sabzi reached by 9. Rates are better than BigBasket for fresh stuff."</p><strong>Rohit Verma</strong><small>Sector 137, Noida</small></div>
+<div class="testi"><div class="stars">★★★★★</div><p>"They replaced wilted palak without me even asking — just sent fresh bunch next day. Customer service 👏"</p><strong>Anjali Gupta</strong><small>Sector 27, Noida</small></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="sec">Hungry for Fresh? Order Now</h2>
+<p>Open 7 AM – 10 PM, all 7 days • Shop 12, Ganga Shopping Complex, Sector 18, Noida</p>
+<div class="cbtns">
+<a class="btn btn-w" href="https://wa.me/917060398511?text=Hi%20FreshKart!%20I%20want%20to%20place%20an%20order." target="_blank">📲 WhatsApp Order</a>
+<a class="btn btn-t" href="tel:+919810234567">📞 +91 98102 34567</a>
+</div>
+</section>
+
+<footer>
+FreshKart Daily • Fresh groceries, Noida
+<div class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</div>
+</footer>
+
+<script>
+const items=[
+["Alphonso Mangoes","1 dozen",249,"In stock"],["Bananas (Robusta)","1 dozen",59,"In stock"],
+["Tomatoes (desi)","1 kg",39,"In stock"],["Onions","1 kg",34,"In stock"],
+["Potatoes","1 kg",29,"In stock"],["Palak (spinach)","250 g",19,"Low stock"],
+["Cauliflower","1 pc",45,"In stock"],["Bhindi","500 g",49,"In stock"],
+["Amul Taaza Milk","1 litre",66,"In stock"],["Curd (dahi)","400 g",45,"In stock"],
+["Paneer (fresh)","200 g",95,"Low stock"],["Brown Eggs","12 pc",89,"In stock"],
+["Aashirvaad Atta","10 kg",469,"In stock"],["Basmati Rice","5 kg",649,"In stock"],
+["Toor Dal","1 kg",169,"In stock"],["Mustard Oil (Fortune)","1 litre",219,"In stock"],
+["Sugar","1 kg",48,"In stock"],["Tata Salt","1 kg",28,"In stock"],
+["Maggi Noodles","12 pack",168,"In stock"],["Parle-G Gold","200 g",25,"In stock"]];
+const tb=document.getElementById('rows'),q=document.getElementById('q');
+function render(f){tb.innerHTML=items.filter(i=>i[0].toLowerCase().includes(f)).map(i=>
+`<tr><td>${i[0]}</td><td>${i[1]}</td><td class="price">₹${i[2]}</td><td class="${i[3]==='In stock'?'stock-ok':'stock-low'}">${i[3]==='In stock'?'●':'◐'} ${i[3]}</td></tr>`).join('')||'<tr><td colspan="4" style="text-align:center;color:#888">No items match — try WhatsApp, we\'ll arrange it!</td></tr>';}
+render('');q.addEventListener('input',e=>render(e.target.value.toLowerCase()));
+</script>
+</body>
+</html>

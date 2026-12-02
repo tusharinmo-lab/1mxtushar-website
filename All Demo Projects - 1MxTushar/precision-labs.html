@@ -1,0 +1,190 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Precision Labs | Diagnostic Lab in Delhi</title>
+<meta name="description" content="Diagnostic lab site with test booking and home sample collection.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f7fc;--ink:#2e2c44;--accent:#6f5fc0;--accent2:#a9a2d6;
+--soft:#ebe9f8;--card:#ffffff;--fd:'Spectral',serif;--fb:'Hanken Grotesk',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+img,svg{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--fd);line-height:1.18;font-weight:600;letter-spacing:-.01em}
+section{padding:84px 0}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.sec-title{font-size:clamp(1.7rem,3.4vw,2.6rem);margin-bottom:10px}
+.sec-sub{max-width:640px;opacity:.78;margin-bottom:40px}
+/* nav */
+.nav{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(0,0,0,.07)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;padding-top:0;padding-bottom:0}
+.brand{font-family:var(--fd);font-size:1.35rem;font-weight:700;text-decoration:none;color:var(--ink)}
+.brand span{color:var(--accent)}
+.nav-links{display:flex;gap:26px;list-style:none;align-items:center}
+.nav-links a{text-decoration:none;color:var(--ink);font-size:.95rem;font-weight:500;opacity:.85}
+.nav-links a:hover{opacity:1;color:var(--accent)}
+.nav-cta{background:var(--accent);color:#fff!important;padding:10px 20px;border-radius:999px;opacity:1!important}
+.burger{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--ink)}
+/* buttons */
+.btn{display:inline-block;padding:14px 30px;border-radius:999px;font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer;border:0;transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.14)}
+.btn-o{background:transparent;color:var(--ink);border:1.5px solid var(--ink);margin-left:12px}
+.btn-wa{background:#1faa55;color:#fff}
+.hero-ctas{margin-top:30px}
+/* heroes */
+.hero-full{min-height:calc(100vh - 68px);display:flex;align-items:center;color:#fff;position:relative;overflow:hidden;padding:90px 0}
+.hero-full .blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;pointer-events:none}
+.hero-full h1{font-size:clamp(2.4rem,6vw,4.2rem);margin:12px 0 18px}
+.hero-full .lead{font-size:1.12rem;max-width:560px;opacity:.92}
+.hero-full .eyebrow{color:var(--accent2)}
+.hero-full .btn-o{color:#fff;border-color:#fff}
+.scrollcue{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-size:.8rem;letter-spacing:.25em;opacity:.7;animation:float 2.4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,10px)}}
+.hero-split{padding:80px 0}
+.hero-split .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero-split h1{font-size:clamp(2.2rem,5vw,3.6rem);margin:12px 0 16px}
+.hero-split .lead{font-size:1.08rem;opacity:.8;max-width:480px}
+.artpanel{position:relative;border-radius:28px;min-height:420px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.12)}
+.artpanel .blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.65}
+.fcard{position:absolute;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-radius:18px;padding:14px 18px;box-shadow:0 14px 30px rgba(0,0,0,.12);font-size:.9rem}
+.fcard b{display:block;font-family:var(--fd);font-size:1.05rem}
+.fcard .em{font-size:1.7rem}
+.hero-center{text-align:center;padding:110px 0 90px;position:relative;overflow:hidden}
+.hero-center h1{font-size:clamp(2.3rem,5.4vw,4rem);margin:14px auto 18px;max-width:800px}
+.hero-center .lead{max-width:620px;margin:0 auto;font-size:1.1rem;opacity:.8}
+.hero-center .hero-ctas{margin-top:34px}
+.hero-band{position:absolute;inset:0;z-index:-1}
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.card{background:var(--card);border-radius:22px;padding:30px 26px;box-shadow:0 12px 32px rgba(0,0,0,.06)}
+.card .ic{font-size:2rem;margin-bottom:14px}
+.card h3{font-size:1.22rem;margin-bottom:8px}
+.card p{font-size:.95rem;opacity:.78}
+.card .price{display:inline-block;margin-top:14px;font-weight:700;color:var(--accent);font-size:1.05rem}
+.cards-line .card{border:1.5px solid rgba(0,0,0,.1);box-shadow:none;border-radius:16px}
+.cards-lift .card{border-radius:26px;box-shadow:0 20px 44px rgba(0,0,0,.1);border-top:5px solid var(--accent)}
+.cards-duo .card{position:relative;overflow:hidden;border-radius:20px}
+.cards-duo .card::before{content:"";position:absolute;top:0;left:0;right:0;height:8px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+/* menu list */
+.menurow{display:flex;justify-content:space-between;gap:18px;align-items:baseline;padding:20px 4px;border-bottom:1px dashed rgba(0,0,0,.18)}
+.menurow .nm{font-family:var(--fd);font-size:1.15rem}
+.menurow .ds{font-size:.9rem;opacity:.7;max-width:520px}
+.menurow .pr{font-weight:700;color:var(--accent);white-space:nowrap;font-size:1.1rem}
+.menurow .dur{font-size:.8rem;opacity:.6;white-space:nowrap}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;background:var(--soft);color:var(--accent);border-radius:999px;padding:3px 12px;margin-left:10px;vertical-align:middle}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.stat{background:var(--card);border-radius:18px;padding:20px;text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.06)}
+.stat b{font-family:var(--fd);font-size:1.7rem;color:var(--accent);display:block}
+.stat span{font-size:.85rem;opacity:.7}
+.checks{list-style:none;margin-top:18px}
+.checks li{margin:10px 0;font-size:.98rem}
+.checks li::before{content:"✓";color:var(--accent);font-weight:700;margin-right:10px}
+/* testimonials */
+.tst{background:var(--soft);border-radius:22px;padding:30px 26px;position:relative}
+.tst .q{font-size:2.4rem;color:var(--accent);line-height:1;font-family:var(--fd)}
+.tst p{font-size:.97rem;margin:6px 0 16px}
+.tst .who b{display:block}
+.tst .who span{font-size:.85rem;opacity:.65}
+.stars{color:var(--accent);letter-spacing:2px;font-size:.9rem}
+/* plans */
+.plan{background:var(--card);border-radius:24px;padding:36px 30px;text-align:center;box-shadow:0 14px 36px rgba(0,0,0,.07);position:relative;display:flex;flex-direction:column}
+.plan.feat{border:2.5px solid var(--accent);transform:scale(1.04)}
+.plan .pname{font-family:var(--fd);font-size:1.3rem;margin-bottom:6px}
+.plan .pprice{font-family:var(--fd);font-size:2.3rem;color:var(--accent);margin:8px 0}
+.plan .pprice small{font-size:.95rem;color:var(--ink);opacity:.6;font-family:var(--fb)}
+.plan ul{list-style:none;margin:20px 0 28px;text-align:left;flex:1}
+.plan ul li{margin:9px 0;font-size:.94rem}
+.plan ul li::before{content:"✓";color:var(--accent);font-weight:700;margin-right:9px}
+/* artists */
+.artist{text-align:center}
+.artist .av{width:110px;height:110px;border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;font-size:3rem;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 14px 28px rgba(0,0,0,.14)}
+.artist .role{color:var(--accent);font-weight:600;font-size:.9rem;margin:4px 0 8px}
+.artist .sty{font-size:.85rem;opacity:.7}
+/* timings table */
+.ttable{width:100%;border-collapse:collapse;background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.06)}
+.ttable th{background:var(--accent);color:#fff;padding:14px;font-family:var(--fd);font-weight:600;text-align:left}
+.ttable td{padding:14px;border-bottom:1px solid rgba(0,0,0,.07);font-size:.95rem}
+.ttable tr:last-child td{border-bottom:0}
+/* forms */
+.formcard{background:var(--card);border-radius:26px;padding:40px 34px;box-shadow:0 20px 50px rgba(0,0,0,.1);max-width:640px;margin:0 auto}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{margin-bottom:16px}
+.field.full{grid-column:1/-1}
+.field label{display:block;font-size:.86rem;font-weight:600;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:13px 15px;border:1.5px solid rgba(0,0,0,.14);border-radius:12px;font-size:.97rem;font-family:var(--fb);background:var(--bg);color:var(--ink)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+.success{display:none;text-align:center;padding:34px 10px}
+.success .big{font-size:3rem}
+.success h3{font-size:1.5rem;margin:10px 0}
+/* quiz / wod */
+.quizq{background:var(--card);border-radius:20px;padding:28px;margin-bottom:18px;box-shadow:0 10px 26px rgba(0,0,0,.06)}
+.quizq h3{margin-bottom:14px;font-size:1.15rem}
+.opt{display:block;width:100%;text-align:left;padding:13px 16px;margin:8px 0;border:1.5px solid rgba(0,0,0,.12);border-radius:12px;background:var(--bg);cursor:pointer;font-size:.96rem;font-family:var(--fb);color:var(--ink)}
+.opt:hover{border-color:var(--accent)}
+.opt.sel{border-color:var(--accent);background:var(--soft);font-weight:600}
+.wodboard{background:var(--ink);color:#fff;border-radius:26px;padding:44px 36px;box-shadow:0 24px 60px rgba(0,0,0,.25);position:relative;overflow:hidden}
+.wodboard h2{color:#fff}
+.wodboard .date{color:var(--accent2);font-weight:700;letter-spacing:.15em;font-size:.85rem;text-transform:uppercase}
+.wodmove{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px dashed rgba(255,255,255,.2);font-size:1.02rem}
+.wodmove:last-child{border:0}
+.wodmove .rx{color:var(--accent2);font-weight:700}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.cinfo{font-size:1rem}
+.cinfo p{margin:10px 0}
+.cinfo a{color:var(--accent);font-weight:600;text-decoration:none}
+.cbtns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.cbtns .btn{margin:0}
+footer{background:var(--ink);color:#fff;padding:44px 0 30px;margin-top:20px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer a{color:#fff;opacity:.75;text-decoration:none;font-size:.9rem;margin-right:16px}
+.badge{margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);text-align:center;font-size:.85rem;opacity:.75;width:100%}
+@media(max-width:900px){.hero-split .grid,.about-grid,.contact-grid{grid-template-columns:1fr}.artpanel{min-height:340px}}
+@media(max-width:720px){.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);flex-direction:column;padding:18px;gap:14px;border-bottom:1px solid rgba(0,0,0,.1)}.nav-links.open{display:flex}.burger{display:block}section{padding:60px 0}.frow{grid-template-columns:1fr}.plan.feat{transform:none}}
+</style></head><body><nav class="nav"><div class="wrap"><a class="brand" href="#top">Precision <span>Labs</span></a>
+<ul class="nav-links" id="nlinks"><li><a href="#tests">Tests</a></li><li><a href="#homevisit">Home Collection</a></li><li><a href="#about">Lab</a></li><li><a href="#reviews">Patients</a></li><li><a href="#contact">Contact</a></li><li><a class="nav-cta" href="#book">Book Now</a></li></ul>
+<button class="burger" id="burger" aria-label="Menu">☰</button></div></nav><header class="hero-center" id="top">
+<div class="hero-band" style="background:radial-gradient(700px 340px at 50% -40px,#6f5fc044,transparent),linear-gradient(180deg,#ebe9f8,var(--bg))"></div>
+<div class="wrap"><span class="eyebrow">NABL-Accredited Diagnostics · Lajpat Nagar, Delhi</span><h1>Answers you can <em style='color:#6f5fc0'>trust</em>, reports in 6 hours.</h1>
+<p class="lead">200+ tests with barcoded, tamper-proof samples, pathologist-verified reports and free home collection across South Delhi.</p>
+<div class="hero-ctas"><a class="btn btn-p" href="#book">Book Home Collection</a><a class="btn btn-o" href="#tests">Browse Tests</a></div></div></header><section id="tests" style="background:var(--soft)"><div class="wrap" style="max-width:820px"><span class="eyebrow">Popular Tests</span>
+<h2 class="sec-title">Transparent test menu</h2><p class="sec-sub">NABL-accredited processing. Reports on WhatsApp + email within 6 hours for routine tests.</p><div class="menurow"><div><span class="nm">Complete Blood Count (CBC)</span><div class="ds">Haemoglobin, WBC, platelets — the everyday health snapshot.</div></div><div style="text-align:right"><div class="pr">₹350</div><div class="dur">Report in 6 hrs</div></div></div><div class="menurow"><div><span class="nm">HbA1c (Diabetes)</span><span class='tag'>Popular</span><div class="ds">3-month average blood sugar — the gold standard for diabetes monitoring.</div></div><div style="text-align:right"><div class="pr">₹450</div><div class="dur">Report in 6 hrs</div></div></div><div class="menurow"><div><span class="nm">Thyroid Profile (T3/T4/TSH)</span><div class="ds">Complete thyroid function with free T3/T4 and ultra-sensitive TSH.</div></div><div style="text-align:right"><div class="pr">₹650</div><div class="dur">Report in 12 hrs</div></div></div><div class="menurow"><div><span class="nm">Lipid Profile</span><div class="ds">Cholesterol, triglycerides, HDL/LDL — 10-12 hr fasting required.</div></div><div style="text-align:right"><div class="pr">₹800</div><div class="dur">Report in 6 hrs</div></div></div><div class="menurow"><div><span class="nm">Vitamin D + B12 Combo</span><div class="ds">India’s most common deficiencies, tested together at a combo price.</div></div><div style="text-align:right"><div class="pr">₹1,400</div><div class="dur">Report in 12 hrs</div></div></div><div class="menurow"><div><span class="nm">Full Body Checkup — 74 Parameters</span><span class='tag'>Best Value</span><div class="ds">CBC, thyroid, lipid, liver, kidney, sugar, vitamins &amp; urine — our flagship preventive panel.</div></div><div style="text-align:right"><div class="pr">₹1,999</div><div class="dur">Report in 24 hrs</div></div></div></div></section><section id="homevisit"><div class="wrap"><span class="eyebrow">Home Sample Collection</span>
+<h2 class="sec-title">The lab comes to you</h2><p class="sec-sub">Trained, vaccinated phlebotomists with single-use sealed kits — at your slot, on your sofa.</p>
+<div class="grid3 cards-lift"><div class="card"><div class="ic">🏠</div><h3>Doorstep Collection</h3><p>Book a 1-hour slot; our phlebotomist arrives with a sealed, single-use kit.</p><span class="price">FREE above ₹500</span></div><div class="card"><div class="ic">🧪</div><h3>Barcoded &amp; Tamper-Proof</h3><p>Your sample is sealed and barcoded in front of you — zero mix-ups, ever.</p><span class="price">100% traceable</span></div><div class="card"><div class="ic">📱</div><h3>Reports in 6 Hours</h3><p>Pathologist-verified PDF on WhatsApp and email, plus a doctor consult line.</p><span class="price">digital + printed</span></div><div class="card"><div class="ic">👨‍👩‍👧</div><h3>Family Health Plans</h3><p>Annual preventive panels for the whole family with reminders and trends.</p><span class="price">from ₹4,999/yr</span></div></div></div></section><section id="about" style="background:var(--soft)"><div class="wrap"><div class="about-grid">
+<div><span class="eyebrow">The Lab</span><h2 class="sec-title">Precision is a process</h2>
+<p style="opacity:.8">Precision Labs runs a NABL-accredited central lab in Lajpat Nagar with automated analysers, twice-daily QC runs and every report signed by an MD pathologist. We’d rather re-draw a doubtful sample than release a doubtful number.</p><ul class="checks"><li>NABL-accredited laboratory</li><li>MD pathologist on every report</li><li>Twice-daily quality control runs</li><li>Free re-draw if sample is doubtful</li></ul></div>
+<div><div class="artpanel" style="background:linear-gradient(135deg,#6f5fc022,#a9a2d655);min-height:360px">
+<div class="blob" style="width:260px;height:260px;background:#6f5fc0;top:-50px;left:-50px"></div>
+<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:5rem">🔬</div></div>
+<div class="stats"><div class="stat"><b>200+</b><span>tests offered</span></div><div class="stat"><b>6 hrs</b><span>routine reports</span></div><div class="stat"><b>4.9★</b><span>patient rating</span></div></div></div></div></div></section><section id="reviews"><div class="wrap"><span class="eyebrow">Patient Words</span>
+<h2 class="sec-title">Trusted with family health</h2><p class="sec-sub">What Delhi says about us.</p>
+<div class="grid3"><div class="tst"><div class="q">“</div><div class="stars">★★★★★</div><p>Phlebotomist was gentle with my 5-year-old — one prick, no tears. Report on WhatsApp before lunch. Flawless.</p><div class="who"><b>Ritu Chadha</b><span>Lajpat Nagar, Delhi</span></div></div><div class="tst"><div class="q">“</div><div class="stars">★★★★★</div><p>My father’s full-body checkup at home, reports the same evening, and the pathologist called to explain one borderline value. Remarkable care.</p><div class="who"><b>Manish Gupta</b><span>Kalkaji, Delhi</span></div></div><div class="tst"><div class="q">“</div><div class="stars">★★★★★</div><p>I compare prices every year — Precision is honest. No upselling, the ₹1,999 panel genuinely covers 74 parameters.</p><div class="who"><b>Farah Khan</b><span>New Friends Colony, Delhi</span></div></div></div></div></section><section id="book" style="background:linear-gradient(180deg,var(--bg),var(--soft))"><div class="wrap">
+<div style="text-align:center;max-width:640px;margin:0 auto 36px"><span class="eyebrow">Book Collection</span>
+<h2 class="sec-title">Book home sample collection</h2><p style="opacity:.78">Free collection on orders above ₹500 · Same-day slots till 11 AM.</p></div>
+<div class="formcard"><form id="bk6"><div class="flds"><div class="frow"><div class="field"><label>Your name</label><input type="text" placeholder="Ritu Chadha" required></div><div class="field"><label>Phone</label><input type="tel" placeholder="+91 …" required></div><div class="field"><label>Test / package</label><select required><option value="" disabled selected>Select…</option><option>Full Body Checkup ₹1,999</option><option>CBC ₹350</option><option>HbA1c ₹450</option><option>Thyroid Profile ₹650</option><option>Lipid Profile ₹800</option><option>Vitamin D + B12 ₹1,400</option><option>Multiple / not sure</option></select></div><div class="field"><label>Preferred date</label><input type="date" placeholder="" required></div><div class="field"><label>Time slot</label><select required><option value="" disabled selected>Select…</option><option>7–8 AM</option><option>8–9 AM</option><option>9–10 AM</option><option>10–11 AM</option><option>11 AM–12 PM</option></select></div><div class="field full"><label>Pickup address</label><textarea rows="3" placeholder="Flat, street, landmark…"></textarea></div></div>
+<button class="btn btn-p" type="submit" style="width:100%;margin-top:8px">Book My Slot</button>
+<p style="font-size:.82rem;opacity:.6;text-align:center;margin-top:12px">We confirm every booking on call/WhatsApp within 30 minutes.</p></div>
+<div class="success"><div class="big">🌿</div><h3>Request received!</h3><p style="opacity:.75">Slot requested! Our phlebotomy team will call within 30 minutes to confirm your visit.</p></div></form></div></div></section>
+<script>document.addEventListener('DOMContentLoaded',function(){wireForm('bk6');});</script><section id="contact"><div class="wrap"><span class="eyebrow">Visit Us</span>
+<h2 class="sec-title">Say hello, Delhi</h2><p class="sec-sub">Walk-ins welcome · Appointments preferred</p>
+<div class="contact-grid"><div class="cinfo">
+<p>📍 <b>Precision Labs</b><br>201, Ring Road, Lajpat Nagar II, New Delhi 110024</p>
+<p>📞 <a href="tel:+919811088990">+91 98110 88990</a></p>
+<p>🕒 Daily · 7 AM – 9 PM · Home collection 7 AM – 12 PM</p>
+<div class="cbtns"><a class="btn btn-p" href="tel:+919811088990">Call Now</a><a class="btn btn-wa" href="https://wa.me/917060398511">WhatsApp Us</a></div></div>
+<div class="artpanel" style="min-height:280px;background:linear-gradient(135deg,#ebe9f8,#a9a2d644)">
+<div class="blob" style="width:220px;height:220px;background:#6f5fc0;bottom:-60px;right:-40px"></div>
+<div style="position:absolute;inset:0;display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center">
+<div style="font-size:3rem">📍</div><div style="font-weight:700;font-family:var(--fd);font-size:1.2rem">Precision Labs</div>
+<div style="opacity:.7;font-size:.9rem">201, Ring Road, Lajpat Nagar II, New Delhi 110024</div></div></div></div></div></section><footer><div class="wrap"><div><div style="font-family:var(--fd);font-size:1.3rem;font-weight:700;margin-bottom:8px">Precision Labs</div>
+<div><a href="#tests">Tests</a><a href="#homevisit">Home Collection</a><a href="#about">Lab</a><a href="#reviews">Patients</a><a href="#contact">Contact</a></div></div><div style="font-size:.9rem;opacity:.7">201, Ring Road, Lajpat Nagar II, New Delhi 110024<br>Daily · 7 AM – 9 PM · Home collection 7 AM – 12 PM</div>
+<div class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</div></div></footer><script>
+document.getElementById('burger').addEventListener('click',function(){document.getElementById('nlinks').classList.toggle('open')});
+document.querySelectorAll('#nlinks a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('nlinks').classList.remove('open')})});
+function wireForm(id,ok){var f=document.getElementById(id);if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.flds').style.display='none';var s=f.querySelector('.success');s.style.display='block';s.scrollIntoView({behavior:'smooth',block:'center'});});}
+document.getElementById('yr')&&(document.getElementById('yr').textContent=new Date().getFullYear());
+</script></body></html>

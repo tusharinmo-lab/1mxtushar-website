@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Scissors The Salon — hair, colour, makeup and grooming in Delhi. Open daily 10 AM – 9 PM. Book on WhatsApp." />
+    <link rel="icon" href="data:," />
+    <title>Scissors The Salon — Hair, Colour &amp; Makeup, Delhi</title>
+    <style>
+      :root {
+        --ink: #17130e;
+        --ink-2: #211a12;
+        --ink-3: #2c2317;
+        --cream: #f6efe3;
+        --cream-2: #efe4d0;
+        --paper: #fbf7ee;
+        --gold: #c19a3f;
+        --gold-soft: #d9b96a;
+        --gold-deep: #9a7a2c;
+        --text-on-dark: #f3ecdd;
+        --text-on-dark-dim: #cfc3ab;
+        --text-on-light: #2a2115;
+        --text-on-light-dim: #6d5f49;
+        --line-dark: rgba(217, 185, 106, 0.28);
+        --line-light: rgba(154, 122, 44, 0.3);
+        --wa: #1faa55;
+        --wa-deep: #178a44;
+        --card-shadow: 0 14px 34px rgba(23, 19, 14, 0.14);
+        --serif: "Didot", "Bodoni MT", Georgia, "Times New Roman", serif;
+        --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      }
+
+      * { box-sizing: border-box; }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 84px;
+        overflow-x: hidden;
+        overflow-x: clip;
+      }
+
+      body {
+        margin: 0;
+        font-family: var(--sans);
+        background: var(--cream);
+        color: var(--text-on-light);
+        line-height: 1.6;
+        overflow-x: hidden;
+        overflow-x: clip;
+        max-width: 100%;
+      }
+
+      img, svg { max-width: 100%; }
+
+      h1, h2, h3 { font-family: var(--serif); font-weight: 600; margin: 0; }
+
+      a { color: inherit; }
+
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+
+      /* ---------- Sticky nav ---------- */
+      .nav {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: rgba(23, 19, 14, 0.96);
+        border-bottom: 1px solid var(--line-dark);
+      }
+      .nav-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        padding-top: 12px;
+        padding-bottom: 12px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+        color: var(--text-on-dark);
+        min-width: 0;
+      }
+      .brand-mark {
+        flex: 0 0 auto;
+        width: 38px; height: 38px;
+        border: 1px solid var(--gold);
+        border-radius: 50%;
+        display: grid; place-items: center;
+        color: var(--gold-soft);
+      }
+      .brand-name {
+        font-family: var(--serif);
+        font-size: 1.18rem;
+        letter-spacing: 0.02em;
+        white-space: nowrap;
+      }
+      .brand-name em { color: var(--gold-soft); font-style: normal; }
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 26px;
+        list-style: none;
+        margin: 0; padding: 0;
+      }
+      .nav-links a {
+        color: var(--text-on-dark-dim);
+        text-decoration: none;
+        font-size: 0.92rem;
+        letter-spacing: 0.04em;
+      }
+      .nav-links a:hover { color: var(--gold-soft); }
+      .nav-book {
+        background: var(--gold);
+        color: #17130e !important;
+        font-weight: 600;
+        padding: 8px 16px;
+        border-radius: 999px;
+      }
+      .nav-book:hover { background: var(--gold-soft); color: #17130e !important; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background:
+          radial-gradient(900px 480px at 85% -10%, rgba(193, 154, 63, 0.22), transparent 60%),
+          radial-gradient(700px 420px at -10% 110%, rgba(193, 154, 63, 0.12), transparent 55%),
+          var(--ink);
+        color: var(--text-on-dark);
+        padding: 84px 0 92px;
+        position: relative;
+      }
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 48px;
+        align-items: center;
+      }
+      .hero-eyebrow {
+        color: var(--gold-soft);
+        font-size: 0.85rem;
+        letter-spacing: 0.32em;
+        text-transform: uppercase;
+        margin: 0 0 18px;
+      }
+      .hero h1 {
+        font-size: clamp(2.7rem, 6.4vw, 4.6rem);
+        line-height: 1.05;
+        letter-spacing: 0.01em;
+      }
+      .hero h1 .gold { color: var(--gold-soft); }
+      .hero-tag {
+        font-family: var(--serif);
+        font-style: italic;
+        font-size: clamp(1.15rem, 2.4vw, 1.45rem);
+        color: var(--text-on-dark-dim);
+        margin: 20px 0 8px;
+        max-width: 34ch;
+      }
+      .hero-sub {
+        color: var(--text-on-dark-dim);
+        max-width: 52ch;
+        margin: 0 0 32px;
+        font-size: 1rem;
+      }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.98rem;
+        padding: 13px 24px;
+        border-radius: 999px;
+        border: 1px solid transparent;
+      }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { background: var(--wa-deep); }
+      .btn-ghost { border-color: var(--line-dark); color: var(--text-on-dark); }
+      .btn-ghost:hover { border-color: var(--gold-soft); color: var(--gold-soft); }
+      .hero-meta {
+        display: flex; flex-wrap: wrap; gap: 10px 26px;
+        margin-top: 34px;
+        color: var(--text-on-dark-dim);
+        font-size: 0.92rem;
+      }
+      .hero-meta span { display: inline-flex; align-items: center; gap: 7px; }
+      .hero-meta svg { color: var(--gold-soft); flex: 0 0 auto; }
+      .stars { color: var(--gold-soft); letter-spacing: 2px; }
+
+      /* Hero art panel — pure CSS/SVG */
+      .hero-art {
+        border: 1px solid var(--line-dark);
+        border-radius: 18px;
+        background: linear-gradient(160deg, var(--ink-3), var(--ink-2) 55%, var(--ink));
+        padding: 30px 26px;
+        position: relative;
+        overflow: hidden;
+      }
+      .hero-art::after {
+        content: "";
+        position: absolute; inset: auto -40px -70px auto;
+        width: 220px; height: 220px; border-radius: 50%;
+        border: 1px solid var(--line-dark);
+      }
+      .hero-art h3 {
+        color: var(--gold-soft);
+        font-size: 1.05rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        font-family: var(--sans);
+        font-weight: 600;
+        margin-bottom: 18px;
+      }
+      .hero-art ul { list-style: none; margin: 0; padding: 0; position: relative; z-index: 1; }
+      .hero-art li {
+        display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+        padding: 11px 0;
+        border-bottom: 1px dashed rgba(217, 185, 106, 0.22);
+        color: var(--text-on-dark);
+        font-size: 0.97rem;
+      }
+      .hero-art li:last-child { border-bottom: none; }
+      .hero-art .price { font-family: var(--serif); color: var(--gold-soft); font-size: 1.08rem; white-space: nowrap; }
+      .hero-art-note { color: var(--text-on-dark-dim); font-size: 0.85rem; margin: 16px 0 0; position: relative; z-index: 1; }
+
+      /* ---------- Sections ---------- */
+      section { padding: 78px 0; }
+      .section-head { max-width: 640px; margin-bottom: 44px; }
+      .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+      .kicker {
+        color: var(--gold-deep);
+        font-size: 0.8rem;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        margin: 0 0 10px;
+        font-weight: 600;
+      }
+      .on-dark .kicker { color: var(--gold-soft); }
+      .section-head h2 { font-size: clamp(1.9rem, 4vw, 2.7rem); line-height: 1.15; }
+      .section-head p { margin: 12px 0 0; color: var(--text-on-light-dim); }
+      .on-dark .section-head p { color: var(--text-on-dark-dim); }
+
+      /* ---------- Services ---------- */
+      .services { background: var(--paper); }
+      .svc-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 26px;
+      }
+      .svc-card {
+        background: var(--cream);
+        border: 1px solid var(--line-light);
+        border-radius: 14px;
+        padding: 28px 28px 12px;
+        box-shadow: var(--card-shadow);
+      }
+      .svc-card-head { display: flex; align-items: center; gap: 13px; margin-bottom: 8px; }
+      .svc-icon {
+        width: 44px; height: 44px; flex: 0 0 auto;
+        border-radius: 12px;
+        background: var(--ink);
+        color: var(--gold-soft);
+        display: grid; place-items: center;
+      }
+      .svc-card h3 { font-size: 1.35rem; }
+      .svc-card-head p { margin: 2px 0 0; color: var(--text-on-light-dim); font-size: 0.88rem; }
+      .price-list { list-style: none; margin: 6px 0 10px; padding: 0; }
+      .price-list li {
+        display: flex; align-items: baseline; gap: 10px;
+        padding: 10px 0;
+        border-bottom: 1px dotted rgba(154, 122, 44, 0.35);
+        font-size: 0.98rem;
+      }
+      .price-list li:last-child { border-bottom: none; }
+      .price-list .dots { flex: 1 1 auto; }
+      .price-list .amt { font-family: var(--serif); font-size: 1.08rem; color: var(--gold-deep); white-space: nowrap; }
+      .price-list .from { font-size: 0.78rem; color: var(--text-on-light-dim); letter-spacing: 0.03em; }
+      .svc-note {
+        margin: 30px auto 0;
+        max-width: 640px;
+        text-align: center;
+        color: var(--text-on-light-dim);
+        font-size: 0.95rem;
+      }
+      .svc-note a { color: var(--gold-deep); font-weight: 600; }
+
+      /* ---------- Gallery ---------- */
+      .gallery { background: var(--ink); color: var(--text-on-dark); }
+      .gal-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+      .tile {
+        border-radius: 16px;
+        overflow: hidden;
+        border: 1px solid var(--line-dark);
+        background: var(--ink-2);
+      }
+      .tile-art {
+        aspect-ratio: 4 / 3;
+        display: grid; place-items: center;
+        position: relative;
+      }
+      .tile-art svg { width: 44%; height: auto; color: var(--gold-soft); }
+      .tile-art::before {
+        content: "";
+        position: absolute; inset: 0;
+        background:
+          radial-gradient(240px 160px at 20% 15%, rgba(217, 185, 106, 0.16), transparent 60%),
+          radial-gradient(200px 200px at 85% 90%, rgba(217, 185, 106, 0.1), transparent 60%);
+      }
+      .tile figcaption {
+        display: flex; justify-content: space-between; align-items: baseline; gap: 10px;
+        padding: 14px 18px 16px;
+        border-top: 1px solid var(--line-dark);
+      }
+      .tile figcaption strong { font-family: var(--serif); font-weight: 600; font-size: 1.05rem; }
+      .tile figcaption span { color: var(--text-on-dark-dim); font-size: 0.82rem; white-space: nowrap; }
+      .tile figure { margin: 0; }
+      .t-rose .tile-art { background: linear-gradient(150deg, #33231d, #241a12); }
+      .t-sage .tile-art { background: linear-gradient(150deg, #262a1e, #1d2015); }
+      .t-plum .tile-art { background: linear-gradient(150deg, #2e2126, #211920); }
+      .t-sand .tile-art { background: linear-gradient(150deg, #33291a, #251d11); }
+      .t-teal .tile-art { background: linear-gradient(150deg, #1e2a28, #16201e); }
+      .t-clay .tile-art { background: linear-gradient(150deg, #31231c, #231812); }
+
+      /* ---------- Testimonials ---------- */
+      .reviews { background: var(--cream-2); }
+      .rev-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+      .rev-card {
+        background: var(--paper);
+        border: 1px solid var(--line-light);
+        border-radius: 14px;
+        padding: 26px 24px;
+        box-shadow: var(--card-shadow);
+        display: flex; flex-direction: column; gap: 14px;
+      }
+      .rev-card .stars { font-size: 0.95rem; }
+      .rev-card blockquote { margin: 0; font-size: 0.99rem; color: var(--text-on-light); }
+      .rev-who { display: flex; align-items: center; gap: 12px; margin-top: auto; }
+      .avatar {
+        width: 42px; height: 42px; border-radius: 50%;
+        background: var(--ink); color: var(--gold-soft);
+        display: grid; place-items: center;
+        font-family: var(--serif); font-size: 1rem;
+        flex: 0 0 auto;
+      }
+      .rev-who strong { display: block; font-size: 0.95rem; }
+      .rev-who span { color: var(--text-on-light-dim); font-size: 0.82rem; }
+
+      /* ---------- Visit ---------- */
+      .visit { background: var(--paper); }
+      .visit-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 26px; align-items: stretch; }
+      .visit-card {
+        background: var(--ink);
+        color: var(--text-on-dark);
+        border-radius: 16px;
+        padding: 34px 32px;
+      }
+      .visit-card h3 { font-size: 1.5rem; margin-bottom: 20px; color: var(--gold-soft); }
+      .visit-row { display: flex; gap: 14px; padding: 13px 0; border-bottom: 1px solid rgba(217, 185, 106, 0.16); }
+      .visit-row:last-of-type { border-bottom: none; }
+      .visit-row svg { color: var(--gold-soft); flex: 0 0 auto; margin-top: 3px; }
+      .visit-row strong { display: block; font-size: 0.82rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-on-dark-dim); margin-bottom: 3px; font-weight: 600; }
+      .visit-row p { margin: 0; font-size: 1rem; }
+      .visit-row a { color: var(--gold-soft); text-decoration: none; }
+      .visit-row a:hover { text-decoration: underline; }
+      .visit-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+      .btn-call { background: transparent; border-color: var(--line-dark); color: var(--text-on-dark); }
+      .btn-call:hover { border-color: var(--gold-soft); color: var(--gold-soft); }
+      .map-card {
+        border: 1px solid var(--line-light);
+        border-radius: 16px;
+        background: var(--cream);
+        padding: 30px 28px;
+        display: flex; flex-direction: column;
+      }
+      .map-card h3 { font-size: 1.35rem; margin-bottom: 8px; }
+      .map-card > p { color: var(--text-on-light-dim); margin: 0 0 18px; font-size: 0.95rem; }
+      .map-art {
+        flex: 1 1 auto;
+        min-height: 190px;
+        border-radius: 12px;
+        border: 1px dashed var(--line-light);
+        background:
+          repeating-linear-gradient(0deg, transparent, transparent 34px, rgba(154, 122, 44, 0.12) 34px, rgba(154, 122, 44, 0.12) 35px),
+          repeating-linear-gradient(90deg, transparent, transparent 34px, rgba(154, 122, 44, 0.12) 34px, rgba(154, 122, 44, 0.12) 35px),
+          var(--paper);
+        display: grid; place-items: center;
+        text-align: center;
+        padding: 20px;
+      }
+      .map-pin { color: var(--gold-deep); }
+      .map-art strong { display: block; font-family: var(--serif); font-size: 1.15rem; margin-top: 8px; }
+      .map-art span { color: var(--text-on-light-dim); font-size: 0.88rem; }
+      .appt-note {
+        margin-top: 18px;
+        background: rgba(193, 154, 63, 0.12);
+        border: 1px solid var(--line-light);
+        border-radius: 10px;
+        padding: 13px 16px;
+        font-size: 0.92rem;
+        color: var(--text-on-light);
+      }
+
+      /* ---------- Footer ---------- */
+      footer {
+        background: var(--ink);
+        color: var(--text-on-dark-dim);
+        padding: 40px 0 34px;
+        border-top: 1px solid var(--line-dark);
+      }
+      .foot-grid { display: flex; flex-wrap: wrap; gap: 18px 40px; justify-content: space-between; align-items: flex-start; }
+      footer .brand-name { color: var(--text-on-dark); }
+      footer p { margin: 6px 0 0; font-size: 0.9rem; max-width: 42ch; }
+      .foot-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 22px; }
+      .foot-links a { color: var(--text-on-dark-dim); text-decoration: none; font-size: 0.9rem; }
+      .foot-links a:hover { color: var(--gold-soft); }
+      .badge {
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 1px solid rgba(217, 185, 106, 0.16);
+        text-align: center;
+        font-size: 0.88rem;
+        color: var(--gold-soft);
+        letter-spacing: 0.02em;
+      }
+
+      /* ---------- Floating WhatsApp ---------- */
+      .wa-float {
+        position: fixed;
+        right: 18px; bottom: 18px;
+        z-index: 60;
+        width: 58px; height: 58px;
+        border-radius: 50%;
+        background: var(--wa);
+        color: #fff;
+        display: grid; place-items: center;
+        box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32);
+        text-decoration: none;
+      }
+      .wa-float:hover { background: var(--wa-deep); }
+      .wa-float:focus-visible, a:focus-visible { outline: 2px solid var(--gold-soft); outline-offset: 3px; }
+
+      /* ---------- Responsive ---------- */
+      @media (max-width: 900px) {
+        .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+        .gal-grid { grid-template-columns: repeat(2, 1fr); }
+        .rev-grid { grid-template-columns: 1fr; }
+        .visit-grid { grid-template-columns: 1fr; }
+      }
+      @media (max-width: 640px) {
+        .nav-links li:not(:last-child) { display: none; }
+        .brand-name { font-size: 1.02rem; }
+        .svc-grid { grid-template-columns: 1fr; }
+        .gal-grid { grid-template-columns: 1fr; }
+        section { padding: 58px 0; }
+        .hero { padding: 58px 0 64px; }
+        .svc-card { padding: 24px 20px 10px; }
+        .visit-card { padding: 28px 22px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ===== Navigation ===== -->
+    <nav class="nav" aria-label="Main">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.6"/><circle cx="6" cy="18" r="2.6"/><path d="M8.2 7.8 20 19M8.2 16.2 20 5"/></svg>
+          </span>
+          <span class="brand-name">Scissors <em>The Salon</em></span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#visit">Visit Us</a></li>
+          <li><a class="nav-book" href="https://wa.me/919212327510" target="_blank" rel="noopener">Book Now</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ===== Hero ===== -->
+    <header class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="hero-eyebrow">Hair &middot; Colour &middot; Makeup &middot; Grooming</p>
+          <h1>Scissors<br /><span class="gold">The Salon</span></h1>
+          <p class="hero-tag">Great hair days, every day — right here in your neighbourhood.</p>
+          <p class="hero-sub">From precision cuts and glossy balayage to bridal makeup and relaxing hair spas, our stylists bring salon-finish looks without the salon-finish bill. Walk in, or book your chair in one tap.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-wa" href="https://wa.me/919212327510" target="_blank" rel="noopener">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.29z"/></svg>
+              Book on WhatsApp
+            </a>
+            <a class="btn btn-ghost" href="#services">View Price List</a>
+          </div>
+          <div class="hero-meta">
+            <span><span class="stars" aria-hidden="true">★★★★★</span> Loved by regulars across Delhi</span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              Open daily · 10 AM – 9 PM
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.3-7-11a7 7 0 1 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              Near Mother Dairy, Delhi
+            </span>
+          </div>
+        </div>
+
+        <aside class="hero-art" aria-label="Most booked services">
+          <h3>Most Booked</h3>
+          <ul>
+            <li><span>Haircut — Women</span><span class="price">₹600</span></li>
+            <li><span>Balayage</span><span class="price">₹3,999</span></li>
+            <li><span>Hair Spa Ritual</span><span class="price">₹999</span></li>
+            <li><span>Keratin / Smoothening</span><span class="price">₹3,499+</span></li>
+            <li><span>Bridal Makeup</span><span class="price">₹5,999+</span></li>
+          </ul>
+          <p class="hero-art-note">Transparent pricing, no surprises at the counter. Full menu below.</p>
+        </aside>
+      </div>
+    </header>
+
+    <!-- ===== Services ===== -->
+    <section class="services" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Services &amp; Prices</p>
+          <h2>Everything your hair &amp; skin need</h2>
+          <p>Honest, upfront pricing in rupees. Prices marked “from” depend on hair length and product choice — your stylist confirms the exact quote before we begin.</p>
+        </div>
+
+        <div class="svc-grid">
+          <article class="svc-card">
+            <div class="svc-card-head">
+              <span class="svc-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.6"/><circle cx="6" cy="18" r="2.6"/><path d="M8.2 7.8 20 19M8.2 16.2 20 5"/></svg>
+              </span>
+              <div>
+                <h3>Haircuts &amp; Styling</h3>
+                <p>Precision cuts for men &amp; women</p>
+              </div>
+            </div>
+            <ul class="price-list">
+              <li><span>Haircut — Men</span><span class="dots"></span><span class="amt">₹250</span></li>
+              <li><span>Haircut — Women</span><span class="dots"></span><span class="amt">₹600</span></li>
+              <li><span>Beard Grooming</span><span class="dots"></span><span class="amt">₹149</span></li>
+              <li><span>Head Massage</span><span class="dots"></span><span class="amt">₹299</span></li>
+            </ul>
+          </article>
+
+          <article class="svc-card">
+            <div class="svc-card-head">
+              <span class="svc-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2.5 3.2 6 5.6 6 9.5A6 6 0 1 1 6 12.5C6 8.6 9.5 6.2 12 3z"/><path d="M9.5 13.5a2.5 2.5 0 0 0 2.5 2.5"/></svg>
+              </span>
+              <div>
+                <h3>Colour &amp; Treatments</h3>
+                <p>Gloss, dimension &amp; repair</p>
+              </div>
+            </div>
+            <ul class="price-list">
+              <li><span>Hair Coloring</span><span class="dots"></span><span><span class="from">from</span> <span class="amt">₹1,499</span></span></li>
+              <li><span>Global Hair Color</span><span class="dots"></span><span class="amt">₹2,499</span></li>
+              <li><span>Balayage</span><span class="dots"></span><span class="amt">₹3,999</span></li>
+              <li><span>Keratin / Smoothening</span><span class="dots"></span><span><span class="from">from</span> <span class="amt">₹3,499</span></span></li>
+              <li><span>Hair Spa</span><span class="dots"></span><span class="amt">₹999</span></li>
+            </ul>
+          </article>
+
+          <article class="svc-card">
+            <div class="svc-card-head">
+              <span class="svc-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6v4H9z"/><path d="M10 7v3.5L8.6 20a1.6 1.6 0 0 0 1.6 1.8h3.6A1.6 1.6 0 0 0 15.4 20L14 10.5V7"/><path d="M8.8 15h6.4"/></svg>
+              </span>
+              <div>
+                <h3>Makeup &amp; Occasions</h3>
+                <p>For your biggest days</p>
+              </div>
+            </div>
+            <ul class="price-list">
+              <li><span>Bridal Makeup</span><span class="dots"></span><span><span class="from">from</span> <span class="amt">₹5,999</span></span></li>
+              <li><span>Party Makeup</span><span class="dots"></span><span class="amt">₹2,499</span></li>
+              <li><span>Facial</span><span class="dots"></span><span><span class="from">from</span> <span class="amt">₹799</span></span></li>
+            </ul>
+          </article>
+
+          <article class="svc-card">
+            <div class="svc-card-head">
+              <span class="svc-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20c-4.5-2.1-7-5-7-9a7 7 0 0 1 14 0c0 4-2.5 6.9-7 9z" opacity="0"/><path d="M7 4c1.8 1 3 2.6 3.4 4.6C8.6 8.3 6.9 7.4 5.8 5.8A5.4 5.4 0 0 1 7 4z"/><path d="M17 4a5.4 5.4 0 0 1 1.2 1.8c-1.1 1.6-2.8 2.5-4.6 2.8C14 6.6 15.2 5 17 4z"/><path d="M12 8c1.7 1.9 2.6 4 2.6 6.2 0 3-1.2 5-2.6 6.3-1.4-1.3-2.6-3.3-2.6-6.3C9.4 12 10.3 9.9 12 8z"/></svg>
+              </span>
+              <div>
+                <h3>Skin, Hands &amp; Feet</h3>
+                <p>Grooming that completes the look</p>
+              </div>
+            </div>
+            <ul class="price-list">
+              <li><span>Waxing — Full Arms</span><span class="dots"></span><span class="amt">₹349</span></li>
+              <li><span>Waxing — Full Legs</span><span class="dots"></span><span class="amt">₹449</span></li>
+              <li><span>Manicure</span><span class="dots"></span><span class="amt">₹499</span></li>
+              <li><span>Pedicure</span><span class="dots"></span><span class="amt">₹599</span></li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="svc-note">Not sure what your hair needs? Message us a photo on WhatsApp and we’ll suggest the right service — <a href="https://wa.me/919212327510" target="_blank" rel="noopener">chat with the salon</a>.</p>
+      </div>
+    </section>
+
+    <!-- ===== Gallery ===== -->
+    <section class="gallery on-dark" id="gallery">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Inside The Salon</p>
+          <h2>The craft, up close</h2>
+          <p>A glimpse of what we do all day — cuts, colour, calm and a little bit of glamour.</p>
+        </div>
+
+        <div class="gal-grid">
+          <article class="tile t-sand">
+            <figure>
+              <div class="tile-art" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.6"/><circle cx="6" cy="18" r="2.6"/><path d="M8.2 7.8 20 19M8.2 16.2 20 5"/></svg>
+              </div>
+              <figcaption><strong>Precision Cuts</strong><span>From ₹250</span></figcaption>
+            </figure>
+          </article>
+
+          <article class="tile t-rose">
+            <figure>
+              <div class="tile-art" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c4-1 5-4 5-7V5.5A1.5 1.5 0 0 1 10.5 4h.6A1.5 1.5 0 0 1 12.6 5.5V13c0 3 1 6 5 7"/><path d="M15.5 4.5 20 3l-.8 4.3"/><path d="M6.5 9.5h3M6.5 12.5h3"/></svg>
+              </div>
+              <figcaption><strong>Colour &amp; Balayage</strong><span>From ₹1,499</span></figcaption>
+            </figure>
+          </article>
+
+          <article class="tile t-sage">
+            <figure>
+              <div class="tile-art" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8c1.7 1.9 2.6 4 2.6 6.2 0 3-1.2 5-2.6 6.3-1.4-1.3-2.6-3.3-2.6-6.3C9.4 12 10.3 9.9 12 8z"/><path d="M7 4c1.8 1 3 2.6 3.4 4.6C8.6 8.3 6.9 7.4 5.8 5.8A5.4 5.4 0 0 1 7 4z"/><path d="M17 4a5.4 5.4 0 0 1 1.2 1.8c-1.1 1.6-2.8 2.5-4.6 2.8C14 6.6 15.2 5 17 4z"/><path d="M4 20h16"/></svg>
+              </div>
+              <figcaption><strong>Hair Spa Rituals</strong><span>₹999</span></figcaption>
+            </figure>
+          </article>
+
+          <article class="tile t-plum">
+            <figure>
+              <div class="tile-art" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6v4H9z"/><path d="M10 7v3.5L8.6 20a1.6 1.6 0 0 0 1.6 1.8h3.6A1.6 1.6 0 0 0 15.4 20L14 10.5V7"/><path d="M8.8 15h6.4"/></svg>
+              </div>
+              <figcaption><strong>Bridal &amp; Party Makeup</strong><span>From ₹2,499</span></figcaption>
+            </figure>
+          </article>
+
+          <article class="tile t-teal">
+            <figure>
+              <div class="tile-art" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="7"/><path d="M9 8.5h6M9 12h6M9 15.5h4"/></svg>
+              </div>
+              <figcaption><strong>Facials &amp; Glow</strong><span>From ₹799</span></figcaption>
+            </figure>
+          </article>
+
+          <article class="tile t-clay">
+            <figure>
+              <div class="tile-art" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v7M11 3v7M15 3v7M19 3v7" /><path d="M5 10h16l-1.2 3.2a3 3 0 0 1-2.8 2H7a3 3 0 0 1-2.8-2L3 10z" transform="translate(1 0)"/><path d="M9 18.5c1 1.2 2 1.8 3 1.8s2-.6 3-1.8"/></svg>
+              </div>
+              <figcaption><strong>Beard &amp; Grooming</strong><span>From ₹149</span></figcaption>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials ===== -->
+    <section class="reviews" id="reviews">
+      <div class="wrap">
+        <div class="section-head center">
+          <p class="kicker">Client Love</p>
+          <h2>What our clients say</h2>
+        </div>
+
+        <div class="rev-grid">
+          <article class="rev-card">
+            <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <blockquote>“Got my balayage done here and the colour came out exactly like the reference photo I showed. The staff explained the aftercare properly and the pricing was clear from the start. Best salon experience I’ve had in Delhi.”</blockquote>
+            <div class="rev-who">
+              <span class="avatar" aria-hidden="true">PS</span>
+              <div><strong>Priya Sharma</strong><span>Balayage &amp; Hair Spa</span></div>
+            </div>
+          </article>
+
+          <article class="rev-card">
+            <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <blockquote>“I come here every month for my haircut and beard trim. Quick service, clean chairs, and they never rush the job. Booking on WhatsApp takes ten seconds — my slot is always ready when I reach.”</blockquote>
+            <div class="rev-who">
+              <span class="avatar" aria-hidden="true">RV</span>
+              <div><strong>Rahul Verma</strong><span>Haircut &amp; Beard Grooming</span></div>
+            </div>
+          </article>
+
+          <article class="rev-card">
+            <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <blockquote>“Booked party makeup for my sister’s engagement and it stayed flawless the whole evening. Very professional team, quality products, and genuinely warm people. We’ve already booked them for the wedding.”</blockquote>
+            <div class="rev-who">
+              <span class="avatar" aria-hidden="true">NK</span>
+              <div><strong>Neha Kapoor</strong><span>Party Makeup</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Visit Us ===== -->
+    <section class="visit" id="visit">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Find Us</p>
+          <h2>Visit the salon</h2>
+          <p>We’re easy to reach — drop by, call ahead, or book your chair on WhatsApp.</p>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-card">
+            <h3>Scissors The Salon</h3>
+            <div class="visit-row">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.3-7-11a7 7 0 1 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              <div>
+                <strong>Address</strong>
+                <p>Shop No. 10 A, CSC 2, near Mother Dairy, Delhi</p>
+              </div>
+            </div>
+            <div class="visit-row">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+              <div>
+                <strong>Call Us</strong>
+                <p><a href="tel:+919212327510">+91 92123 27510</a></p>
+              </div>
+            </div>
+            <div class="visit-row">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <div>
+                <strong>Opening Hours</strong>
+                <p>Monday – Sunday · 10:00 AM – 9:00 PM<br />Open all 7 days</p>
+              </div>
+            </div>
+            <div class="visit-actions">
+              <a class="btn btn-wa" href="https://wa.me/919212327510" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.29z"/></svg>
+                Book on WhatsApp
+              </a>
+              <a class="btn btn-call" href="tel:+919212327510">Call the Salon</a>
+            </div>
+          </div>
+
+          <div class="map-card">
+            <h3>Easy to find</h3>
+            <p>We’re at CSC 2, right near the Mother Dairy booth — a short walk for most of the neighbourhood, with parking nearby for those driving in.</p>
+            <div class="map-art" aria-hidden="true">
+              <div>
+                <svg class="map-pin" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.3-7-11a7 7 0 1 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                <strong>CSC 2, near Mother Dairy</strong>
+                <span>Delhi</span>
+              </div>
+            </div>
+            <p class="appt-note"><strong>Good to know:</strong> Walk-ins are welcome, but appointments are recommended — especially on weekends and for bridal bookings — so your stylist and chair are ready when you arrive.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <span class="brand-name">Scissors <em style="color: var(--gold-soft); font-style: normal;">The Salon</em></span>
+            <p>Hair, colour, makeup and grooming — Shop No. 10 A, CSC 2, near Mother Dairy, Delhi. Open daily, 10 AM – 9 PM.</p>
+          </div>
+          <ul class="foot-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#visit">Visit Us</a></li>
+          </ul>
+        </div>
+        <p class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</p>
+      </div>
+    </footer>
+
+    <!-- ===== Floating WhatsApp ===== -->
+    <a class="wa-float" href="https://wa.me/919212327510" target="_blank" rel="noopener" aria-label="Chat with Scissors The Salon on WhatsApp">
+      <svg width="29" height="29" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.29z"/></svg>
+    </a>
+
+  </body>
+</html>

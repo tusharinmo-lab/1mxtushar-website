@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RankUp Academy — IIT-JEE & NEET Coaching | Delhi</title>
+<meta name="description" content="RankUp Academy, Delhi — IIT-JEE & NEET coaching with small batches, 312 IIT selections in 2026. Book a free demo class.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pu:#6c2bd9;--pud:#4a1aa0;--pk:#ff5da2;--py:#ffd23e;--bg:#0f0a24;--card:#1b1340;--ink:#f4f1ff;--mut:#b9b0dd}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif}
+nav{position:sticky;top:0;z-index:50;background:rgba(15,10,36,.92);backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:13px 6%;border-bottom:1px solid rgba(255,93,162,.25)}
+.brand{font-weight:700;font-size:1.35rem}
+.brand .r{background:linear-gradient(135deg,var(--pu),var(--pk));-webkit-background-clip:text;background-clip:text;color:transparent}
+.links{display:flex;gap:24px;align-items:center}
+.links a{color:var(--ink);text-decoration:none;font-weight:500;font-size:.92rem}
+.btn{background:linear-gradient(135deg,var(--pk),var(--pu));color:#fff!important;padding:12px 26px;border-radius:50px;font-weight:700;text-decoration:none;display:inline-block;border:none;cursor:pointer;box-shadow:0 8px 24px rgba(255,93,162,.4);transition:transform .2s}
+.btn:hover{transform:translateY(-2px) scale(1.03)}
+.hero{background:radial-gradient(900px 500px at 20% 10%,#3b1c7a 0%,transparent 60%),radial-gradient(800px 500px at 85% 90%,#7a1c5a 0%,transparent 60%),var(--bg);text-align:center;padding:120px 6% 100px;position:relative;overflow:hidden}
+.hero .pill{background:rgba(255,210,62,.15);border:1px solid var(--py);color:var(--py);font-weight:700;font-size:.85rem;padding:8px 20px;border-radius:50px;display:inline-block;margin-bottom:22px}
+.hero h1{font-size:clamp(2.3rem,5.8vw,4.2rem);line-height:1.12;margin-bottom:16px}
+.hero h1 .grad{background:linear-gradient(135deg,var(--py),var(--pk));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);max-width:620px;margin:0 auto 32px;font-size:1.08rem}
+.cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-ghost{border:2px solid var(--py);color:var(--py)!important;padding:12px 26px;border-radius:50px;font-weight:700;text-decoration:none}
+.stats{display:flex;justify-content:center;gap:44px;flex-wrap:wrap;margin-top:52px}
+.stats div{text-align:center}
+.stats b{font-size:2rem;color:var(--py);font-family:'Space Grotesk',sans-serif}
+.stats small{color:var(--mut);display:block}
+section{padding:76px 6%}
+.wrap{max-width:1140px;margin:0 auto}
+.sec-title{font-size:clamp(1.8rem,3.6vw,2.6rem);margin-bottom:8px}
+.sec-sub{color:var(--mut);margin-bottom:40px;max-width:620px}
+.courses{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.ccard{background:linear-gradient(160deg,var(--card),#141028);border-radius:26px;padding:32px 28px;border:1px solid rgba(108,43,217,.4);position:relative;overflow:hidden;transition:transform .25s}
+.ccard::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,var(--pu),var(--pk),var(--py))}
+.ccard:hover{transform:translateY(-6px)}
+.ccard .ic{font-size:2.6rem;margin-bottom:12px}
+.ccard h3{margin-bottom:8px}
+.ccard p{color:var(--mut);font-size:.93rem;margin-bottom:12px}
+.ccard .meta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.ccard .meta span{background:rgba(255,210,62,.12);color:var(--py);font-size:.78rem;font-weight:600;padding:5px 12px;border-radius:50px}
+.ccard .price{font-weight:700;font-size:1.15rem;color:#fff}
+.ccard .price small{color:var(--mut);font-weight:500;font-size:.8rem}
+.wall{background:linear-gradient(135deg,var(--pud),#2b0f5c);border-radius:34px;padding:56px 7%;margin:0 4%}
+.wall h2{color:#fff}
+.wall .sec-sub{color:#cdbcf0}
+.toppers{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:10px}
+.top{background:rgba(255,255,255,.07);border:1px solid rgba(255,210,62,.3);border-radius:20px;padding:24px;text-align:center}
+.top .rank{font-size:2.2rem}
+.top b{color:var(--py);font-size:1.25rem;display:block;margin-top:8px}
+.top p{color:#d9cff5;font-size:.88rem}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.wcard{background:var(--card);border-radius:22px;padding:28px;border:1px solid rgba(255,93,162,.25)}
+.wcard .ic{font-size:2rem;margin-bottom:10px}
+.wcard h3{margin-bottom:6px;font-size:1.05rem}
+.wcard p{color:var(--mut);font-size:.92rem}
+.testis{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.tcard{background:linear-gradient(160deg,#241a55,#181238);border-radius:24px;padding:28px;border:1px solid rgba(108,43,217,.5)}
+.tcard .stars{color:var(--py);margin-bottom:10px}
+.tcard p{color:#d9d2f2;font-style:italic;font-size:.95rem}
+.tcard .who{margin-top:12px;font-weight:700;color:#fff}
+.tcard .who small{display:block;color:var(--mut);font-weight:500}
+.book{background:linear-gradient(135deg,#ff5da2,#6c2bd9);border-radius:34px;padding:56px 8%;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin:0 4%}
+.book h2{color:#fff;margin-bottom:10px}
+.book p{color:#ffe9f3}
+.form{background:#fff;border-radius:24px;padding:34px}
+.form input,.form select{width:100%;padding:13px 16px;border:2px solid #e8e2f7;border-radius:14px;margin-bottom:14px;font-family:inherit;font-weight:500}
+.form input:focus,.form select:focus{outline:none;border-color:var(--pu)}
+.offer{background:rgba(255,255,255,.14);border:2px dashed #fff;border-radius:24px;padding:30px;text-align:center;color:#fff}
+.offer b{font-size:2rem;display:block;margin:10px 0}
+.cbtns{display:flex;gap:12px;justify-content:center;margin-top:20px;flex-wrap:wrap}
+.contact-info{background:var(--card);border-radius:24px;padding:36px;margin-top:30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.contact-info h3{color:var(--py);margin-bottom:10px;font-size:1rem}
+.contact-info p{color:var(--mut);font-size:.92rem}
+.contact-info a{color:#fff;text-decoration:none;font-weight:600}
+footer{background:#0a0618;color:var(--mut);text-align:center;padding:32px 6%;font-size:.9rem;border-top:1px solid rgba(108,43,217,.3)}
+footer .badge{margin-top:10px;color:var(--py);font-size:.85rem}
+@media(max-width:880px){.links a:not(.btn){display:none}.book{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="brand"><span class="r">RankUp</span> Academy</div>
+  <div class="links">
+    <a href="#courses">Courses</a><a href="#results">Results</a><a href="#why">Why Us</a><a href="#demo">Free Demo</a>
+    <a class="btn" href="#demo">Book Free Demo</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="pill">🎯 Admissions open — Batch of 2027 (Class 11 & 12)</div>
+  <h1>Crack <span class="grad">IIT-JEE &amp; NEET</span><br>with mentors who've been there 🚀</h1>
+  <p>Small batches of 25, daily doubt rooms till 10 PM, and test series that mirror the real exam. 312 IIT selections in 2026 alone.</p>
+  <div class="cta-row">
+    <a class="btn" href="#demo">🎓 Book FREE Demo Class</a>
+    <a class="btn-ghost" href="tel:+919910011223">📞 +91 99100 11223</a>
+  </div>
+  <div class="stats">
+    <div><b>312</b><small>IIT Selections '26</small></div>
+    <div><b>148</b><small>NEET Qualifiers '26</small></div>
+    <div><b>25</b><small>Max Batch Size</small></div>
+    <div><b>15+</b><small>Years of Teaching</small></div>
+  </div>
+</header>
+
+<section id="courses"><div class="wrap">
+  <h2 class="sec-title">Courses that fit your goal 📚</h2>
+  <p class="sec-sub">Classroom + live online hybrid. Every course includes study material, test series and 1:1 mentorship.</p>
+  <div class="courses">
+    <div class="ccard"><div class="ic">⚛️</div><h3>IIT-JEE (Class 11–12)</h3><div class="meta"><span>2 years</span><span>Classroom + Online</span></div><p>Physics, Chemistry, Maths with NCERT-to-Advanced progression and 120+ mock tests.</p><div class="price">₹1,45,000 <small>/ 2 yrs</small></div></div>
+    <div class="ccard"><div class="ic">🩺</div><h3>NEET-UG (Class 11–12)</h3><div class="meta"><span>2 years</span><span>Classroom + Online</span></div><p>Biology-first pedagogy, NCERT line-by-line mastery and 100+ full-length mocks.</p><div class="price">₹1,35,000 <small>/ 2 yrs</small></div></div>
+    <div class="ccard"><div class="ic">🔁</div><h3>Dropper / Repeater Batch</h3><div class="meta"><span>1 year</span><span>Rank Booster</span></div><p>Intensive 1-year program with daily practice sheets and personal rank strategist.</p><div class="price">₹85,000 <small>/ year</small></div></div>
+    <div class="ccard"><div class="ic">🌱</div><h3>Foundation (Class 9–10)</h3><div class="meta"><span>NTSE + Olympiad</span><span>Weekend</span></div><p>Build rock-solid concepts early with mental maths, science olympiads and NTSE prep.</p><div class="price">₹48,000 <small>/ year</small></div></div>
+  </div>
+</div></section>
+
+<section id="results" style="padding-top:0"><div class="wrap">
+  <div class="wall">
+    <h2 class="sec-title">🏆 Results Wall — 2026</h2>
+    <p class="sec-sub">Real students. Real ranks. (Full list available at our centre.)</p>
+    <div class="toppers">
+      <div class="top"><div class="rank">🥇</div><b>AIR 47</b><p>Aarav Kapoor<br>JEE Advanced 2026</p></div>
+      <div class="top"><div class="rank">🥈</div><b>AIR 132</b><p>Diya Sharma<br>NEET-UG 2026</p></div>
+      <div class="top"><div class="rank">🥉</div><b>AIR 289</b><p>Kabir Malhotra<br>JEE Advanced 2026</p></div>
+      <div class="top"><div class="rank">⭐</div><b>99.6 %ile</b><p>Ananya Iyer<br>JEE Main 2026</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="why" style="padding-top:0"><div class="wrap">
+  <h2 class="sec-title">Why toppers choose RankUp 💜</h2>
+  <div class="why" style="margin-top:30px">
+    <div class="wcard"><div class="ic">👥</div><h3>Batches of just 25</h3><p>Teachers know every student by name, strength and weak chapter.</p></div>
+    <div class="wcard"><div class="ic">🌙</div><h3>Doubt rooms till 10 PM</h3><p>Walk in or join online — no doubt sleeps overnight here.</p></div>
+    <div class="wcard"><div class="ic">📊</div><h3>AI test analytics</h3><p>Every mock analysed: accuracy, speed, silly-error heatmaps.</p></div>
+    <div class="wcard"><div class="ic">🧑‍🏫</div><h3>IITian faculty</h3><p>80% of our teachers are IIT / AIIMS alumni themselves.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2 class="sec-title">Parents &amp; students say 💬</h2>
+  <div class="testis" style="margin-top:30px">
+    <div class="tcard"><div class="stars">★★★★★</div><p>"The personal mentorship changed everything for my son. They tracked his every mock and fixed his silly mistakes one by one."</p><div class="who">Meera Kapoor<small>Parent · JEE Advanced AIR 47</small></div></div>
+    <div class="tcard"><div class="stars">★★★★★</div><p>"Doubt rooms till 10 PM is real — I used it almost daily in Class 12. The biology faculty is the best I've seen anywhere."</p><div class="who">Diya Sharma<small>NEET-UG AIR 132</small></div></div>
+    <div class="tcard"><div class="stars">★★★★★</div><p>"Dropped a year after a bad attempt. RankUp's repeater batch took me from 88 to 99.2 percentile. Best decision of my life."</p><div class="who">Rohan Verma<small>JEE Main 99.2 %ile</small></div></div>
+  </div>
+</div></section>
+
+<section id="demo" style="padding-top:0"><div class="wrap">
+  <div class="book">
+    <div>
+      <h2>🎁 Attend 3 Demo Classes — FREE</h2>
+      <p>Experience real teaching before you pay a rupee. Includes a free career counselling session and a scholarship test (up to 90% off!).</p>
+      <div class="offer" style="margin-top:20px">
+        <span>⚡ Early-bird scholarship test</span>
+        <b>Up to 90% OFF</b>
+        <span>Every Sunday · 11 AM · Mukherjee Nagar centre</span>
+      </div>
+    </div>
+    <form class="form" onsubmit="event.preventDefault();alert('Awesome! Your free demo class is booked. We will WhatsApp you the schedule and centre address.');">
+      <input type="text" placeholder="Student's name" required>
+      <input type="tel" placeholder="Parent's phone number" required>
+      <select required><option value="">Select course</option><option>IIT-JEE (Class 11–12)</option><option>NEET-UG (Class 11–12)</option><option>Dropper Batch</option><option>Foundation (9–10)</option></select>
+      <button class="btn" type="submit" style="width:100%">Book My Free Demo 🎓</button>
+    </form>
+  </div>
+  <div class="contact-info">
+    <div><h3>📍 Centre Address</h3><p>2nd Floor, 23-B, Near Batra Cinema,<br>Mukherjee Nagar, Delhi — 110009</p></div>
+    <div><h3>🕘 Timings</h3><p>Mon–Sat: 8 AM – 8 PM<br>Doubt rooms: till 10 PM</p></div>
+    <div><h3>📞 Contact</h3><p><a href="tel:+919910011223">+91 99100 11223</a><br><a href="mailto:hello@rankupacademy.in">hello@rankupacademy.in</a></p></div>
+    <div><h3>💬 Quick Chat</h3><div class="cbtns" style="justify-content:flex-start;margin-top:8px"><a class="btn" href="tel:+919910011223" style="padding:10px 18px;font-size:.85rem">📞 Call</a><a class="btn" style="background:linear-gradient(135deg,#25D366,#128C7E);padding:10px 18px;font-size:.85rem" href="https://wa.me/917060398511?text=Hi%20RankUp%20Academy%2C%20I%20want%20to%20book%20a%20free%20demo%20class.">💬 WhatsApp</a></div></div>
+  </div>
+</div></section>
+
+<footer>
+  <p>© 2026 RankUp Academy · Mukherjee Nagar, Delhi</p>
+  <p class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</p>
+</footer>
+<script>document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'})}}));</script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veda Roots Ayurveda | Ayurveda in Delhi</title>
+<meta name="description" content="Ayurveda clinic site with dosha quiz and consultation booking.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf6ec;--ink:#3a2f1d;--accent:#b57f22;--accent2:#7a8b4f;
+--soft:#f1e7cd;--card:#fffdf6;--fd:'Playfair Display',serif;--fb:'Outfit',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+img,svg{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--fd);line-height:1.18;font-weight:600;letter-spacing:-.01em}
+section{padding:84px 0}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.sec-title{font-size:clamp(1.7rem,3.4vw,2.6rem);margin-bottom:10px}
+.sec-sub{max-width:640px;opacity:.78;margin-bottom:40px}
+/* nav */
+.nav{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(0,0,0,.07)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;padding-top:0;padding-bottom:0}
+.brand{font-family:var(--fd);font-size:1.35rem;font-weight:700;text-decoration:none;color:var(--ink)}
+.brand span{color:var(--accent)}
+.nav-links{display:flex;gap:26px;list-style:none;align-items:center}
+.nav-links a{text-decoration:none;color:var(--ink);font-size:.95rem;font-weight:500;opacity:.85}
+.nav-links a:hover{opacity:1;color:var(--accent)}
+.nav-cta{background:var(--accent);color:#fff!important;padding:10px 20px;border-radius:999px;opacity:1!important}
+.burger{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--ink)}
+/* buttons */
+.btn{display:inline-block;padding:14px 30px;border-radius:999px;font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer;border:0;transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.14)}
+.btn-o{background:transparent;color:var(--ink);border:1.5px solid var(--ink);margin-left:12px}
+.btn-wa{background:#1faa55;color:#fff}
+.hero-ctas{margin-top:30px}
+/* heroes */
+.hero-full{min-height:calc(100vh - 68px);display:flex;align-items:center;color:#fff;position:relative;overflow:hidden;padding:90px 0}
+.hero-full .blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;pointer-events:none}
+.hero-full h1{font-size:clamp(2.4rem,6vw,4.2rem);margin:12px 0 18px}
+.hero-full .lead{font-size:1.12rem;max-width:560px;opacity:.92}
+.hero-full .eyebrow{color:var(--accent2)}
+.hero-full .btn-o{color:#fff;border-color:#fff}
+.scrollcue{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-size:.8rem;letter-spacing:.25em;opacity:.7;animation:float 2.4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,10px)}}
+.hero-split{padding:80px 0}
+.hero-split .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero-split h1{font-size:clamp(2.2rem,5vw,3.6rem);margin:12px 0 16px}
+.hero-split .lead{font-size:1.08rem;opacity:.8;max-width:480px}
+.artpanel{position:relative;border-radius:28px;min-height:420px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.12)}
+.artpanel .blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.65}
+.fcard{position:absolute;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-radius:18px;padding:14px 18px;box-shadow:0 14px 30px rgba(0,0,0,.12);font-size:.9rem}
+.fcard b{display:block;font-family:var(--fd);font-size:1.05rem}
+.fcard .em{font-size:1.7rem}
+.hero-center{text-align:center;padding:110px 0 90px;position:relative;overflow:hidden}
+.hero-center h1{font-size:clamp(2.3rem,5.4vw,4rem);margin:14px auto 18px;max-width:800px}
+.hero-center .lead{max-width:620px;margin:0 auto;font-size:1.1rem;opacity:.8}
+.hero-center .hero-ctas{margin-top:34px}
+.hero-band{position:absolute;inset:0;z-index:-1}
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.card{background:var(--card);border-radius:22px;padding:30px 26px;box-shadow:0 12px 32px rgba(0,0,0,.06)}
+.card .ic{font-size:2rem;margin-bottom:14px}
+.card h3{font-size:1.22rem;margin-bottom:8px}
+.card p{font-size:.95rem;opacity:.78}
+.card .price{display:inline-block;margin-top:14px;font-weight:700;color:var(--accent);font-size:1.05rem}
+.cards-line .card{border:1.5px solid rgba(0,0,0,.1);box-shadow:none;border-radius:16px}
+.cards-lift .card{border-radius:26px;box-shadow:0 20px 44px rgba(0,0,0,.1);border-top:5px solid var(--accent)}
+.cards-duo .card{position:relative;overflow:hidden;border-radius:20px}
+.cards-duo .card::before{content:"";position:absolute;top:0;left:0;right:0;height:8px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+/* menu list */
+.menurow{display:flex;justify-content:space-between;gap:18px;align-items:baseline;padding:20px 4px;border-bottom:1px dashed rgba(0,0,0,.18)}
+.menurow .nm{font-family:var(--fd);font-size:1.15rem}
+.menurow .ds{font-size:.9rem;opacity:.7;max-width:520px}
+.menurow .pr{font-weight:700;color:var(--accent);white-space:nowrap;font-size:1.1rem}
+.menurow .dur{font-size:.8rem;opacity:.6;white-space:nowrap}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;background:var(--soft);color:var(--accent);border-radius:999px;padding:3px 12px;margin-left:10px;vertical-align:middle}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.stat{background:var(--card);border-radius:18px;padding:20px;text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.06)}
+.stat b{font-family:var(--fd);font-size:1.7rem;color:var(--accent);display:block}
+.stat span{font-size:.85rem;opacity:.7}
+.checks{list-style:none;margin-top:18px}
+.checks li{margin:10px 0;font-size:.98rem}
+.checks li::before{content:"✓";color:var(--accent);font-weight:700;margin-right:10px}
+/* testimonials */
+.tst{background:var(--soft);border-radius:22px;padding:30px 26px;position:relative}
+.tst .q{font-size:2.4rem;color:var(--accent);line-height:1;font-family:var(--fd)}
+.tst p{font-size:.97rem;margin:6px 0 16px}
+.tst .who b{display:block}
+.tst .who span{font-size:.85rem;opacity:.65}
+.stars{color:var(--accent);letter-spacing:2px;font-size:.9rem}
+/* plans */
+.plan{background:var(--card);border-radius:24px;padding:36px 30px;text-align:center;box-shadow:0 14px 36px rgba(0,0,0,.07);position:relative;display:flex;flex-direction:column}
+.plan.feat{border:2.5px solid var(--accent);transform:scale(1.04)}
+.plan .pname{font-family:var(--fd);font-size:1.3rem;margin-bottom:6px}
+.plan .pprice{font-family:var(--fd);font-size:2.3rem;color:var(--accent);margin:8px 0}
+.plan .pprice small{font-size:.95rem;color:var(--ink);opacity:.6;font-family:var(--fb)}
+.plan ul{list-style:none;margin:20px 0 28px;text-align:left;flex:1}
+.plan ul li{margin:9px 0;font-size:.94rem}
+.plan ul li::before{content:"✓";color:var(--accent);font-weight:700;margin-right:9px}
+/* artists */
+.artist{text-align:center}
+.artist .av{width:110px;height:110px;border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;font-size:3rem;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 14px 28px rgba(0,0,0,.14)}
+.artist .role{color:var(--accent);font-weight:600;font-size:.9rem;margin:4px 0 8px}
+.artist .sty{font-size:.85rem;opacity:.7}
+/* timings table */
+.ttable{width:100%;border-collapse:collapse;background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.06)}
+.ttable th{background:var(--accent);color:#fff;padding:14px;font-family:var(--fd);font-weight:600;text-align:left}
+.ttable td{padding:14px;border-bottom:1px solid rgba(0,0,0,.07);font-size:.95rem}
+.ttable tr:last-child td{border-bottom:0}
+/* forms */
+.formcard{background:var(--card);border-radius:26px;padding:40px 34px;box-shadow:0 20px 50px rgba(0,0,0,.1);max-width:640px;margin:0 auto}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{margin-bottom:16px}
+.field.full{grid-column:1/-1}
+.field label{display:block;font-size:.86rem;font-weight:600;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:13px 15px;border:1.5px solid rgba(0,0,0,.14);border-radius:12px;font-size:.97rem;font-family:var(--fb);background:var(--bg);color:var(--ink)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+.success{display:none;text-align:center;padding:34px 10px}
+.success .big{font-size:3rem}
+.success h3{font-size:1.5rem;margin:10px 0}
+/* quiz / wod */
+.quizq{background:var(--card);border-radius:20px;padding:28px;margin-bottom:18px;box-shadow:0 10px 26px rgba(0,0,0,.06)}
+.quizq h3{margin-bottom:14px;font-size:1.15rem}
+.opt{display:block;width:100%;text-align:left;padding:13px 16px;margin:8px 0;border:1.5px solid rgba(0,0,0,.12);border-radius:12px;background:var(--bg);cursor:pointer;font-size:.96rem;font-family:var(--fb);color:var(--ink)}
+.opt:hover{border-color:var(--accent)}
+.opt.sel{border-color:var(--accent);background:var(--soft);font-weight:600}
+.wodboard{background:var(--ink);color:#fff;border-radius:26px;padding:44px 36px;box-shadow:0 24px 60px rgba(0,0,0,.25);position:relative;overflow:hidden}
+.wodboard h2{color:#fff}
+.wodboard .date{color:var(--accent2);font-weight:700;letter-spacing:.15em;font-size:.85rem;text-transform:uppercase}
+.wodmove{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px dashed rgba(255,255,255,.2);font-size:1.02rem}
+.wodmove:last-child{border:0}
+.wodmove .rx{color:var(--accent2);font-weight:700}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.cinfo{font-size:1rem}
+.cinfo p{margin:10px 0}
+.cinfo a{color:var(--accent);font-weight:600;text-decoration:none}
+.cbtns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.cbtns .btn{margin:0}
+footer{background:var(--ink);color:#fff;padding:44px 0 30px;margin-top:20px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer a{color:#fff;opacity:.75;text-decoration:none;font-size:.9rem;margin-right:16px}
+.badge{margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);text-align:center;font-size:.85rem;opacity:.75;width:100%}
+@media(max-width:900px){.hero-split .grid,.about-grid,.contact-grid{grid-template-columns:1fr}.artpanel{min-height:340px}}
+@media(max-width:720px){.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);flex-direction:column;padding:18px;gap:14px;border-bottom:1px solid rgba(0,0,0,.1)}.nav-links.open{display:flex}.burger{display:block}section{padding:60px 0}.frow{grid-template-columns:1fr}.plan.feat{transform:none}}
+</style></head><body><nav class="nav"><div class="wrap"><a class="brand" href="#top">Veda <span>Roots Ayurveda</span></a>
+<ul class="nav-links" id="nlinks"><li><a href="#quiz">Dosha Quiz</a></li><li><a href="#consult">Consultations</a></li><li><a href="#about">Vaidyas</a></li><li><a href="#reviews">Healing</a></li><li><a href="#contact">Contact</a></li><li><a class="nav-cta" href="#book">Book Now</a></li></ul>
+<button class="burger" id="burger" aria-label="Menu">☰</button></div></nav><header class="hero-full" id="top" style="background:linear-gradient(135deg,#3a2c12,#7a5c1e)">
+<div class="blob" style="width:480px;height:480px;background:#b57f22;top:-120px;right:-100px"></div>
+<div class="blob" style="width:380px;height:380px;background:#7a8b4f;bottom:-140px;left:-80px"></div>
+<div class="wrap" style="position:relative"><span class="eyebrow">Classical Ayurveda · Greater Kailash II, Delhi</span>
+<h1>Healing that begins <em style='color:#f0d089'>within</em>.</h1><p class="lead">BAMS vaidyas, classical Panchakarma and personalised herbal protocols — root-cause healing for lifestyle disorders, skin, gut and stress.</p>
+<div class="hero-ctas"><a class="btn btn-p" href="#quiz">Discover Your Dosha</a><a class="btn btn-o" href="#book">Book Consultation</a></div></div>
+<div class="scrollcue">SCROLL</div></header><section id="quiz" style="background:var(--soft)"><div class="wrap" style="max-width:760px">
+<div style="text-align:center;margin-bottom:34px"><span class="eyebrow">Interactive</span>
+<h2 class="sec-title">What’s your dosha?</h2><p style="opacity:.78">Answer 5 quick questions about your nature. Our vaidya uses your prakriti to personalise every prescription.</p></div>
+<div id="quizbox"><div class="quizq" data-qq="0"><h3>1. How would friends describe your body frame?</h3><button type="button" class="opt" data-q="0" data-d="vata">Slim, light — hard to gain weight</button><button type="button" class="opt" data-q="0" data-d="pitta">Medium, athletic — gain &amp; lose easily</button><button type="button" class="opt" data-q="0" data-d="kapha">Broad, sturdy — gain easily</button></div><div class="quizq" data-qq="1"><h3>2. How is your digestion usually?</h3><button type="button" class="opt" data-q="1" data-d="vata">Irregular — sometimes bloated</button><button type="button" class="opt" data-q="1" data-d="pitta">Strong — I get hangry fast</button><button type="button" class="opt" data-q="1" data-d="kapha">Slow — heavy after meals</button></div><div class="quizq" data-qq="2"><h3>3. How do you handle stress?</h3><button type="button" class="opt" data-q="2" data-d="vata">Anxious, restless mind</button><button type="button" class="opt" data-q="2" data-d="pitta">Irritable, short-tempered</button><button type="button" class="opt" data-q="2" data-d="kapha">Withdrawn, low motivation</button></div><div class="quizq" data-qq="3"><h3>4. How is your sleep?</h3><button type="button" class="opt" data-q="3" data-d="vata">Light — wake often</button><button type="button" class="opt" data-q="3" data-d="pitta">Moderate — wake feeling warm</button><button type="button" class="opt" data-q="3" data-d="kapha">Deep — hard to wake up</button></div><div class="quizq" data-qq="4"><h3>5. How is your skin &amp; hair?</h3><button type="button" class="opt" data-q="4" data-d="vata">Dry skin, frizzy hair</button><button type="button" class="opt" data-q="4" data-d="pitta">Oily T-zone, early greying</button><button type="button" class="opt" data-q="4" data-d="kapha">Oily skin, thick lustrous hair</button></div>
+<div style="text-align:center;margin-top:8px"><button class="btn btn-p" id="quizgo" type="button">Reveal My Dosha</button></div>
+<div id="quizres" style="margin-top:26px;background:var(--card);border-radius:20px;padding:30px;display:none;box-shadow:0 12px 30px rgba(0,0,0,.08)"><div class="qres" data-r="vata" style="display:none"><h3 style="font-size:1.6rem;margin-bottom:10px">🌬️ You are Vata-dominant</h3><p style="opacity:.8">Airy, creative and quick — you thrive on warmth, routine and grounding foods. Avoid excess raw food and erratic schedules; favour warm, oily, nourishing meals and Abhyanga self-massage.</p><div style="margin-top:18px"><a class="btn btn-p" href="#book">Book a Vata-balancing Consultation</a></div></div><div class="qres" data-r="pitta" style="display:none"><h3 style="font-size:1.6rem;margin-bottom:10px">🔥 You are Pitta-dominant</h3><p style="opacity:.8">Sharp, driven and warm — you thrive on cooling foods, moderation and time in nature. Avoid excess spice, alcohol and midday sun; favour sweet fruits, ghee and calming Pranayama.</p><div style="margin-top:18px"><a class="btn btn-p" href="#book">Book a Pitta-balancing Consultation</a></div></div><div class="qres" data-r="kapha" style="display:none"><h3 style="font-size:1.6rem;margin-bottom:10px">🌊 You are Kapha-dominant</h3><p style="opacity:.8">Steady, calm and strong — you thrive on movement, lightness and stimulation. Avoid heavy dairy and daytime naps; favour pungent spices, vigorous exercise and early rising.</p><div style="margin-top:18px"><a class="btn btn-p" href="#book">Book a Kapha-balancing Consultation</a></div></div></div></div></div></section>
+<script>
+(function(){var ans={};document.querySelectorAll('#quizbox .opt').forEach(function(b){b.addEventListener('click',function(){var q=b.dataset.q;document.querySelectorAll('.opt[data-q="'+q+'"]').forEach(function(x){x.classList.remove('sel')});b.classList.add('sel');ans[q]=b.dataset.d;});});
+document.getElementById('quizgo').addEventListener('click',function(){if(Object.keys(ans).length<5){alert('Please answer all 5 questions 🌿');return;}
+var c={vata:0,pitta:0,kapha:0};Object.values(ans).forEach(function(v){c[v]++});
+var top=Object.keys(c).sort(function(a,b){return c[b]-c[a]})[0];
+document.querySelectorAll('#quizres .qres').forEach(function(r){r.style.display=r.dataset.r===top?'block':'none'});
+var box=document.getElementById('quizres');box.style.display='block';box.scrollIntoView({behavior:'smooth',block:'center'});});})();
+</script><section id="consult"><div class="wrap"><span class="eyebrow">Consultations &amp; Therapies</span>
+<h2 class="sec-title">Classical care, modern comfort</h2><p class="sec-sub">Every plan begins with a 40-minute vaidya consultation — pulse diagnosis, prakriti analysis and a written protocol.</p>
+<div class="grid3 cards-soft"><div class="card"><div class="ic">🩺</div><h3>Vaidya Consultation</h3><p>Pulse diagnosis, prakriti analysis &amp; personalised diet-herb-lifestyle protocol.</p><span class="price">₹1,500</span></div><div class="card"><div class="ic">🌿</div><h3>Panchakarma Programs</h3><p>7/14/21-day classical detox — Abhyanga, Swedana, Basti, Nasya under vaidya supervision.</p><span class="price">₹18,000 onwards</span></div><div class="card"><div class="ic">🧠</div><h3>Stress &amp; Sleep Reset</h3><p>Shirodhara, herbal nervines and routine design for anxiety and insomnia.</p><span class="price">₹6,500 / 5 sessions</span></div><div class="card"><div class="ic">🌾</div><h3>Gut &amp; Metabolism</h3><p>Agni correction protocols for acidity, IBS, weight and sluggish metabolism.</p><span class="price">₹4,999 / program</span></div></div></div></section><section id="about" style="background:var(--soft)"><div class="wrap"><div class="about-grid">
+<div><span class="eyebrow">Our Vaidyas</span><h2 class="sec-title">Classical training, honest practice</h2>
+<p style="opacity:.8">Veda Roots is led by Dr. Anjali Deshpande (BAMS, 14 yrs) and Dr. Ravi Menon (BAMS, MD Ayurveda). We prescribe classical formulations — no proprietary shortcuts — and we tell you honestly when Ayurveda alone isn’t the answer.</p><ul class="checks"><li>BAMS + MD Ayurveda doctors</li><li>Classical formulations only</li><li>In-house Panchakarma theatre</li><li>Diet charts in Hindi &amp; English</li></ul></div>
+<div><div class="artpanel" style="background:linear-gradient(135deg,#b57f2222,#7a8b4f55);min-height:360px">
+<div class="blob" style="width:260px;height:260px;background:#b57f22;top:-50px;left:-50px"></div>
+<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:5rem">🌱</div></div>
+<div class="stats"><div class="stat"><b>14 yrs</b><span>vaidya experience</span></div><div class="stat"><b>9,000+</b><span>patients guided</span></div><div class="stat"><b>4.9★</b><span>healing rating</span></div></div></div></div></div></section><section id="reviews"><div class="wrap"><span class="eyebrow">Healing Stories</span>
+<h2 class="sec-title">Rooted recoveries</h2><p class="sec-sub">Patients who found their balance.</p>
+<div class="grid3"><div class="tst"><div class="q">“</div><div class="stars">★★★★★</div><p>Years of acidity and two gastroenterologists later, Dr. Anjali fixed my gut in 8 weeks with diet and herbs. No more daily antacids.</p><div class="who"><b>Suresh Agarwal</b><span>GK II, Delhi</span></div></div><div class="tst"><div class="q">“</div><div class="stars">★★★★★</div><p>My 14-day Panchakarma was the reset I didn’t know I needed. Skin cleared, sleep deepened, mind quiet. Profound experience.</p><div class="who"><b>Natasha Oberoi</b><span>Vasant Kunj, Delhi</span></div></div><div class="tst"><div class="q">“</div><div class="stars">★★★★★</div><p>Honest doctors — they told me my thyroid needed allopathy alongside Ayurveda, and coordinated both. That integrity is rare.</p><div class="who"><b>Imran Qureshi</b><span>Jamia Nagar, Delhi</span></div></div></div></div></section><section id="book" style="background:linear-gradient(180deg,var(--bg),var(--soft))"><div class="wrap">
+<div style="text-align:center;max-width:640px;margin:0 auto 36px"><span class="eyebrow">Book Consultation</span>
+<h2 class="sec-title">Meet your vaidya</h2><p style="opacity:.78">40-minute first consultation, in-clinic or video. Bring recent blood reports if you have them.</p></div>
+<div class="formcard"><form id="bk4"><div class="flds"><div class="frow"><div class="field"><label>Your name</label><input type="text" placeholder="Suresh Agarwal" required></div><div class="field"><label>Phone</label><input type="tel" placeholder="+91 …" required></div><div class="field"><label>Health concern</label><select required><option value="" disabled selected>Select…</option><option>Digestion / gut</option><option>Stress / sleep</option><option>Skin / hair</option><option>Weight / metabolism</option><option>Joint pain</option><option>General wellness</option></select></div><div class="field"><label>Preferred date</label><input type="date" placeholder="" required></div><div class="field"><label>Mode</label><select required><option value="" disabled selected>Select…</option><option>In-clinic (GK II)</option><option>Video consultation</option></select></div></div>
+<button class="btn btn-p" type="submit" style="width:100%;margin-top:8px">Book Consultation</button>
+<p style="font-size:.82rem;opacity:.6;text-align:center;margin-top:12px">We confirm every booking on call/WhatsApp within 30 minutes.</p></div>
+<div class="success"><div class="big">🌿</div><h3>Request received!</h3><p style="opacity:.75">Consultation requested! Our care team will call within 2 hours to fix your slot with the vaidya.</p></div></form></div></div></section>
+<script>document.addEventListener('DOMContentLoaded',function(){wireForm('bk4');});</script><section id="contact"><div class="wrap"><span class="eyebrow">Visit Us</span>
+<h2 class="sec-title">Say hello, Delhi</h2><p class="sec-sub">Walk-ins welcome · Appointments preferred</p>
+<div class="contact-grid"><div class="cinfo">
+<p>📍 <b>Veda Roots Ayurveda</b><br>B-88, Greater Kailash II, New Delhi 110048</p>
+<p>📞 <a href="tel:+919810422334">+91 98104 22334</a></p>
+<p>🕒 Mon–Sat · 9 AM – 7 PM</p>
+<div class="cbtns"><a class="btn btn-p" href="tel:+919810422334">Call Now</a><a class="btn btn-wa" href="https://wa.me/917060398511">WhatsApp Us</a></div></div>
+<div class="artpanel" style="min-height:280px;background:linear-gradient(135deg,#f1e7cd,#7a8b4f44)">
+<div class="blob" style="width:220px;height:220px;background:#b57f22;bottom:-60px;right:-40px"></div>
+<div style="position:absolute;inset:0;display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center">
+<div style="font-size:3rem">📍</div><div style="font-weight:700;font-family:var(--fd);font-size:1.2rem">Veda Roots Ayurveda</div>
+<div style="opacity:.7;font-size:.9rem">B-88, Greater Kailash II, New Delhi 110048</div></div></div></div></div></section><footer><div class="wrap"><div><div style="font-family:var(--fd);font-size:1.3rem;font-weight:700;margin-bottom:8px">Veda Roots Ayurveda</div>
+<div><a href="#quiz">Dosha Quiz</a><a href="#consult">Consultations</a><a href="#about">Vaidyas</a><a href="#reviews">Healing</a><a href="#contact">Contact</a></div></div><div style="font-size:.9rem;opacity:.7">B-88, Greater Kailash II, New Delhi 110048<br>Mon–Sat · 9 AM – 7 PM</div>
+<div class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</div></div></footer><script>
+document.getElementById('burger').addEventListener('click',function(){document.getElementById('nlinks').classList.toggle('open')});
+document.querySelectorAll('#nlinks a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('nlinks').classList.remove('open')})});
+function wireForm(id,ok){var f=document.getElementById(id);if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.flds').style.display='none';var s=f.querySelector('.success');s.style.display='block';s.scrollIntoView({behavior:'smooth',block:'center'});});}
+document.getElementById('yr')&&(document.getElementById('yr').textContent=new Date().getFullYear());
+</script></body></html>

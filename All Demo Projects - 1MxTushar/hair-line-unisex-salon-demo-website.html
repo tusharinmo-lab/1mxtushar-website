@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Hair Line Unisex Salon — Sector 50, Noida</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#fdfaf5; --bg2:#f3ede2; --surface:#ffffff; --surface2:#faf6ee;
+    --ink:#1b1815; --muted:#71685e; --line:#e6ddd0;
+    --gold:#9c7c4c; --gold-light:#c9a86a; --forest:#21372c; --forest2:#2e4a3b;
+    --rose:#e8dcc8; --wa:#1faa55;
+    --radius:18px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#131110; --bg2:#1a1714; --surface:#1e1b18; --surface2:#24201c; --ink:#f4eee3; --muted:#b8aca0; --line:#332e28; --rose:#2c2620; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth; overflow-x:clip}
+  body{margin:0; overflow-x:clip; font-family:"Jost",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; -webkit-font-smoothing:antialiased}
+  a{color:inherit; text-decoration:none}
+  img,svg{max-width:100%; display:block}
+  .wrap{max-width:1120px; margin:0 auto; padding:0 20px}
+  /* header */
+  header{position:sticky; top:0; z-index:50; background:color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter:blur(12px); border-bottom:1px solid var(--line)}
+  .nav{display:flex; align-items:center; justify-content:space-between; height:68px; gap:16px}
+  .brand{display:flex; align-items:center; gap:12px}
+  .mark{width:42px; height:42px; border-radius:50%; background:var(--forest); color:#e9d9b8; display:grid; place-items:center; font-family:"Cormorant Garamond",serif; font-weight:700; font-size:20px; letter-spacing:.02em; border:1px solid var(--gold-light); flex-shrink:0}
+  .brand b{font-family:"Cormorant Garamond",serif; font-size:22px; line-height:1; letter-spacing:.04em; text-transform:uppercase}
+  .brand span{display:block; font-size:10px; letter-spacing:.28em; text-transform:uppercase; color:var(--gold); font-weight:600; margin-top:2px}
+  .brand .mark{display:grid; place-items:center; font-size:19px; letter-spacing:.02em; text-transform:none; color:#e9d9b8; margin-top:0; line-height:1; font-weight:700}
+  .links{display:none; gap:28px; font-size:14px; letter-spacing:.08em; text-transform:uppercase; font-weight:500}
+  .links a{opacity:.85} .links a:hover{color:var(--gold); opacity:1}
+  .nav-cta{display:flex; gap:8px; align-items:center}
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:11px 18px; border-radius:999px; font-weight:600; font-size:14px; letter-spacing:.02em; border:1px solid transparent; cursor:pointer; white-space:nowrap}
+  .btn-dark{background:var(--forest); color:#f7eed6}
+  .btn-gold{background:var(--gold); color:#fff}
+  .btn-outline{border-color:var(--line); background:var(--surface)}
+  .btn-wa{background:var(--wa); color:#fff}
+  .btn-sm{padding:9px 14px; font-size:13px}
+  @media(min-width:820px){ .links{display:flex} }
+  @media(max-width:640px){
+    .nav{height:60px; gap:8px}
+    .nav-cta .btn-outline{display:none}
+    .brand{gap:8px; min-width:0}
+    .brand b{font-size:17px}
+    .brand span{font-size:8px; letter-spacing:.18em}
+    .mark{width:36px; height:36px; font-size:16px}
+    .brand .mark{width:36px; height:36px; font-size:15px}
+    .nav-cta .btn{padding:8px 12px; font-size:13px}
+    header .wrap{padding:0 14px}
+  }
+
+  /* hero */
+  .hero{padding:48px 0 0; overflow:hidden}
+  .hero-grid{display:grid; gap:36px}
+  @media(min-width:900px){ .hero-grid{grid-template-columns:1.05fr .95fr; align-items:center; gap:48px} .hero{padding:64px 0 0} }
+  .eyebrow{display:inline-flex; align-items:center; gap:8px; font-size:12px; letter-spacing:.22em; text-transform:uppercase; font-weight:600; color:var(--gold); border:1px solid var(--line); background:var(--surface); padding:7px 12px; border-radius:999px}
+  .eyebrow i{width:7px;height:7px;border-radius:50%;background:#22c55e;display:block}
+  h1{font-family:"Cormorant Garamond",serif; font-size:clamp(52px,10vw,88px); line-height:.92; margin:18px 0 6px; font-weight:600; letter-spacing:-.01em}
+  h1 em{font-style:italic; color:var(--gold); font-weight:500}
+  .hero-sub{font-size:18px; color:var(--muted); max-width:520px; margin:14px 0 0}
+  .hero-sub strong{color:var(--ink)}
+  .hero-actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:24px}
+  .hero-meta{display:flex; flex-wrap:wrap; gap:10px 22px; margin-top:22px; font-size:14px; color:var(--muted)}
+  .hero-meta b{color:var(--ink)}
+  .art{position:relative; background:var(--forest); border-radius:28px 28px 0 0; padding:28px 22px 0; overflow:hidden; min-height:420px}
+  @media(min-width:900px){ .art{border-radius:28px; padding:32px 28px 0; min-height:520px} }
+  .art:before{content:"HAIR  •  SKIN  •  STYLE"; position:absolute; top:18px; left:0; right:0; text-align:center; color:#c9a86a; font-size:11px; letter-spacing:.34em}
+  .arch{margin:28px auto 0; max-width:340px; background:#f3e9d2; border-radius:999px 999px 18px 18px; padding:22px 18px 0; border:1px solid #d9c9a3}
+  .caption-row{display:flex; justify-content:space-between; gap:12px; padding:16px 4px 20px; color:#efe6cf}
+  .caption-row div b{font-family:"Cormorant Garamond",serif; font-size:20px; display:block; line-height:1}
+  .caption-row div span{font-size:12px; opacity:.75; letter-spacing:.06em; text-transform:uppercase}
+  .float-chip{position:absolute; background:#fff; color:#1b1815; border-radius:14px; padding:10px 12px; box-shadow:0 12px 30px rgba(0,0,0,.22); font-size:13px; line-height:1.3}
+  .float-chip b{display:block; font-size:14px}
+  .chip1{top:64px; left:14px; transform:rotate(-4deg)}
+  .chip2{bottom:92px; right:12px; transform:rotate(3deg)}
+  @media(max-width:380px){ .chip1{left:8px} .chip2{right:8px} }
+
+  .marquee{background:var(--ink); color:var(--bg); overflow:hidden; white-space:nowrap; padding:11px 0; font-size:13px; letter-spacing:.22em; text-transform:uppercase; max-width:100vw; position:relative}
+  .marquee-inner{display:inline-block; animation:scroll 22s linear infinite; padding-left:0; will-change:transform}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media(prefers-reduced-motion:reduce){ .marquee-inner{animation:none} }
+
+  section{padding:64px 0}
+  .sec-head{max-width:640px; margin-bottom:28px}
+  .sec-head h2{font-family:"Cormorant Garamond",serif; font-size:clamp(36px,6vw,52px); line-height:1; margin:10px 0 10px; font-weight:600}
+  .sec-head h2 em{color:var(--gold); font-style:italic}
+  .sec-head p{color:var(--muted); margin:0; font-size:16px}
+  .kicker{font-size:12px; letter-spacing:.24em; text-transform:uppercase; color:var(--gold); font-weight:600}
+
+  /* services */
+  .tabs{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px}
+  .tab{padding:10px 16px; border-radius:999px; border:1px solid var(--line); background:var(--surface); font-family:inherit; font-weight:600; font-size:14px; cursor:pointer; color:var(--ink)}
+  .tab.active{background:var(--forest); color:#f3e9d2; border-color:var(--forest)}
+  .price-card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden}
+  .price-panel{display:none} .price-panel.active{display:block}
+  .row{display:flex; align-items:baseline; gap:12px; padding:16px 20px; border-bottom:1px solid var(--line)}
+  .row:last-child{border-bottom:0}
+  .row:hover{background:var(--surface2)}
+  .row-info{flex:1; min-width:0}
+  .row-info b{font-size:16px; display:block; line-height:1.3}
+  .row-info span{font-size:13px; color:var(--muted)}
+  .dots{flex:1; border-bottom:1px dotted #cbbfa8; min-width:20px; transform:translateY(-4px); display:none}
+  @media(min-width:600px){ .dots{display:block} .row-info{flex:0 1 auto} }
+  .price{font-family:"Cormorant Garamond",serif; font-size:22px; font-weight:700; color:var(--forest); white-space:nowrap}
+  @media(prefers-color-scheme:dark){ .price{color:var(--gold-light)} }
+  .offer{display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:space-between; background:var(--forest); color:#f1e8d0; border-radius:var(--radius); padding:20px; margin-top:16px}
+  .offer b{font-family:"Cormorant Garamond",serif; font-size:24px; line-height:1.1}
+  .offer p{margin:4px 0 0; opacity:.85; font-size:14px}
+
+  /* gallery */
+  .gallery-grid{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+  @media(min-width:800px){ .gallery-grid{grid-template-columns:repeat(3,1fr); gap:16px} }
+  .tile{border-radius:18px; overflow:hidden; border:1px solid var(--line); background:var(--surface)}
+  .tile-art{aspect-ratio:4/3.6; display:grid; place-items:center; position:relative; overflow:hidden}
+  .tile label{position:absolute; left:12px; bottom:10px; background:rgba(255,255,255,.92); color:#1b1815; font-size:11px; letter-spacing:.14em; text-transform:uppercase; font-weight:600; padding:6px 9px; border-radius:999px}
+  .tile-body{padding:14px 16px 16px}
+  .tile-body b{font-family:"Cormorant Garamond",serif; font-size:20px; line-height:1.1; display:block}
+  .tile-body span{font-size:13px; color:var(--muted)}
+  .bg1{background:#21372c} .bg2{background:#9c7c4c} .bg3{background:#e8dcc8} .bg4{background:#3b2f2a} .bg5{background:#d9c5a0} .bg6{background:#1f2a24}
+
+  /* testimonials */
+  .testi-grid{display:grid; gap:14px}
+  @media(min-width:820px){ .testi-grid{grid-template-columns:repeat(3,1fr)} }
+  .testi{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:22px}
+  .stars{color:var(--gold); letter-spacing:3px; font-size:15px}
+  .testi p{font-size:15.5px; line-height:1.65; margin:12px 0 16px}
+  .person{display:flex; gap:12px; align-items:center}
+  .avatar{width:44px;height:44px;border-radius:50%; display:grid; place-items:center; font-weight:700; color:#fff; flex-shrink:0}
+  .person b{display:block; line-height:1.2} .person span{font-size:13px; color:var(--muted)}
+
+  /* visit */
+  .visit{background:var(--bg2); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .visit-grid{display:grid; gap:18px}
+  @media(min-width:860px){ .visit-grid{grid-template-columns:1.1fr .9fr} }
+  .info-card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:24px}
+  .info-line{display:flex; gap:14px; padding:14px 0; border-bottom:1px solid var(--line)}
+  .info-line:last-child{border:0}
+  .icon{width:42px;height:42px;border-radius:12px;background:var(--surface2); border:1px solid var(--line); display:grid; place-items:center; font-size:19px; flex-shrink:0}
+  .info-line b{display:block} .info-line span, .info-line a{color:var(--muted); font-size:15px}
+  .info-line a{text-decoration:underline; text-underline-offset:3px}
+  .hours-row{display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed var(--line); font-size:15px}
+  .hours-row:last-child{border:0}
+  .open-badge{display:inline-flex; align-items:center; gap:7px; background:#e6f6ec; color:#14532d; border:1px solid #bfe8cc; padding:6px 10px; border-radius:999px; font-size:13px; font-weight:600; margin-top:10px}
+  .open-badge i{width:8px;height:8px;background:#22c55e;border-radius:50%;display:block}
+
+  footer{padding:28px 0 36px; text-align:center}
+  footer .brand{justify-content:center; margin-bottom:10px}
+  .footer-badge{display:inline-block; margin-top:14px; font-size:13.5px; letter-spacing:.01em; color:var(--muted); border:1px solid var(--line); background:var(--surface); padding:9px 14px; border-radius:999px}
+  .sticky-bar{position:fixed; left:12px; right:12px; bottom:12px; z-index:60; display:grid; grid-template-columns:1fr 1fr; gap:8px}
+  @media(min-width:760px){ .sticky-bar{display:none} }
+  .sticky-bar .btn{box-shadow:0 10px 24px rgba(0,0,0,.18); padding:13px 10px}
+  body{padding-bottom:70px} @media(min-width:760px){ body{padding-bottom:0} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Hair Line Unisex Salon home">
+      <span class="mark">HL</span>
+      <span style="display:block"><b>Hair Line</b><span>Unisex Salon • Noida</span></span>
+    </a>
+    <nav class="links" aria-label="Primary">
+      <a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#visit">Visit Us</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-outline btn-sm" href="tel:+919910425592">☎ +91 99104 25592</a>
+      <a class="btn btn-dark btn-sm" href="#visit">Book Visit</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i> Open today · 9 AM – 9 PM · Sector 50</span>
+        <h1>Great hair<br>starts at<br><em>the line.</em></h1>
+        <p class="hero-sub">Welcome to <strong>Hair Line Unisex Salon</strong> in Central Market, Sector 50 — precision cuts, colour, skin &amp; grooming for everyone, in one calm, elegant space in the heart of Noida.</p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="tel:+919910425592">Call to Book</a>
+          <a class="btn btn-wa" href="https://wa.me/919910425592" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+          <a class="btn btn-outline" href="#services">View Price List ↓</a>
+        </div>
+        <div class="hero-meta">
+          <span>✂️ <b>For Her &amp; For Him</b></span>
+          <span>📍 <b>Central Market, Sec 50</b></span>
+          <span>⭐ <b>Loved by locals</b></span>
+        </div>
+      </div>
+
+      <div class="art" aria-label="Salon illustration">
+        <div class="float-chip chip1"><b>From ₹299</b> Haircuts for everyone</div>
+        <div class="float-chip chip2"><b>Walk-ins welcome</b> No waiting on weekdays</div>
+        <div class="arch">
+          <!-- SVG-only portrait illustration -->
+          <svg viewBox="0 0 320 300" role="img" aria-label="Elegant salon portrait illustration" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="160" cy="118" r="62" fill="#21372c"/>
+            <path d="M98 118c0-48 28-78 62-78s62 30 62 78c0 34-10 58-22 72H120c-12-14-22-38-22-72z" fill="#2e4a3b"/>
+            <ellipse cx="160" cy="118" rx="38" ry="44" fill="#f2c9a0"/>
+            <path d="M122 108c6-28 20-42 38-42s32 14 38 42c-14-10-24-22-30-34-10 10-26 22-46 34z" fill="#1b1815"/>
+            <path d="M88 300c8-42 36-62 72-62s64 20 72 62" fill="#9c7c4c"/>
+            <path d="M70 88c18 8 28 22 30 42M250 88c-18 8-28 22-30 42" stroke="#c9a86a" stroke-width="5" stroke-linecap="round" fill="none"/>
+            <circle cx="118" cy="196" r="6" fill="#c9a86a"/><circle cx="202" cy="196" r="6" fill="#c9a86a"/>
+            <!-- scissors -->
+            <g transform="translate(228 205) rotate(18)" stroke="#1b1815" stroke-width="3" fill="none" stroke-linecap="round">
+              <circle cx="0" cy="18" r="8"/><circle cx="18" cy="18" r="8"/><path d="M6 12 L28 -18 M12 12 L-4 -18"/>
+            </g>
+            <text x="160" y="282" text-anchor="middle" font-family="Georgia,serif" font-size="13" letter-spacing="3" fill="#71685e">EST. IN SECTOR 50 • NOIDA</text>
+          </svg>
+        </div>
+        <div class="caption-row">
+          <div><b>9 AM – 9 PM</b><span>Open all 7 days</span></div>
+          <div style="text-align:right"><b> Unisex</b><span>Her · Him · Kids</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true"><span class="marquee-inner">HAIRCUTS &nbsp;✦&nbsp; BALAYAGE &nbsp;✦&nbsp; KERATIN &nbsp;✦&nbsp; FACIALS &nbsp;✦&nbsp; BEARD STYLING &nbsp;✦&nbsp; MANICURE &amp; PEDICURE &nbsp;✦&nbsp; HAIRCUTS &nbsp;✦&nbsp; BALAYAGE &nbsp;✦&nbsp; KERATIN &nbsp;✦&nbsp; FACIALS &nbsp;✦&nbsp; BEARD STYLING &nbsp;✦&nbsp; MANICURE &amp; PEDICURE &nbsp;✦&nbsp;</span></div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Services &amp; Pricing</div>
+        <h2>A menu that is<br><em>clear &amp; honest.</em></h2>
+        <p>No surprises at the counter. Pick a category — every price below is what you pay to get started. Final quote is confirmed in-chair before we begin.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Service categories">
+        <button class="tab active" data-tab="her" role="tab" aria-selected="true">For Her</button>
+        <button class="tab" data-tab="him" role="tab" aria-selected="false">For Him</button>
+        <button class="tab" data-tab="skin" role="tab" aria-selected="false">Skin, Hands &amp; Feet</button>
+      </div>
+
+      <div class="price-card">
+        <div class="price-panel active" id="panel-her">
+          <div class="row"><div class="row-info"><b>Haircut &amp; Finish</b><span>Wash, cut, blow-dry finish — tailored to your face shape</span></div><span class="dots"></span><span class="price">₹599</span></div>
+          <div class="row"><div class="row-info"><b>Blowout &amp; Styling</b><span>Smooth blowout, curls or party styling</span></div><span class="dots"></span><span class="price">₹499</span></div>
+          <div class="row"><div class="row-info"><b>Hair Spa Ritual</b><span>Deep conditioning, scalp massage &amp; steam</span></div><span class="dots"></span><span class="price">₹1,199</span></div>
+          <div class="row"><div class="row-info"><b>Global Hair Colour</b><span>Full-head colour with premium, ammonia-free range</span></div><span class="dots"></span><span class="price">₹3,499+</span></div>
+          <div class="row"><div class="row-info"><b>Balayage / Highlights</b><span>Hand-painted dimension, toner &amp; gloss included</span></div><span class="dots"></span><span class="price">₹3,999+</span></div>
+          <div class="row"><div class="row-info"><b>Keratin / Smoothening</b><span>Frizz control that lasts — consultation included</span></div><span class="dots"></span><span class="price">₹4,499+</span></div>
+        </div>
+        <div class="price-panel" id="panel-him">
+          <div class="row"><div class="row-info"><b>Haircut</b><span>Classic, fade, buzz or restyle — finished with styling</span></div><span class="dots"></span><span class="price">₹299</span></div>
+          <div class="row"><div class="row-info"><b>Beard Trim &amp; Shape</b><span>Line-up, shaping &amp; beard care finish</span></div><span class="dots"></span><span class="price">₹199</span></div>
+          <div class="row"><div class="row-info"><b>Clean Shave</b><span>Hot towel shave with soothing aftercare</span></div><span class="dots"></span><span class="price">₹149</span></div>
+          <div class="row"><div class="row-info"><b>Hair Colour</b><span>Natural coverage or fashion colour</span></div><span class="dots"></span><span class="price">₹599</span></div>
+          <div class="row"><div class="row-info"><b>Head Massage</b><span>20-minute relaxing champi with nourishing oil</span></div><span class="dots"></span><span class="price">₹399</span></div>
+          <div class="row"><div class="row-info"><b>Hair Spa for Men</b><span>Anti-dandruff / hair-fall care ritual</span></div><span class="dots"></span><span class="price">₹799</span></div>
+        </div>
+        <div class="price-panel" id="panel-skin">
+          <div class="row"><div class="row-info"><b>Signature Facial</b><span>For glow, hydration &amp; even tone — all skin types</span></div><span class="dots"></span><span class="price">₹1,499</span></div>
+          <div class="row"><div class="row-info"><b>Clean-Up</b><span>Express deep-cleanse, extraction &amp; mask</span></div><span class="dots"></span><span class="price">₹699</span></div>
+          <div class="row"><div class="row-info"><b>Waxing — Full Arms</b><span>Rica / normal options available</span></div><span class="dots"></span><span class="price">₹399</span></div>
+          <div class="row"><div class="row-info"><b>Manicure</b><span>Soak, shape, cuticle care &amp; massage</span></div><span class="dots"></span><span class="price">₹599</span></div>
+          <div class="row"><div class="row-info"><b>Pedicure</b><span>De-tan soak, scrub, massage &amp; polish</span></div><span class="dots"></span><span class="price">₹699</span></div>
+          <div class="row"><div class="row-info"><b>Threading</b><span>Brows, upper lip, full face</span></div><span class="dots"></span><span class="price">₹99+</span></div>
+        </div>
+      </div>
+
+      <div class="offer">
+        <div><b>First visit? Start with a cut + spa combo.</b><p>Ask in-store or on WhatsApp for today’s combo offers and package deals.</p></div>
+        <a class="btn btn-gold" href="https://wa.me/919910425592" target="_blank" rel="noopener">Ask on WhatsApp →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" style="padding-top:8px">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Inside Hair Line</div>
+        <h2>The work,<br><em>the mood, the craft.</em></h2>
+        <p>A glimpse of what we do every day — illustrated here in our signature style. Walk in for the real thing.</p>
+      </div>
+      <div class="gallery-grid">
+        <article class="tile"><div class="tile-art bg1"><svg width="150" height="120" viewBox="0 0 150 120" fill="none" stroke="#e9d9b8" stroke-width="2.5" stroke-linecap="round"><path d="M20 95c15-45 30-65 55-65s40 20 55 65"/><path d="M35 95c10-32 22-48 40-48s30 16 40 48"/><circle cx="75" cy="28" r="6" fill="#c9a86a" stroke="none"/></svg><label>Colour Studio</label></div><div class="tile-body"><b>Balayage &amp; Gloss</b><span>Soft, lived-in colour that grows out beautifully.</span></div></article>
+        <article class="tile"><div class="tile-art bg3"><svg width="150" height="120" viewBox="0 0 150 120" fill="none" stroke="#21372c" stroke-width="2.5" stroke-linecap="round"><circle cx="55" cy="88" r="12"/><circle cx="82" cy="88" r="12"/><path d="M63 78 L105 22 M74 78 L42 22"/></svg><label>Precision Cuts</label></div><div class="tile-body"><b>Sharp, Clean Cuts</b><span>Fades, layers &amp; restyles — finished to the last strand.</span></div></article>
+        <article class="tile"><div class="tile-art bg2"><svg width="150" height="120" viewBox="0 0 150 120" fill="none" stroke="#fff8e7" stroke-width="2.5" stroke-linecap="round"><path d="M25 30c20 18 35 42 38 70M50 22c18 20 30 44 32 78M78 22c14 22 22 46 22 78M105 30c10 20 14 42 13 70"/></svg><label>Hair Spa</label></div><div class="tile-body"><b>Spa &amp; Repair Rituals</b><span>Steam, massage &amp; deep care for tired, stressed hair.</span></div></article>
+        <article class="tile"><div class="tile-art bg5"><svg width="150" height="120" viewBox="0 0 150 120" fill="none" stroke="#3b2f2a" stroke-width="2.5" stroke-linecap="round"><rect x="48" y="18" width="54" height="72" rx="27"/><path d="M60 102h30M75 90v18"/></svg><label>Grooming</label></div><div class="tile-body"><b>Beard &amp; Grooming</b><span>Hot-towel shaves and beard shaping, done properly.</span></div></article>
+        <article class="tile"><div class="tile-art bg4"><svg width="150" height="120" viewBox="0 0 150 120" fill="none" stroke="#e9d9b8" stroke-width="2.5" stroke-linecap="round"><path d="M75 18l7 18 19 2-14 13 4 19-16-10-16 10 4-19-14-13 19-2z"/></svg><label>Skin &amp; Glow</label></div><div class="tile-body"><b>Facials &amp; Glow</b><span>Occasion-ready skin — facials, clean-ups &amp; de-tan.</span></div></article>
+        <article class="tile"><div class="tile-art bg6"><svg width="150" height="120" viewBox="0 0 150 120" fill="none" stroke="#c9a86a" stroke-width="2.5" stroke-linecap="round"><path d="M30 85c12-28 28-42 45-42s33 14 45 42"/><path d="M45 85c8-16 18-24 30-24s22 8 30 24"/><path d="M30 98h90"/></svg><label>Bridal &amp; Party</label></div><div class="tile-body"><b>Party &amp; Bridal Styling</b><span>Updos, curls &amp; complete looks for your big day.</span></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="reviews" style="padding-top:8px">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">What Neighbours Say</div>
+        <h2>Sector 50 keeps<br><em>coming back.</em></h2>
+      </div>
+      <div class="testi-grid">
+        <article class="testi"><div class="stars">★★★★★</div><p>“Best haircut I’ve had in Noida. They actually listened first, suggested what would suit my face, and the finish lasted for weeks. My go-to in Central Market now.”</p><div class="person"><span class="avatar" style="background:#21372c">P</span><div><b>Priya Sharma</b><span>Balayage + Haircut · Sector 50</span></div></div></article>
+        <article class="testi"><div class="stars">★★★★★</div><p>“Clean place, honest pricing and zero upselling pressure. Got a fade and beard shape done in under 40 minutes — sharp, neat and exactly the photo I showed them.”</p><div class="person"><span class="avatar" style="background:#9c7c4c">R</span><div><b>Rohan Mehta</b><span>Haircut + Beard · Sector 62</span></div></div></article>
+        <article class="testi"><div class="stars">★★★★★</div><p>“Booked on WhatsApp, walked in on time and was taken straight to the chair. The facial before my sister’s wedding gave such a nice glow. Very professional team.”</p><div class="person"><span class="avatar" style="background:#3b2f2a">A</span><div><b>Anjali Kapoor</b><span>Signature Facial · Sector 51</span></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT US -->
+  <section id="visit" class="visit">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Visit Us</div>
+        <h2>Find us in<br><em>Central Market.</em></h2>
+        <p>Walk in, call ahead, or ping us on WhatsApp — we’ll keep a chair ready for you.</p>
+      </div>
+      <div class="visit-grid">
+        <div class="info-card">
+          <div class="info-line"><span class="icon">📍</span><div><b>Hair Line Unisex Salon</b><span>Block C, Sector 50, Central Market,<br>Noida</span></div></div>
+          <div class="info-line"><span class="icon">☎️</span><div><b>Call to book</b><a href="tel:+919910425592">+91 99104 25592</a><br><span>Tap to call — fastest way to reserve a slot.</span></div></div>
+          <div class="info-line"><span class="icon">💬</span><div><b>WhatsApp</b><span>Chat for prices, photos &amp; appointments.</span><br><a href="https://wa.me/919910425592" target="_blank" rel="noopener" style="color:var(--wa);font-weight:600">Chat on WhatsApp →</a></div></div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:18px">
+            <a class="btn btn-dark" href="tel:+919910425592">☎ Call Now</a>
+            <a class="btn btn-wa" href="https://wa.me/919910425592" target="_blank" rel="noopener">WhatsApp Us</a>
+          </div>
+        </div>
+        <div class="info-card">
+          <b style="font-family:'Cormorant Garamond',serif;font-size:24px">Opening Hours</b>
+          <div style="margin-top:10px">
+            <div class="hours-row"><span>Monday</span><b>9:00 AM – 9:00 PM</b></div>
+            <div class="hours-row"><span>Tuesday</span><b>9:00 AM – 9:00 PM</b></div>
+            <div class="hours-row"><span>Wednesday</span><b>9:00 AM – 9:00 PM</b></div>
+            <div class="hours-row"><span>Thursday</span><b>9:00 AM – 9:00 PM</b></div>
+            <div class="hours-row"><span>Friday</span><b>9:00 AM – 9:00 PM</b></div>
+            <div class="hours-row"><span>Saturday</span><b>9:00 AM – 9:00 PM</b></div>
+            <div class="hours-row"><span>Sunday</span><b>9:00 AM – 9:00 PM</b></div>
+          </div>
+          <span class="open-badge"><i></i> Monday–Sunday · 9:00 AM – 9:00 PM</span>
+          <p style="color:var(--muted);font-size:14px;margin:14px 0 0">Evenings &amp; weekends fill up fast — a quick call or WhatsApp before you come ensures zero waiting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark">HL</span><span style="display:block;text-align:left"><b>Hair Line</b><span>Unisex Salon • Noida</span></span></a>
+    <p style="color:var(--muted);font-size:14px;margin:6px 0 0">Block C, Sector 50, Central Market, Noida · <a href="tel:+919910425592" style="text-decoration:underline">+91 99104 25592</a> · Open daily 9 AM – 9 PM</p>
+    <span class="footer-badge">Demo website crafted by Tushar Sharma • @1mxtushar</span>
+  </div>
+</footer>
+
+<div class="sticky-bar" aria-label="Quick contact">
+  <a class="btn btn-dark" href="tel:+919910425592">☎ Call Now</a>
+  <a class="btn btn-wa" href="https://wa.me/919910425592" target="_blank" rel="noopener">💬 WhatsApp</a>
+</div>
+
+<script>
+  (function(){
+    var tabs = document.querySelectorAll('.tab');
+    tabs.forEach(function(tab){
+      tab.addEventListener('click', function(){
+        tabs.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+        tab.classList.add('active'); tab.setAttribute('aria-selected','true');
+        document.querySelectorAll('.price-panel').forEach(function(p){ p.classList.remove('active'); });
+        var panel = document.getElementById('panel-' + tab.getAttribute('data-tab'));
+        if(panel) panel.classList.add('active');
+      });
+    });
+  })();
+</script>
+</body>
+</html>

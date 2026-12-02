@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SparkleSquad — Home Cleaning Services in Noida | Book in 60 Seconds</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--cy:#06b6d4;--cy-d:#0e7fa3;--deep:#0b3b4a;--bg:#f2fbfd;--ink:#1d2b33;--yel:#ffd166}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',sans-serif;background:#fff;color:var(--ink);line-height:1.65}
+nav{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 2px 14px rgba(6,182,212,.12);display:flex;align-items:center;justify-content:space-between;padding:14px 5%}
+.logo{font-weight:900;font-size:1.35rem;color:var(--deep)}
+.logo span{color:var(--cy)}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a{text-decoration:none;color:var(--ink);font-weight:700;font-size:.93rem}
+nav a:hover{color:var(--cy)}
+.btn{display:inline-block;background:var(--cy);color:#fff;padding:13px 30px;border-radius:30px;text-decoration:none;font-weight:800;border:none;cursor:pointer;transition:.25s}
+.btn:hover{background:var(--cy-d);transform:translateY(-2px)}
+.btn-o{background:#fff;color:var(--cy-d);border:2px solid var(--cy)}
+.hero{text-align:center;padding:85px 5% 65px;background:radial-gradient(circle at 15% 20%,#c9f1f9 0%,transparent 40%),radial-gradient(circle at 85% 15%,#d8f7e3 0%,transparent 42%),var(--bg);position:relative;overflow:hidden}
+.hero .bub{position:absolute;border-radius:50%;background:rgba(6,182,212,.12)}
+.hero .tag{display:inline-block;background:#fff;border:2px solid var(--cy);color:var(--cy-d);padding:7px 20px;border-radius:30px;font-size:.82rem;font-weight:800;letter-spacing:2px;margin-bottom:20px;position:relative}
+.hero h1{font-size:3rem;font-weight:900;line-height:1.15;max-width:760px;margin:0 auto;position:relative}
+.hero h1 span{color:var(--cy)}
+.hero p{color:#5b6b75;max-width:600px;margin:18px auto 28px;position:relative}
+.hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative}
+.hero-badges{display:flex;gap:34px;justify-content:center;margin-top:40px;flex-wrap:wrap;position:relative}
+.hero-badges div strong{font-size:1.5rem;color:var(--deep)}
+.hero-badges div small{color:#777}
+section{padding:76px 5%}
+h2.sec{font-size:2.1rem;font-weight:900;text-align:center;color:var(--deep)}
+p.sub{text-align:center;color:#7a8891;margin:10px auto 42px;max-width:640px}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px;max-width:1100px;margin:0 auto}
+.plan{background:#fff;border:3px solid #e3f4f9;border-radius:20px;padding:34px 28px;text-align:center;transition:.25s;position:relative;cursor:pointer}
+.plan:hover{transform:translateY(-5px)}
+.plan.sel{border-color:var(--cy);box-shadow:0 18px 44px rgba(6,182,212,.2)}
+.plan .flag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--yel);color:#5c4400;font-size:.75rem;font-weight:900;padding:5px 18px;border-radius:20px;letter-spacing:1px;white-space:nowrap}
+.plan .ic{font-size:2.8rem}
+.plan h3{margin:12px 0 4px;font-size:1.35rem;color:var(--deep)}
+.plan .pr{font-size:2rem;font-weight:900;color:var(--cy);margin:8px 0}
+.plan .pr small{font-size:.85rem;color:#888;font-weight:600}
+.plan ul{list-style:none;margin:16px 0;text-align:left}
+.plan li{padding:7px 0;color:#55636c;font-size:.93rem}
+.plan li::before{content:'✨ '}
+.slots{background:var(--bg)}
+.swrap{max-width:680px;margin:0 auto;background:#fff;border-radius:20px;padding:38px;box-shadow:0 16px 44px rgba(6,182,212,.12)}
+.swrap label{font-size:.85rem;font-weight:800;color:var(--cy-d);letter-spacing:1px;display:block;margin:18px 0 10px}
+.swrap input{width:100%;padding:13px 16px;border:2px solid #e3f4f9;border-radius:12px;font-family:inherit;font-size:1rem}
+.swrap input:focus{border-color:var(--cy);outline:none}
+.tslots{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}
+.ts{border:2px solid #e3f4f9;border-radius:12px;padding:12px;text-align:center;cursor:pointer;font-weight:700;font-size:.9rem;transition:.2s}
+.ts.sel{border-color:var(--cy);background:#e8f9fd;color:var(--cy-d)}
+.swrap .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#sok{display:none;text-align:center;margin-top:18px;font-weight:800;color:var(--cy-d)}
+.srvs{background:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;max-width:1100px;margin:0 auto}
+.srv{background:var(--bg);border-radius:16px;padding:28px;text-align:center}
+.srv .ic{font-size:2.2rem}.srv h3{margin:10px 0 6px;color:var(--deep)}.srv p{color:#7a8891;font-size:.93rem}
+.testis{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;max-width:1100px;margin:0 auto}
+.testi{background:var(--bg);border-radius:16px;padding:26px;border-bottom:4px solid var(--cy)}
+.testi .stars{color:#f4a300;letter-spacing:3px}
+.testi p{margin:12px 0;color:#4a5a63;font-size:.95rem}
+.testi strong{display:block}.testi small{color:#888}
+.contact{background:linear-gradient(135deg,var(--deep),var(--cy-d));color:#e2f5fa;text-align:center}
+.contact h2{color:#fff}
+.cbtns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.cbtns .btn-w{background:#25d366}
+.cbtns .btn-o{background:transparent;color:#fff;border-color:#fff}
+footer{background:#082530;color:#7fa3b0;text-align:center;padding:26px;font-size:.9rem}
+footer .badge{display:inline-block;margin-top:8px;background:rgba(255,255,255,.08);padding:6px 18px;border-radius:20px;font-size:.8rem}
+@media(max-width:768px){nav ul{display:none}.hero h1{font-size:2.2rem}.swrap .row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">✨ Sparkle<span>Squad</span></div>
+<ul><li><a href="#plans">Plans</a></li><li><a href="#book">Book Slot</a></li><li><a href="#services">Services</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li></ul>
+<a class="btn" href="#book">Book Now</a>
+</nav>
+
+<header class="hero">
+<div class="bub" style="width:120px;height:120px;top:10%;left:6%"></div>
+<div class="bub" style="width:70px;height:70px;top:60%;right:8%"></div>
+<div class="bub" style="width:45px;height:45px;top:25%;right:20%"></div>
+<span class="tag">HOME CLEANING • NOIDA • 4.9 RATED</span>
+<h1>A <span>sparkling</span> home without lifting a finger</h1>
+<p>Background-verified cleaning pros, eco-friendly chemicals and our 7-day re-clean guarantee. Book a slot in under a minute.</p>
+<div class="hero-cta">
+<a class="btn" href="#book">Book a Cleaning Slot →</a>
+<a class="btn btn-o" href="#plans">View Plans</a>
+</div>
+<div class="hero-badges">
+<div><strong>18k+</strong><br><small>Homes cleaned</small></div>
+<div><strong>120+</strong><br><small>Verified cleaners</small></div>
+<div><strong>7-day</strong><br><small>Re-clean guarantee</small></div>
+</div>
+</header>
+
+<section id="plans">
+<h2 class="sec">Pick Your Plan</h2>
+<p class="sub">Tap a plan, then choose your slot below — prices for up to 2BHK</p>
+<div class="plans" id="plans">
+<div class="plan" data-p="Essential Clean — ₹1,499"><div class="ic">🧹</div><h3>Essential Clean</h3><div class="pr">₹1,499 <small>/ visit</small></div>
+<ul><li>All rooms dusting & mopping</li><li>Kitchen slab & sink degreasing</li><li>2 bathrooms deep scrubbed</li><li>2 trained cleaners • 2.5 hrs</li></ul></div>
+<div class="plan sel" data-p="Deep Home Clean — ₹2,999"><div class="flag">MOST POPULAR</div><div class="ic">🏠</div><h3>Deep Home Clean</h3><div class="pr">₹2,999 <small>/ visit</small></div>
+<ul><li>Everything in Essential, plus:</li><li>Sofa & carpet shampooing</li><li>Balcony & window grills</li><li>3 cleaners • 4–5 hrs</li></ul></div>
+<div class="plan" data-p="Move-In / Move-Out — ₹4,999"><div class="ic">📦</div><h3>Move-In / Move-Out</h3><div class="pr">₹4,999 <small>/ visit</small></div>
+<ul><li>Everything in Deep Clean, plus:</li><li>Inside cabinets & wardrobes</li><li>Wall stain removal</li><li>4 cleaners • full day</li></ul></div>
+</div>
+<p style="text-align:center;color:#7a8891;margin-top:18px;font-size:.9rem">3BHK/4BHK? Add ₹500 per extra bedroom • Monthly plans save 20%</p>
+</section>
+
+<section id="book" class="slots">
+<h2 class="sec">Book Your Slot</h2>
+<p class="sub">Selected plan: <b id="selplan" style="color:var(--cy-d)">Deep Home Clean — ₹2,999</b></p>
+<div class="swrap">
+<label>PICK A DATE</label>
+<input type="date" id="sd">
+<label>PICK A TIME SLOT</label>
+<div class="tslots" id="ts">
+<div class="ts sel">9 AM – 12 PM</div><div class="ts">12 – 3 PM</div><div class="ts">3 – 6 PM</div><div class="ts">6 – 8 PM</div>
+</div>
+<label>YOUR DETAILS</label>
+<div class="row"><input id="sn" placeholder="Full name"><input id="sp" pattern="[0-9+ ]{10,15}" placeholder="WhatsApp number"></div>
+<input id="sa" style="margin-top:14px" placeholder="Address (e.g. A-404, Sector 137, Noida)">
+<div style="margin-top:22px"><button class="btn" style="width:100%" onclick="book()">Confirm Booking →</button></div>
+<div id="sok">🎉 Slot request sent! We'll confirm your cleaner on WhatsApp within 30 minutes.</div>
+</div>
+</section>
+
+<section id="services" class="srvs">
+<h2 class="sec">More Ways We Sparkle</h2>
+<p class="sub">Add-ons & specialised services</p>
+<div class="grid">
+<div class="srv"><div class="ic">🛋️</div><h3>Sofa & Carpet Shampoo</h3><p>Deep extraction cleaning from ₹799/sofa seat. Dries in 3 hours.</p></div>
+<div class="srv"><div class="ic">🚿</div><h3>Bathroom Deep Clean</h3><p>Descaling, tile whitening & sanitisation from ₹499/bathroom.</p></div>
+<div class="srv"><div class="ic">🍳</div><h3>Kitchen Detailing</h3><p>Chimney, cabinets & grease traps from ₹999.</p></div>
+<div class="srv"><div class="ic">🪟</div><h3>Full-Home Sanitisation</h3><p>Child & pet-safe disinfection from ₹1,499.</p></div>
+</div>
+</section>
+
+<section id="reviews">
+<h2 class="sec">Sparkling Reviews</h2>
+<p class="sub">4.9★ from 6,200+ Google reviews</p>
+<div class="testis">
+<div class="testi"><div class="stars">★★★★★</div><p>"Booked Deep Clean before Diwali. My 10-year-old sofa looks brand new. The team was polite and so thorough."</p><strong>Ritu Malhotra</strong><small>Sector 62, Noida</small></div>
+<div class="testi"><div class="stars">★★★★★</div><p>"As a working couple we get monthly Essential cleans. Same team each time, they know our home now. Totally worth it."</p><strong>Sahil & Megha Arora</strong><small>Sector 137, Noida</small></div>
+<div class="testi"><div class="stars">★★★★★</div><p>"Move-out clean got us our full security deposit back. The landlord literally asked who did the cleaning!"</p><strong>Imran Sheikh</strong><small>Sector 18, Noida</small></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="sec">Questions? Just Ping Us</h2>
+<p>Open all days, 8 AM – 8 PM • Office: C-25, Sector 63, Noida</p>
+<div class="cbtns">
+<a class="btn btn-w" href="https://wa.me/917060398511?text=Hi%20SparkleSquad!%20I%20want%20to%20book%20a%20home%20cleaning." target="_blank">📲 WhatsApp Us</a>
+<a class="btn btn-o" href="tel:+919654321098">📞 +91 96543 21098</a>
+</div>
+</section>
+
+<footer>
+SparkleSquad • Noida's happiest cleaning crew
+<div class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</div>
+</footer>
+
+<script>
+document.querySelectorAll('#plans .plan').forEach(p=>p.addEventListener('click',()=>{
+document.querySelectorAll('#plans .plan').forEach(x=>x.classList.remove('sel'));p.classList.add('sel');
+document.getElementById('selplan').textContent=p.dataset.p;
+document.getElementById('book').scrollIntoView({behavior:'smooth'});}));
+document.querySelectorAll('#ts .ts').forEach(t=>t.addEventListener('click',()=>{
+document.querySelectorAll('#ts .ts').forEach(x=>x.classList.remove('sel'));t.classList.add('sel');}));
+document.getElementById('sd').min=new Date().toISOString().split('T')[0];
+function book(){const n=document.getElementById('sn').value.trim(),p=document.getElementById('sp').value.trim(),d=document.getElementById('sd').value;
+if(!n||p.replace(/\D/g,'').length<10||!d){alert('Please enter name, valid WhatsApp number and a date.');return;}
+const slot=document.querySelector('#ts .ts.sel').textContent,plan=document.getElementById('selplan').textContent;
+document.getElementById('sok').style.display='block';
+window.open('https://wa.me/917060398511?text='+encodeURIComponent('Hi SparkleSquad! Booking request:\nPlan: '+plan+'\nDate: '+d+'\nSlot: '+slot+'\nName: '+n),'_blank');}
+</script>
+</body>
+</html>

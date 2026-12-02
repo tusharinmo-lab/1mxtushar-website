@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="IM Trendz Unisex Salon, Delhi — haircuts, hair colour, keratin, bridal packages, nail extensions, waxing, kids haircuts and grooming. Open 10:00 AM – 10:00 PM." />
+<link rel="icon" href="data:," />
+<title>IM Trendz Unisex Salon — Delhi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FBF7F1; --surface:#FFFFFF; --surface2:#F4EBDF; --ink:#221D18; --muted:#6E645A;
+    --gold:#A87E4F; --gold2:#C9A876; --line:#E7DCCC; --blush:#F3E3D8; --sage:#E3E8DF;
+    --deep:#2A241E; --radius:18px; --shadow:0 18px 40px rgba(56,42,24,.10);
+    color-scheme:light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#161310; --surface:#221D19; --surface2:#2A241E; --ink:#F2EADF; --muted:#B9AEA2;
+      --gold:#C9A876; --gold2:#D9BC8A; --line:#3A3128; --blush:#32261E; --sage:#242A22;
+      --deep:#0F0D0B; --shadow:0 18px 40px rgba(0,0,0,.38);
+      color-scheme:dark;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img,svg{display:block;max-width:100%}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+  .serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.02;letter-spacing:-.01em}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+  .brand{text-decoration:none;display:flex;align-items:baseline;gap:10px}
+  .brand b{font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;font-weight:700;letter-spacing:.04em;line-height:1}
+  .brand span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:800}
+  .nav-links{display:flex;gap:26px;align-items:center}
+  .nav-links a{text-decoration:none;font-size:14px;font-weight:600;color:var(--muted)}
+  .nav-links a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;border-radius:999px;padding:12px 20px;font-weight:700;font-size:14px;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease,border-color .15s ease}
+  .btn:active{transform:translateY(1px)}
+  .btn-dark{background:var(--ink);color:var(--bg)}
+  .btn-dark:hover{background:#000}
+  .btn-gold{background:var(--gold);color:#fff}
+  .btn-gold:hover{background:#93703E}
+  .btn-outline{border-color:var(--line);background:var(--surface);color:var(--ink)}
+  .btn-whats{background:#1FA855;color:#fff}
+  .btn-whats:hover{background:#178A45}
+  .btn-sm{padding:9px 16px;font-size:13px}
+  .menu-btn{display:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;width:44px;height:44px;font-size:20px;color:var(--ink);cursor:pointer}
+
+  /* Hero */
+  .hero{padding-block:52px 34px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+  .eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:800;margin:0 0 14px}
+  h1{font-size:clamp(46px,6.2vw,72px);margin:0 0 18px}
+  h1 em{font-style:italic;color:var(--gold);font-weight:500}
+  .hero p.lead{font-size:18px;color:var(--muted);max-width:540px;margin:0 0 26px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+  .hero-facts{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .hero-facts div{padding:14px 22px 14px 0;margin-right:22px;border-right:1px solid var(--line)}
+  .hero-facts div:last-child{border-right:0;margin-right:0;padding-right:0}
+  .hero-facts strong{display:block;font-size:15px}
+  .hero-facts span{font-size:13px;color:var(--muted)}
+  .hero-art{position:relative}
+  .hero-art .frame{border-radius:26px;overflow:hidden;background:var(--surface2);border:1px solid var(--line);box-shadow:var(--shadow)}
+  .hero-art .frame svg{width:100%;height:auto}
+  .hero-badge{position:absolute;left:-14px;bottom:26px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:13px 16px;max-width:250px}
+  .hero-badge strong{display:block;font-size:14px}
+  .hero-badge span{font-size:13px;color:var(--muted)}
+
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:13px 0;margin:22px 0 0;text-align:center}
+  .strip span{font-family:"Cormorant Garamond",Georgia,serif;font-size:21px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);line-height:1.9}
+  .strip i{color:var(--gold);font-style:normal;margin:0 18px}
+
+  /* Sections */
+  section{padding-block:64px 8px}
+  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:28px;flex-wrap:wrap}
+  .sec-head h2{font-size:clamp(32px,4vw,44px);margin:6px 0 0}
+  .sec-head p{color:var(--muted);max-width:520px;margin:0}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:800}
+
+  /* Filters */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+  .chip{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:9px 16px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+  .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .chip:focus-visible,.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+
+  /* Services */
+  .services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .service{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:10px;min-height:248px}
+  .service:hover{border-color:var(--gold2)}
+  .icon{width:48px;height:48px;border-radius:13px;background:var(--surface2);display:grid;place-items:center;color:var(--gold)}
+  .icon svg{width:26px;height:26px}
+  .service h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:25px;line-height:1.1;margin:0}
+  .service p{margin:0;color:var(--muted);font-size:14.5px;flex:1}
+  .service .tag{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:800}
+  .service a{font-weight:800;font-size:14px;text-decoration:none;color:var(--ink);border-bottom:2px solid var(--gold2);align-self:flex-start}
+  .service a:hover{color:var(--gold)}
+  .price-note{margin:18px 0 0;color:var(--muted);font-size:14px;background:var(--surface2);border:1px dashed var(--line);border-radius:12px;padding:13px 16px}
+  .price-note b{color:var(--ink)}
+
+  /* About strip */
+  .about{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px;margin-top:56px}
+  .about-card{background:var(--deep);color:#F6EFE6;border-radius:var(--radius);padding:28px}
+  .about-card h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:31px;line-height:1.1;margin:0 0 10px}
+  .about-card p{margin:0;color:#D8CFC2;font-size:15px}
+  .mini{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .mini strong{font-size:28px;font-family:"Cormorant Garamond",Georgia,serif;display:block;line-height:1.05}
+  .mini span{color:var(--muted);font-size:14px}
+
+  /* Gallery */
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .tile{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--surface)}
+  .tile svg{width:100%;height:auto;aspect-ratio:4/3}
+  .tile figcaption{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 17px}
+  .tile figcaption strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;line-height:1.1}
+  .tile figcaption span{font-size:13px;color:var(--muted);text-align:right}
+
+  /* Testimonials */
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  blockquote{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:14px}
+  blockquote .mark{font-family:"Cormorant Garamond",Georgia,serif;font-size:52px;line-height:.6;color:var(--gold)}
+  blockquote p{margin:0;font-size:16.5px;font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;line-height:1.35;font-weight:500}
+  blockquote footer{margin-top:auto;font-size:13px;color:var(--muted);font-weight:700}
+  blockquote footer span{color:var(--gold)}
+
+  /* Visit */
+  .visit{background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:grid;grid-template-columns:1.05fr .95fr;margin-top:8px;box-shadow:var(--shadow)}
+  .visit-info{padding:38px}
+  .visit-info h2{font-size:clamp(32px,4vw,42px);margin:6px 0 12px}
+  .visit-info>p{color:var(--muted);margin:0 0 24px}
+  .detail{display:flex;gap:14px;padding:15px 0;border-top:1px solid var(--line)}
+  .detail:first-of-type{border-top:0;padding-top:0}
+  .detail dt{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:800;width:86px;flex:none;padding-top:3px}
+  .detail dd{margin:0;font-weight:600}
+  .detail dd small{display:block;color:var(--muted);font-weight:500}
+  .visit-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .visit-form{background:var(--surface2);padding:38px;border-left:1px solid var(--line)}
+  .visit-form h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;margin:0 0 8px;line-height:1.1}
+  .visit-form p{color:var(--muted);margin:0 0 20px;font-size:14.5px}
+  label{display:block;font-size:13px;font-weight:800;margin:0 0 7px}
+  select,input{width:100%;font:inherit;font-size:15px;padding:12px 14px;border-radius:11px;border:1px solid var(--line);background:var(--surface);color:var(--ink);margin-bottom:16px}
+  .wa-preview{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:13px 15px;font-size:14px;color:var(--muted);margin-bottom:18px}
+  .wa-preview b{color:var(--ink)}
+  .fine{font-size:13px;color:var(--muted);margin:12px 0 0}
+
+  footer{margin-top:64px;border-top:1px solid var(--line);padding:28px 0 38px}
+  .foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:flex-start}
+  .foot .fbrand{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;font-weight:700}
+  .foot p{margin:4px 0 0;color:var(--muted);font-size:14px;max-width:420px}
+  .badge{font-size:13px;font-weight:700;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 14px;white-space:nowrap}
+
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;gap:32px}
+    .services{grid-template-columns:repeat(2,1fr)}
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    .quotes{grid-template-columns:1fr}
+    .about{grid-template-columns:1fr 1fr}
+    .about-card{grid-column:1/-1}
+    .visit{grid-template-columns:1fr}
+    .visit-form{border-left:0;border-top:1px solid var(--line)}
+    .nav-links{display:none}
+    .nav-links.open{display:flex;position:absolute;top:100%;left:0;right:0;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;padding:18px 22px;gap:16px}
+    .menu-btn{display:block}
+    .hero-badge{left:12px}
+  }
+  @media (max-width:560px){
+    body{font-size:15.5px}
+    section{padding-block:48px 4px}
+    .hero{padding-block-start:36px}
+    .services{grid-template-columns:1fr}
+    .gallery{grid-template-columns:1fr}
+    .about{grid-template-columns:1fr}
+    .nav .btn{display:none}
+    .hero-facts{display:block}
+    .hero-facts div{border-right:0;border-top:1px solid var(--line);padding:12px 0;margin:0}
+    .hero-facts div:first-child{border-top:0;padding-top:0}
+    .visit-info,.visit-form{padding:26px 22px}
+    .brand b{font-size:24px}
+    .brand span{display:none}
+    .badge{white-space:normal}
+    .hero-cta{flex-direction:column}
+    .hero-cta .btn{width:100%;justify-content:center}
+  }
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="IM Trendz Unisex Salon — home">
+      <b>IM TRENDZ</b><span>Unisex Salon · Delhi</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit Us</a>
+      <a href="tel:+918510988804">Call: +91 85109 88804</a>
+    </nav>
+    <div style="display:flex;gap:8px;align-items:center">
+      <a class="btn btn-dark btn-sm" href="https://wa.me/918510988804" target="_blank" rel="noopener">Book on WhatsApp</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Unisex salon · Delhi</p>
+        <h1 class="serif">Great hair,<br><em>beautifully</em> you.</h1>
+        <p class="lead">IM Trendz is a unisex salon for women, men and kids — cuts, colour, keratin, bridal styling, nails and grooming, all under one roof.</p>
+        <div class="hero-cta">
+          <a class="btn btn-whats" href="https://wa.me/918510988804" target="_blank" rel="noopener">WhatsApp to book</a>
+          <a class="btn btn-outline" href="tel:+918510988804">Call +91 85109 88804</a>
+        </div>
+        <div class="hero-facts" aria-label="Salon at a glance">
+          <div><strong>10:00 AM – 10:00 PM</strong><span>Opening hours</span></div>
+          <div><strong>Women · Men · Kids</strong><span>Unisex salon</span></div>
+          <div><strong>CR Rd, Delhi</strong><span>Visit us</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="frame" role="img" aria-label="Illustration of flowing hair, scissors and styling tools in gold and cream tones">
+          <svg viewBox="0 0 640 520" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="hg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3E3D8"/><stop offset="1" stop-color="#E7DCCC"/></linearGradient>
+              <linearGradient id="hg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9A876"/><stop offset="1" stop-color="#A87E4F"/></linearGradient>
+            </defs>
+            <rect width="640" height="520" fill="url(#hg1)"/>
+            <circle cx="470" cy="150" r="150" fill="#fff" opacity=".45"/>
+            <circle cx="470" cy="150" r="118" fill="none" stroke="#A87E4F" stroke-width="1.5" stroke-dasharray="4 7"/>
+            <path d="M205 470 L205 250 A115 115 0 0 1 435 250 L435 470 Z" fill="#fff" opacity=".55"/>
+            <path d="M205 470 L205 250 A115 115 0 0 1 435 250 L435 470" fill="none" stroke="#A87E4F" stroke-width="2.5"/>
+            <path d="M255 460 C235 370 300 340 285 260 C275 200 330 170 355 205" fill="none" stroke="#221D18" stroke-width="6" stroke-linecap="round"/>
+            <path d="M295 460 C280 375 340 345 325 265 C315 210 365 185 385 215" fill="none" stroke="#A87E4F" stroke-width="6" stroke-linecap="round"/>
+            <path d="M335 460 C325 380 375 355 362 280 C354 230 395 205 410 230" fill="none" stroke="#221D18" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+            <circle cx="320" cy="185" r="9" fill="#C9A876"/>
+            <g transform="translate(110 120) rotate(-18)">
+              <circle cx="0" cy="0" r="22" fill="none" stroke="#221D18" stroke-width="3"/>
+              <circle cx="52" cy="0" r="22" fill="none" stroke="#221D18" stroke-width="3"/>
+              <path d="M18 -12 L88 62 M34 -12 L104 62" stroke="#221D18" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="88" cy="62" r="5" fill="#A87E4F"/><circle cx="104" cy="62" r="5" fill="#A87E4F"/>
+            </g>
+            <g transform="translate(505 350)">
+              <path d="M0 -22 L5 -6 L22 0 L5 6 L0 22 L-5 6 L-22 0 L-5 -6 Z" fill="#C9A876"/>
+            </g>
+            <g transform="translate(105 420)">
+              <path d="M0 -16 L4 -4 L16 0 L4 4 L0 16 L-4 4 L-16 0 L-4 -4 Z" fill="#A87E4F"/>
+            </g>
+          </svg>
+        </div>
+        <div class="hero-badge">
+          <strong>Walk in, or message first</strong>
+          <span>Send your service on WhatsApp and we’ll confirm your slot.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="strip" aria-hidden="true">
+    <div class="wrap"><span>Haircut <i>✦</i> Hair Colour <i>✦</i> Keratin <i>✦</i> Bridal <i>✦</i> Nails <i>✦</i> Waxing <i>✦</i> Kids <i>✦</i> Grooming</span></div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services" class="wrap" aria-labelledby="services-h">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">What we do</span>
+        <h2 id="services-h" class="serif">Services, tailored<br>to you</h2>
+      </div>
+      <p>Choose a service below and enquire on WhatsApp. Tell us about your hair, your occasion, or the look you have in mind — we’ll take it from there.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter services">
+      <button class="chip" data-filter="all" aria-pressed="true">All services</button>
+      <button class="chip" data-filter="hair" aria-pressed="false">Hair</button>
+      <button class="chip" data-filter="beauty" aria-pressed="false">Beauty &amp; nails</button>
+      <button class="chip" data-filter="bridal" aria-pressed="false">Bridal &amp; special</button>
+      <button class="chip" data-filter="kids" aria-pressed="false">Kids &amp; grooming</button>
+    </div>
+
+    <div class="services" id="serviceGrid">
+      <article class="service" data-cat="hair">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.8 20 19M8.5 16.2 20 5M14 13.5l2-2"/></svg></div>
+        <span class="tag">Hair</span>
+        <h3>Haircut</h3>
+        <p>Precision cuts and styling for women and men — shaped around your face, hair texture and everyday routine, finished with a blow-dry.</p>
+        <a href="https://wa.me/918510988804?text=Hi%20IM%20Trendz%2C%20I%20would%20like%20to%20enquire%20about%20a%20haircut." target="_blank" rel="noopener">Enquire on WhatsApp →</a>
+      </article>
+
+      <article class="service" data-cat="hair">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3c3 4 6 7 6 11a6 6 0 1 1-12 0c0-4 3-7 6-11Z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/></svg></div>
+        <span class="tag">Hair</span>
+        <h3>Hair Colour</h3>
+        <p>Global colour, highlights, balayage and root touch-ups. Share a reference photo on WhatsApp and we’ll discuss shades that suit you.</p>
+        <a href="https://wa.me/918510988804?text=Hi%20IM%20Trendz%2C%20I%20would%20like%20to%20enquire%20about%20hair%20colour." target="_blank" rel="noopener">Enquire on WhatsApp →</a>
+      </article>
+
+      <article class="service" data-cat="hair">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 18c4-1 5-6 5-10M9 19c4-1 5-7 5-11M14 19c3-1 4-6 4-10M19 19c1.5-.5 2-3 2-5"/><path d="M4 7c2-2 5-2 7 0M12 6c2-2 5-2 7 0"/></svg></div>
+        <span class="tag">Hair</span>
+        <h3>Keratin</h3>
+        <p>Smoothing and keratin treatments to tame frizz, add shine and make daily styling easier. Ask us which treatment fits your hair type.</p>
+        <a href="https://wa.me/918510988804?text=Hi%20IM%20Trendz%2C%20I%20would%20like%20to%20enquire%20about%20a%20keratin%20treatment." target="_blank" rel="noopener">Enquire on WhatsApp →</a>
+      </article>
+
+      <article class="service" data-cat="bridal">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 4 4 1-3 3 1 4-4-2-4 2 1-4-3-3 4-1Z"/><path d="M5 20c1-3 4-4 7-4s6 1 7 4"/></svg></div>
+        <span class="tag">Bridal &amp; special</span>
+        <h3>Bridal Package</h3>
+        <p>A complete bridal look — hair, styling and finishing touches planned around your outfit, jewellery and the occasion. Book early for wedding dates.</p>
+        <a href="https://wa.me/918510988804?text=Hi%20IM%20Trendz%2C%20I%20would%20like%20to%20enquire%20about%20the%20bridal%20package." target="_blank" rel="noopener">Enquire on WhatsApp →</a>
+      </article>
+
+      <article class="service" data-cat="beauty">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 3h6v4l-1 2v11H10V9L9 7Z"/><path d="M7 21h10M12 12h.01"/></svg></div>
+        <span class="tag">Beauty &amp; nails</span>
+        <h3>Nail Extension</h3>
+        <p>Extensions, gel polish, nail art and nail care — from a clean, natural finish to a bold look for a special occasion.</p>
+        <a href="https://wa.me/918510988804?text=Hi%20IM%20Trendz%2C%20I%20would%20like%20to%20enquire%20about%20nail%20extensions." target="_blank" rel="noopener">Enquire on WhatsApp →</a>
+      </article>
+
+      <article class="service" data-cat="beauty">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21c-4-3-7-6-7-10a7 7 0 0 1 14 0c0 4-3 7-7 10Z"/><path d="M12 21V8M9 11h6"/></svg></div>
+        <span class="tag">Beauty &amp; nails</span>
+        <h3>Waxing</h3>
+        <p>Full-body and facial waxing, with aftercare advice so skin stays smooth and comfortable between visits.</p>
+        <a href="https://wa.me/918510988804?text=Hi%20IM%20Trendz%2C%20I%20would%20like%20to%20enquire%20about%20waxing." target="_blank" rel="noopener">Enquire on WhatsApp →</a>
+      </article>
+
+      <article class="service" data-cat="kids">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M5 20c1-3.5 4-5 7-5s6 1.5 7 5"/><path d="M9.5 8h.01M14.5 8h.01M10.5 10.5c1 .8 2 .8 3 0"/></svg></div>
+        <span class="tag">Kids &amp; grooming</span>
+        <h3>Kids Haircut</h3>
+        <p>Patient, gentle cuts for children — unhurried, friendly and finished in a style that’s easy for parents to manage at home.</p>
+        <a href="https://wa.me/918510988804?text=Hi%20IM%20Trendz%2C%20I%20would%20like%20to%20enquire%20about%20a%20kids%20haircut." target="_blank" rel="noopener">Enquire on WhatsApp →</a>
+      </article>
+
+      <article class="service" data-cat="kids">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h16v3a8 8 0 0 1-16 0Z"/><path d="M8 9V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3M9 16l-1 5M15 16l1 5"/></svg></div>
+        <span class="tag">Kids &amp; grooming</span>
+        <h3>Grooming</h3>
+        <p>Beard shaping, trimming, clean-ups and classic grooming — a sharp, tidy finish, whether it’s a regular trim or a fresh new look.</p>
+        <a href="https://wa.me/918510988804?text=Hi%20IM%20Trendz%2C%20I%20would%20like%20to%20enquire%20about%20grooming." target="_blank" rel="noopener">Enquire on WhatsApp →</a>
+      </article>
+    </div>
+
+    <p class="price-note"><b>No prices listed here on purpose.</b> Pricing varies by hair length, style and products used. Message us on WhatsApp for current prices before your visit — we’ll confirm before we begin.</p>
+
+    <div class="about">
+      <div class="about-card">
+        <h3>One salon, every member of the family.</h3>
+        <p>Come in together, leave looking your best. From a child’s first haircut to a bride’s big day, every service starts with a conversation about what you want.</p>
+      </div>
+      <div class="mini"><strong>Consult first</strong><span>Bring a photo of the look you love — we’ll talk through what will work for your hair.</span></div>
+      <div class="mini"><strong>10 AM – 10 PM</strong><span>Long opening hours, so a visit fits around work, school and family time.</span></div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="wrap" aria-labelledby="gallery-h">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Inside the salon</span>
+        <h2 id="gallery-h" class="serif">A look at<br>what we love doing</h2>
+      </div>
+      <p>Illustrations of the work we do most — cuts, colour, smooth finishes, bridal styling, nails and grooming.</p>
+    </div>
+
+    <div class="gallery">
+      <figure class="tile">
+        <svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a haircut: large scissors and flowing hair strands"><rect width="480" height="360" fill="#F4EBDF"/><circle cx="360" cy="120" r="95" fill="#fff" opacity=".55"/><path d="M90 300 C80 210 130 150 195 135 C245 124 285 150 285 195 C285 230 255 250 228 242" fill="none" stroke="#221D18" stroke-width="4" stroke-linecap="round"/><path d="M130 305 C125 225 170 165 225 155" fill="none" stroke="#A87E4F" stroke-width="7" stroke-linecap="round"/><g transform="translate(275 215) rotate(-18)"><circle cx="0" cy="0" r="26" fill="none" stroke="#221D18" stroke-width="4"/><circle cx="62" cy="0" r="26" fill="none" stroke="#221D18" stroke-width="4"/><path d="M20 -14 L108 74 M40 -14 L128 74" stroke="#221D18" stroke-width="4" stroke-linecap="round"/><circle cx="108" cy="74" r="6" fill="#A87E4F"/><circle cx="128" cy="74" r="6" fill="#A87E4F"/></g><path d="M90 300 L105 235 L130 300 Z" fill="#221D18"/></svg>
+        <figcaption><strong>The Cut</strong><span>Haircuts &amp; styling</span></figcaption>
+      </figure>
+
+      <figure class="tile">
+        <svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of hair colour: flowing coloured strands and colour swatches"><rect width="480" height="360" fill="#F3E3D8"/><path d="M80 310 C70 210 120 110 200 90 C270 74 340 110 350 180 C356 230 320 265 285 255" fill="none" stroke="#8A5A3B" stroke-width="14" stroke-linecap="round" opacity=".9"/><path d="M110 310 C105 220 150 135 220 118" fill="none" stroke="#C9A876" stroke-width="10" stroke-linecap="round"/><path d="M145 310 C145 230 185 150 245 135" fill="none" stroke="#221D18" stroke-width="5" stroke-linecap="round" opacity=".7"/><circle cx="370" cy="265" r="34" fill="#8A5A3B"/><circle cx="370" cy="265" r="34" fill="none" stroke="#fff" stroke-width="3"/><circle cx="415" cy="295" r="20" fill="#C9A876"/><circle cx="325" cy="295" r="14" fill="#221D18"/></svg>
+        <figcaption><strong>Colour Stories</strong><span>Colour · highlights · balayage</span></figcaption>
+      </figure>
+
+      <figure class="tile">
+        <svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of keratin smoothing: sleek straight strands"><rect width="480" height="360" fill="#E3E8DF"/><path d="M120 60 L120 310 M180 50 L180 310 M240 50 L240 310 M300 60 L300 310 M360 70 L360 300" stroke="#221D18" stroke-width="7" stroke-linecap="round" opacity=".85"/><path d="M150 50 L150 310 M210 50 L210 310 M270 50 L270 310 M330 60 L330 305" stroke="#A87E4F" stroke-width="4" stroke-linecap="round" opacity=".7"/><path d="M70 310 H410" stroke="#221D18" stroke-width="2" stroke-dasharray="3 8"/><circle cx="240" cy="38" r="10" fill="#C9A876"/></svg>
+        <figcaption><strong>Sleek &amp; Smooth</strong><span>Keratin treatments</span></figcaption>
+      </figure>
+
+      <figure class="tile">
+        <svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of bridal styling: a floral crown over a veil arch"><rect width="480" height="360" fill="#FBF7F1"/><path d="M150 320 L150 170 A90 90 0 0 1 330 170 L330 320 Z" fill="#F3E3D8"/><path d="M150 320 L150 170 A90 90 0 0 1 330 170 L330 320" fill="none" stroke="#A87E4F" stroke-width="2.5"/><path d="M185 320 C185 230 225 190 240 170 C255 190 295 230 295 320" fill="none" stroke="#221D18" stroke-width="3" stroke-linecap="round" opacity=".55"/><circle cx="195" cy="150" r="15" fill="#C9A876"/><circle cx="240" cy="132" r="18" fill="#A87E4F"/><circle cx="285" cy="150" r="15" fill="#C9A876"/><circle cx="218" cy="140" r="9" fill="#fff"/><circle cx="262" cy="140" r="9" fill="#fff"/><path d="M175 285 H305" stroke="#A87E4F" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9"/></svg>
+        <figcaption><strong>The Bridal Look</strong><span>Bridal packages</span></figcaption>
+      </figure>
+
+      <figure class="tile">
+        <svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of nail extensions: polish bottles and a manicured hand"><rect width="480" height="360" fill="#F4EBDF"/><g transform="translate(120 90)"><rect x="0" y="60" width="62" height="130" rx="14" fill="#8A5A3B"/><rect x="18" y="28" width="26" height="36" rx="6" fill="#221D18"/><rect x="10" y="100" width="42" height="52" rx="8" fill="#fff" opacity=".35"/></g><g transform="translate(220 110)"><rect x="0" y="60" width="62" height="130" rx="14" fill="#C9A876"/><rect x="18" y="28" width="26" height="36" rx="6" fill="#221D18"/></g><g transform="translate(320 80)"><rect x="0" y="60" width="62" height="130" rx="14" fill="#221D18"/><rect x="18" y="28" width="26" height="36" rx="6" fill="#A87E4F"/></g><path d="M90 300 C160 275 320 275 390 300" fill="none" stroke="#A87E4F" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9"/></svg>
+        <figcaption><strong>Nails, Done Well</strong><span>Extensions · gel · nail art</span></figcaption>
+      </figure>
+
+      <figure class="tile">
+        <svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of grooming: a classic barber pole with a comb"><rect width="480" height="360" fill="#E7DCCC"/><rect x="205" y="55" width="70" height="250" rx="35" fill="#fff" stroke="#221D18" stroke-width="3"/><clipPath id="poleClip"><rect x="205" y="55" width="70" height="250" rx="35"/></clipPath><g clip-path="url(#poleClip)"><path d="M190 95 L290 55 M190 155 L290 115 M190 215 L290 175 M190 275 L290 235 M190 335 L290 295" stroke="#A87E4F" stroke-width="18"/><path d="M190 125 L290 85 M190 185 L290 145 M190 245 L290 205 M190 305 L290 265" stroke="#221D18" stroke-width="8"/></g><rect x="195" y="38" width="90" height="24" rx="12" fill="#221D18"/><rect x="195" y="298" width="90" height="24" rx="12" fill="#221D18"/><g transform="translate(345 250)"><rect x="0" y="0" width="90" height="16" rx="8" fill="#A87E4F"/><path d="M8 16 V38 M24 16 V38 M40 16 V38 M56 16 V38 M72 16 V38" stroke="#221D18" stroke-width="4" stroke-linecap="round"/></g></svg>
+        <figcaption><strong>Sharp &amp; Gentle</strong><span>Grooming · kids haircuts</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="reviews" class="wrap" aria-labelledby="reviews-h">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Client words</span>
+        <h2 id="reviews-h" class="serif">The feedback<br>we aim for</h2>
+      </div>
+      <p>Sample words showing the kind of feedback clients share after a visit — to be replaced with the salon’s own reviews.</p>
+    </div>
+    <div class="quotes">
+      <blockquote>
+        <span class="mark" aria-hidden="true">“</span>
+        <p>The team listened first, then cut. My haircut finally suits the way I actually style my hair at home.</p>
+        <footer>Sample review <span>· Haircut</span></footer>
+      </blockquote>
+      <blockquote>
+        <span class="mark" aria-hidden="true">“</span>
+        <p>I showed a photo for my colour and they talked me through what would suit me. The result was exactly what I hoped for.</p>
+        <footer>Sample review <span>· Hair Colour</span></footer>
+      </blockquote>
+      <blockquote>
+        <span class="mark" aria-hidden="true">“</span>
+        <p>Calm, patient and kind with my child — and the bridal styling for my sister’s wedding was beautiful from start to finish.</p>
+        <footer>Sample review <span>· Kids &amp; Bridal</span></footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- VISIT US -->
+  <section id="visit" class="wrap" aria-labelledby="visit-h">
+    <div class="visit">
+      <div class="visit-info">
+        <span class="kicker">Visit us</span>
+        <h2 id="visit-h" class="serif">Come, sit back.<br>We’ll take care of the rest.</h2>
+        <p>Find us on CR Rd in Delhi. Call or WhatsApp to check availability, ask for a price, or book your visit.</p>
+        <dl>
+          <div class="detail"><dt>Address</dt><dd>D, 242, CR Rd, Delhi, DL, IN<small>IM Trendz Unisex Salon</small></dd></div>
+          <div class="detail"><dt>Phone</dt><dd><a href="tel:+918510988804">+91 85109 88804</a><small>Tap to call directly from your phone</small></dd></div>
+          <div class="detail"><dt>Hours</dt><dd>10:00 AM – 10:00 PM<small>Call or WhatsApp to confirm before your visit</small></dd></div>
+          <div class="detail"><dt>Services</dt><dd>Hair · Colour · Keratin · Bridal · Nails · Waxing · Kids · Grooming</dd></div>
+        </dl>
+        <div class="visit-cta">
+          <a class="btn btn-whats" href="https://wa.me/918510988804" target="_blank" rel="noopener">Message on WhatsApp</a>
+          <a class="btn btn-dark" href="tel:+918510988804">Call the salon</a>
+        </div>
+      </div>
+
+      <div class="visit-form">
+        <h3>Plan your visit</h3>
+        <p>Pick a service and we’ll draft your WhatsApp message. Nothing is booked until the salon confirms.</p>
+        <label for="serviceSelect">I’d like to enquire about</label>
+        <select id="serviceSelect">
+          <option value="a haircut">Haircut</option>
+          <option value="hair colour">Hair Colour</option>
+          <option value="a keratin treatment">Keratin</option>
+          <option value="the bridal package">Bridal Package</option>
+          <option value="nail extensions">Nail Extension</option>
+          <option value="waxing">Waxing</option>
+          <option value="a kids haircut">Kids Haircut</option>
+          <option value="grooming">Grooming</option>
+          <option value="a visit to the salon">Something else / general visit</option>
+        </select>
+        <label for="whenSelect">When would you like to come?</label>
+        <select id="whenSelect">
+          <option value="today">Today</option>
+          <option value="tomorrow">Tomorrow</option>
+          <option value="this week">This week</option>
+          <option value="next week">Next week</option>
+          <option value="">I’m flexible — please suggest a time</option>
+        </select>
+        <div class="wa-preview" aria-live="polite">Your message: <b id="waPreview">“Hi IM Trendz, I would like to enquire about a haircut — today, if possible.”</b></div>
+        <a class="btn btn-whats" id="waPlanBtn" href="https://wa.me/918510988804?text=Hi%20IM%20Trendz%2C%20I%20would%20like%20to%20enquire%20about%20a%20haircut%20%E2%80%94%20today%2C%20if%20possible." target="_blank" rel="noopener" style="width:100%">Send on WhatsApp →</a>
+        <p class="fine">Prefer to talk? Call <a href="tel:+918510988804">+91 85109 88804</a> during opening hours, 10:00 AM – 10:00 PM.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <div class="fbrand">IM TRENDZ</div>
+      <p>Unisex salon in Delhi — D, 242, CR Rd, Delhi, DL, IN · Open 10:00 AM – 10:00 PM · <a href="tel:+918510988804">+91 85109 88804</a></p>
+    </div>
+    <span class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ navLinks.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false'); menuBtn.textContent='☰'; }
+  });
+
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.service');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        card.style.display = (f === 'all' || card.getAttribute('data-cat') === f) ? '' : 'none';
+      });
+    });
+  });
+
+  var serviceSelect = document.getElementById('serviceSelect');
+  var whenSelect = document.getElementById('whenSelect');
+  var preview = document.getElementById('waPreview');
+  var planBtn = document.getElementById('waPlanBtn');
+  function updatePlan(){
+    var service = serviceSelect.value;
+    var when = whenSelect.value;
+    var msg;
+    if(when){
+      msg = 'Hi IM Trendz, I would like to enquire about ' + service + ' — ' + when + ', if possible.';
+    } else {
+      msg = 'Hi IM Trendz, I would like to enquire about ' + service + '. I am flexible — please suggest a time.';
+    }
+    preview.textContent = '\u201C' + msg + '\u201D';
+    planBtn.href = 'https://wa.me/918510988804?text=' + encodeURIComponent(msg);
+  }
+  serviceSelect.addEventListener('change', updatePlan);
+  whenSelect.addEventListener('change', updatePlan);
+  updatePlan();
+})();
+</script>
+</body>
+</html>

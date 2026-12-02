@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pawsome Vet Clinic — 24×7 Emergency Vet | Delhi</title>
+<meta name="description" content="Pawsome Vet Clinic, Delhi — 24×7 emergency helpline, vaccinations, surgery & diagnostics. Book a vet visit.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#1f9ede;--skyd:#0f6ea8;--skyl:#e3f3fd;--org:#ff7a3d;--ink:#12303f;--mut:#5c7d8f}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Nunito',sans-serif;background:#f4fafe;color:var(--ink);overflow-x:hidden}
+h1,h2,h3{font-family:'Baloo 2',cursive;font-weight:700}
+nav{position:sticky;top:0;z-index:50;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:13px 6%;box-shadow:0 3px 18px rgba(31,158,222,.16)}
+.brand{font-family:'Baloo 2',cursive;font-size:1.45rem;color:var(--skyd)}
+.links{display:flex;gap:22px;align-items:center}
+.links a{color:var(--ink);text-decoration:none;font-weight:700;font-size:.92rem}
+.btn{background:linear-gradient(135deg,var(--sky),var(--skyd));color:#fff!important;padding:13px 28px;border-radius:50px;font-weight:800;text-decoration:none;display:inline-block;border:none;cursor:pointer;box-shadow:0 8px 22px rgba(31,158,222,.4);transition:transform .2s;font-family:'Nunito',sans-serif}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:linear-gradient(135deg,#ff5a5a,#d63030);box-shadow:0 8px 22px rgba(214,48,48,.4)}
+.emg-bar{background:linear-gradient(90deg,#d63030,#ff5a5a);color:#fff;text-align:center;padding:10px 6%;font-weight:800;font-size:.95rem}
+.emg-bar a{color:#fff;text-decoration:underline}
+.hero{background:linear-gradient(180deg,var(--skyl) 0%,#f4fafe 100%);padding:80px 6% 70px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+.hero::before{content:"🩺";position:absolute;font-size:14rem;opacity:.06;right:-20px;top:10px;transform:rotate(15deg)}
+.hero-copy .pill{background:#fff;color:var(--skyd);font-weight:800;font-size:.85rem;padding:8px 20px;border-radius:50px;display:inline-block;margin-bottom:16px;box-shadow:0 4px 14px rgba(31,158,222,.18)}
+.hero-copy h1{font-size:clamp(2.2rem,5vw,3.6rem);color:var(--skyd);margin-bottom:12px;line-height:1.15}
+.hero-copy p{color:var(--mut);font-size:1.06rem;margin-bottom:26px;max-width:540px;font-weight:600}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.emg-card{background:#fff;border-radius:30px;padding:34px;text-align:center;box-shadow:0 20px 50px rgba(214,48,48,.18);border:3px solid #ff5a5a}
+.emg-card .pulse{font-size:3rem;animation:beat 1.2s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}30%{transform:scale(1.15)}}
+.emg-card h3{color:#d63030;margin:10px 0 6px}
+.emg-card p{color:var(--mut);font-size:.92rem;margin-bottom:16px;font-weight:600}
+.emg-card .num{font-family:'Baloo 2',cursive;font-size:1.9rem;color:#d63030;font-weight:800}
+section{padding:72px 6%}
+.wrap{max-width:1140px;margin:0 auto}
+.sec-title{text-align:center;font-size:clamp(1.8rem,3.6vw,2.6rem);color:var(--skyd);margin-bottom:8px}
+.sec-sub{text-align:center;color:var(--mut);max-width:600px;margin:0 auto 40px;font-weight:600}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.scard{background:#fff;border-radius:26px;padding:30px 26px;box-shadow:0 10px 28px rgba(31,158,222,.1);border-top:6px solid var(--sky);transition:transform .25s}
+.scard:hover{transform:translateY(-6px)}
+.scard .ic{font-size:2.4rem;margin-bottom:10px}
+.scard h3{color:var(--skyd);margin-bottom:8px}
+.scard p{color:var(--mut);font-size:.92rem;margin-bottom:10px}
+.scard .price{font-weight:800;color:var(--sky)}
+.vax{background:linear-gradient(135deg,var(--skyd),#0a4d75);border-radius:36px;padding:52px 7%;color:#fff;margin:0 4%}
+.vax h2{color:#fff;margin-bottom:6px}
+.vax .sec-sub{color:#bfe3f7}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:28px}
+.v{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);border-radius:18px;padding:20px}
+.v b{color:#fff;font-size:1.05rem}
+.v p{font-size:.87rem;color:#cdeafb;margin-top:4px}
+.v .pr{color:var(--yl,#ffd166);font-weight:800;margin-top:8px;display:block}
+.about{display:grid;grid-template-columns:1fr 1.2fr;gap:44px;align-items:center}
+.about .doc{background:linear-gradient(135deg,var(--sky),var(--skyd));border-radius:30px;min-height:340px;display:flex;align-items:center;justify-content:center;font-size:5.5rem;box-shadow:0 20px 50px rgba(31,158,222,.28)}
+.about ul{list-style:none;margin-top:16px}
+.about li{padding:9px 0;color:var(--mut);font-weight:700}
+.about li::before{content:"💙 "}
+.testis{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.tcard{background:#fff;border-radius:26px;padding:28px;box-shadow:0 10px 26px rgba(31,158,222,.1)}
+.tcard .stars{color:#f5a623;margin-bottom:10px}
+.tcard p{color:var(--mut);font-style:italic;font-weight:600}
+.tcard .who{margin-top:12px;font-weight:800;color:var(--skyd)}
+.tcard .who small{display:block;color:var(--mut);font-weight:600}
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:34px}
+.form{background:#fff;border-radius:28px;padding:36px;box-shadow:0 14px 40px rgba(31,158,222,.15)}
+.form h3{color:var(--skyd);margin-bottom:16px}
+.form input,.form select,.form textarea{width:100%;padding:13px 16px;border:2px solid #cfe9f8;border-radius:16px;margin-bottom:14px;font-family:inherit;font-weight:700;color:var(--ink)}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--sky)}
+.cinfo{background:var(--skyl);border-radius:28px;padding:36px}
+.cinfo h3{color:var(--skyd);margin-bottom:14px}
+.cinfo p{margin-bottom:10px;color:var(--mut);font-weight:700}
+.cinfo a{color:var(--skyd);font-weight:800;text-decoration:none}
+.cbtns{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
+footer{background:var(--skyd);color:#cdeafb;text-align:center;padding:32px 6%;font-size:.9rem}
+footer .badge{margin-top:10px;color:#ffd166;font-size:.85rem}
+@media(max-width:880px){.hero{grid-template-columns:1fr}.links a:not(.btn){display:none}.about{grid-template-columns:1fr}.book-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="emg-bar">🚨 24×7 EMERGENCY HELPLINE: <a href="tel:+919999888777">+91 99998 88777</a> — vets on call, always.</div>
+<nav>
+  <div class="brand">🐾 Pawsome Vet Clinic</div>
+  <div class="links">
+    <a href="#services">Services</a><a href="#vaccines">Vaccination</a><a href="#about">Our Vets</a><a href="#book">Book Visit</a>
+    <a class="btn" href="#book">Book Visit</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-copy">
+    <div class="pill">🏥 NABH-style protocols · In-house lab &amp; X-ray</div>
+    <h1>Because they can't say<br>"I'm not feeling well" 💙</h1>
+    <p>Delhi's trusted veterinary clinic — complete medical care for dogs, cats &amp; exotic pets, with a 24×7 emergency team that actually picks up.</p>
+    <div class="cta-row">
+      <a class="btn" href="#book">📅 Book a Vet Visit</a>
+      <a class="btn btn-red" href="tel:+919999888777">🚨 Emergency Call</a>
+    </div>
+  </div>
+  <div class="emg-card">
+    <div class="pulse">🚨</div>
+    <h3>Pet Emergency?</h3>
+    <p>Accident, poisoning, breathing trouble, seizures — don't wait.</p>
+    <div class="num">+91 99998 88777</div>
+    <p style="margin:12px 0">Average response: under 20 minutes in South Delhi</p>
+    <a class="btn btn-red" href="tel:+919999888777" style="width:100%">Call Emergency Line</a>
+  </div>
+</header>
+
+<section id="services"><div class="wrap">
+  <h2 class="sec-title">Complete care under one roof 🏥</h2>
+  <p class="sec-sub">From first vaccinations to senior-pet care — we've got every life stage covered.</p>
+  <div class="svc">
+    <div class="scard"><div class="ic">💉</div><h3>Vaccination</h3><p>DHPPi, rabies, corona &amp; cat vaccines with digital reminders.</p><div class="price">from ₹450</div></div>
+    <div class="scard"><div class="ic">🔬</div><h3>Diagnostics &amp; Lab</h3><p>In-house blood tests, X-ray, ultrasound — reports in 2 hours.</p><div class="price">from ₹600</div></div>
+    <div class="scard"><div class="ic">🏥</div><h3>Surgery</h3><p>Spay/neuter, tumour removal &amp; orthopaedic surgery with ICU recovery.</p><div class="price">quote after checkup</div></div>
+    <div class="scard"><div class="ic">🦷</div><h3>Dental Care</h3><p>Scaling, polishing &amp; extractions under safe anaesthesia.</p><div class="price">from ₹2,500</div></div>
+    <div class="scard"><div class="ic">🩺</div><h3>General Checkup</h3><p>Annual health screening with nutrition &amp; weight plan.</p><div class="price">₹500</div></div>
+    <div class="scard"><div class="ic">🚑</div><h3>Home Visits</h3><p>Vet at your doorstep across South Delhi — for anxious pets.</p><div class="price">₹1,200</div></div>
+  </div>
+</div></section>
+
+<section id="vaccines" style="padding-top:0"><div class="wrap">
+  <div class="vax">
+    <h2 class="sec-title" style="text-align:left">💉 Puppy &amp; Kitten Vaccination Chart</h2>
+    <p class="sec-sub" style="text-align:left;margin-left:0">First-year schedule — we WhatsApp you every reminder automatically.</p>
+    <div class="vgrid">
+      <div class="v"><b>6–8 weeks</b><p>First DHPPi (puppy) / FVRCP (kitten)</p><span class="pr">₹650</span></div>
+      <div class="v"><b>10–12 weeks</b><p>Booster + Rabies</p><span class="pr">₹750</span></div>
+      <div class="v"><b>14–16 weeks</b><p>Final booster + Corona / Lepto</p><span class="pr">₹850</span></div>
+      <div class="v"><b>Yearly</b><p>Annual booster + health check</p><span class="pr">₹999</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="about" style="padding-top:0"><div class="wrap">
+  <div class="about">
+    <div class="doc">👩‍⚕️</div>
+    <div>
+      <h2 class="sec-title" style="text-align:left">Led by Dr. Shalini Rao, BVSc</h2>
+      <p style="color:var(--mut);font-weight:600">18 years of veterinary practice, ex-faculty at IVRI. Dr. Rao leads a team of 6 vets and 10 trained para-vets who treat every animal like their own.</p>
+      <ul>
+        <li>In-house pathology lab &amp; digital X-ray</li>
+        <li>Sterile OT with post-op ICU ward</li>
+        <li>Separate cat-only waiting zone (stress-free!)</li>
+        <li>Pet ambulance for emergencies</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2 class="sec-title">Grateful pet parents 💙</h2>
+  <div class="testis" style="margin-top:34px">
+    <div class="tcard"><div class="stars">★★★★★</div><p>"Our lab swallowed a sock at midnight. The emergency team operated within the hour and saved him. Forever grateful."</p><div class="who">Suresh Menon<small>with Rocky (Labrador) · Delhi</small></div></div>
+    <div class="tcard"><div class="stars">★★★★★</div><p>"Dr. Rao diagnosed my cat's kidney issue early when two other clinics missed it. The in-house lab reports are so fast."</p><div class="who">Divya Nair<small>with Luna (Persian) · Delhi</small></div></div>
+    <div class="tcard"><div class="stars">★★★★★</div><p>"Home vaccination visits are a blessing for my senior dog who hates car rides. Professional and gentle."</p><div class="who">Amit Khanna<small>with Sheru (GSD) · Delhi</small></div></div>
+  </div>
+</div></section>
+
+<section id="book" style="padding-top:0"><div class="wrap">
+  <h2 class="sec-title">Book a vet visit 📅</h2>
+  <p class="sec-sub">Same-day appointments available. For emergencies, call the helpline directly.</p>
+  <div class="book-grid">
+    <form class="form" onsubmit="event.preventDefault();alert('Appointment requested! We will WhatsApp you to confirm the slot.');">
+      <h3>🩺 Book appointment</h3>
+      <input type="text" placeholder="Your name" required>
+      <input type="tel" placeholder="Phone number" required>
+      <input type="text" placeholder="Pet's name, species & age" required>
+      <select required><option value="">Reason for visit</option><option>General checkup</option><option>Vaccination</option><option>Skin / allergy issue</option><option>Injury / limping</option><option>Dental</option><option>Surgery consult</option><option>Other</option></select>
+      <textarea rows="3" placeholder="Describe symptoms (optional)"></textarea>
+      <button class="btn" type="submit" style="width:100%">Request Appointment 🐾</button>
+    </form>
+    <div class="cinfo">
+      <h3>📍 Clinic address</h3>
+      <p>1st Floor, E-Block Market,<br>Greater Kailash II, New Delhi — 110048</p>
+      <p>🕘 Mon–Sun: 9 AM – 9 PM<br>🚨 Emergency: 24×7</p>
+      <p>📞 <a href="tel:+911141556677">011-4155 6677</a> · <a href="tel:+919999888777">+91 99998 88777</a></p>
+      <p>✉️ <a href="mailto:care@pawsomevet.in">care@pawsomevet.in</a></p>
+      <div class="cbtns">
+        <a class="btn" href="tel:+919999888777">📞 Call Now</a>
+        <a class="btn" style="background:linear-gradient(135deg,#25D366,#128C7E)" href="https://wa.me/917060398511?text=Hi%20Pawsome%20Vet%2C%20I%20need%20to%20book%20a%20vet%20visit.">💬 WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<footer>
+  <p>© 2026 Pawsome Vet Clinic · Greater Kailash, New Delhi · 24×7 Emergency Care</p>
+  <p class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</p>
+</footer>
+<script>document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'})}}));</script>
+</body>
+</html>

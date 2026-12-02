@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Gorilla Gains — Gym &amp; Fitness Studio, Delhi</title>
+    <meta name="description" content="Gorilla Gains is a no-nonsense strength & fitness studio in Delhi. Strength training, cardio, functional fitness, personal training and diet plans. Book a free trial today." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #0c0c0e;
+        --bg-2: #131316;
+        --surface: #1a1a1f;
+        --surface-2: #212127;
+        --line: #2c2c33;
+        --ink: #f4f1ec;
+        --ink-soft: #c9c4bb;
+        --ink-mute: #8f8a81;
+        --red: #e8341c;
+        --orange: #ff7a18;
+        --amber: #ffb03a;
+        --grad: linear-gradient(100deg, #e8341c, #ff7a18);
+        --on-accent: #ffffff;
+        --nav-bg: rgba(12, 12, 14, 0.88);
+        --shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+        --stripe: repeating-linear-gradient(-45deg, #e8341c 0 14px, transparent 14px 28px);
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --bg: #17171b;
+          --bg-2: #1e1e23;
+          --surface: #232329;
+          --surface-2: #2a2a31;
+          --line: #3a3a42;
+          --nav-bg: rgba(23, 23, 27, 0.9);
+          --shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+      }
+      body {
+        margin: 0;
+        font-family: "Barlow", system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        font-size: 17px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3, .display { font-family: "Anton", "Barlow Condensed", sans-serif; font-weight: 400; letter-spacing: 0.01em; text-transform: uppercase; margin: 0; }
+      .cond { font-family: "Barlow Condensed", sans-serif; }
+      a { color: inherit; }
+      img, svg { display: block; }
+      .wrap { width: min(1180px, 92%); margin: 0 auto; }
+      .accent { color: var(--orange); }
+      .red { color: var(--red); }
+
+      /* ---------- Buttons ---------- */
+      .btn {
+        display: inline-flex; align-items: center; gap: 10px;
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700;
+        font-size: 19px; letter-spacing: 0.08em; text-transform: uppercase;
+        padding: 14px 28px; border-radius: 4px; border: 2px solid transparent;
+        text-decoration: none; cursor: pointer; transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+      }
+      .btn-primary { background: var(--grad); color: var(--on-accent); box-shadow: 0 10px 26px rgba(232, 52, 28, 0.35); }
+      .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 16px 32px rgba(232, 52, 28, 0.42); }
+      .btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+      .btn-ghost:hover { border-color: var(--orange); color: var(--orange); }
+      .btn-wa { background: #1faa55; color: #fff; box-shadow: 0 10px 26px rgba(31, 170, 85, 0.3); }
+      .btn-wa:hover { transform: translateY(-2px); }
+      .btn svg { width: 20px; height: 20px; flex: none; }
+
+      /* ---------- Nav ---------- */
+      header {
+        position: sticky; top: 0; z-index: 50;
+        background: var(--nav-bg); backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; }
+      .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+      .brand-mark {
+        width: 44px; height: 44px; border-radius: 6px; flex: none;
+        background: var(--grad); display: grid; place-items: center; color: #fff;
+      }
+      .brand-mark svg { width: 28px; height: 28px; }
+      .brand-name { font-family: "Anton", sans-serif; font-size: 24px; line-height: 1; text-transform: uppercase; }
+      .brand-name span { color: var(--red); }
+      .brand-sub { font-family: "Barlow Condensed", sans-serif; font-size: 12.5px; letter-spacing: 0.32em; text-transform: uppercase; color: var(--ink-mute); }
+      .nav-links { display: flex; align-items: center; gap: 30px; list-style: none; margin: 0; padding: 0; }
+      .nav-links a {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 600; font-size: 18px;
+        letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; color: var(--ink-soft);
+      }
+      .nav-links a:hover { color: var(--orange); }
+      .nav-cta { padding: 10px 22px; font-size: 17px; }
+      .menu-btn {
+        display: none; background: none; border: 1px solid var(--line); border-radius: 6px;
+        width: 46px; height: 46px; cursor: pointer; color: var(--ink); place-items: center;
+      }
+      .menu-btn svg { width: 24px; height: 24px; }
+
+      /* ---------- Hero ---------- */
+      .hero { position: relative; overflow: hidden; background: var(--bg); }
+      .hero::before {
+        content: ""; position: absolute; inset: 0;
+        background:
+          radial-gradient(720px 420px at 85% 8%, rgba(255, 122, 24, 0.16), transparent 62%),
+          radial-gradient(560px 380px at 8% 92%, rgba(232, 52, 28, 0.13), transparent 60%);
+        pointer-events: none;
+      }
+      .hero-grid-bg {
+        position: absolute; inset: 0; opacity: 0.5; pointer-events: none;
+        background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+        background-size: 72px 72px;
+        -webkit-mask-image: radial-gradient(75% 65% at 50% 35%, black, transparent);
+        mask-image: radial-gradient(75% 65% at 50% 35%, black, transparent);
+      }
+      .hero-inner { position: relative; padding: 84px 0 0; text-align: center; }
+      .hero-badge {
+        display: inline-flex; align-items: center; gap: 9px;
+        border: 1px solid var(--line); background: var(--surface);
+        border-radius: 999px; padding: 7px 16px;
+        font-family: "Barlow Condensed", sans-serif; font-weight: 600; font-size: 15px;
+        letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-soft);
+      }
+      .hero-badge .dot { width: 8px; height: 8px; border-radius: 50%; background: #2ecc71; box-shadow: 0 0 0 4px rgba(46, 204, 113, 0.18); }
+      .hero h1 { font-size: clamp(58px, 11.5vw, 138px); line-height: 0.95; margin: 26px 0 6px; }
+      .hero h1 .outline {
+        color: transparent;
+        -webkit-text-stroke: 2px var(--ink);
+      }
+      .hero-tag { font-family: "Barlow Condensed", sans-serif; font-weight: 600; font-size: clamp(21px, 3.4vw, 30px); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); margin: 14px auto 0; max-width: 680px; }
+      .hero-tag strong { color: var(--orange); font-weight: 700; }
+      .hero-sub { max-width: 560px; margin: 16px auto 0; color: var(--ink-mute); font-size: 17.5px; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 34px; }
+      .hero-art { margin: 52px auto 0; max-width: 880px; position: relative; }
+      .hero-art svg { width: 100%; height: auto; }
+      .hero-stats {
+        position: relative; border-top: 1px solid var(--line);
+        background: var(--bg-2);
+      }
+      .stats-row { display: grid; grid-template-columns: repeat(4, 1fr); }
+      .stat { padding: 26px 12px; text-align: center; border-left: 1px solid var(--line); }
+      .stat:first-child { border-left: none; }
+      .stat b { display: block; font-family: "Anton", sans-serif; font-weight: 400; font-size: clamp(30px, 4.4vw, 44px); line-height: 1; white-space: nowrap; }
+      .stat b i { font-style: normal; color: var(--red); margin-left: 3px; }
+      .stat span { display: block; margin-top: 7px; font-family: "Barlow Condensed", sans-serif; font-weight: 600; font-size: 14.5px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-mute); }
+
+      /* ---------- Sections ---------- */
+      section { padding: 92px 0; }
+      .sec-head { max-width: 720px; margin-bottom: 48px; }
+      .sec-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+      .sec-kicker { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--red); display: flex; align-items: center; gap: 12px; }
+      .sec-head.center .sec-kicker { justify-content: center; }
+      .sec-kicker::after { content: ""; height: 2px; width: 44px; background: var(--grad); }
+      .sec-head.center .sec-kicker::before { content: ""; height: 2px; width: 44px; background: var(--grad); }
+      .sec-head h2 { font-size: clamp(38px, 5.6vw, 58px); line-height: 1.02; margin-top: 12px; }
+      .sec-head p { color: var(--ink-mute); margin: 14px 0 0; font-size: 17.5px; }
+
+      /* Programs */
+      .programs { background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .prog-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
+      .prog {
+        grid-column: span 2; background: var(--surface); border: 1px solid var(--line);
+        border-radius: 10px; padding: 30px 26px; position: relative; overflow: hidden;
+        transition: transform .18s ease, border-color .18s ease;
+      }
+      .prog:hover { transform: translateY(-4px); border-color: var(--orange); }
+      .prog::after { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--grad); opacity: 0; transition: opacity .18s ease; }
+      .prog:hover::after { opacity: 1; }
+      .prog.wide { grid-column: span 3; }
+      .prog-icon { width: 56px; height: 56px; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; color: var(--orange); margin-bottom: 18px; }
+      .prog-icon svg { width: 30px; height: 30px; }
+      .prog h3 { font-size: 24px; margin-bottom: 8px; }
+      .prog p { color: var(--ink-mute); margin: 0; font-size: 16px; }
+      .prog .tag { display: inline-block; margin-top: 16px; font-family: "Barlow Condensed", sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--red); }
+
+      /* Pricing */
+      .price-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: stretch; }
+      .plan {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        padding: 36px 30px; display: flex; flex-direction: column; position: relative;
+      }
+      .plan.hot { border: 2px solid var(--red); box-shadow: var(--shadow); }
+      .plan-flag {
+        position: absolute; top: -15px; left: 50%; transform: translateX(-50%);
+        background: var(--grad); color: #fff; font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700; font-size: 14.5px; letter-spacing: 0.18em; text-transform: uppercase;
+        padding: 5px 16px; border-radius: 999px; white-space: nowrap;
+      }
+      .plan h3 { font-size: 22px; color: var(--ink-soft); }
+      .plan .amount { font-family: "Anton", sans-serif; font-size: 56px; line-height: 1; margin: 14px 0 2px; }
+      .plan .amount small { font-size: 22px; color: var(--ink-mute); }
+      .plan .per { color: var(--ink-mute); font-family: "Barlow Condensed", sans-serif; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; font-size: 15px; }
+      .plan .save { margin-top: 10px; font-weight: 700; color: var(--orange); font-size: 15.5px; min-height: 24px; }
+      .plan ul { list-style: none; margin: 22px 0 28px; padding: 20px 0 0; border-top: 1px solid var(--line); flex: 1; }
+      .plan li { display: flex; gap: 11px; padding: 6px 0; color: var(--ink-soft); font-size: 16px; }
+      .plan li svg { width: 19px; height: 19px; flex: none; margin-top: 3px; color: #2ecc71; }
+      .plan li.no { color: var(--ink-mute); }
+      .plan li.no svg { color: var(--ink-mute); }
+      .plan .btn { justify-content: center; }
+      .price-note { text-align: center; color: var(--ink-mute); margin-top: 26px; font-size: 15.5px; }
+
+      /* Trainers */
+      .trainers { background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .trainer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+      .trainer { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+      .trainer-art { height: 190px; display: grid; place-items: end center; position: relative; overflow: hidden; }
+      .trainer-art svg { width: 128px; height: auto; }
+      .trainer-art.a1 { background: linear-gradient(160deg, #2a1215, #57150f); }
+      .trainer-art.a2 { background: linear-gradient(160deg, #241a10, #6b3410); }
+      .trainer-art.a3 { background: linear-gradient(160deg, #101c26, #173d52); }
+      .trainer-art.a4 { background: linear-gradient(160deg, #1d1426, #3d2158); }
+      .trainer-body { padding: 22px; }
+      .trainer-body h3 { font-size: 22px; }
+      .trainer-role { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--red); margin-top: 3px; }
+      .trainer-body p { color: var(--ink-mute); font-size: 15.5px; margin: 10px 0 0; }
+      .trainer-meta { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+      .chip { border: 1px solid var(--line); background: var(--surface-2); border-radius: 999px; padding: 3px 11px; font-size: 13.5px; font-weight: 600; color: var(--ink-soft); }
+
+      /* Testimonials */
+      .testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      .testi { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 30px 28px; display: flex; flex-direction: column; }
+      .stars { color: var(--amber); display: flex; gap: 3px; margin-bottom: 16px; }
+      .stars svg { width: 18px; height: 18px; }
+      .testi blockquote { margin: 0; font-size: 17px; color: var(--ink-soft); flex: 1; }
+      .testi-who { display: flex; align-items: center; gap: 13px; margin-top: 22px; }
+      .avatar { width: 46px; height: 46px; border-radius: 50%; background: var(--grad); color: #fff; display: grid; place-items: center; font-family: "Anton", sans-serif; font-size: 17px; flex: none; }
+      .testi-who b { display: block; font-size: 16.5px; line-height: 1.25; }
+      .testi-who span { font-size: 14px; color: var(--ink-mute); }
+      .result-strip { display: flex; gap: 10px; margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); }
+      .result-strip div { flex: 1; text-align: center; background: var(--surface-2); border-radius: 8px; padding: 9px 4px; }
+      .result-strip b { display: block; font-family: "Anton", sans-serif; font-weight: 400; font-size: 21px; color: var(--orange); line-height: 1.1; }
+      .result-strip span { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-mute); font-weight: 600; }
+
+      /* Trial / Visit */
+      .visit { background: var(--bg-2); border-top: 1px solid var(--line); }
+      .visit-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 44px; align-items: start; }
+      .trial-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 34px 30px; box-shadow: var(--shadow); }
+      .trial-card h3 { font-size: 28px; margin-bottom: 6px; }
+      .trial-card > p { color: var(--ink-mute); margin: 0 0 22px; font-size: 16px; }
+      .field { margin-bottom: 15px; }
+      .field label { display: block; font-family: "Barlow Condensed", sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 6px; }
+      .field input, .field select {
+        width: 100%; padding: 13px 14px; border-radius: 6px; border: 1px solid var(--line);
+        background: var(--bg); color: var(--ink); font: inherit; font-size: 16px;
+      }
+      .field input:focus, .field select:focus { outline: 2px solid var(--orange); outline-offset: 1px; border-color: transparent; }
+      .trial-card .btn { width: 100%; justify-content: center; margin-top: 6px; }
+      .trial-note { text-align: center; font-size: 14px; color: var(--ink-mute); margin: 13px 0 0; }
+      .info-list { display: grid; gap: 16px; }
+      .info-item { display: flex; gap: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; }
+      .info-icon { width: 48px; height: 48px; flex: none; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; color: var(--orange); }
+      .info-icon svg { width: 24px; height: 24px; }
+      .info-item h4 { margin: 0; font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 0.1em; text-transform: uppercase; }
+      .info-item p { margin: 3px 0 0; color: var(--ink-mute); font-size: 16px; }
+      .info-item a { color: var(--orange); font-weight: 600; text-decoration: none; }
+      .info-item a:hover { text-decoration: underline; }
+      .visit-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+
+      /* Footer */
+      footer { border-top: 1px solid var(--line); background: var(--bg); }
+      .foot-stripe { height: 8px; background: var(--stripe); opacity: 0.85; }
+      .foot-main { display: flex; flex-wrap: wrap; gap: 28px; justify-content: space-between; align-items: flex-start; padding: 44px 0 30px; }
+      .foot-brand p { color: var(--ink-mute); max-width: 320px; margin: 12px 0 0; font-size: 15.5px; }
+      .foot-links { display: flex; gap: 56px; flex-wrap: wrap; }
+      .foot-links h5 { margin: 0 0 12px; font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-soft); }
+      .foot-links ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+      .foot-links a { color: var(--ink-mute); text-decoration: none; font-size: 15.5px; }
+      .foot-links a:hover { color: var(--orange); }
+      .foot-bottom { border-top: 1px solid var(--line); padding: 20px 0 26px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; }
+      .foot-bottom p { margin: 0; color: var(--ink-mute); font-size: 14.5px; }
+      .demo-badge { font-family: "Barlow Condensed", sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.08em; color: var(--ink-mute); border: 1px dashed var(--line); border-radius: 999px; padding: 5px 14px; }
+      .demo-badge b { color: var(--orange); font-weight: 700; }
+
+      /* Floating WhatsApp */
+      .wa-float {
+        position: fixed; right: 18px; bottom: 18px; z-index: 60;
+        width: 58px; height: 58px; border-radius: 50%; background: #1faa55; color: #fff;
+        display: grid; place-items: center; box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+        text-decoration: none; transition: transform .15s ease;
+      }
+      .wa-float:hover { transform: scale(1.07); }
+      .wa-float svg { width: 30px; height: 30px; }
+
+
+      /* ---------- Responsive ---------- */
+      @media (max-width: 1020px) {
+        .trainer-grid { grid-template-columns: repeat(2, 1fr); }
+        .prog { grid-column: span 3; }
+        .prog.wide { grid-column: span 3; }
+      }
+      @media (max-width: 860px) {
+        .nav-links {
+          display: none; position: absolute; top: 100%; left: 0; right: 0;
+          flex-direction: column; align-items: stretch; gap: 0;
+          background: var(--bg); border-bottom: 1px solid var(--line); padding: 10px 4%;
+        }
+        .nav-links.open { display: flex; }
+        .nav-links li { border-top: 1px solid var(--line); }
+        .nav-links li:first-child { border-top: none; }
+        .nav-links a { display: block; padding: 13px 4px; }
+        .nav-links .nav-cta { margin: 12px 0 8px; justify-content: center; }
+        .menu-btn { display: grid; }
+        header .wrap { position: relative; }
+        .price-grid, .testi-grid, .visit-grid { grid-template-columns: 1fr; }
+        .visit-grid { gap: 30px; }
+        section { padding: 64px 0; }
+        .hero-inner { padding-top: 56px; }
+      }
+      @media (max-width: 560px) {
+        .prog { grid-column: span 6; }
+        .prog.wide { grid-column: span 6; }
+        .trainer-grid { grid-template-columns: 1fr; }
+        .stats-row { grid-template-columns: repeat(2, 1fr); }
+        .stat:nth-child(3) { border-left: none; }
+        .stat { border-top: 1px solid var(--line); }
+        .stat:nth-child(-n+2) { border-top: none; }
+        .hero-ctas .btn { width: 100%; justify-content: center; }
+        .foot-links { gap: 34px; }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ================= NAV ================= -->
+    <header>
+      <div class="wrap">
+        <nav class="nav" aria-label="Main">
+          <a class="brand" href="#top" aria-label="Gorilla Gains home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6.5 6.5v11M3.5 9v6M17.5 6.5v11M20.5 9v6M6.5 12h11"/></svg>
+            </span>
+            <span>
+              <span class="brand-name">Gorilla <span>Gains</span></span>
+              <span class="brand-sub" style="display:block;">Gym &amp; Fitness Studio</span>
+            </span>
+          </a>
+          <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#pricing">Membership</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#results">Results</a></li>
+            <li><a href="#visit">Visit Us</a></li>
+            <li><a class="btn btn-primary nav-cta" href="#trial">Book Free Trial</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <div class="hero" id="top">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <span class="hero-badge"><span class="dot"></span> Now enrolling — Delhi</span>
+        <h1>Train Like<br />A <span class="outline">Beast.</span><br />Live Like A <span class="accent">King.</span></h1>
+        <p class="hero-tag">Delhi's no-excuses strength &amp; fitness studio — <strong>real coaching, real results.</strong></p>
+        <p class="hero-sub">Heavy iron, certified trainers, personalised diet plans and a floor full of people who show up. Your first workout is on us.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#pricing">Join Now</a>
+          <a class="btn btn-ghost" href="#trial">Book Free Trial</a>
+          <a class="btn btn-wa" href="https://wa.me/919266530853?text=Hi%20Gorilla%20Gains!%20I%20want%20to%20book%20a%20free%20trial%20workout." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.68.31-.25.25-.93.91-.93 2.22 0 1.31.95 2.57 1.09 2.75.13.18 1.88 2.87 4.56 4.03.64.28 1.14.44 1.53.57.64.2 1.23.17 1.69.1.52-.08 1.47-.6 1.8-1.18.33-.58.33-1.07.23-1.18-.1-.1-.23-.16-.48-.28z"/></svg>
+            WhatsApp Us
+          </a>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 880 210" fill="none" role="img" aria-label="">
+            <defs>
+              <linearGradient id="hg" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#e8341c"/><stop offset="1" stop-color="#ff7a18"/>
+              </linearGradient>
+            </defs>
+            <!-- barbell -->
+            <g stroke="url(#hg)" stroke-width="13" stroke-linecap="round">
+              <path d="M120 105h640"/>
+            </g>
+            <g fill="var(--ink)">
+              <rect x="96" y="38" width="20" height="134" rx="6"/>
+              <rect x="66" y="56" width="20" height="98" rx="6" opacity=".65"/>
+              <rect x="764" y="38" width="20" height="134" rx="6"/>
+              <rect x="794" y="56" width="20" height="98" rx="6" opacity=".65"/>
+            </g>
+            <!-- gorilla silhouette -->
+            <g transform="translate(440 108)">
+              <circle cx="0" cy="-58" r="30" fill="var(--surface-2)" stroke="var(--line)" stroke-width="2"/>
+              <circle cx="-11" cy="-62" r="5.5" fill="var(--orange)"/>
+              <circle cx="11" cy="-62" r="5.5" fill="var(--orange)"/>
+              <path d="M-16 -44 q16 12 32 0 l-4 12 q-12 7 -24 0 z" fill="var(--ink-mute)"/>
+              <path d="M-58 62 q-6 -52 22 -72 q10 -7 36 -7 t36 7 q28 20 22 72 l-20 -4 q2 -34 -8 -44 q-26 8 -52 0 q-10 10 -8 44 z" fill="var(--surface-2)" stroke="var(--line)" stroke-width="2"/>
+              <path d="M-24 6 q24 14 48 0 l-5 26 q-19 9 -38 0 z" fill="url(#hg)" opacity=".9"/>
+            </g>
+            <!-- speed lines -->
+            <g stroke="var(--line)" stroke-width="5" stroke-linecap="round">
+              <path d="M28 60h34M14 105h44M28 150h34M818 60h34M822 105h44M818 150h34"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="wrap stats-row">
+          <div class="stat"><b><span data-count="1200">1,200</span><i>+</i></b><span>Active Members</span></div>
+          <div class="stat"><b><span data-count="15">15</span><i>+</i></b><span>Certified Trainers</span></div>
+          <div class="stat"><b><span data-count="40">40</span><i>+</i></b><span>Machines &amp; Racks</span></div>
+          <div class="stat"><b><span data-count="7">7</span></b><span>Days Open / Week</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= PROGRAMS ================= -->
+    <section class="programs" id="programs">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="sec-kicker">What We Train</p>
+          <h2>Programs Built<br />For <span class="accent">Every Goal</span></h2>
+          <p>Fat loss, muscle gain, athletic performance or your first-ever push-up — there's a coached program waiting for you on the floor.</p>
+        </div>
+        <div class="prog-grid">
+          <article class="prog reveal">
+            <div class="prog-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6.5 6.5v11M3.5 9v6M17.5 6.5v11M20.5 9v6M6.5 12h11"/></svg></div>
+            <h3>Strength Training</h3>
+            <p>Barbell-first programming — squat, bench, deadlift, press. Progressive overload plans tracked by our coaches, every single session.</p>
+            <span class="tag">Build raw power</span>
+          </article>
+          <article class="prog reveal">
+            <div class="prog-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 8.6a5.5 5.5 0 0 0-9.8-3.4L12 6.2l1-1a5.5 5.5 0 1 1 7.8 3.4z"/><path d="M3.5 12h4l2-4 3.5 8 2.5-4h5"/></svg></div>
+            <h3>Cardio &amp; Conditioning</h3>
+            <p>Treadmills, spin bikes, rowers and battle ropes. Torch calories, build stamina and keep your heart in fighting shape.</p>
+            <span class="tag">Burn &amp; endure</span>
+          </article>
+          <article class="prog reveal">
+            <div class="prog-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c1 4-3.5 5.5-3.5 9.5a3.5 3.5 0 0 0 7 0c0-1.5-1-2.5-1-2.5s3.5 1.7 3.5 5.5a6 6 0 0 1-12 0c0-5 5-7.5 6-11.5z"/></svg></div>
+            <h3>Functional / CrossFit</h3>
+            <p>Kettlebells, boxes, sleds and high-intensity WODs that change daily. Train movements, not just muscles — and never get bored.</p>
+            <span class="tag">Move like an athlete</span>
+          </article>
+          <article class="prog wide reveal">
+            <div class="prog-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c.8-3.8 3.8-6 7.5-6s6.7 2.2 7.5 6"/></svg></div>
+            <h3>Personal Training</h3>
+            <p>One-on-one coaching with a dedicated trainer — custom workouts, form correction, weekly check-ins and complete accountability until you hit your goal.</p>
+            <span class="tag">1-on-1 coaching</span>
+          </article>
+          <article class="prog wide reveal">
+            <div class="prog-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a7 7 0 0 1 7 7c0 2.4-1.2 4.2-2.6 5.6L12 20l-4.4-4.4C6.2 14.2 5 12.4 5 10a7 7 0 0 1 7-7z"/><path d="M12 3c0 2 .8 3.4 2.2 4.4M9 10.5h6M10 14h4"/></svg></div>
+            <h3>Diet &amp; Nutrition Plans</h3>
+            <p>Indian-kitchen-friendly meal plans for muscle gain and fat loss — veg and non-veg options, protein targets, and plans that fit a real budget and a real life.</p>
+            <span class="tag">Fuel the gains</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRICING ================= -->
+    <section id="pricing">
+      <div class="wrap">
+        <div class="sec-head center reveal">
+          <p class="sec-kicker">Membership</p>
+          <h2>Simple Pricing.<br /><span class="accent">Serious Value.</span></h2>
+          <p>No hidden charges. Every plan includes full floor access, all group sessions and a starter diet consultation.</p>
+        </div>
+        <div class="price-grid">
+          <article class="plan reveal">
+            <h3>Monthly</h3>
+            <div class="amount">₹1,500</div>
+            <p class="per">Per month</p>
+            <p class="save">Perfect for getting started</p>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Full gym floor access</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>All group sessions</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Locker facility</li>
+              <li class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>Personal diet plan</li>
+              <li class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>Steam &amp; shower</li>
+            </ul>
+            <a class="btn btn-ghost" href="https://wa.me/919266530853?text=Hi%20Gorilla%20Gains!%20I%27m%20interested%20in%20the%20Monthly%20plan%20(%E2%82%B91%2C500)." target="_blank" rel="noopener">Choose Monthly</a>
+          </article>
+          <article class="plan hot reveal">
+            <span class="plan-flag">Most Popular</span>
+            <h3>Quarterly</h3>
+            <div class="amount">₹3,500</div>
+            <p class="per">For 3 months</p>
+            <p class="save">Save ₹1,000 vs monthly</p>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Everything in Monthly</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Personal diet plan included</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Monthly body-composition check</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>1 personal training session</li>
+              <li class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>Steam &amp; shower</li>
+            </ul>
+            <a class="btn btn-primary" href="https://wa.me/919266530853?text=Hi%20Gorilla%20Gains!%20I%27m%20interested%20in%20the%20Quarterly%20plan%20(%E2%82%B93%2C500%20for%203%20months)." target="_blank" rel="noopener">Choose Quarterly</a>
+          </article>
+          <article class="plan reveal">
+            <h3>Yearly</h3>
+            <div class="amount">₹10,000</div>
+            <p class="per">For 12 months</p>
+            <p class="save">Save ₹8,000 vs monthly</p>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Everything in Quarterly</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Steam &amp; shower included</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>4 personal training sessions</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Freeze option — up to 30 days</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Free Gorilla Gains t-shirt</li>
+            </ul>
+            <a class="btn btn-ghost" href="https://wa.me/919266530853?text=Hi%20Gorilla%20Gains!%20I%27m%20interested%20in%20the%20Yearly%20plan%20(%E2%82%B910%2C000%20for%2012%20months)." target="_blank" rel="noopener">Choose Yearly</a>
+          </article>
+        </div>
+        <p class="price-note">Couple &amp; student discounts available — call us on <a href="tel:+919266530853" style="color:var(--orange);font-weight:600;text-decoration:none;">+91 92665 30853</a> to know more.</p>
+      </div>
+    </section>
+
+    <!-- ================= TRAINERS ================= -->
+    <section class="trainers" id="trainers">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="sec-kicker">The Coaches</p>
+          <h2>Train With People<br />Who <span class="accent">Walk The Talk</span></h2>
+          <p>Certified, experienced and on the floor with you — not hiding behind a desk.</p>
+        </div>
+        <div class="trainer-grid">
+          <article class="trainer reveal">
+            <div class="trainer-art a1" aria-hidden="true">
+              <svg viewBox="0 0 120 120" fill="none"><circle cx="60" cy="42" r="17" fill="#f4f1ec" opacity=".92"/><path d="M22 118c3-24 18-36 38-36s35 12 38 36z" fill="#f4f1ec" opacity=".92"/><path d="M14 92q-8-16 4-26M106 92q8-16-4-26" stroke="#f4f1ec" stroke-width="11" stroke-linecap="round" opacity=".92"/></svg>
+            </div>
+            <div class="trainer-body">
+              <h3>Rohit "The Gorilla" Yadav</h3>
+              <p class="trainer-role">Head Coach · Strength</p>
+              <p>12+ years under the bar. Has coached 300+ members to their first 100&nbsp;kg deadlift.</p>
+              <div class="trainer-meta"><span class="chip">Powerlifting</span><span class="chip">ISSA Certified</span></div>
+            </div>
+          </article>
+          <article class="trainer reveal">
+            <div class="trainer-art a2" aria-hidden="true">
+              <svg viewBox="0 0 120 120" fill="none"><circle cx="60" cy="42" r="17" fill="#f4f1ec" opacity=".92"/><path d="M22 118c3-24 18-36 38-36s35 12 38 36z" fill="#f4f1ec" opacity=".92"/><path d="M14 92q-8-16 4-26M106 92q8-16-4-26" stroke="#f4f1ec" stroke-width="11" stroke-linecap="round" opacity=".92"/></svg>
+            </div>
+            <div class="trainer-body">
+              <h3>Priya Sharma</h3>
+              <p class="trainer-role">Functional &amp; CrossFit</p>
+              <p>Leads the morning WOD batches. Specialist in mobility, conditioning and women's strength.</p>
+              <div class="trainer-meta"><span class="chip">CrossFit L1</span><span class="chip">Mobility</span></div>
+            </div>
+          </article>
+          <article class="trainer reveal">
+            <div class="trainer-art a3" aria-hidden="true">
+              <svg viewBox="0 0 120 120" fill="none"><circle cx="60" cy="42" r="17" fill="#f4f1ec" opacity=".92"/><path d="M22 118c3-24 18-36 38-36s35 12 38 36z" fill="#f4f1ec" opacity=".92"/><path d="M14 92q-8-16 4-26M106 92q8-16-4-26" stroke="#f4f1ec" stroke-width="11" stroke-linecap="round" opacity=".92"/></svg>
+            </div>
+            <div class="trainer-body">
+              <h3>Arjun Mehta</h3>
+              <p class="trainer-role">Personal Training</p>
+              <p>Transformation specialist. 1-on-1 programs with weekly progress tracking and diet reviews.</p>
+              <div class="trainer-meta"><span class="chip">Body Recomp</span><span class="chip">ACE Certified</span></div>
+            </div>
+          </article>
+          <article class="trainer reveal">
+            <div class="trainer-art a4" aria-hidden="true">
+              <svg viewBox="0 0 120 120" fill="none"><circle cx="60" cy="42" r="17" fill="#f4f1ec" opacity=".92"/><path d="M22 118c3-24 18-36 38-36s35 12 38 36z" fill="#f4f1ec" opacity=".92"/><path d="M14 92q-8-16 4-26M106 92q8-16-4-26" stroke="#f4f1ec" stroke-width="11" stroke-linecap="round" opacity=".92"/></svg>
+            </div>
+            <div class="trainer-body">
+              <h3>Kavita Singh</h3>
+              <p class="trainer-role">Nutrition Coach</p>
+              <p>Builds practical Indian meal plans members actually stick to — no starvation, no fad diets.</p>
+              <div class="trainer-meta"><span class="chip">Sports Nutrition</span><span class="chip">Fat Loss</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RESULTS / TESTIMONIALS ================= -->
+    <section id="results">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="sec-kicker">Member Results</p>
+          <h2>Real People.<br /><span class="accent">Real Transformations.</span></h2>
+          <p>Our members don't just join a gym — they finish what they start.</p>
+        </div>
+        <div class="testi-grid">
+          <article class="testi reveal">
+            <div class="stars" aria-label="5 star rating">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg>
+            </div>
+            <blockquote>"I joined for one month just to try. The coaches fixed my form, made my diet plan, and I never left. Down 14 kilos and deadlifting more than my bodyweight now."</blockquote>
+            <div class="result-strip">
+              <div><b>−14 kg</b><span>Weight</span></div>
+              <div><b>7 months</b><span>Duration</span></div>
+              <div><b>110 kg</b><span>Deadlift</span></div>
+            </div>
+            <div class="testi-who">
+              <span class="avatar">AS</span>
+              <div><b>Aman Saini</b><span>Member since 2025 · Fat loss</span></div>
+            </div>
+          </article>
+          <article class="testi reveal">
+            <div class="stars" aria-label="5 star rating">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg>
+            </div>
+            <blockquote>"As a beginner I was nervous, but Priya ma'am's batch made it fun from day one. I've gained clean muscle and my stamina is on another level."</blockquote>
+            <div class="result-strip">
+              <div><b>+8 kg</b><span>Lean muscle</span></div>
+              <div><b>6 months</b><span>Duration</span></div>
+              <div><b>60 kg</b><span>Bench press</span></div>
+            </div>
+            <div class="testi-who">
+              <span class="avatar">NG</span>
+              <div><b>Neha Gupta</b><span>Member since 2025 · Muscle gain</span></div>
+            </div>
+          </article>
+          <article class="testi reveal">
+            <div class="stars" aria-label="5 star rating">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg>
+            </div>
+            <blockquote>"Best gym in this area, hands down. Equipment is always working, floor is never overcrowded, and Arjun sir tracks my progress every single week."</blockquote>
+            <div class="result-strip">
+              <div><b>−9 kg</b><span>Weight</span></div>
+              <div><b>5 months</b><span>Duration</span></div>
+              <div><b>140 kg</b><span>Squat</span></div>
+            </div>
+            <div class="testi-who">
+              <span class="avatar">VK</span>
+              <div><b>Vikram Khanna</b><span>Member since 2024 · Personal training</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VISIT / TRIAL ================= -->
+    <section class="visit" id="visit">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="sec-kicker">Visit Us</p>
+          <h2>Come See The <span class="accent">Jungle</span></h2>
+          <p>Walk in for a tour, or book your free trial below — we'll keep a trainer free for you.</p>
+        </div>
+        <div class="visit-grid">
+          <div class="info-list reveal">
+            <div class="info-item">
+              <span class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.8"/></svg></span>
+              <div>
+                <h4>Location</h4>
+                <p>Gorilla Gains Gym &amp; Fitness Studio<br />Delhi, India</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+              <div>
+                <h4>Opening Hours</h4>
+                <p>Monday – Saturday: 5:00 AM – 10:00 PM<br />Sunday: 7:00 AM – 12:00 PM</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+              <div>
+                <h4>Call Us</h4>
+                <p><a href="tel:+919266530853">+91 92665 30853</a><br />Tap to call — we usually answer within gym hours.</p>
+              </div>
+            </div>
+            <div class="visit-ctas">
+              <a class="btn btn-wa" href="https://wa.me/919266530853?text=Hi%20Gorilla%20Gains!%20I%20have%20a%20question%20about%20membership." target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.68.31-.25.25-.93.91-.93 2.22 0 1.31.95 2.57 1.09 2.75.13.18 1.88 2.87 4.56 4.03.64.28 1.14.44 1.53.57.64.2 1.23.17 1.69.1.52-.08 1.47-.6 1.8-1.18.33-.58.33-1.07.23-1.18-.1-.1-.23-.16-.48-.28z"/></svg>
+                Chat on WhatsApp
+              </a>
+              <a class="btn btn-ghost" href="tel:+919266530853">Call the Gym</a>
+            </div>
+          </div>
+
+          <form class="trial-card reveal" id="trial">
+            <h3>Book Your <span class="red">Free Trial</span></h3>
+            <p>One full workout + a fitness assessment with a coach. No card, no commitment.</p>
+            <div class="field">
+              <label for="tName">Your name</label>
+              <input id="tName" type="text" name="name" placeholder="e.g. Rahul Verma" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="tGoal">Your goal</label>
+              <select id="tGoal" name="goal">
+                <option>Weight loss</option>
+                <option>Muscle gain</option>
+                <option>Strength &amp; powerlifting</option>
+                <option>General fitness</option>
+                <option>Personal training</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="tTime">Preferred time</label>
+              <select id="tTime" name="time">
+                <option>Morning (5 AM – 10 AM)</option>
+                <option>Afternoon (12 PM – 4 PM)</option>
+                <option>Evening (4 PM – 10 PM)</option>
+              </select>
+            </div>
+            <button class="btn btn-primary" type="submit">Claim Free Trial on WhatsApp</button>
+            <p class="trial-note">Opens WhatsApp with your details pre-filled — just hit send.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <div class="foot-stripe" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="foot-main">
+          <div class="foot-brand">
+            <a class="brand" href="#top">
+              <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6.5 6.5v11M3.5 9v6M17.5 6.5v11M20.5 9v6M6.5 12h11"/></svg>
+              </span>
+              <span>
+                <span class="brand-name">Gorilla <span>Gains</span></span>
+                <span class="brand-sub" style="display:block;">Gym &amp; Fitness Studio</span>
+              </span>
+            </a>
+            <p>Delhi's no-excuses strength &amp; fitness studio. Show up, lift heavy, eat right, repeat.</p>
+          </div>
+          <div class="foot-links">
+            <div>
+              <h5>Explore</h5>
+              <ul>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#pricing">Membership</a></li>
+                <li><a href="#trainers">Trainers</a></li>
+                <li><a href="#results">Member Results</a></li>
+              </ul>
+            </div>
+            <div>
+              <h5>Get Started</h5>
+              <ul>
+                <li><a href="#trial">Book a Free Trial</a></li>
+                <li><a href="tel:+919266530853">Call +91 92665 30853</a></li>
+                <li><a href="https://wa.me/919266530853" target="_blank" rel="noopener">WhatsApp Us</a></li>
+                <li><a href="#visit">Visit the Gym</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="foot-bottom">
+          <p>© 2026 Gorilla Gains · Delhi, India · All rights reserved.</p>
+          <p class="demo-badge">Demo website crafted by <b>Tushar Sharma</b> • @1mxtushar</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a class="wa-float" href="https://wa.me/919266530853?text=Hi%20Gorilla%20Gains!%20I%20want%20to%20know%20more%20about%20membership." target="_blank" rel="noopener" aria-label="Chat with Gorilla Gains on WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.68.31-.25.25-.93.91-.93 2.22 0 1.31.95 2.57 1.09 2.75.13.18 1.88 2.87 4.56 4.03.64.28 1.14.44 1.53.57.64.2 1.23.17 1.69.1.52-.08 1.47-.6 1.8-1.18.33-.58.33-1.07.23-1.18-.1-.1-.23-.16-.48-.28z"/></svg>
+    </a>
+
+    <script>
+      // Mobile menu
+      var menuBtn = document.getElementById('menuBtn');
+      var navLinks = document.getElementById('navLinks');
+      menuBtn.addEventListener('click', function () {
+        var open = navLinks.classList.toggle('open');
+        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      });
+      navLinks.addEventListener('click', function (e) {
+        if (e.target.closest('a')) {
+          navLinks.classList.remove('open');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      // Animated stat counters — final values live in the HTML, so the
+      // numbers are correct with or without this animation.
+      var counters = document.querySelectorAll('[data-count]');
+      var counted = new WeakSet();
+      function animateCount(el) {
+        if (counted.has(el)) return;
+        counted.add(el);
+        var target = parseInt(el.getAttribute('data-count'), 10);
+        el.textContent = '0';
+        var start = null, dur = 1200;
+        function step(ts) {
+          if (!start) start = ts;
+          var p = Math.min((ts - start) / dur, 1);
+          el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))).toLocaleString('en-IN');
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if ('IntersectionObserver' in window && !reduceMotion) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) { animateCount(entry.target); io.unobserve(entry.target); }
+          });
+        }, { threshold: 0.4 });
+        counters.forEach(function (el) { io.observe(el); });
+      }
+
+      // Free trial form -> WhatsApp with pre-filled details
+      document.getElementById('trial').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('tName').value.trim();
+        var goal = document.getElementById('tGoal').value;
+        var time = document.getElementById('tTime').value;
+        var msg = 'Hi Gorilla Gains! I want to book a FREE TRIAL workout.\n\n' +
+                  'Name: ' + (name || '—') + '\n' +
+                  'Goal: ' + goal + '\n' +
+                  'Preferred time: ' + time;
+        window.open('https://wa.me/919266530853?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+      });
+    </script>
+  </body>
+</html>

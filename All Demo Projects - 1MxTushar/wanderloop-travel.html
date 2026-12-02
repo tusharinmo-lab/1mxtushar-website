@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WanderLoop Travel — Curated Trips from Delhi | Itineraries & Custom Travel</title>
+<meta name="description" content="WanderLoop Travel, Karol Bagh New Delhi — curated group departures and fully custom itineraries across India. Ladakh, Kerala, Spiti & more. Plan your trip with us.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0d6e66;--teal-d:#0a4f49;--deep:#0b2b28;--sand:#f4e8d0;--sand2:#efe0c0;--coral:#e86a4a;--gold:#d9a441;--ink:#1d2b29;--muted:#5f7471}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#fbf7ec;color:var(--ink);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;letter-spacing:-.02em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:60;background:rgba(11,43,40,.92);backdrop-filter:blur(12px)}
+.nav-in{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.logo{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.45rem;color:#fff}
+.logo b{color:var(--gold)}
+.links{display:flex;gap:26px;align-items:center}
+.links a{color:#e9f2f0;text-decoration:none;font-weight:600;font-size:.93rem}
+.links a:hover{color:var(--gold)}
+.btn{display:inline-block;padding:13px 30px;border-radius:50px;text-decoration:none;font-weight:700;transition:transform .2s,box-shadow .2s;border:none;cursor:pointer;font-size:.95rem}
+.btn-coral{background:var(--coral);color:#fff;box-shadow:0 10px 26px rgba(232,106,74,.4)}
+.btn-coral:hover{transform:translateY(-2px)}
+.btn-line{border:2px solid #fff;color:#fff;background:transparent}
+.btn-line:hover{background:#fff;color:var(--deep)}
+.hamb{display:none;background:none;border:none;color:#fff;font-size:1.6rem;cursor:pointer}
+.hero{background:radial-gradient(1200px 600px at 50% -10%,#157a6e 0%,var(--deep) 60%),var(--deep);color:#fff;text-align:center;padding:90px 0 70px;position:relative;overflow:hidden}
+.hero:before{content:"✈";position:absolute;font-size:22rem;opacity:.05;top:-40px;left:6%;transform:rotate(-18deg)}
+.hero:after{content:"◍";position:absolute;font-size:14rem;opacity:.06;bottom:-30px;right:8%}
+.hero .pill{display:inline-block;background:rgba(217,164,65,.18);border:1px solid var(--gold);color:var(--gold);padding:7px 20px;border-radius:40px;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:20px}
+.hero h1{font-size:clamp(2.5rem,6vw,4.4rem);line-height:1.05;max-width:18ch;margin:0 auto}
+.hero h1 span{color:var(--gold)}
+.hero p{max-width:56ch;margin:20px auto 30px;color:#cfe0dd;font-size:1.1rem}
+.hero-ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.hero-stats{display:flex;gap:44px;justify-content:center;margin-top:44px;flex-wrap:wrap}
+.hs b{font-family:'Bricolage Grotesque',sans-serif;font-size:1.9rem;color:var(--gold);display:block}
+.hs span{font-size:.85rem;color:#a9c2be}
+.wave{display:block;width:100%;height:60px;background:radial-gradient(1200px 600px at 50% -10%,#157a6e 0%,var(--deep) 60%),var(--deep)}
+.trips{padding:70px 0 30px}
+.sec-head{text-align:center;margin-bottom:40px}
+.sec-head .kicker{color:var(--teal);font-weight:800;text-transform:uppercase;letter-spacing:.2em;font-size:.75rem}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);color:var(--deep)}
+.sec-head p{color:var(--muted);max-width:60ch;margin:10px auto 0}
+.trip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.trip{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 14px 36px rgba(11,43,40,.1);transition:transform .25s}
+.trip:hover{transform:translateY(-7px)}
+.trip-img{height:190px;display:flex;align-items:flex-end;justify-content:space-between;padding:16px;color:#fff;font-weight:700}
+.ti1{background:linear-gradient(140deg,#3a7bd5,#7b5ea7 60%,#e86a4a)}
+.ti2{background:linear-gradient(140deg,#0d6e66,#3fa08c 60%,#d9a441)}
+.ti3{background:linear-gradient(140deg,#5b3a8c,#b04a6e 60%,#e86a4a)}
+.trip-img .days{background:rgba(0,0,0,.4);padding:5px 14px;border-radius:30px;font-size:.78rem}
+.trip-img .from{font-size:.78rem;background:var(--gold);color:#3a2a00;padding:5px 14px;border-radius:30px}
+.trip-body{padding:22px}
+.trip-body h3{font-size:1.3rem;color:var(--deep)}
+.trip-body .route{color:var(--teal);font-weight:600;font-size:.9rem;margin:4px 0 10px}
+.trip-body p{color:var(--muted);font-size:.92rem}
+.trip-foot{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+.trip-foot .p{font-family:'Bricolage Grotesque',sans-serif;font-size:1.35rem;color:var(--deep)}
+.trip-foot .p small{font-size:.75rem;color:var(--muted);font-family:'Inter',sans-serif}
+.trip-foot a{color:var(--coral);font-weight:700;text-decoration:none;font-size:.9rem}
+.planner{background:var(--deep);border-radius:26px;padding:50px;margin:70px 0;color:#fff;position:relative;overflow:hidden}
+.planner:before{content:"";position:absolute;top:-80px;right:-80px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(217,164,65,.35),transparent 70%)}
+.planner h2{font-size:clamp(1.7rem,3.2vw,2.4rem);margin-bottom:8px}
+.planner>p{color:#b9d2ce;margin-bottom:28px;max-width:56ch}
+.pform{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pform input,.pform select{padding:14px 16px;border-radius:12px;border:1px solid #2c524d;background:#103b36;color:#fff;font-family:inherit;font-size:.95rem}
+.pform input::placeholder{color:#7fa09b}
+.pform .full{grid-column:1/-1}
+.pform button{grid-column:1/-1;background:var(--coral);color:#fff;font-weight:800;padding:15px;border:none;border-radius:12px;font-size:1.02rem;cursor:pointer}
+.pform button:hover{background:#d5563a}
+.why{padding:20px 0 70px}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.wc{background:#fff;border-radius:16px;padding:26px 22px;text-align:center;box-shadow:0 10px 26px rgba(11,43,40,.07)}
+.wc .e{font-size:2.1rem}
+.wc h4{font-family:'Bricolage Grotesque',sans-serif;margin:10px 0 6px;color:var(--deep)}
+.wc p{font-size:.88rem;color:var(--muted)}
+.reviews{background:var(--sand);padding:70px 0}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
+.rev{background:#fffdf6;border-radius:18px;padding:28px;border-top:5px solid var(--teal)}
+.rev .st{color:var(--gold);margin-bottom:10px}
+.rev p{font-style:italic;margin-bottom:16px;color:var(--ink)}
+.rev b{color:var(--deep)}
+.rev small{color:var(--muted);display:block}
+.contact{padding:70px 0;text-align:center}
+.contact h2{font-size:clamp(1.8rem,3.4vw,2.5rem);color:var(--deep);margin-bottom:10px}
+.contact p{color:var(--muted);margin-bottom:26px}
+.cbtns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-wa{background:#1faa53;color:#fff;box-shadow:0 10px 26px rgba(31,170,83,.35)}
+.btn-wa:hover{transform:translateY(-2px)}
+footer{background:var(--deep);color:#9dbdb8;padding:36px 0;text-align:center;font-size:.9rem}
+footer .badge{display:inline-block;margin-top:12px;border:1px solid #2c524d;color:#e9f2f0;padding:8px 20px;border-radius:30px;font-size:.82rem}
+@media(max-width:900px){.trip-grid,.rev-grid{grid-template-columns:1fr}.why-grid{grid-template-columns:repeat(2,1fr)}.pform{grid-template-columns:1fr}.links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--deep);flex-direction:column;padding:20px;gap:16px}.links.open{display:flex}.hamb{display:block}nav{position:sticky}}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav-in">
+<div class="logo">Wander<b>Loop</b></div>
+<button class="hamb" id="hamb" aria-label="Menu">☰</button>
+<div class="links" id="links">
+<a href="#trips">Trips</a><a href="#planner">Plan My Trip</a><a href="#why">Why Us</a><a href="#reviews">Reviews</a><a href="#planner" class="btn btn-coral" style="padding:10px 24px">Get Quote</a>
+</div></div></nav>
+
+<header class="hero"><div class="wrap">
+<div class="pill">✦ Curated travel studio · New Delhi</div>
+<h1>Trips you'll <span>retell</span> for the rest of your life.</h1>
+<p>Small-group departures and fully custom itineraries across India — planned by people who've actually been there. Transparent pricing, on-trip support, zero tourist traps.</p>
+<div class="hero-ctas"><a href="#planner" class="btn btn-coral">Plan My Trip — Free</a><a href="#trips" class="btn btn-line">Browse Group Trips</a></div>
+<div class="hero-stats"><div class="hs"><b>4,200+</b><span>happy travellers</span></div><div class="hs"><b>4.9 ★</b><span>Google rating</span></div><div class="hs"><b>60+</b><span>curated routes</span></div><div class="hs"><b>9 yrs</b><span>on the road</span></div></div>
+</div></header>
+
+<section class="trips" id="trips"><div class="wrap">
+<div class="sec-head"><div class="kicker">Upcoming departures</div><h2>Fixed trips, fixed dates, full fun</h2><p>Join a small group (max 14) with a WanderLoop trip leader. Stays, transport, most meals — all sorted.</p></div>
+<div class="trip-grid">
+<div class="trip reveal"><div class="trip-img ti1"><span class="days">6N / 7D</span><span class="from">Leh → Leh</span></div><div class="trip-body"><h3>Ladakh Unfiltered</h3><div class="route">Leh · Nubra · Pangong · Tso Moriri</div><p>High passes, monastery mornings and a night under the clearest sky in India. Oxygen-equipped vehicle throughout.</p><div class="trip-foot"><div class="p">₹24,999 <small>/ person</small></div><a href="#planner">Book seat →</a></div></div></div>
+<div class="trip reveal"><div class="trip-img ti2"><span class="days">4N / 5D</span><span class="from">Kochi → Kochi</span></div><div class="trip-body"><h3>Kerala Slow Drift</h3><div class="route">Kochi · Alleppey · Munnar</div><p>Houseboat night, tea-estate walks and an Ayurvedic massage included. Monsoon departures are pure magic.</p><div class="trip-foot"><div class="p">₹18,499 <small>/ person</small></div><a href="#planner">Book seat →</a></div></div></div>
+<div class="trip reveal"><div class="trip-img ti3"><span class="days">5N / 6D</span><span class="from">Delhi → Delhi</span></div><div class="trip-body"><h3>Spiti Winter Expedition</h3><div class="route">Shimla · Kalpa · Kaza · Key</div><p>Snow leopards, frozen waterfalls and -15°C bragging rights. 4×4 vehicles, heated stays, expert local crew.</p><div class="trip-foot"><div class="p">₹27,999 <small>/ person</small></div><a href="#planner">Book seat →</a></div></div></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="planner reveal" id="planner">
+<h2>🧭 Free trip-planner</h2>
+<p>Tell us where your heart is pointing. A travel designer (a human, promise) will call you within 24 hours with a day-wise plan and honest pricing.</p>
+<form class="pform" id="planform">
+<input type="text" placeholder="Your name" required>
+<input type="tel" placeholder="Phone number" required>
+<select required><option value="">Where to?</option><option>Ladakh</option><option>Kerala</option><option>Spiti</option><option>Rajasthan</option><option>Himachal</option><option>Northeast</option><option>International — Bali / Thailand / Dubai</option><option>Somewhere else (we'll figure it out)</option></select>
+<input type="month" aria-label="Travel month" required>
+<select required><option value="">Travellers</option><option>2</option><option>3–5</option><option>6–10</option><option>10+ (group / corporate)</option></select>
+<select required><option value="">Budget per person</option><option>Under ₹15,000</option><option>₹15,000 – ₹30,000</option><option>₹30,000 – ₹60,000</option><option>₹60,000+</option></select>
+<button type="submit">Get My Free Itinerary →</button>
+</form></div></div></section>
+
+<section class="why" id="why"><div class="wrap">
+<div class="sec-head"><div class="kicker">Why WanderLoop</div><h2>Travel, minus the anxiety</h2></div>
+<div class="why-grid">
+<div class="wc reveal"><div class="e">🛡️</div><h4>On-trip support</h4><p>A real human on WhatsApp throughout your trip, 7 AM – 11 PM.</p></div>
+<div class="wc reveal"><div class="e">💰</div><h4>Honest pricing</h4><p>One quote, itemised. No "optional" costs sprung on day 3.</p></div>
+<div class="wc reveal"><div class="e">🏠</div><h4>Vetted stays</h4><p>Every hotel &amp; homestay personally checked by our team.</p></div>
+<div class="wc reveal"><div class="e">👥</div><h4>Small groups</h4><p>Max 14 travellers. You'll know everyone's name by day two.</p></div>
+</div></div></section>
+
+<section class="reviews" id="reviews"><div class="wrap">
+<div class="sec-head"><div class="kicker">Traveller stories</div><h2>4.9 stars, 900+ Google reviews</h2></div>
+<div class="rev-grid">
+<div class="rev reveal"><div class="st">★★★★★</div><p>"Ladakh with WanderLoop was flawless — oxygen in the car, a leader who knew every dhaba, and Pangong at sunrise. Worth every rupee."</p><b>Priya Nair</b><small>Delhi · Ladakh, June 2026</small></div>
+<div class="rev reveal"><div class="st">★★★★★</div><p>"Planned our honeymoon to Kerala. They rearranged everything around my wife's birthday without us even asking. Class act."</p><b>Arjun &amp; Kavya Mehta</b><small>Gurugram · Kerala, Jan 2026</small></div>
+<div class="rev reveal"><div class="st">★★★★★</div><p>"I've done 4 trips with them now. The Spiti winter run is the most hardcore-beautiful thing I've ever done. Already booked Rajasthan."</p><b>Vikram Singh Rathore</b><small>Noida · Spiti, Feb 2026</small></div>
+</div></div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<h2>Let's plan your next story</h2>
+<p>2nd Floor, 15/7 Ajmal Khan Road, Karol Bagh, New Delhi 110005 · Mon–Sat, 10 AM – 7 PM</p>
+<div class="cbtns"><a class="btn btn-coral" href="tel:+919876543211">📞 +91 98765 43211</a><a class="btn btn-wa" href="https://wa.me/917060398511">💬 WhatsApp Us</a></div>
+</div></section>
+
+<footer><div class="wrap">WanderLoop Travel · Karol Bagh, New Delhi · IATA-accredited partner<br><span class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</span></div></footer>
+
+<script>
+document.getElementById('hamb').addEventListener('click',function(){document.getElementById('links').classList.toggle('open')});
+document.getElementById('planform').addEventListener('submit',function(e){e.preventDefault();this.innerHTML='<div style="text-align:center;padding:20px"><div style="font-size:2.4rem">🗺️</div><h3 style="font-size:1.4rem;margin:10px 0">Request received!</h3><p style="color:#b9d2ce">A travel designer will call you within 24 hours with your free itinerary.</p></div>'});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>

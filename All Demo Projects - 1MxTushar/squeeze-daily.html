@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Squeeze Daily | Juice Bar, Noida</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;line-height:1.6;overflow-x:hidden}
+img{max-width:100%}
+
+body{background:#fbf8ec;color:#233d28}
+.nav{position:sticky;top:0;z-index:50;background:rgba(251,248,236,.94);backdrop-filter:blur(8px);border-bottom:2px solid #b8d94a}
+.nav-inner{max-width:1140px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px}
+.brand{font-family:'Fraunces',serif;font-size:1.5rem;color:#2e7d4f;text-decoration:none;font-weight:700}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{color:#233d28;text-decoration:none;font-size:.92rem;font-weight:600}
+.nav-links a:hover{color:#2e7d4f}
+.btn-nav{background:#2e7d4f;color:#fff!important;padding:9px 20px;border-radius:30px}
+.nav-toggle{display:none;background:none;border:none;font-size:1.6rem;cursor:pointer;color:#233d28}
+.hero{max-width:1140px;margin:0 auto;padding:70px 22px;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.eyebrow{color:#2e7d4f;text-transform:uppercase;letter-spacing:3px;font-size:.78rem;font-weight:800}
+.hero h1{font-family:'Fraunces',serif;font-size:clamp(2.6rem,5.5vw,4.2rem);line-height:1.06;margin:16px 0}
+.hero h1 em{color:#7aa51f;font-style:italic}
+.hero p{color:#55705a;font-size:1.05rem;max-width:44ch}
+.cta-row{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 30px;border-radius:40px;text-decoration:none;font-weight:700;font-size:.95rem}
+.btn-green{background:#2e7d4f;color:#fff;box-shadow:0 12px 26px rgba(46,125,79,.35)}
+.btn-lime{border:2px solid #7aa51f;color:#4c6b12}
+.juice-art{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.glass{border-radius:22px;padding:26px 18px;text-align:center;color:#fff;font-weight:700;box-shadow:0 14px 28px rgba(35,61,40,.18)}
+.glass .e{font-size:2.6rem;display:block;margin-bottom:8px}
+.glass small{display:block;font-weight:500;opacity:.9;font-size:.8rem}
+.g1{background:linear-gradient(135deg,#2e7d4f,#57a773)}
+.g2{background:linear-gradient(135deg,#e8930c,#f5b942)}
+.g3{background:linear-gradient(135deg,#c0392b,#e86a5e)}
+.g4{background:linear-gradient(135deg,#7aa51f,#b8d94a)}
+section{padding:70px 22px}
+.wrap{max-width:1140px;margin:0 auto}
+.sec-title{font-family:'Fraunces',serif;font-size:clamp(1.9rem,4vw,2.7rem);text-align:center}
+.sec-sub{text-align:center;color:#6d8268;max-width:56ch;margin:10px auto 42px}
+.menu{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.jcard{background:#fff;border-radius:20px;padding:26px 24px;border:1px solid #e6e0c8;display:flex;gap:16px;align-items:center}
+.jcard .dot{width:54px;height:54px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font-size:1.6rem;color:#fff}
+.jcard h3{font-size:1.08rem}
+.jcard p{color:#6d8268;font-size:.86rem}
+.jcard .pr{font-weight:800;color:#2e7d4f;font-size:1.1rem;margin-top:4px}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.plan{background:#fff;border-radius:22px;padding:34px 28px;text-align:center;border:2px solid #e6e0c8;position:relative}
+.plan.hot{border-color:#2e7d4f;box-shadow:0 18px 40px rgba(46,125,79,.18)}
+.plan .flag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:#2e7d4f;color:#fff;font-size:.72rem;font-weight:800;padding:6px 18px;border-radius:20px;letter-spacing:1.5px}
+.plan h3{font-family:'Fraunces',serif;font-size:1.4rem}
+.plan .dur{color:#6d8268;font-size:.88rem;margin:4px 0 12px}
+.plan .p{font-size:2.2rem;font-weight:800;color:#2e7d4f;font-family:'Fraunces',serif}
+.plan .per{font-size:.82rem;color:#6d8268}
+.plan ul{list-style:none;margin:18px 0;text-align:left}
+.plan li{padding:7px 0;font-size:.92rem;color:#4c5f4e}
+.plan li::before{content:"\2713  ";color:#2e7d4f;font-weight:800}
+.nutri{background:#2e7d4f;color:#eef4e2;border-radius:24px;padding:50px 40px;text-align:center}
+.nutri h2{font-family:'Fraunces',serif;font-size:clamp(1.7rem,3.4vw,2.3rem);margin-bottom:26px}
+.nutri-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.nstat{background:rgba(255,255,255,.1);border-radius:16px;padding:22px}
+.nstat b{font-size:1.8rem;display:block;color:#d8ec9a;font-family:'Fraunces',serif}
+.nstat span{font-size:.85rem}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about-grid h2{font-family:'Fraunces',serif;font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:14px}
+.about-grid p{color:#55705a;margin-bottom:12px}
+.testis{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.testi{background:#fff;border-radius:18px;padding:26px;border:1px solid #e6e0c8}
+.testi .q{font-style:italic;color:#43563f}
+.testi .who{margin-top:14px;font-weight:700;color:#2e7d4f;font-size:.9rem}
+.contact{background:#233d28;color:#eef4e2;border-radius:28px;margin:0 22px 70px;padding:60px 30px}
+.contact .sec-title{color:#fbf8ec}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;max-width:960px;margin:36px auto 0}
+.contact-card{background:rgba(255,255,255,.07);border:1px solid rgba(184,217,74,.4);border-radius:16px;padding:30px}
+.contact-card h3{color:#b8d94a;margin:14px 0 6px;font-size:1rem}
+.contact-card h3:first-child{margin-top:0}
+.cta-card{text-align:center;display:flex;flex-direction:column;justify-content:center}
+.btn-call{background:#b8d94a;color:#233d28;margin:6px}
+.btn-wa{background:#25d366;color:#0b3d1e;margin:6px}
+.footer{background:#1a2e1f;color:#9db894;text-align:center;padding:26px 20px;font-size:.85rem}
+.footer .badge{color:#d8ec9a;font-weight:600}
+@media(max-width:820px){.hero{grid-template-columns:1fr;text-align:center}.hero p{margin:0 auto}.cta-row{justify-content:center}.menu,.plans,.testis,.about-grid,.contact-grid,.nutri-grid{grid-template-columns:1fr 1fr}.nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fbf8ec;flex-direction:column;padding:18px;gap:16px;border-bottom:2px solid #b8d94a}.nav-links.open{display:flex}.nav-toggle{display:block}.contact{margin:0 12px 50px}}
+@media(max-width:540px){.menu,.plans,.testis,.nutri-grid{grid-template-columns:1fr}}
+.reveal{opacity:0;transform:translateY(24px);transition:all .7s ease}
+.reveal.vis{opacity:1;transform:none}
+
+</style>
+</head>
+<body>
+<nav class="nav "><div class="nav-inner">
+<a class="brand" href="#top">Squeeze Daily</a>
+<button class="nav-toggle" aria-label="Menu">&#9776;</button>
+<div class="nav-links"><a href="#juices">Juices</a><a href="#plans">Plans</a><a href="#about">About</a><a href="#reviews">Reviews</a><a class="btn-nav" href="#contact">Book Now</a></div>
+</div></nav>
+<header class="hero" id="top">
+<div>
+<p class="eyebrow">Cold-pressed &bull; Noida</p>
+<h1>Fresh juice,<br><em>delivered daily.</em></h1>
+<p>No concentrates, no added sugar — just fruit and vegetables pressed every morning and at your doorstep before 8 AM. Subscribe once, glow daily.</p>
+<div class="cta-row"><a class="btn btn-green" href="#plans">Start a Plan</a><a class="btn btn-lime" href="#juices">See Juices</a></div>
+</div>
+<div class="juice-art">
+<div class="glass g1"><span class="e">&#129373;</span>Green Detox<small>kale · apple · ginger</small></div>
+<div class="glass g2"><span class="e">&#127821;</span>Mango Tango<small>alphonso · orange</small></div>
+<div class="glass g3"><span class="e">&#127825;</span>Berry Blast<small>strawberry · beet</small></div>
+<div class="glass g4"><span class="e">&#127819;</span>Citrus Cooler<small>mosambi · mint</small></div>
+</div></header>
+<section id="juices"><div class="wrap">
+<h2 class="sec-title reveal">The Daily Line-up</h2><p class="sec-sub reveal">Pressed between 5–7 AM. Nothing bottled yesterday, ever.</p>
+<div class="menu reveal">
+<div class="jcard"><div class="dot" style="background:#2e7d4f">&#129373;</div><div><h3>Green Detox</h3><p>Kale, apple, cucumber, ginger, lemon</p><div class="pr">&#8377;149</div></div></div>
+<div class="jcard"><div class="dot" style="background:#e8930c">&#127821;</div><div><h3>Mango Tango</h3><p>Alphonso, orange, hint of turmeric</p><div class="pr">&#8377;179</div></div></div>
+<div class="jcard"><div class="dot" style="background:#c0392b">&#127825;</div><div><h3>Berry Beet Blast</h3><p>Strawberry, beetroot, apple, chia</p><div class="pr">&#8377;169</div></div></div>
+<div class="jcard"><div class="dot" style="background:#7aa51f">&#127819;</div><div><h3>Citrus Cooler</h3><p>Mosambi, mint, rock salt, soda option</p><div class="pr">&#8377;129</div></div></div>
+<div class="jcard"><div class="dot" style="background:#8e5a2e">&#129364;</div><div><h3>Carrot Gold</h3><p>Carrot, orange, ginger, amla shot</p><div class="pr">&#8377;139</div></div></div>
+<div class="jcard"><div class="dot" style="background:#4b7d4f">🥥</div><div><h3>Coco Hydrate</h3><p>Tender coconut, pineapple, mint</p><div class="pr">&#8377;159</div></div></div>
+</div></div></section>
+<section id="plans" style="padding-top:0"><div class="wrap">
+<h2 class="sec-title reveal">Subscription Plans</h2><p class="sec-sub reveal">One bottle every morning, 7 days a week. Pause anytime on WhatsApp.</p>
+<div class="plans reveal">
+<div class="plan"><h3>3-Day Reset</h3><p class="dur">Detox kickstart</p><div class="p">&#8377;399</div><p class="per">one-time &bull; 3 bottles</p><ul><li>3 detox juices of your choice</li><li>Free amla wellness shot</li><li>Morning delivery slot</li></ul></div>
+<div class="plan hot"><span class="flag">MOST POPULAR</span><h3>Weekly Glow</h3><p class="dur">7 days of freshness</p><div class="p">&#8377;899</div><p class="per">per week &bull; 7 bottles</p><ul><li>Rotating menu, never repeats</li><li>Free delivery before 8 AM</li><li>Pause / swap on WhatsApp</li></ul></div>
+<div class="plan"><h3>Monthly Ritual</h3><p class="dur">30 days, full commitment</p><div class="p">&#8377;3,299</div><p class="per">per month &bull; 30 bottles</p><ul><li>Everything in Weekly Glow</li><li>Monthly nutrition consult</li><li>2 guest bottles free</li></ul></div>
+</div></div></section>
+<section id="about" style="padding-top:0"><div class="wrap"><div class="nutri reveal">
+<h2>Why cold-pressed?</h2>
+<div class="nutri-grid">
+<div class="nstat"><b>0g</b><span>added sugar, ever</span></div>
+<div class="nstat"><b>5 AM</b><span>press time, daily</span></div>
+<div class="nstat"><b>100%</b><span>fruit &amp; veg, nothing else</span></div>
+<div class="nstat"><b>8 AM</b><span>at your doorstep</span></div>
+</div></div></div></section>
+<section id="reviews"><div class="wrap">
+<h2 class="sec-title reveal">Glowing Reviews</h2><p class="sec-sub reveal">&nbsp;</p>
+<div class="testis reveal">
+<div class="testi"><p class="q">"Two weeks on Weekly Glow and my 4 PM slump is gone. Delivery is scary punctual."</p><p class="who">Rahul Tiwari &#9733;&#9733;&#9733;&#9733;&#9733;</p></div>
+<div class="testi"><p class="q">"Mango Tango in May is the reason I survive Noida summers. No added sugar, all taste."</p><p class="who">Shreya Bose &#9733;&#9733;&#9733;&#9733;&#9733;</p></div>
+<div class="testi"><p class="q">"Paused for a week of travel with one WhatsApp message. This is how subscriptions should work."</p><p class="who">Nikhil Anand &#9733;&#9733;&#9733;&#9733;&#9734;</p></div>
+</div></div></section>
+<section id="contact" class="contact reveal">
+<h2 class="sec-title">Subscribe / Visit the Bar</h2>
+<div class="contact-grid">
+<div class="contact-card">
+<h3>&#128205; Find Us</h3><p>B-7, GIP Mall Road, Sector 62, Noida 201301</p>
+<h3>&#128336; Hours</h3><p>Bar 8:00 AM – 9:00 PM &bull; Deliveries 6:30 – 8:00 AM</p>
+</div>
+<div class="contact-card cta-card">
+<h3>Reserve Your Table</h3>
+<p>Call us or ping us on WhatsApp — we reply within minutes.</p>
+<div class="cta-row">
+<a class="btn btn-call" href="tel:+919899011223">&#128222; +91 98990 11223</a>
+<a class="btn btn-wa" href="https://wa.me/917060398511?text=Hi%20Squeeze%20Daily!%20I%27d%20like%20to%20start%20a%20juice%20plan." target="_blank" rel="noopener">&#128172; WhatsApp Us</a>
+</div></div></div></section><footer class="footer "><p class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</p><p class="fine">&copy; 2026. Demo concept site.</p></footer>
+<script>
+
+document.querySelectorAll('.nav-toggle').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelector('.nav-links').classList.toggle('open');
+  });
+});
+document.querySelectorAll('.nav-links a').forEach(function(a){
+  a.addEventListener('click',function(){document.querySelector('.nav-links').classList.remove('open');});
+});
+var rev=document.querySelectorAll('.reveal');
+function showRev(){rev.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<window.innerHeight-60){e.classList.add('vis');}});}
+window.addEventListener('scroll',showRev);showRev();
+
+</script>
+</body>
+</html>

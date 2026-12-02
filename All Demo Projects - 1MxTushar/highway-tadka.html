@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Highway Tadka | Dhaba, NH-8 Delhi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;line-height:1.6;overflow-x:hidden}
+img{max-width:100%}
+
+body{background:#f6efdd;color:#22201a}
+.nav{position:sticky;top:0;z-index:50;background:#22201a;border-bottom:4px solid #e8a91c}
+.nav-inner{max-width:1140px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:12px 22px}
+.brand{font-family:'Oswald',sans-serif;font-size:1.5rem;color:#e8a91c;text-decoration:none;letter-spacing:1px;font-weight:700}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{color:#f6efdd;text-decoration:none;font-size:.92rem;font-weight:600;letter-spacing:1px}
+.nav-links a:hover{color:#e8a91c}
+.btn-nav{background:#e8a91c;color:#22201a!important;padding:9px 20px;border-radius:6px;font-weight:700}
+.nav-toggle{display:none;background:none;border:none;color:#e8a91c;font-size:1.6rem;cursor:pointer}
+.hero{background:linear-gradient(180deg,rgba(20,18,14,.72),rgba(20,18,14,.55)),repeating-linear-gradient(90deg,#3a2c17 0 60px,#2e2312 60px 120px);color:#f6efdd;text-align:center;padding:100px 22px 90px;position:relative}
+.hero::after{content:"";position:absolute;bottom:0;left:0;right:0;height:14px;background:repeating-linear-gradient(90deg,#e8a91c 0 40px,#22201a 40px 80px)}
+.kicker{display:inline-block;border:2px solid #e8a91c;color:#e8a91c;padding:8px 22px;font-weight:700;letter-spacing:3px;font-size:.8rem;margin-bottom:22px}
+.hero h1{font-family:'Oswald',sans-serif;font-size:clamp(3rem,8vw,5.6rem);line-height:1;letter-spacing:2px;text-transform:uppercase}
+.hero h1 .y{color:#e8a91c}
+.hero p{color:#d8c9a8;max-width:56ch;margin:20px auto 0;font-size:1.05rem}
+.cta-row{display:flex;gap:14px;margin-top:32px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:15px 34px;border-radius:6px;text-decoration:none;font-weight:700;font-size:.95rem;letter-spacing:1px}
+.btn-y{background:#e8a91c;color:#22201a}
+.btn-w{border:2px solid #f6efdd;color:#f6efdd}
+section{padding:70px 22px}
+.wrap{max-width:1140px;margin:0 auto}
+.sec-title{font-family:'Oswald',sans-serif;font-size:clamp(2rem,4.5vw,2.8rem);text-transform:uppercase;letter-spacing:1px;text-align:center}
+.sec-sub{text-align:center;color:#7a6a4d;max-width:56ch;margin:10px auto 42px}
+.thalis{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.thali{background:#fffdf4;border:3px solid #22201a;border-radius:14px;padding:30px 26px;box-shadow:8px 8px 0 #e8a91c;transition:transform .25s}
+.thali:hover{transform:translate(-3px,-3px)}
+.thali .ic{font-size:2.6rem}
+.thali h3{font-family:'Oswald',sans-serif;font-size:1.4rem;letter-spacing:.5px;margin:12px 0 6px;text-transform:uppercase}
+.thali p{color:#6d5f45;font-size:.92rem}
+.thali ul{list-style:none;margin:14px 0}
+.thali li{padding:5px 0;font-size:.9rem;color:#4a4030}
+.thali li::before{content:"\2022  ";color:#e8a91c;font-weight:900}
+.thali .pr{font-family:'Oswald',sans-serif;font-size:1.8rem;color:#b3541e}
+.menu-strip{background:#22201a;color:#f6efdd;border-radius:18px;padding:50px 40px}
+.menu-strip h2{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:1px;color:#e8a91c;text-align:center;font-size:clamp(1.6rem,3.4vw,2.2rem);margin-bottom:30px}
+.dhaba-menu{display:grid;grid-template-columns:1fr 1fr;gap:6px 50px;max-width:860px;margin:0 auto}
+.dm{display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px dashed #5a4c33}
+.dm .nm{font-weight:600}
+.dm .dots{flex:1;border-bottom:2px dotted #5a4c33;transform:translateY(-4px)}
+.dm .pr{font-family:'Oswald',sans-serif;color:#e8a91c;font-size:1.15rem;white-space:nowrap}
+.guide{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.guide h2{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:1px;font-size:clamp(1.8rem,3.6vw,2.4rem);margin-bottom:14px}
+.guide p{color:#6d5f45;margin-bottom:12px}
+.miles{background:#fffdf4;border:3px solid #22201a;border-radius:14px;padding:28px}
+.mile{display:flex;gap:16px;padding:14px 0;border-bottom:1px dashed #d8c9a8;align-items:center}
+.mile:last-child{border:none}
+.mile .km{background:#e8a91c;color:#22201a;font-family:'Oswald',sans-serif;font-weight:700;border-radius:8px;padding:8px 14px;white-space:nowrap}
+.mile p{margin:0;color:#4a4030;font-size:.93rem}
+.testis{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.testi{background:#fffdf4;border:3px solid #22201a;border-radius:14px;padding:26px;box-shadow:6px 6px 0 rgba(34,32,26,.12)}
+.testi .q{font-style:italic;color:#4a4030}
+.testi .who{margin-top:14px;font-weight:700;color:#b3541e;font-size:.9rem}
+.contact{background:#22201a;color:#f6efdd;border-radius:20px;margin:0 22px 70px;padding:60px 30px;border-top:6px solid #e8a91c}
+.contact .sec-title{color:#e8a91c}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;max-width:960px;margin:36px auto 0}
+.contact-card{background:rgba(246,239,221,.06);border:1px solid #5a4c33;border-radius:14px;padding:30px}
+.contact-card h3{color:#e8a91c;margin:14px 0 6px;font-size:1rem;font-family:'Oswald',sans-serif;letter-spacing:1px}
+.contact-card h3:first-child{margin-top:0}
+.contact-card p{color:#d8c9a8}
+.cta-card{text-align:center;display:flex;flex-direction:column;justify-content:center}
+.btn-call{background:#e8a91c;color:#22201a;margin:6px}
+.btn-wa{background:#25d366;color:#0b3d1e;margin:6px}
+.footer{background:#171510;color:#8a7a5c;text-align:center;padding:26px 20px;font-size:.85rem}
+.footer .badge{color:#e8a91c;font-weight:600}
+@media(max-width:820px){.thalis,.testis,.guide,.contact-grid,.dhaba-menu{grid-template-columns:1fr}.nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#22201a;flex-direction:column;padding:18px;gap:16px;border-bottom:4px solid #e8a91c}.nav-links.open{display:flex}.nav-toggle{display:block}.contact{margin:0 12px 50px}}
+.reveal{opacity:0;transform:translateY(24px);transition:all .7s ease}
+.reveal.vis{opacity:1;transform:none}
+
+</style>
+</head>
+<body>
+<nav class="nav "><div class="nav-inner">
+<a class="brand" href="#top">HIGHWAY TADKA</a>
+<button class="nav-toggle" aria-label="Menu">&#9776;</button>
+<div class="nav-links"><a href="#thalis">Thalis</a><a href="#dhmenu">Menu</a><a href="#guide">Find Us</a><a href="#reviews">Reviews</a><a class="btn-nav" href="#contact">Book Now</a></div>
+</div></nav>
+<header class="hero" id="top">
+<span class="kicker">NH-8 &bull; OPEN 24 HOURS</span>
+<h1>Desi food.<br><span class="y">Dhaba soul.</span></h1>
+<p>Butter-drenched parathas, kadhai-fresh curries and chai that never sleeps — the legendary truck-stop feast, 20 minutes from IGI Airport.</p>
+<div class="cta-row"><a class="btn btn-y" href="#thalis">See Thali Specials</a><a class="btn btn-w" href="#guide">Highway Guide</a></div>
+</header>
+<section id="thalis"><div class="wrap">
+<h2 class="sec-title reveal">Thali Specials</h2><p class="sec-sub reveal">Served on steel, eaten with hands, remembered forever.</p>
+<div class="thalis reveal">
+<div class="thali"><div class="ic">&#127869;</div><h3>Grand Trunk Thali</h3><p>Our flagship — a full North Indian spread.</p><ul><li>Dal makhani + shahi paneer</li><li>2 tandoori rotis, jeera rice</li><li>Salad, papad, gulab jamun (2)</li><li>Chaas / lassi included</li></ul><div class="pr">&#8377;249</div></div>
+<div class="thali"><div class="ic">&#128293;</div><h3>Tandoori Night Thali</h3><p>For the kebab-first crowd.</p><ul><li>Chicken tikka (4 pc) / paneer tikka</li><li>Butter naan (2), dal fry</li><li>Onion-mint salad, raita</li><li>Kulfi stick dessert</li></ul><div class="pr">&#8377;299</div></div>
+<div class="thali"><div class="ic">🚚</div><h3>Truck Driver's Thali</h3><p>Maximum food, minimum price. Legend since 1998.</p><ul><li>Rajma-chawal / kadhi-chawal</li><li>4 tandoori rotis, aloo sabzi</li><li>Papad, pickle, onion</li><li>Cutting chai included</li></ul><div class="pr">&#8377;149</div></div>
+</div></div></section>
+<section id="dhmenu" style="padding-top:0"><div class="wrap"><div class="menu-strip reveal">
+<h2>&#127836; Dhaba Classics</h2>
+<div class="dhaba-menu">
+<div class="dm"><span class="nm">Amritsari Kulcha + Chole</span><span class="dots"></span><span class="pr">&#8377;99</span></div>
+<div class="dm"><span class="nm">Butter Chicken + 2 Naan</span><span class="dots"></span><span class="pr">&#8377;249</span></div>
+<div class="dm"><span class="nm">Kadhai Paneer + Tandoori Roti</span><span class="dots"></span><span class="pr">&#8377;199</span></div>
+<div class="dm"><span class="nm">Mutton Rogan Josh + Rice</span><span class="dots"></span><span class="pr">&#8377;299</span></div>
+<div class="dm"><span class="nm">Sarson da Saag + Makki Roti</span><span class="dots"></span><span class="pr">&#8377;179</span></div>
+<div class="dm"><span class="nm">Egg Curry + 2 Paratha</span><span class="dots"></span><span class="pr">&#8377;149</span></div>
+<div class="dm"><span class="nm">Kulhad Chai</span><span class="dots"></span><span class="pr">&#8377;30</span></div>
+<div class="dm"><span class="nm">Sweet Punjabi Lassi</span><span class="dots"></span><span class="pr">&#8377;80</span></div>
+</div></div></div></section>
+<section id="guide"><div class="wrap"><div class="guide">
+<div class="reveal"><h2>Highway Location Guide</h2>
+<p>We're the glowing dhaba you can't miss on NH-8. Look for the yellow board and the smell of desi ghee.</p>
+<p><strong>Landmark:</strong> Right after the Rajokri flyover, Delhi–Gurgaon highway. 500m of free parking for trucks, cars and bikes.</p>
+<p>Coming from IGI Airport? 15 minutes via the service lane. From Gurgaon? We're 10 minutes before the Delhi border.</p></div>
+<div class="miles reveal">
+<div class="mile"><span class="km">0 km</span><p><strong>You are here:</strong> Highway Tadka, NH-8, Rajokri</p></div>
+<div class="mile"><span class="km">8 km</span><p>IGI Airport Terminal 3 — 15 min drive</p></div>
+<div class="mile"><span class="km">12 km</span><p>Gurgaon Cyber City — 12 min drive</p></div>
+<div class="mile"><span class="km">18 km</span><p>Connaught Place — 25 min drive</p></div>
+</div></div></div></section>
+<section id="reviews" style="padding-top:0"><div class="wrap">
+<h2 class="sec-title reveal">Truckers &amp; Travellers Agree</h2><p class="sec-sub reveal">&nbsp;</p>
+<div class="testis reveal">
+<div class="testi"><p class="q">"Stopped for chai at 3 AM, stayed for the butter chicken. The night staff treats you like family."</p><p class="who">Gurpreet Singh &#9733;&#9733;&#9733;&#9733;&#9733;</p></div>
+<div class="testi"><p class="q">"Truck Driver's Thali at &#8377;149 is daylight robbery — in our favour. Huge portions."</p><p class="who">Manoj Yadav &#9733;&#9733;&#9733;&#9733;&#9733;</p></div>
+<div class="testi"><p class="q">"Better than most Delhi restaurants, honest. The tandoor never stops here."</p><p class="who">Deepak Rawat &#9733;&#9733;&#9733;&#9733;&#9734;</p></div>
+</div></div></section>
+<section id="contact" class="contact reveal">
+<h2 class="sec-title">Find Us on the Highway</h2>
+<div class="contact-grid">
+<div class="contact-card">
+<h3>&#128205; Find Us</h3><p>NH-8, Near Rajokri Flyover, New Delhi 110038</p>
+<h3>&#128336; Hours</h3><p>Open 24 hours, all 365 days &bull; Tandoor 11 AM – 11 PM</p>
+</div>
+<div class="contact-card cta-card">
+<h3>Reserve Your Table</h3>
+<p>Call us or ping us on WhatsApp — we reply within minutes.</p>
+<div class="cta-row">
+<a class="btn btn-call" href="tel:+919811033445">&#128222; +91 98110 33445</a>
+<a class="btn btn-wa" href="https://wa.me/917060398511?text=Hi%20Highway%20Tadka!%20Table%20for%20tonight%20please." target="_blank" rel="noopener">&#128172; WhatsApp Us</a>
+</div></div></div></section><footer class="footer "><p class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</p><p class="fine">&copy; 2026. Demo concept site.</p></footer>
+<script>
+
+document.querySelectorAll('.nav-toggle').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelector('.nav-links').classList.toggle('open');
+  });
+});
+document.querySelectorAll('.nav-links a').forEach(function(a){
+  a.addEventListener('click',function(){document.querySelector('.nav-links').classList.remove('open');});
+});
+var rev=document.querySelectorAll('.reveal');
+function showRev(){rev.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<window.innerHeight-60){e.classList.add('vis');}});}
+window.addEventListener('scroll',showRev);showRev();
+
+</script>
+</body>
+</html>

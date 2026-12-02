@@ -1,0 +1,1782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tushar Sharma — Full-Stack Developer | Websites that Win Customers</title>
+  <meta name="description" content="Tushar Sharma builds cinematic, high-converting websites for cafés, salons, clinics and gyms. Online booking, WhatsApp ordering, premium design. Based in Noida, working across India." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMGExNjI4Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA1MGExNCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ieSIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmRmM2QiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZkNjBhIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0idXJsKCNnKSIvPgogIDxjaXJjbGUgY3g9IjUwIiBjeT0iMTQiIHI9IjIuMiIgZmlsbD0iI2ZmZDYwYSIgb3BhY2l0eT0iMC44NSIvPgogIDxjaXJjbGUgY3g9IjE0IiBjeT0iNTAiIHI9IjIuMiIgZmlsbD0iI2ZmZDYwYSIgb3BhY2l0eT0iMC41Ii8+CiAgPGNpcmNsZSBjeD0iNTIiIGN5PSI0OCIgcj0iMS42IiBmaWxsPSIjZmZkNjBhIiBvcGFjaXR5PSIwLjM1Ii8+CiAgPHRleHQgeD0iMzIiIHk9IjQ0IiBmb250LWZhbWlseT0iQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9IjkwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0idXJsKCN5KSI+VDwvdGV4dD4KPC9zdmc+Cg==" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tushar Sharma — Websites that win customers" />
+  <meta property="og:description" content="Full-stack developer crafting premium websites for local businesses. See live demos, pick a plan, WhatsApp me today." />
+  <meta property="og:url" content="https://1mxtushar.online/" />
+  <style>
+/* ==========================================================================
+   1mxtushar.online — Cinematic Glass Portfolio
+   Dark cinematic base #050a14 · electric yellow #ffd60a
+   Full glassmorphism · 3D depth · film grain · dependency-free vanilla
+   ========================================================================== */
+
+:root {
+  --bg: #050a14;
+  --bg-2: #070d1a;
+  --yellow: #ffd60a;
+  --yellow-soft: #ffdf3d;
+  --ink: #f5f8fc;
+  --muted: #a3b3cc;
+  --dim: #64748f;
+
+  --glass-bg: rgba(255, 255, 255, 0.045);
+  --glass-bg-2: rgba(255, 255, 255, 0.07);
+  --glass-border: rgba(255, 255, 255, 0.10);
+  --glass-hi: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+
+  --r-lg: 22px;
+  --r-md: 16px;
+  --r-sm: 12px;
+
+  --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.65;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--yellow); color: #050a14; }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+
+/* ---------- Cinematic atmosphere: grain + vignette (fixed overlays) ---------- */
+.grain {
+  position: fixed;
+  inset: -100px;
+  z-index: 90;
+  pointer-events: none;
+  opacity: 0.055;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: grain-shift 0.9s steps(4) infinite;
+}
+
+@keyframes grain-shift {
+  0% { transform: translate(0, 0); }
+  25% { transform: translate(-30px, 20px); }
+  50% { transform: translate(20px, -30px); }
+  75% { transform: translate(-20px, -20px); }
+  100% { transform: translate(0, 0); }
+}
+
+.vignette {
+  position: fixed;
+  inset: 0;
+  z-index: 89;
+  pointer-events: none;
+  background: radial-gradient(ellipse 120% 90% at 50% 40%, transparent 55%, rgba(0, 0, 0, 0.5) 100%);
+}
+
+/* ---------- Gradient mesh orbs (parallax layers) ---------- */
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  pointer-events: none;
+  will-change: transform;
+}
+
+.orb-yellow {
+  width: 480px; height: 480px;
+  background: radial-gradient(circle, rgba(255, 214, 10, 0.20), transparent 65%);
+}
+
+.orb-blue {
+  width: 560px; height: 560px;
+  background: radial-gradient(circle, rgba(46, 92, 255, 0.16), transparent 65%);
+}
+
+.orb-magenta {
+  width: 420px; height: 420px;
+  background: radial-gradient(circle, rgba(190, 60, 255, 0.12), transparent 65%);
+}
+
+@keyframes orb-drift {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(40px, -50px) scale(1.08); }
+}
+
+.orb { animation: orb-drift 14s ease-in-out infinite; }
+.orb-blue { animation-duration: 18s; animation-delay: -6s; }
+.orb-magenta { animation-duration: 22s; animation-delay: -11s; }
+
+/* ---------- Custom cursor glow (desktop only) ---------- */
+.cursor-dot, .cursor-ring {
+  position: fixed;
+  top: 0; left: 0;
+  z-index: 200;
+  pointer-events: none;
+  border-radius: 50%;
+  display: none;
+}
+
+@media (pointer: fine) {
+  .cursor-dot, .cursor-ring { display: block; }
+}
+
+.cursor-dot {
+  width: 10px; height: 10px;
+  background: var(--yellow);
+  box-shadow: 0 0 18px 4px rgba(255, 214, 10, 0.55);
+  transform: translate(-50%, -50%);
+}
+
+.cursor-ring {
+  width: 38px; height: 38px;
+  border: 1.5px solid rgba(255, 214, 10, 0.5);
+  transform: translate(-50%, -50%);
+  transition: width 0.25s var(--ease), height 0.25s var(--ease), border-color 0.25s;
+}
+
+body.cursor-hover .cursor-ring {
+  width: 58px; height: 58px;
+  border-color: rgba(255, 214, 10, 0.9);
+}
+
+/* ---------- Layout helpers ---------- */
+.container {
+  width: min(1180px, 92%);
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+section { position: relative; padding: 110px 0; overflow: clip; }
+
+/* ---------- Glass primitives ---------- */
+.glass {
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-hi), 0 24px 60px rgba(0, 0, 0, 0.45);
+  border-radius: var(--r-lg);
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 30px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease), background 0.25s;
+  white-space: nowrap;
+  position: relative;
+}
+
+.btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+
+.btn-solid {
+  background: linear-gradient(135deg, var(--yellow-soft), var(--yellow));
+  color: #0a0a0a;
+  box-shadow: 0 10px 34px rgba(255, 214, 10, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.btn-solid:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 16px 44px rgba(255, 214, 10, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.btn-glass {
+  background: rgba(255, 255, 255, 0.06);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 8px 26px rgba(0, 0, 0, 0.35);
+  color: var(--ink);
+}
+
+.btn-glass:hover {
+  transform: translateY(-3px);
+  border-color: rgba(255, 214, 10, 0.55);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 12px 34px rgba(255, 214, 10, 0.18);
+  color: var(--yellow);
+}
+
+.btn:active { transform: translateY(1px) scale(0.99); }
+.btn-sm { padding: 11px 22px; font-size: 0.86rem; }
+
+/* ---------- Nav: floating glass pill ---------- */
+.site-nav {
+  position: fixed;
+  top: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+  width: min(1180px, 94%);
+}
+
+.nav-pill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 12px 10px 20px;
+  border-radius: 999px;
+  background: rgba(8, 14, 26, 0.55);
+  -webkit-backdrop-filter: blur(22px) saturate(1.3);
+  backdrop-filter: blur(22px) saturate(1.3);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 18px 50px rgba(0, 0, 0, 0.5);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 1rem;
+  letter-spacing: 0.01em;
+}
+
+.brand-mark {
+  width: 36px; height: 36px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--yellow-soft), var(--yellow));
+  color: #0a0a0a;
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+  box-shadow: 0 0 26px rgba(255, 214, 10, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.brand small {
+  display: block;
+  font-size: 0.62rem;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  list-style: none;
+}
+
+.nav-links a.nav-item {
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--muted);
+  padding: 9px 15px;
+  border-radius: 999px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.nav-links a.nav-item:hover { color: var(--ink); background: rgba(255, 255, 255, 0.06); }
+
+.nav-links a.nav-item.active {
+  color: var(--yellow);
+  background: rgba(255, 214, 10, 0.10);
+}
+
+.nav-toggle {
+  display: none;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  width: 44px; height: 44px;
+  cursor: pointer;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 20px; height: 2px;
+  background: var(--ink);
+  border-radius: 2px;
+  transition: transform 0.25s var(--ease), opacity 0.25s;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  padding: 150px 0 70px;
+}
+
+.hero .orb-yellow { top: -120px; right: -100px; }
+.hero .orb-blue { bottom: -160px; left: -140px; }
+.hero .orb-magenta { top: 30%; left: 45%; }
+
+/* Floating 3D shapes (pure CSS) */
+.shape {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.shape-ring {
+  width: 130px; height: 130px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  background: linear-gradient(135deg, rgba(255,214,10,0.5), rgba(255,214,10,0.02)) border-box;
+  -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  top: 18%; right: 10%;
+  animation: float-3d 9s ease-in-out infinite;
+  filter: drop-shadow(0 0 24px rgba(255, 214, 10, 0.25));
+}
+
+.shape-shard {
+  width: 90px; height: 90px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.10), rgba(255,255,255,0.01));
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.2), 0 20px 50px rgba(0,0,0,0.4);
+  bottom: 22%; right: 22%;
+  transform: rotate(18deg);
+  animation: float-3d 11s ease-in-out infinite reverse;
+}
+
+.shape-dots {
+  width: 180px; height: 120px;
+  background-image: radial-gradient(rgba(255, 214, 10, 0.35) 1.6px, transparent 2px);
+  background-size: 18px 18px;
+  bottom: 14%; left: 6%;
+  animation: float-3d 13s ease-in-out infinite;
+  opacity: 0.7;
+}
+
+@keyframes float-3d {
+  0%, 100% { transform: translateY(0) rotate(var(--rot, 0deg)); }
+  50% { transform: translateY(-26px) rotate(var(--rot, 0deg)); }
+}
+.shape-shard { --rot: 18deg; }
+
+.hero-inner { position: relative; z-index: 2; text-align: center; }
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--yellow);
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: rgba(255, 214, 10, 0.07);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 214, 10, 0.25);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  margin-bottom: 30px;
+}
+
+.hero-badge .pulse {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--yellow);
+  box-shadow: 0 0 12px var(--yellow);
+  animation: pulse 2.2s infinite;
+}
+
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+/* Giant display type */
+.display-xl {
+  font-weight: 900;
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  font-size: clamp(3.4rem, 15.5vw, 11.5rem);
+}
+
+.display-xl .solid {
+  display: block;
+  background: linear-gradient(180deg, #ffffff 30%, #b9c6dc 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 18px 40px rgba(0, 0, 0, 0.55));
+}
+
+.display-xl .outline {
+  display: block;
+  color: transparent;
+  -webkit-text-stroke: 2px rgba(255, 214, 10, 0.85);
+  text-shadow: 0 0 60px rgba(255, 214, 10, 0.25);
+}
+
+.hero-role {
+  margin-top: 26px;
+  font-size: clamp(0.95rem, 2.4vw, 1.25rem);
+  font-weight: 700;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.hero-role b { color: var(--yellow); font-weight: 800; }
+
+.hero-tagline {
+  max-width: 620px;
+  margin: 22px auto 0;
+  color: var(--muted);
+  font-size: clamp(1rem, 2.2vw, 1.14rem);
+}
+
+.hero-tagline strong { color: var(--ink); }
+
+.hero-ctas {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 38px;
+}
+
+/* Glass stat strip */
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 52px;
+}
+
+.stat-chip {
+  padding: 16px 26px;
+  border-radius: var(--r-md);
+  background: rgba(255, 255, 255, 0.045);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-hi), 0 14px 40px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  min-width: 150px;
+  transition: transform 0.3s var(--ease), border-color 0.3s;
+}
+
+.stat-chip:hover { transform: translateY(-5px); border-color: rgba(255, 214, 10, 0.4); }
+
+.stat-chip b {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: var(--yellow);
+  text-shadow: 0 0 26px rgba(255, 214, 10, 0.4);
+  line-height: 1.15;
+}
+
+.stat-chip span { font-size: 0.78rem; color: var(--muted); letter-spacing: 0.05em; }
+
+.scroll-hint {
+  margin-top: 56px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: var(--dim);
+  font-size: 0.72rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.scroll-hint .mouse {
+  width: 24px; height: 38px;
+  border: 1.5px solid var(--dim);
+  border-radius: 14px;
+  position: relative;
+}
+
+.scroll-hint .mouse::after {
+  content: "";
+  position: absolute;
+  top: 7px; left: 50%;
+  width: 4px; height: 8px;
+  margin-left: -2px;
+  border-radius: 4px;
+  background: var(--yellow);
+  animation: wheel 1.8s infinite;
+}
+
+@keyframes wheel {
+  0% { opacity: 1; transform: translateY(0); }
+  70% { opacity: 0; transform: translateY(12px); }
+  100% { opacity: 0; }
+}
+
+/* ---------- Marquee ---------- */
+.marquee {
+  border-top: 1px solid var(--glass-border);
+  border-bottom: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.02);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  overflow: hidden;
+  padding: 20px 0;
+  position: relative;
+  z-index: 2;
+}
+
+.marquee-track {
+  display: flex;
+  gap: 54px;
+  width: max-content;
+  animation: marquee 26s linear infinite;
+}
+
+.marquee span {
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 54px;
+}
+
+.marquee span i {
+  color: var(--yellow);
+  font-style: normal;
+  text-shadow: 0 0 18px rgba(255, 214, 10, 0.6);
+}
+
+@keyframes marquee {
+  to { transform: translateX(calc(-50% - 27px)); }
+}
+
+/* ---------- Section headings ---------- */
+.section-head { max-width: 660px; margin-bottom: 56px; position: relative; z-index: 2; }
+.section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+
+.kicker {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--yellow);
+  margin-bottom: 16px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: rgba(255, 214, 10, 0.07);
+  border: 1px solid rgba(255, 214, 10, 0.22);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.section-head h2 {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+  margin-bottom: 14px;
+}
+
+.section-head h2 em {
+  font-style: normal;
+  color: var(--yellow);
+  text-shadow: 0 0 40px rgba(255, 214, 10, 0.35);
+}
+
+.section-head p { color: var(--muted); font-size: 1.04rem; }
+
+/* ---------- Services ---------- */
+#services .orb-blue { top: 10%; right: -160px; }
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.service-card {
+  padding: 34px 28px;
+  border-radius: var(--r-lg);
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-hi), 0 20px 50px rgba(0, 0, 0, 0.4);
+  transition: transform 0.35s var(--ease), border-color 0.35s, box-shadow 0.35s;
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 24px; right: 24px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 214, 10, 0.7), transparent);
+  opacity: 0;
+  transition: opacity 0.35s;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  border-color: rgba(255, 214, 10, 0.35);
+  box-shadow: var(--glass-hi), 0 30px 70px rgba(0, 0, 0, 0.55), 0 0 40px rgba(255, 214, 10, 0.08);
+}
+
+.service-card:hover::after { opacity: 1; }
+
+.service-icon {
+  width: 58px; height: 58px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 22px;
+  background: linear-gradient(135deg, rgba(255, 214, 10, 0.18), rgba(255, 214, 10, 0.04));
+  border: 1px solid rgba(255, 214, 10, 0.3);
+  box-shadow: 0 0 30px rgba(255, 214, 10, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.service-icon svg { width: 27px; height: 27px; stroke: var(--yellow); }
+
+.service-card h3 { font-size: 1.1rem; font-weight: 800; margin-bottom: 10px; letter-spacing: -0.01em; }
+.service-card p { font-size: 0.92rem; color: var(--muted); }
+
+/* ---------- Work ---------- */
+#work .orb-magenta { top: 0; left: -120px; }
+#work .orb-yellow { bottom: -80px; right: -120px; opacity: 0.7; }
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  position: relative;
+  z-index: 2;
+  perspective: 1200px;
+}
+
+.demo-card {
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-hi), 0 24px 60px rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.35s, box-shadow 0.35s;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.demo-card:hover {
+  border-color: rgba(255, 214, 10, 0.4);
+  box-shadow: var(--glass-hi), 0 34px 80px rgba(0, 0, 0, 0.6), 0 0 50px rgba(255, 214, 10, 0.10);
+}
+
+.demo-thumb {
+  aspect-ratio: 16 / 9.5;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.demo-thumb::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1.6px);
+  background-size: 20px 20px;
+}
+
+.demo-thumb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 55%, rgba(0, 0, 0, 0.35));
+}
+
+.demo-thumb .initial {
+  font-size: 4.6rem;
+  font-weight: 900;
+  color: rgba(255, 255, 255, 0.95);
+  text-shadow: 0 10px 34px rgba(0, 0, 0, 0.5);
+  position: relative;
+  z-index: 1;
+  transform: translateZ(40px);
+}
+
+.demo-thumb .cat-pill {
+  position: absolute;
+  top: 14px; left: 14px;
+  z-index: 2;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #fff;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.thumb-cafe   { background: linear-gradient(135deg, #7c4a21, #c98a2d 55%, #f2c14e); }
+.thumb-salon  { background: linear-gradient(135deg, #101010, #3a2f12 60%, #c1941f); }
+.thumb-clinic { background: linear-gradient(135deg, #0b3b3b, #14707a 60%, #3ec1c9); }
+.thumb-gym    { background: linear-gradient(135deg, #2b0d0d, #7a1a1a 60%, #e04a35); }
+.thumb-zoca   { background: linear-gradient(135deg, #3b1d5e, #7a2f8f 60%, #e06ba7); }
+
+.demo-body {
+  padding: 26px 26px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+  transform: translateZ(24px);
+}
+
+.demo-body h3 { font-size: 1.14rem; font-weight: 800; letter-spacing: -0.01em; }
+
+.demo-body .loc {
+  font-size: 0.84rem;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.demo-body .loc svg { width: 14px; height: 14px; stroke: var(--yellow); flex-shrink: 0; }
+
+.demo-body p.desc { font-size: 0.9rem; color: var(--muted); flex: 1; }
+.demo-body .btn { margin-top: 10px; align-self: flex-start; }
+
+.work-note {
+  margin-top: 40px;
+  text-align: center;
+  color: var(--muted);
+  position: relative;
+  z-index: 2;
+}
+
+.work-note a { color: var(--yellow); font-weight: 800; text-decoration: none; border-bottom: 1px solid rgba(255, 214, 10, 0.4); }
+.work-note a:hover { border-bottom-color: var(--yellow); }
+
+/* ---------- About ---------- */
+#about .orb-blue { bottom: -100px; right: -140px; }
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 56px;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.about-visual { perspective: 1000px; }
+
+.mono-card {
+  aspect-ratio: 1 / 1;
+  max-width: 400px;
+  margin: 0 auto;
+  border-radius: 28px;
+  background: linear-gradient(150deg, rgba(255,255,255,0.08), rgba(255,255,255,0.015));
+  -webkit-backdrop-filter: blur(24px);
+  backdrop-filter: blur(24px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-hi), 0 30px 80px rgba(0, 0, 0, 0.55), 0 0 80px rgba(255, 214, 10, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  position: relative;
+  overflow: hidden;
+  transform: rotateY(-8deg) rotateX(4deg);
+  transition: transform 0.5s var(--ease);
+}
+
+.about-visual:hover .mono-card { transform: rotateY(0deg) rotateX(0deg); }
+
+.mono-card::before {
+  content: "{ }";
+  position: absolute;
+  font-size: 10rem;
+  font-weight: 900;
+  color: rgba(255, 214, 10, 0.07);
+}
+
+.mono-card .mono {
+  font-size: 5rem;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  background: linear-gradient(135deg, var(--yellow-soft), var(--yellow));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 34px rgba(255, 214, 10, 0.35));
+  position: relative;
+}
+
+.mono-card .handle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: 0.1em;
+  position: relative;
+  padding: 8px 20px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--glass-border);
+}
+
+.about-copy h2 {
+  font-size: clamp(1.9rem, 4.5vw, 2.9rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.about-copy h2 em { font-style: normal; color: var(--yellow); text-shadow: 0 0 40px rgba(255, 214, 10, 0.35); }
+
+.about-copy p { color: var(--muted); margin-bottom: 16px; font-size: 1.03rem; max-width: 34rem; }
+.about-copy p strong { color: var(--ink); }
+
+.stack-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+  list-style: none;
+}
+
+.stack-chips li {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 9px 18px;
+  border-radius: 999px;
+  color: var(--yellow);
+  background: rgba(255, 214, 10, 0.07);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 214, 10, 0.25);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  transition: transform 0.25s var(--ease), box-shadow 0.25s;
+}
+
+.stack-chips li:hover {
+  transform: translateY(-3px);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.15), 0 8px 24px rgba(255, 214, 10, 0.2);
+}
+
+/* ---------- Pricing ---------- */
+#pricing .orb-yellow { top: -60px; left: 50%; margin-left: -240px; opacity: 0.55; }
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  align-items: stretch;
+  position: relative;
+  z-index: 2;
+}
+
+.price-card {
+  border-radius: 24px;
+  padding: 40px 32px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: blur(22px);
+  backdrop-filter: blur(22px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-hi), 0 24px 60px rgba(0, 0, 0, 0.45);
+  transition: transform 0.35s var(--ease), box-shadow 0.35s;
+}
+
+.price-card:hover { transform: translateY(-8px); }
+
+.price-card.featured {
+  background: linear-gradient(170deg, rgba(255, 214, 10, 0.10), rgba(255, 255, 255, 0.03) 60%);
+  border: 1.5px solid rgba(255, 214, 10, 0.55);
+  box-shadow: var(--glass-hi), 0 30px 80px rgba(0, 0, 0, 0.55), 0 0 60px rgba(255, 214, 10, 0.14);
+}
+
+.popular-tag {
+  position: absolute;
+  top: -16px; left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, var(--yellow-soft), var(--yellow));
+  color: #0a0a0a;
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 8px 20px;
+  border-radius: 999px;
+  white-space: nowrap;
+  box-shadow: 0 8px 26px rgba(255, 214, 10, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.price-card h3 {
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.price-card.featured h3 { color: var(--yellow); }
+
+.price { font-size: 2.7rem; font-weight: 900; letter-spacing: -0.03em; line-height: 1.1; }
+.price small { font-size: 1.1rem; font-weight: 700; color: var(--muted); vertical-align: top; }
+.price-sub { font-size: 0.86rem; color: var(--muted); margin: 6px 0 24px; }
+
+.price-card ul { list-style: none; margin-bottom: 30px; flex: 1; }
+
+.price-card ul li {
+  font-size: 0.92rem;
+  color: var(--muted);
+  padding: 10px 0;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.09);
+  display: flex;
+  gap: 11px;
+  align-items: flex-start;
+}
+
+.price-card ul li:last-child { border-bottom: none; }
+
+.price-card ul li svg {
+  width: 17px; height: 17px;
+  stroke: var(--yellow);
+  flex-shrink: 0;
+  margin-top: 4px;
+  filter: drop-shadow(0 0 6px rgba(255, 214, 10, 0.5));
+}
+
+.pricing-note {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.93rem;
+  margin-top: 34px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  z-index: 2;
+  padding: 20px 28px;
+  border-radius: var(--r-md);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--glass-border);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+/* ---------- Contact ---------- */
+#contact .orb-yellow { top: 20%; left: -140px; opacity: 0.6; }
+#contact .orb-blue { bottom: -120px; right: -120px; }
+
+.contact-panel {
+  border-radius: 30px;
+  padding: clamp(44px, 7vw, 90px) clamp(24px, 6vw, 72px);
+  text-align: center;
+  background: linear-gradient(150deg, rgba(255,255,255,0.07), rgba(255,255,255,0.015));
+  -webkit-backdrop-filter: blur(26px);
+  backdrop-filter: blur(26px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-hi), 0 40px 100px rgba(0, 0, 0, 0.6), 0 0 90px rgba(255, 214, 10, 0.05);
+  position: relative;
+  overflow: hidden;
+  z-index: 2;
+}
+
+.contact-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 214, 10, 0.10) 1px, transparent 1.5px);
+  background-size: 26px 26px;
+  mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, black, transparent 75%);
+  pointer-events: none;
+}
+
+.contact-panel h2 {
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.contact-panel h2 span {
+  background: linear-gradient(135deg, var(--yellow-soft), var(--yellow));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 40px rgba(255, 214, 10, 0.35));
+}
+
+.contact-panel .lede {
+  color: var(--muted);
+  max-width: 540px;
+  margin: 0 auto 38px;
+  position: relative;
+  font-size: 1.05rem;
+}
+
+.contact-actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.contact-meta {
+  position: relative;
+  color: var(--muted);
+  font-size: 0.92rem;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+.contact-meta .fine { font-size: 0.8rem; color: var(--dim); }
+
+.social-row {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  margin-top: 24px;
+  position: relative;
+}
+
+.social-row a {
+  width: 48px; height: 48px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  display: grid;
+  place-items: center;
+  transition: transform 0.25s var(--ease), border-color 0.25s, box-shadow 0.25s;
+}
+
+.social-row a:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 214, 10, 0.55);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.2), 0 12px 30px rgba(255, 214, 10, 0.18);
+}
+
+.social-row svg { width: 20px; height: 20px; fill: var(--muted); transition: fill 0.25s; }
+.social-row a:hover svg { fill: var(--yellow); }
+
+/* ---------- Footer ---------- */
+footer {
+  border-top: 1px solid var(--glass-border);
+  padding: 38px 0;
+  background: rgba(3, 6, 12, 0.7);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  position: relative;
+  z-index: 2;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.footer-inner p { font-size: 0.87rem; color: var(--muted); }
+.footer-inner .craft { font-size: 0.78rem; color: var(--dim); }
+.footer-inner .craft b { color: var(--yellow); }
+
+/* ---------- Scroll reveal ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(36px);
+  transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
+  transition-delay: var(--d, 0s);
+}
+
+.reveal.in { opacity: 1; transform: none; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1020px) {
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .work-grid { grid-template-columns: repeat(2, 1fr); }
+  .pricing-grid { grid-template-columns: 1fr; max-width: 500px; margin: 0 auto; }
+  .about-grid { grid-template-columns: 1fr; gap: 48px; }
+  .mono-card { transform: none; }
+}
+
+@media (max-width: 760px) {
+  section { padding: 80px 0; }
+
+  .nav-links {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0; right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    padding: 14px;
+    border-radius: 24px;
+    background: rgba(8, 14, 26, 0.92);
+    -webkit-backdrop-filter: blur(26px);
+    backdrop-filter: blur(26px);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.6);
+    display: none;
+  }
+
+  .nav-links.open { display: flex; }
+
+  .nav-links a.nav-item {
+    display: block;
+    padding: 13px 16px;
+    font-size: 0.98rem;
+  }
+
+  .nav-links .btn { width: 100%; margin-top: 6px; }
+  .nav-toggle { display: flex; }
+
+  .nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav-toggle.open span:nth-child(2) { opacity: 0; }
+  .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  .hero { padding: 130px 0 60px; }
+  .hero-ctas .btn { flex: 1 1 100%; }
+  .stat-chip { flex: 1 1 calc(50% - 14px); min-width: 0; padding: 14px 12px; }
+  .stat-chip b { font-size: 1.35rem; }
+
+  .shape-ring { width: 90px; height: 90px; top: 12%; right: 6%; }
+  .shape-shard { width: 64px; height: 64px; bottom: 26%; right: 10%; }
+  .shape-dots { display: none; }
+
+  .display-xl { font-size: clamp(3rem, 19vw, 5.5rem); }
+}
+
+@media (max-width: 560px) {
+  .services-grid { grid-template-columns: 1fr; }
+  .work-grid { grid-template-columns: 1fr; }
+  .footer-inner { flex-direction: column; text-align: center; }
+}
+
+/* ---------- Reduced motion: keep it calm ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .grain { animation: none; }
+  .orb { animation: none; }
+  .shape { animation: none; }
+  .marquee-track { animation-duration: 60s; }
+  .scroll-hint .mouse::after { animation: none; }
+  .cursor-dot, .cursor-ring { display: none; }
+}
+
+/* Keyboard focus */
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--yellow);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+</style>
+</head>
+<body>
+
+  <!-- Cinematic atmosphere overlays -->
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- ============ FLOATING GLASS NAV ============ -->
+  <div class="site-nav">
+    <div class="nav-pill">
+      <a class="brand" href="#top" aria-label="Tushar Sharma — home">
+        <span class="brand-mark">T</span>
+        <span>Tushar Sharma<small>Full-Stack Developer</small></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="navLinks">
+          <li><a class="nav-item" href="#services">Services</a></li>
+          <li><a class="nav-item" href="#work">Work</a></li>
+          <li><a class="nav-item" href="#about">About</a></li>
+          <li><a class="nav-item" href="#pricing">Pricing</a></li>
+          <li><a class="nav-item" href="#contact">Contact</a></li>
+          <li><a class="btn btn-solid btn-sm" href="https://wa.me/917060398511" target="_blank" rel="noopener">WhatsApp Me</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="orb orb-yellow" data-parallax="0.12" aria-hidden="true"></div>
+      <div class="orb orb-blue" data-parallax="0.2" aria-hidden="true"></div>
+      <div class="orb orb-magenta" data-parallax="0.08" aria-hidden="true"></div>
+      <div class="shape shape-ring" aria-hidden="true"></div>
+      <div class="shape shape-shard" aria-hidden="true"></div>
+      <div class="shape shape-dots" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <span class="hero-badge reveal"><span class="pulse"></span>@1mxtushar · Noida, India</span>
+
+        <h1 class="display-xl reveal" style="--d:0.08s" aria-label="Tushar Sharma">
+          <span class="solid">TUSHAR</span>
+          <span class="outline">SHARMA</span>
+        </h1>
+
+        <p class="hero-role reveal" style="--d:0.16s">Full-Stack <b>Developer</b></p>
+
+        <p class="hero-tagline reveal" style="--d:0.24s">
+          I build <strong>websites that bring customers</strong> to local businesses —
+          cafés, salons, clinics &amp; gyms. Premium design, blazing fast,
+          WhatsApp built right in.
+        </p>
+
+        <div class="hero-ctas reveal" style="--d:0.32s">
+          <a class="btn btn-solid" href="https://wa.me/917060398511" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.2-.7.3-.9.9-1.1 2.2-.2 3.9a11.6 11.6 0 0 0 4.5 4.2c1.7.8 2.4.9 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.1-.5-.2Z"/></svg>
+            WhatsApp Me
+          </a>
+          <a class="btn btn-glass" href="#work">See My Work</a>
+        </div>
+
+        <div class="hero-stats reveal" style="--d:0.4s">
+          <div class="stat-chip"><b>9+</b><span>Demo websites crafted</span></div>
+          <div class="stat-chip"><b>4</b><span>Business categories</span></div>
+          <div class="stat-chip"><b>7-day</b><span>Starter delivery</span></div>
+        </div>
+
+        <div class="scroll-hint reveal" style="--d:0.5s" aria-hidden="true">
+          <div class="mouse"></div>
+          <span>Scroll</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marqueeTrack">
+        <span>Business Websites <i>✦</i> Online Booking <i>✦</i> WhatsApp Ordering <i>✦</i> Website Redesign <i>✦</i>&nbsp;</span>
+        <span>Business Websites <i>✦</i> Online Booking <i>✦</i> WhatsApp Ordering <i>✦</i> Website Redesign <i>✦</i>&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services">
+      <div class="orb orb-blue" data-parallax="0.15" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Services</span>
+          <h2>Everything your business needs to <em>look serious</em> online</h2>
+          <p>No templates that look like everyone else. Each website is designed around your business, your customers, your city.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal" style="--d:0s">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3>Business Websites</h3>
+            <p>Premium, fast-loading websites for cafés, salons, clinics and gyms — designed to turn visitors into paying customers.</p>
+          </article>
+
+          <article class="service-card reveal" style="--d:0.08s">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg>
+            </div>
+            <h3>Online Booking Systems</h3>
+            <p>Let customers book appointments and tables online — no phone-tag, no missed calls, no lost business.</p>
+          </article>
+
+          <article class="service-card reveal" style="--d:0.16s">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </div>
+            <h3>WhatsApp Ordering</h3>
+            <p>Menu, price list and one-tap WhatsApp order buttons — customers message you directly, orders never get lost.</p>
+          </article>
+
+          <article class="service-card reveal" style="--d:0.24s">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M23 6l-9.5 9.5-5 5-5-5 5-5L18 1l5 5z"/><path d="M17.5 3.5l3 3L13 14l-3-3 7.5-7.5z"/></svg>
+            </div>
+            <h3>Website Redesign</h3>
+            <p>Already have an old, slow website? I'll rebuild it into something modern that actually represents your brand.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK / DEMOS ============ -->
+    <section id="work">
+      <div class="orb orb-magenta" data-parallax="0.15" aria-hidden="true"></div>
+      <div class="orb orb-yellow" data-parallax="0.1" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Selected Work</span>
+          <h2>Real demos, built for <em>real businesses</em></h2>
+          <p>Each demo below was crafted for an actual local business — open one and imagine your own business looking this good.</p>
+        </div>
+
+        <div class="work-grid">
+
+          <article class="demo-card tilt reveal" style="--d:0s">
+            <div class="demo-thumb thumb-cafe">
+              <span class="cat-pill">Café</span>
+              <span class="initial">C</span>
+            </div>
+            <div class="demo-body">
+              <h3>The Corner Stop</h3>
+              <p class="loc"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Lajpat Nagar, Delhi</p>
+              <p class="desc">Warm, inviting café site with menu showcase and WhatsApp ordering.</p>
+              <a class="btn btn-glass btn-sm" href="https://1mxtushar.online/demo/the-corner-stop/" target="_blank" rel="noopener">View Live Demo</a>
+            </div>
+          </article>
+
+          <article class="demo-card tilt reveal" style="--d:0.08s">
+            <div class="demo-thumb thumb-salon">
+              <span class="cat-pill">Salon</span>
+              <span class="initial">N</span>
+            </div>
+            <div class="demo-body">
+              <h3>Nawab Men's Hair Creation Salon</h3>
+              <p class="loc"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Sector 20, Noida</p>
+              <p class="desc">Bold black-and-gold salon site with services, pricing and booking CTA.</p>
+              <a class="btn btn-glass btn-sm" href="https://1mxtushar.online/demo/nawab-mens-hair-creation-salon/" target="_blank" rel="noopener">View Live Demo</a>
+            </div>
+          </article>
+
+          <article class="demo-card tilt reveal" style="--d:0.16s">
+            <div class="demo-thumb thumb-clinic">
+              <span class="cat-pill">Clinic</span>
+              <span class="initial">D</span>
+            </div>
+            <div class="demo-body">
+              <h3>Dentoaesthetics</h3>
+              <p class="loc"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Delhi</p>
+              <p class="desc">Clean, trustworthy dental clinic site with treatments and appointment booking.</p>
+              <a class="btn btn-glass btn-sm" href="https://1mxtushar.online/demo/dentoaesthetics/" target="_blank" rel="noopener">View Live Demo</a>
+            </div>
+          </article>
+
+          <article class="demo-card tilt reveal" style="--d:0s">
+            <div class="demo-thumb thumb-gym">
+              <span class="cat-pill">Gym</span>
+              <span class="initial">A</span>
+            </div>
+            <div class="demo-body">
+              <h3>Angrezi Akhada Gym</h3>
+              <p class="loc"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Noida</p>
+              <p class="desc">High-energy gym site with membership plans and online joining flow.</p>
+              <a class="btn btn-glass btn-sm" href="https://1mxtushar.online/demo/angrezi-akhada-gym/" target="_blank" rel="noopener">View Live Demo</a>
+            </div>
+          </article>
+
+          <article class="demo-card tilt reveal" style="--d:0.08s">
+            <div class="demo-thumb thumb-zoca">
+              <span class="cat-pill">Café</span>
+              <span class="initial">Z</span>
+            </div>
+            <div class="demo-body">
+              <h3>ZOCA Cafe</h3>
+              <p class="loc"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Sector 18, Noida</p>
+              <p class="desc">Vibrant café experience with menu highlights and instant WhatsApp orders.</p>
+              <a class="btn btn-glass btn-sm" href="https://1mxtushar.online/demo/zoca-cafe/" target="_blank" rel="noopener">View Live Demo</a>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="work-note reveal">
+          Like what you see? Your business could be next —
+          <a href="https://wa.me/917060398511?text=Hi%20Tushar!%20I%20saw%20your%20demo%20websites%20and%20I%27m%20interested.%20Can%20we%20talk%3F" target="_blank" rel="noopener">message me on WhatsApp</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about">
+      <div class="orb orb-blue" data-parallax="0.12" aria-hidden="true"></div>
+      <div class="container about-grid">
+        <div class="about-visual reveal" aria-hidden="true">
+          <div class="mono-card">
+            <span class="mono">TS</span>
+            <span class="handle">@1mxtushar</span>
+          </div>
+        </div>
+        <div class="about-copy reveal" style="--d:0.12s">
+          <span class="kicker">About Me</span>
+          <h2>Developer by profession, <em>craftsman</em> by passion</h2>
+          <p>
+            I'm <strong>Tushar Sharma</strong>, a full-stack developer based in Noida.
+            By day I build <strong>live-streaming apps</strong> — real-time video, chat,
+            and large-scale backends (my main project is <strong>Lulu Live</strong>).
+          </p>
+          <p>
+            By passion, I build <strong>websites for local businesses</strong>.
+            I love taking a café, salon, clinic or gym with no online presence
+            and giving it a website that genuinely brings in customers.
+          </p>
+          <ul class="stack-chips" aria-label="Tech stack">
+            <li>.NET / ASP.NET</li>
+            <li>Node.js</li>
+            <li>Flutter</li>
+            <li>React Native</li>
+            <li>WebRTC / LiveKit</li>
+            <li>Socket.io</li>
+            <li>SQL</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section id="pricing">
+      <div class="orb orb-yellow" data-parallax="0.1" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="kicker">Pricing</span>
+          <h2>Honest pricing, <em>no surprises</em></h2>
+          <p>Pick a starting point. Final quote is always confirmed after I understand your needs.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card reveal" style="--d:0s">
+            <h3>Starter</h3>
+            <p class="price"><small>₹</small>9,999</p>
+            <p class="price-sub">Perfect for getting online fast</p>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>5-page business website</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Mobile-friendly design</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>WhatsApp contact button</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Google Maps listing</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Delivery in 7 days</li>
+            </ul>
+            <a class="btn btn-glass" href="https://wa.me/917060398511?text=Hi%20Tushar!%20I%27m%20interested%20in%20the%20Starter%20package%20(%E2%82%B99%2C999).%20Can%20we%20discuss%3F" target="_blank" rel="noopener">Choose Starter</a>
+          </article>
+
+          <article class="price-card featured reveal" style="--d:0.1s">
+            <span class="popular-tag">Most Popular</span>
+            <h3>Growth</h3>
+            <p class="price"><small>₹</small>19,999</p>
+            <p class="price-sub">For businesses ready to grow</p>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Everything in Starter</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Online booking system</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>WhatsApp ordering integration</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Menu / price-list pages</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Delivery in 10–14 days</li>
+            </ul>
+            <a class="btn btn-solid" href="https://wa.me/917060398511?text=Hi%20Tushar!%20I%27m%20interested%20in%20the%20Growth%20package%20(%E2%82%B919%2C999).%20Can%20we%20discuss%3F" target="_blank" rel="noopener">Choose Growth</a>
+          </article>
+
+          <article class="price-card reveal" style="--d:0.2s">
+            <h3>Premium</h3>
+            <p class="price"><small>₹</small>34,999</p>
+            <p class="price-sub">The complete digital setup</p>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Everything in Growth</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Admin panel to manage content</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Custom features on request</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Priority support</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Delivery in 14–21 days</li>
+            </ul>
+            <a class="btn btn-glass" href="https://wa.me/917060398511?text=Hi%20Tushar!%20I%27m%20interested%20in%20the%20Premium%20package%20(%E2%82%B934%2C999).%20Can%20we%20discuss%3F" target="_blank" rel="noopener">Choose Premium</a>
+          </article>
+        </div>
+
+        <p class="pricing-note reveal">
+          50% advance to start, 50% on launch. Domain &amp; hosting (~₹2,500/year) billed separately.
+          <strong style="color: var(--ink);">Final quote confirmed after understanding your needs</strong> — every business is different.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact">
+      <div class="orb orb-yellow" data-parallax="0.12" aria-hidden="true"></div>
+      <div class="orb orb-blue" data-parallax="0.18" aria-hidden="true"></div>
+      <div class="container">
+        <div class="contact-panel reveal">
+          <span class="kicker">Contact</span>
+          <h2>Let's build <span>your website</span></h2>
+          <p class="lede">Send me a message with your business name and city — I'll reply with ideas and a free demo concept.</p>
+          <div class="contact-actions">
+            <a class="btn btn-solid" href="https://wa.me/917060398511?text=Hi%20Tushar!%20I%20need%20a%20website%20for%20my%20business." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.2-.7.3-.9.9-1.1 2.2-.2 3.9a11.6 11.6 0 0 0 4.5 4.2c1.7.8 2.4.9 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.1-.5-.2Z"/></svg>
+              WhatsApp Me
+            </a>
+            <a class="btn btn-glass" href="tel:+919456066494">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Call Me
+            </a>
+          </div>
+          <div class="contact-meta">
+            <span>Based in Noida, working with businesses across India</span>
+            <span class="fine">WhatsApp only — messages, no calls · Calls: +91 94560 66494</span>
+          </div>
+          <div class="social-row">
+            <a href="https://www.instagram.com/1mxtushar" target="_blank" rel="noopener" aria-label="Instagram — @1mxtushar">
+              <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3c1.2-.1 1.6-.1 4.8-.1ZM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4Zm5.2-9.4a1.2 1.2 0 1 0 0-2.4 1.2 1.2 0 0 0 0 2.4Z"/></svg>
+            </a>
+            <a href="https://x.com/1MxTushar" target="_blank" rel="noopener" aria-label="X (Twitter) — @1MxTushar">
+              <svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.2l7.3-8.3L1.6 2H8l4.4 5.9L18.9 2Zm-1.1 17.8h1.7L7.1 3.9H5.3l12.5 15.9Z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Tushar Sharma · 1mxtushar.online</p>
+      <p class="craft">Demo websites crafted by <b>Tushar Sharma</b></p>
+    </div>
+  </footer>
+
+  <script>
+/* ==========================================================================
+   1mxtushar.online — interaction layer (vanilla JS, zero dependencies)
+   - Mobile nav toggle
+   - Scroll-reveal animations (IntersectionObserver)
+   - Parallax gradient orbs (rAF, respects reduced motion)
+   - 3D perspective tilt on .tilt cards (fine pointers only)
+   - Custom cursor glow (fine pointers only)
+   - Active nav-link highlighting
+   ========================================================================== */
+(function () {
+  "use strict";
+
+  var prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var finePointer = window.matchMedia("(pointer: fine)").matches;
+
+  /* ---------- Footer year ---------- */
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  /* ---------- Mobile nav ---------- */
+  var toggle = document.getElementById("navToggle");
+  var links = document.getElementById("navLinks");
+  if (toggle && links) {
+    toggle.addEventListener("click", function () {
+      var open = links.classList.toggle("open");
+      toggle.classList.toggle("open", open);
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    });
+    // Close menu when a link is tapped
+    links.addEventListener("click", function (e) {
+      if (e.target.closest("a")) {
+        links.classList.remove("open");
+        toggle.classList.remove("open");
+        toggle.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+
+  /* ---------- Scroll reveal ---------- */
+  var revealEls = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !prefersReduced) {
+    var revealObserver = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("in");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+    );
+    revealEls.forEach(function (el) { revealObserver.observe(el); });
+  } else {
+    // No observer support or reduced motion: show everything
+    revealEls.forEach(function (el) { el.classList.add("in"); });
+  }
+
+  /* ---------- Parallax orbs ---------- */
+  var parallaxEls = Array.prototype.slice.call(
+    document.querySelectorAll("[data-parallax]")
+  );
+  var ticking = false;
+
+  function updateParallax() {
+    var scrollY = window.scrollY || window.pageYOffset;
+    parallaxEls.forEach(function (el) {
+      var speed = parseFloat(el.getAttribute("data-parallax")) || 0.1;
+      // Keep each orb near its anchor: only translate a fraction of scroll
+      var rect = el.parentElement.getBoundingClientRect();
+      var offset = (rect.top + rect.height / 2 - window.innerHeight / 2) * speed;
+      el.style.translate = "0 " + (-offset).toFixed(1) + "px";
+    });
+    ticking = false;
+  }
+
+  if (!prefersReduced && parallaxEls.length) {
+    window.addEventListener(
+      "scroll",
+      function () {
+        if (!ticking) {
+          window.requestAnimationFrame(updateParallax);
+          ticking = true;
+        }
+      },
+      { passive: true }
+    );
+    updateParallax();
+  }
+
+  /* ---------- 3D tilt on demo cards (desktop) ---------- */
+  if (finePointer && !prefersReduced) {
+    var tiltCards = document.querySelectorAll(".tilt");
+    tiltCards.forEach(function (card) {
+      var raf = null;
+
+      card.addEventListener("mousemove", function (e) {
+        var rect = card.getBoundingClientRect();
+        var px = (e.clientX - rect.left) / rect.width - 0.5;   // -0.5 .. 0.5
+        var py = (e.clientY - rect.top) / rect.height - 0.5;
+
+        if (raf) cancelAnimationFrame(raf);
+        raf = requestAnimationFrame(function () {
+          card.style.transform =
+            "perspective(1100px) rotateX(" + (-py * 9).toFixed(2) + "deg)" +
+            " rotateY(" + (px * 11).toFixed(2) + "deg)" +
+            " translateY(-6px)";
+        });
+      });
+
+      card.addEventListener("mouseleave", function () {
+        if (raf) cancelAnimationFrame(raf);
+        card.style.transform = "";
+      });
+    });
+  }
+
+  /* ---------- Custom cursor glow (desktop) ---------- */
+  if (finePointer && !prefersReduced) {
+    var dot = document.getElementById("cursorDot");
+    var ring = document.getElementById("cursorRing");
+    var mx = -100, my = -100, rx = -100, ry = -100;
+
+    document.addEventListener("mousemove", function (e) {
+      mx = e.clientX;
+      my = e.clientY;
+      if (dot) {
+        dot.style.left = mx + "px";
+        dot.style.top = my + "px";
+      }
+    });
+
+    // Ring follows with a soft lag
+    (function followRing() {
+      rx += (mx - rx) * 0.16;
+      ry += (my - ry) * 0.16;
+      if (ring) {
+        ring.style.left = rx + "px";
+        ring.style.top = ry + "px";
+      }
+      requestAnimationFrame(followRing);
+    })();
+
+    // Grow ring over interactive elements
+    document.addEventListener("mouseover", function (e) {
+      if (e.target.closest("a, button, .tilt")) {
+        document.body.classList.add("cursor-hover");
+      }
+    });
+    document.addEventListener("mouseout", function (e) {
+      if (e.target.closest("a, button, .tilt")) {
+        document.body.classList.remove("cursor-hover");
+      }
+    });
+  }
+
+  /* ---------- Active nav link ---------- */
+  var sections = document.querySelectorAll("section[id]");
+  var navItems = document.querySelectorAll(".nav-links a.nav-item");
+  if ("IntersectionObserver" in window && sections.length && navItems.length) {
+    var navObserver = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            var id = entry.target.getAttribute("id");
+            navItems.forEach(function (a) {
+              a.classList.toggle(
+                "active",
+                a.getAttribute("href") === "#" + id
+              );
+            });
+          }
+        });
+      },
+      { rootMargin: "-40% 0px -55% 0px" }
+    );
+    sections.forEach(function (s) { navObserver.observe(s); });
+  }
+})();
+
+</script>
+</body>
+</html>

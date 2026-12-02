@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saffron Trail | Fine Dining, New Delhi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;line-height:1.6;overflow-x:hidden}
+img{max-width:100%}
+
+body{background:#f8f1e5;color:#2b1d14}
+.nav{position:sticky;top:0;z-index:50;background:rgba(43,29,20,.97);backdrop-filter:blur(6px)}
+.nav-inner{max-width:1140px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px}
+.brand{font-family:'Playfair Display',serif;font-size:1.5rem;color:#e8930c;text-decoration:none;font-weight:700;letter-spacing:.5px}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{color:#f3e7d3;text-decoration:none;font-size:.92rem;letter-spacing:.4px}
+.nav-links a:hover{color:#e8930c}
+.btn-nav{background:#e8930c;color:#2b1d14!important;padding:9px 20px;border-radius:30px;font-weight:700}
+.nav-toggle{display:none;background:none;border:none;color:#f3e7d3;font-size:1.6rem;cursor:pointer}
+.hero{max-width:1140px;margin:0 auto;padding:70px 22px 60px;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.eyebrow{color:#b3611a;text-transform:uppercase;letter-spacing:3px;font-size:.78rem;font-weight:700}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.6rem,5.5vw,4.3rem);line-height:1.08;margin:16px 0;color:#2b1d14}
+.hero h1 em{color:#b3611a;font-style:italic}
+.hero p{color:#5d4a38;font-size:1.05rem;max-width:44ch}
+.cta-row{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 30px;border-radius:40px;text-decoration:none;font-weight:700;font-size:.95rem}
+.btn-saffron{background:#e8930c;color:#2b1d14}
+.btn-outline{border:2px solid #2b1d14;color:#2b1d14}
+.plate-wrap{display:flex;justify-content:center}
+.plate{width:min(380px,80vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff8ec 0%,#f3e2c4 35%,#d9a94f 60%,#8a5a1e 100%);position:relative;box-shadow:0 30px 60px rgba(43,29,20,.25)}
+.plate::before{content:"";position:absolute;inset:14%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#c96f2e 0%,#a34a17 55%,#7c3410 100%)}
+.plate::after{content:"\1F372";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:5rem}
+.strip{background:#2b1d14;color:#e8c98a;padding:14px 0;overflow:hidden;white-space:nowrap}
+.strip span{display:inline-block;padding:0 28px;font-family:'Playfair Display',serif;font-style:italic;font-size:1.05rem;animation:marq 22s linear infinite}
+@keyframes marq{to{transform:translateX(-50%)}}
+section{padding:70px 22px}
+.wrap{max-width:1140px;margin:0 auto}
+.sec-title{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,4vw,2.7rem);text-align:center;margin-bottom:8px}
+.sec-sub{text-align:center;color:#7a6350;max-width:56ch;margin:0 auto 40px}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 60px;max-width:900px;margin:0 auto}
+.menu-cat h3{font-family:'Playfair Display',serif;color:#b3611a;font-size:1.3rem;margin:26px 0 6px;border-bottom:1px solid #e2cfae;padding-bottom:8px}
+.dish{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed #e2cfae}
+.dish .nm{font-weight:600}
+.dish .dots{flex:1;border-bottom:2px dotted #cbb28a;transform:translateY(-4px)}
+.dish .pr{font-family:'Playfair Display',serif;font-weight:700;color:#b3611a;white-space:nowrap}
+.dish small{display:block;color:#8a7360;font-weight:400;font-size:.82rem}
+.specials{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:10px}
+.sp-card{background:#fffdf7;border:1px solid #ead9bd;border-radius:16px;padding:28px 24px;text-align:center;box-shadow:0 10px 26px rgba(43,29,20,.07)}
+.sp-card .ic{font-size:2.4rem}
+.sp-card h3{font-family:'Playfair Display',serif;margin:12px 0 8px;font-size:1.25rem}
+.sp-card p{color:#6d5741;font-size:.93rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;background:#fffdf7;border-top:1px solid #ead9bd;border-bottom:1px solid #ead9bd}
+.about h2{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:14px}
+.about p{color:#5d4a38;margin-bottom:12px}
+.chef-badge{background:#2b1d14;color:#e8c98a;border-radius:16px;padding:30px;text-align:center}
+.chef-badge .stars{color:#e8930c;letter-spacing:4px;font-size:1.2rem}
+.chef-badge h3{font-family:'Playfair Display',serif;font-size:1.5rem;margin:10px 0}
+.testis{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.testi{background:#fffdf7;border-radius:16px;padding:26px;border:1px solid #ead9bd}
+.testi .q{font-family:'Playfair Display',serif;font-style:italic;color:#4a3826}
+.testi .who{margin-top:14px;font-weight:700;color:#b3611a;font-size:.9rem}
+.testi .st{color:#e8930c}
+.contact{background:#2b1d14;color:#f3e7d3}
+.contact .sec-title{color:#f8f1e5}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;max-width:960px;margin:0 auto}
+.contact-card{background:rgba(248,241,229,.06);border:1px solid rgba(232,147,12,.35);border-radius:16px;padding:30px}
+.contact-card h3{color:#e8930c;margin:14px 0 6px;font-size:1rem}
+.contact-card h3:first-child{margin-top:0}
+.cta-card{text-align:center;display:flex;flex-direction:column;justify-content:center}
+.btn-call{background:#e8930c;color:#2b1d14;margin:6px}
+.btn-wa{background:#25d366;color:#0b3d1e;margin:6px}
+.footer{background:#1d130c;color:#a98f6d;text-align:center;padding:26px 20px;font-size:.85rem}
+.footer .badge{color:#e8c98a;font-weight:600}
+@media(max-width:820px){.hero{grid-template-columns:1fr;text-align:center}.hero p{margin:0 auto}.cta-row{justify-content:center}.menu-grid,.specials,.testis,.about,.contact-grid{grid-template-columns:1fr}.nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#2b1d14;flex-direction:column;padding:18px;gap:16px}.nav-links.open{display:flex}.nav-toggle{display:block}}
+.reveal{opacity:0;transform:translateY(24px);transition:all .7s ease}
+.reveal.vis{opacity:1;transform:none}
+
+</style>
+</head>
+<body>
+<nav class="nav "><div class="nav-inner">
+<a class="brand" href="#top">Saffron Trail</a>
+<button class="nav-toggle" aria-label="Menu">&#9776;</button>
+<div class="nav-links"><a href="#menu">Menu</a><a href="#specials">Specials</a><a href="#about">About</a><a href="#reviews">Reviews</a><a class="btn-nav" href="#contact">Book Now</a></div>
+</div></nav>
+<header class="hero" id="top">
+<div>
+<p class="eyebrow">Est. 2012 &bull; New Delhi</p>
+<h1>Where every meal is a <em>celebration</em> of flavour</h1>
+<p>Slow-cooked curries, tandoor classics and royal biryanis — served in the heart of Lodhi Road. Dine under warm lights, or let us cater your next big evening.</p>
+<div class="cta-row"><a class="btn btn-saffron" href="#contact">Reserve a Table</a><a class="btn btn-outline" href="#menu">Explore Menu</a></div>
+</div>
+<div class="plate-wrap"><div class="plate"></div></div>
+</header>
+<div class="strip"><span>Butter Chicken &#10022; Dal Makhani &#10022; Hyderabadi Biryani &#10022; Tandoori Nights &#10022; Kesar Kulfi &#10022; Butter Chicken &#10022; Dal Makhani &#10022; Hyderabadi Biryani &#10022; Tandoor Nights &#10022; Kesar Kulfi &#10022;</span></div>
+<section id="menu"><div class="wrap">
+<h2 class="sec-title reveal">The Menu</h2><p class="sec-sub reveal">Recipes guarded for three generations, spices ground fresh every morning.</p>
+<div class="menu-grid reveal">
+<div class="menu-cat"><h3>Starters</h3>
+<div class="dish"><div><span class="nm">Paneer Tikka Angara</span><small>Smoked cottage cheese, mint chutney</small></div><span class="dots"></span><span class="pr">&#8377;375</span></div>
+<div class="dish"><div><span class="nm">Murgh Malai Kebab</span><small>Cream &amp; cheese marinated chicken</small></div><span class="dots"></span><span class="pr">&#8377;395</span></div>
+<div class="dish"><div><span class="nm">Dahi ke Kebab</span><small>Crisped hung curd, Lucknowi style</small></div><span class="dots"></span><span class="pr">&#8377;295</span></div>
+<h3>Mains</h3>
+<div class="dish"><div><span class="nm">Old Delhi Butter Chicken</span><small>Our legendary 48-hour marinade</small></div><span class="dots"></span><span class="pr">&#8377;425</span></div>
+<div class="dish"><div><span class="nm">Rogan Josh</span><small>Slow-braised Kashmiri mutton</small></div><span class="dots"></span><span class="pr">&#8377;450</span></div>
+<div class="dish"><div><span class="nm">Dal Saffron Trail</span><small>24-hour black dal, white butter</small></div><span class="dots"></span><span class="pr">&#8377;325</span></div></div>
+<div class="menu-cat"><h3>Biryani &amp; Breads</h3>
+<div class="dish"><div><span class="nm">Hyderabadi Dum Biryani</span><small>Chicken or veg, mirchi ka salan</small></div><span class="dots"></span><span class="pr">&#8377;395</span></div>
+<div class="dish"><div><span class="nm">Truffle Naan Basket</span><small>Assorted tandoor breads</small></div><span class="dots"></span><span class="pr">&#8377;225</span></div>
+<h3>Desserts</h3>
+<div class="dish"><div><span class="nm">Kesar Rasmalai</span><small>Saffron milk, pistachio dust</small></div><span class="dots"></span><span class="pr">&#8377;245</span></div>
+<div class="dish"><div><span class="nm">Gulab Jamun Cheesecake</span><small>East meets West, baked fresh</small></div><span class="dots"></span><span class="pr">&#8377;295</span></div>
+<div class="dish"><div><span class="nm">Kulfi Falooda</span><small>Traditional, rose syrup</small></div><span class="dots"></span><span class="pr">&#8377;225</span></div></div>
+</div></div></section>
+<section id="specials" style="padding-top:0"><div class="wrap">
+<h2 class="sec-title reveal">Chef's Specials</h2><p class="sec-sub reveal">Limited plates, unlimited love. Ask your server what's on the pass today.</p>
+<div class="specials reveal">
+<div class="sp-card"><div class="ic">&#127860;</div><h3>Sunday Royal Thali</h3><p>Eleven courses on a brass thali — kebabs, curries, breads, desserts. &#8377;899 per guest, Sundays only.</p></div>
+<div class="sp-card"><div class="ic">&#128293;</div><h3>Tandoor Nights</h3><p>Live tandoor counter every Friday &amp; Saturday, 7–11 PM. Skewers straight from clay to plate.</p></div>
+<div class="sp-card"><div class="ic">&#127881;</div><h3>Festive Catering</h3><p>Weddings, Diwali parties, corporate dinners — menus from &#8377;650 per plate, Delhi NCR.</p></div>
+</div></div></section>
+<section id="about" class="about"><div class="wrap" style="display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center" id="about-grid">
+<div class="reveal"><h2>Three generations, one tandoor</h2>
+<p>Saffron Trail began in 2012 as a 12-table room in Lodhi Colony, carrying recipes from our family's Old Delhi kitchen. Today we seat 120 guests — but the dal still simmers for 24 hours, and the spices are still pounded by hand.</p>
+<p>Every plate that leaves our kitchen carries a little of that first tandoor's smoke.</p></div>
+<div class="chef-badge reveal"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><h3>Chef Harpreet Gill</h3><p>18 years across Delhi's finest kitchens. Believes a curry should be heard before it's seen.</p></div>
+</div></section>
+<section id="reviews"><div class="wrap">
+<h2 class="sec-title reveal">Guest Love</h2><p class="sec-sub reveal">4.8 rated across 2,300+ reviews</p>
+<div class="testis reveal">
+<div class="testi"><p class="q">"The butter chicken here ruined every other butter chicken for me. Worth every rupee."</p><p class="who">Rohan Mehta <span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p></div>
+<div class="testi"><p class="q">"Booked for my parents' anniversary — the staff made it feel like a private celebration."</p><p class="who">Priya Nair <span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p></div>
+<div class="testi"><p class="q">"Sunday thali is a marathon of flavour. Come hungry, thank me later."</p><p class="who">Vikram Malhotra <span class="st">&#9733;&#9733;&#9733;&#9733;&#9734;</span></p></div>
+</div></div></section>
+<section id="contact" class="contact reveal">
+<h2 class="sec-title">Visit Us</h2>
+<div class="contact-grid">
+<div class="contact-card">
+<h3>&#128205; Find Us</h3><p>21, Lodhi Road, Near Jor Bagh Metro, New Delhi 110003</p>
+<h3>&#128336; Hours</h3><p>Lunch 12:00–3:30 PM &bull; Dinner 7:00–11:30 PM &bull; Open all days</p>
+</div>
+<div class="contact-card cta-card">
+<h3>Reserve Your Table</h3>
+<p>Call us or ping us on WhatsApp — we reply within minutes.</p>
+<div class="cta-row">
+<a class="btn btn-call" href="tel:+919811045236">&#128222; +91 98110 45236</a>
+<a class="btn btn-wa" href="https://wa.me/917060398511?text=Hi%20Saffron%20Trail!%20I%27d%20like%20to%20reserve%20a%20table." target="_blank" rel="noopener">&#128172; WhatsApp Us</a>
+</div></div></div></section><footer class="footer "><p class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</p><p class="fine">&copy; 2026. Demo concept site.</p></footer>
+<script>
+
+document.querySelectorAll('.nav-toggle').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelector('.nav-links').classList.toggle('open');
+  });
+});
+document.querySelectorAll('.nav-links a').forEach(function(a){
+  a.addEventListener('click',function(){document.querySelector('.nav-links').classList.remove('open');});
+});
+var rev=document.querySelectorAll('.reveal');
+function showRev(){rev.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<window.innerHeight-60){e.classList.add('vis');}});}
+window.addEventListener('scroll',showRev);showRev();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Dr. Shetal Gupta Dental Clinic, Sector 22, Faridabad — gum care, dental implants, invisible aligners, root canal, cosmetic and pediatric dentistry. Advanced Care. Trusted Results." />
+    <link rel="icon" href="data:," />
+    <title>Dr. Shetal Gupta Dental Clinic — Faridabad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --teal-950: #04302c;
+        --teal-900: #064e47;
+        --teal-800: #075e55;
+        --teal-700: #0a6f63;
+        --teal-600: #0e8577;
+        --teal-100: #d7efe9;
+        --teal-50: #eef7f4;
+        --mint: #7fd1bd;
+        --gold: #c9a24b;
+        --ink: #122b28;
+        --ink-soft: #3d5551;
+        --paper: #ffffff;
+        --paper-soft: #f4faf8;
+        --line: #d9e8e3;
+        --wa: #1faa55;
+        --wa-dark: #178a44;
+        --shadow: 0 18px 40px -18px rgba(4, 48, 44, 0.28);
+        --radius: 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --teal-950: #d9f2ec;
+          --ink: #e8f4f1;
+          --ink-soft: #a9c6c0;
+          --paper: #0a201d;
+          --paper-soft: #0e2a26;
+          --line: #1d443d;
+          --teal-50: #0e2a26;
+          --teal-100: #143a34;
+          --shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.6);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+      }
+      body {
+        margin: 0;
+        font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+        color: var(--ink);
+        background: var(--paper);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3 { font-family: "Source Serif 4", Georgia, serif; line-height: 1.15; margin: 0; color: var(--teal-950); }
+      p { margin: 0; }
+      a { color: var(--teal-700); }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Top bar ---------- */
+      .topbar {
+        position: sticky; top: 0; z-index: 50;
+        background: color-mix(in srgb, var(--paper) 92%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .topbar-in { display: flex; align-items: center; gap: 16px; min-height: 64px; }
+      .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; color: var(--ink); min-height: 48px; }
+      .brand-mark {
+        width: 40px; height: 40px; flex: none; border-radius: 12px;
+        background: var(--teal-800); display: grid; place-items: center;
+      }
+      .brand-name { font-family: "Source Serif 4", Georgia, serif; font-weight: 700; font-size: 1.02rem; line-height: 1.2; color: var(--teal-950); }
+      .brand-sub { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal-600); }
+      nav.main { margin-left: auto; display: flex; gap: 4px; }
+      nav.main a {
+        text-decoration: none; color: var(--ink-soft); font-weight: 600; font-size: 0.92rem;
+        padding: 10px 12px; border-radius: 10px; min-height: 44px; display: inline-flex; align-items: center;
+      }
+      nav.main a:hover { color: var(--teal-800); background: var(--teal-50); }
+      .topbar .call-btn { margin-left: 8px; white-space: nowrap; }
+      .call-short { display: none; }
+      @media (max-width: 560px) {
+        .call-num { display: none; }
+        .call-short { display: inline; }
+        .topbar .call-btn { padding: 10px 18px; }
+        .brand-name { font-size: 0.95rem; }
+        .brand-sub { font-size: 0.66rem; }
+      }
+      @media (max-width: 760px) { nav.main { display: none; } .topbar .call-btn { margin-left: auto; } }
+
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+        min-height: 48px; padding: 12px 22px; border-radius: 999px;
+        font-weight: 700; font-size: 0.98rem; text-decoration: none; border: 1px solid transparent;
+        transition: transform 0.15s ease, background 0.15s ease;
+      }
+      .btn:active { transform: scale(0.98); }
+      .btn-teal { background: var(--teal-800); color: #fff; }
+      .btn-teal:hover { background: var(--teal-700); }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { background: var(--wa-dark); }
+      .btn-ghost { background: transparent; color: var(--teal-800); border-color: var(--teal-600); }
+      @media (prefers-color-scheme: dark) { .btn-ghost { color: var(--mint); border-color: var(--mint); } }
+      .btn svg { flex: none; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background:
+          radial-gradient(720px 420px at 88% -10%, var(--teal-100) 0%, transparent 60%),
+          linear-gradient(180deg, var(--teal-50), var(--paper));
+        border-bottom: 1px solid var(--line);
+        overflow: hidden;
+      }
+      .hero-in { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 44px; padding: 56px 0 64px; align-items: center; }
+      @media (max-width: 880px) { .hero-in { grid-template-columns: 1fr; padding: 40px 0 48px; gap: 32px; } }
+      .hero-loc {
+        display: inline-flex; align-items: center; gap: 8px; font-size: 0.82rem; font-weight: 700;
+        letter-spacing: 0.06em; text-transform: uppercase; color: var(--teal-700);
+        background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px;
+      }
+      .hero h1 { font-size: clamp(2.3rem, 5.2vw, 3.6rem); font-weight: 700; margin: 18px 0 6px; }
+      .hero h1 .accent { color: var(--teal-700); }
+      .tagline { font-family: "Source Serif 4", Georgia, serif; font-style: italic; font-size: clamp(1.15rem, 2.4vw, 1.45rem); color: var(--teal-800); margin-bottom: 14px; }
+      @media (prefers-color-scheme: dark) { .tagline { color: var(--mint); } }
+      .hero-lead { color: var(--ink-soft); font-size: 1.05rem; max-width: 34rem; }
+      .cred-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 26px; }
+      .cred {
+        display: inline-flex; align-items: center; gap: 7px; font-size: 0.86rem; font-weight: 700;
+        color: var(--teal-900); background: var(--teal-100); border-radius: 999px; padding: 8px 14px;
+      }
+      @media (prefers-color-scheme: dark) { .cred { color: var(--teal-100); background: var(--teal-800); } }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+      .hero-note { margin-top: 16px; font-size: 0.9rem; color: var(--ink-soft); display: flex; align-items: flex-start; gap: 8px; }
+      .hero-note span:last-child { flex: 1; min-width: 0; }
+      .hero-note .status-dot { margin-top: 6px; }
+      .status-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--wa); flex: none; box-shadow: 0 0 0 4px color-mix(in srgb, var(--wa) 22%, transparent); }
+      .status-dot.closed { background: var(--gold); box-shadow: 0 0 0 4px color-mix(in srgb, var(--gold) 22%, transparent); }
+
+      .hero-art {
+        background: var(--paper); border: 1px solid var(--line); border-radius: 24px;
+        box-shadow: var(--shadow); padding: 14px;
+      }
+      .hero-art svg { display: block; width: 100%; height: auto; border-radius: 16px; }
+      .hero-art figcaption { display: flex; justify-content: space-between; gap: 10px; padding: 12px 6px 4px; font-size: 0.85rem; color: var(--ink-soft); flex-wrap: wrap; }
+      .hero-art figcaption strong { color: var(--ink); }
+
+      /* ---------- Sections ---------- */
+      section { padding: 68px 0; }
+      section.alt { background: var(--paper-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .sec-head { max-width: 640px; margin-bottom: 36px; }
+      .sec-head h2 { font-size: clamp(1.7rem, 3.6vw, 2.3rem); margin-bottom: 10px; }
+      .sec-head p { color: var(--ink-soft); }
+      .sec-rule { width: 52px; height: 4px; border-radius: 4px; background: var(--teal-600); margin-bottom: 18px; }
+
+      /* ---------- Services ---------- */
+      .svc-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+      @media (max-width: 980px) { .svc-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 520px) { .svc-grid { grid-template-columns: 1fr; } }
+      .svc {
+        background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 24px 20px; transition: border-color 0.15s ease, transform 0.15s ease;
+      }
+      section.alt .svc { background: var(--paper); }
+      .svc:hover { border-color: var(--teal-600); transform: translateY(-2px); }
+      .svc-icon {
+        width: 48px; height: 48px; border-radius: 14px; background: var(--teal-50);
+        border: 1px solid var(--line); display: grid; place-items: center; margin-bottom: 14px;
+      }
+      .svc h3 { font-size: 1.12rem; margin-bottom: 7px; }
+      .svc p { font-size: 0.92rem; color: var(--ink-soft); }
+
+      /* ---------- About ---------- */
+      .about-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 44px; align-items: center; }
+      @media (max-width: 880px) { .about-grid { grid-template-columns: 1fr; gap: 28px; } }
+      .doc-card {
+        background: linear-gradient(160deg, var(--teal-900), var(--teal-700));
+        border-radius: 24px; padding: 30px 28px; color: #eafaf5; box-shadow: var(--shadow);
+      }
+      .doc-card .mono {
+        width: 84px; height: 84px; border-radius: 50%; background: rgba(255,255,255,0.12);
+        border: 2px solid rgba(255,255,255,0.35); display: grid; place-items: center;
+        font-family: "Source Serif 4", Georgia, serif; font-size: 1.9rem; font-weight: 700; color: #fff; margin-bottom: 18px;
+      }
+      .doc-card h3 { color: #fff; font-size: 1.5rem; margin-bottom: 4px; }
+      .doc-card .role { color: var(--mint); font-weight: 700; font-size: 0.95rem; margin-bottom: 16px; }
+      .doc-card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 0.95rem; }
+      .doc-card li { display: flex; gap: 10px; align-items: flex-start; }
+      .doc-card li svg { flex: none; margin-top: 3px; }
+      .about-copy h2 { font-size: clamp(1.7rem, 3.6vw, 2.3rem); margin-bottom: 14px; }
+      .about-copy p { color: var(--ink-soft); margin-bottom: 14px; }
+      .about-copy p strong { color: var(--ink); }
+      .about-points { display: grid; gap: 12px; margin-top: 20px; }
+      .about-point { display: flex; gap: 12px; align-items: flex-start; }
+      .about-point .tick {
+        width: 26px; height: 26px; flex: none; border-radius: 50%; background: var(--teal-100);
+        display: grid; place-items: center; margin-top: 2px;
+      }
+      .about-point p { margin: 0; font-size: 0.96rem; }
+      .about-point p b { color: var(--ink); }
+
+      /* ---------- Gallery ---------- */
+      .gal-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+      @media (max-width: 980px) { .gal-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 520px) { .gal-grid { grid-template-columns: 1fr; } }
+      .gal { margin: 0; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: var(--paper); }
+      .gal svg { display: block; width: 100%; height: auto; }
+      .gal figcaption { padding: 13px 16px; font-weight: 700; font-size: 0.92rem; color: var(--ink); display: flex; align-items: center; gap: 8px; }
+      .gal figcaption span { color: var(--teal-600); font-weight: 800; }
+
+      /* ---------- Testimonials ---------- */
+      .testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+      @media (max-width: 880px) { .testi-grid { grid-template-columns: 1fr; } }
+      .testi {
+        background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 24px;
+        display: flex; flex-direction: column; gap: 14px;
+      }
+      .testi .qmark { font-family: "Source Serif 4", Georgia, serif; font-size: 2rem; line-height: 0.6; color: var(--teal-600); }
+      .testi blockquote { margin: 0; font-family: "Source Serif 4", Georgia, serif; font-size: 1.08rem; line-height: 1.5; color: var(--ink); }
+      .testi figcaption { margin-top: auto; font-size: 0.85rem; font-weight: 700; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.05em; }
+
+      /* ---------- Visit ---------- */
+      .visit-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 20px; align-items: stretch; }
+      @media (max-width: 880px) { .visit-grid { grid-template-columns: 1fr; } }
+      .visit-card { background: var(--paper); border: 1px solid var(--line); border-radius: 24px; padding: 30px 28px; }
+      .visit-card h3 { font-size: 1.3rem; margin-bottom: 18px; }
+      .visit-row { display: flex; gap: 14px; padding: 13px 0; border-top: 1px solid var(--line); align-items: flex-start; }
+      .visit-row:first-of-type { border-top: none; padding-top: 0; }
+      .visit-row .ic { width: 40px; height: 40px; flex: none; border-radius: 12px; background: var(--teal-50); border: 1px solid var(--line); display: grid; place-items: center; }
+      .visit-row .lbl { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: var(--teal-700); margin-bottom: 2px; }
+      .visit-row .val { font-weight: 600; color: var(--ink); }
+      .visit-row .val a { color: var(--ink); text-decoration: none; }
+      .visit-row .val a:hover { color: var(--teal-700); text-decoration: underline; }
+      .visit-row .sub { font-size: 0.88rem; color: var(--ink-soft); font-weight: 500; }
+      .hours-card { background: linear-gradient(165deg, var(--teal-900), var(--teal-800)); color: #eafaf5; border: none; }
+      .hours-card h3 { color: #fff; }
+      .hours-line { display: flex; justify-content: space-between; gap: 14px; padding: 12px 0; border-top: 1px solid rgba(255,255,255,0.18); font-size: 0.98rem; }
+      .hours-line:first-of-type { border-top: none; }
+      .hours-line b { color: #fff; font-weight: 700; text-align: right; }
+      .hours-card .note { margin-top: 16px; font-size: 0.9rem; color: var(--mint); }
+      .visit-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+
+      /* ---------- Footer ---------- */
+      footer { background: var(--teal-950); color: #cfe8e1; padding: 40px 0 110px; }
+      @media (prefers-color-scheme: dark) { footer { background: #04150f; } }
+      @media (min-width: 761px) { footer { padding-bottom: 40px; } }
+      .foot-in { display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-start; justify-content: space-between; }
+      footer .f-name { font-family: "Source Serif 4", Georgia, serif; font-size: 1.2rem; font-weight: 700; color: #fff; }
+      footer .f-sub { font-size: 0.9rem; color: #9fc6bb; margin-top: 4px; max-width: 30rem; }
+      footer a { color: #fff; font-weight: 700; text-decoration: none; }
+      footer a:hover { text-decoration: underline; }
+      .badge {
+        margin-top: 28px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.16);
+        font-size: 0.88rem; color: #9fc6bb; text-align: center;
+      }
+
+      /* ---------- Mobile action bar ---------- */
+      .mobile-bar {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: none;
+        background: color-mix(in srgb, var(--paper) 94%, transparent); backdrop-filter: blur(10px);
+        border-top: 1px solid var(--line); padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+        gap: 10px;
+      }
+      .mobile-bar .btn { flex: 1; min-height: 50px; }
+      @media (max-width: 760px) { .mobile-bar { display: flex; } }
+
+      .reveal { opacity: 1; }
+    </style>
+  </head>
+  <body>
+
+    <!-- ======= Top bar ======= -->
+    <header class="topbar">
+      <div class="wrap topbar-in">
+        <a class="brand" href="#top" aria-label="Dr. Shetal Gupta Dental Clinic — home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3.2c-1.5-1.5-3.6-2-5.4-1.3C4.2 2.8 3 5 3.4 7.6c.3 2 1.2 3.4 1.8 5.4.5 1.7.8 4.4 1.2 6.2.2 1 .6 1.8 1.4 1.8 1.3 0 1.3-1.9 1.7-3.2.3-1 .7-1.9 1.5-1.9s1.2.9 1.5 1.9c.4 1.3.4 3.2 1.7 3.2.8 0 1.2-.8 1.4-1.8.4-1.8.7-4.5 1.2-6.2.6-2 1.5-3.4 1.8-5.4.4-2.6-.8-4.8-3.2-5.7C15.6 1.2 13.5 1.7 12 3.2Z" fill="#fff"/></svg>
+          </span>
+          <span>
+            <span class="brand-name">Dr. Shetal Gupta</span><br />
+            <span class="brand-sub">Dental Clinic · Faridabad</span>
+          </span>
+        </a>
+        <nav class="main" aria-label="Main">
+          <a href="#services">Services</a>
+          <a href="#doctor">Doctor</a>
+          <a href="#gallery">Clinic</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#visit">Visit Us</a>
+        </nav>
+        <a class="btn btn-teal call-btn" href="tel:+919899453993">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 3h3l1.5 4.5-2.3 1.7a12.6 12.6 0 0 0 6 6l1.7-2.3L21 14.4v3A2.6 2.6 0 0 1 18.4 20 15.4 15.4 0 0 1 4 5.6 2.6 2.6 0 0 1 6.6 3Z" fill="currentColor"/></svg>
+          <span class="call-num">+91 98994 53993</span><span class="call-short">Call</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ======= Hero ======= -->
+      <div class="hero">
+        <div class="wrap hero-in">
+          <div>
+            <span class="hero-loc">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.6" fill="currentColor"/></svg>
+              Sector 22 · Main Market Road · Faridabad
+            </span>
+            <h1>Dr. Shetal Gupta <span class="accent">Dental Clinic</span></h1>
+            <p class="tagline">Advanced Care. Trusted Results.</p>
+            <p class="hero-lead">Specialist dental care in the heart of Faridabad — from gentle gum treatment and implants to invisible aligners and complete smile makeovers, all under one roof.</p>
+            <div class="cred-row">
+              <span class="cred">BDS · MDS</span>
+              <span class="cred">Periodontist &amp; Oral Implantologist</span>
+              <span class="cred">Haryana State Dental Council Registered</span>
+            </div>
+            <div class="hero-ctas">
+              <a class="btn btn-teal" href="tel:+919899453993">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 3h3l1.5 4.5-2.3 1.7a12.6 12.6 0 0 0 6 6l1.7-2.3L21 14.4v3A2.6 2.6 0 0 1 18.4 20 15.4 15.4 0 0 1 4 5.6 2.6 2.6 0 0 1 6.6 3Z" fill="currentColor"/></svg>
+                Call the Clinic
+              </a>
+              <a class="btn btn-wa" href="https://wa.me/919899453993" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.1.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.3.3.1.5.1.6-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+                WhatsApp Us
+              </a>
+            </div>
+            <p class="hero-note"><span class="status-dot" id="statusDot" aria-hidden="true"></span><span id="statusText">Open today · 10:00 AM – 2:00 PM &amp; 5:00 – 8:00 PM</span></p>
+          </div>
+
+          <figure class="hero-art">
+            <svg viewBox="0 0 520 380" role="img" aria-label="Illustration of a bright, modern dental treatment room">
+              <rect width="520" height="380" rx="16" fill="#eef7f4"/>
+              <rect x="0" y="300" width="520" height="80" fill="#d7efe9"/>
+              <circle cx="440" cy="70" r="46" fill="#fff" opacity="0.85"/>
+              <circle cx="440" cy="70" r="30" fill="#ffe9a8"/>
+              <rect x="36" y="52" width="120" height="86" rx="10" fill="#fff"/>
+              <rect x="48" y="64" width="96" height="62" rx="6" fill="#bfe6da"/>
+              <path d="M48 112c14-12 26-18 40-16 12 2 20 10 32 12 10 2 18-2 24-6v24H48v-14Z" fill="#7fd1bd"/>
+              <!-- dental chair -->
+              <path d="M150 268c30-6 52-22 66-44l14-22c4-6 12-8 18-4l6 4c6 4 8 12 4 18l-16 24c-18 28-48 46-84 52l-8-28Z" fill="#0a6f63"/>
+              <rect x="128" y="286" width="150" height="16" rx="8" fill="#075e55"/>
+              <rect x="176" y="300" width="14" height="34" fill="#064e47"/>
+              <rect x="140" y="332" width="90" height="10" rx="5" fill="#064e47"/>
+              <!-- patient smile arc -->
+              <path d="M196 210c8 10 24 10 32 0" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/>
+              <!-- lamp -->
+              <path d="M330 60v70" stroke="#064e47" stroke-width="7" stroke-linecap="round"/>
+              <path d="M330 128l44 44" stroke="#064e47" stroke-width="7" stroke-linecap="round"/>
+              <ellipse cx="392" cy="188" rx="30" ry="17" transform="rotate(45 392 188)" fill="#c9a24b"/>
+              <circle cx="392" cy="188" r="7" fill="#fff3cf"/>
+              <!-- tooth mascot -->
+              <g transform="translate(398 252)">
+                <path d="M34 6C26-4 10-6 2 2-6 10-4 22 0 32c3 8 5 16 7 24 1 6 3 10 7 10 6 0 6-9 8-15 1-4 3-8 8-8s7 4 8 8c2 6 2 15 8 15 4 0 6-4 7-10 2-8 4-16 7-24 4-10 6-22-2-30C50-6 42 6 34 6Z" fill="#fff" stroke="#0a6f63" stroke-width="3"/>
+                <circle cx="24" cy="26" r="3.4" fill="#064e47"/><circle cx="44" cy="26" r="3.4" fill="#064e47"/>
+                <path d="M26 38c5 5 11 5 16 0" stroke="#064e47" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+                <circle cx="15" cy="34" r="4" fill="#f6c9d4"/><circle cx="53" cy="34" r="4" fill="#f6c9d4"/>
+              </g>
+              <!-- plant -->
+              <rect x="52" y="262" width="34" height="38" rx="6" fill="#c9a24b"/>
+              <path d="M69 262c0-16-8-24-20-28 2 12 8 22 20 28Zm0 0c0-18 8-28 22-32-1 14-7 26-22 32Zm0 0c-1-12 3-22 12-28" stroke="#0a6f63" stroke-width="5" fill="none" stroke-linecap="round"/>
+              <!-- sparkle -->
+              <path d="M300 96l4 10 10 4-10 4-4 10-4-10-10-4 10-4 4-10Z" fill="#0e8577"/>
+              <path d="M120 176l3 8 8 3-8 3-3 8-3-8-8-3 8-3 3-8Z" fill="#7fd1bd"/>
+            </svg>
+            <figcaption>
+              <span><strong>Morning</strong> · 10:00 AM – 2:00 PM</span>
+              <span><strong>Evening</strong> · 5:00 – 8:00 PM</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- ======= Services ======= -->
+      <section id="services">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <div class="sec-rule"></div>
+            <h2>Treatments &amp; Services</h2>
+            <p>Complete dental care for the whole family — planned carefully, explained clearly, and carried out with modern techniques.</p>
+          </div>
+          <div class="svc-grid">
+            <article class="svc reveal">
+              <div class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.2c-1.5-1.5-3.6-2-5.4-1.3C4.2 2.8 3 5 3.4 7.6c.3 2 1.2 3.4 1.8 5.4.5 1.7.8 4.4 1.2 6.2.2 1 .6 1.8 1.4 1.8 1.3 0 1.3-1.9 1.7-3.2.3-1 .7-1.9 1.5-1.9s1.2.9 1.5 1.9c.4 1.3.4 3.2 1.7 3.2.8 0 1.2-.8 1.4-1.8.4-1.8.7-4.5 1.2-6.2.6-2 1.5-3.4 1.8-5.4.4-2.6-.8-4.8-3.2-5.7C15.6 1.2 13.5 1.7 12 3.2Z" stroke="#0a6f63" stroke-width="1.7"/></svg></div>
+              <h3>Gum Care</h3>
+              <p>Specialist periodontal care for bleeding, swollen or receding gums — deep cleaning and gum therapies that protect the foundation of your teeth.</p>
+            </article>
+            <article class="svc reveal">
+              <div class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 3h8M9 3v4l1 2v3l-1 2v3l1 2v2M15 3v4l-1 2v3l1 2v3l-1 2v2" stroke="#0a6f63" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+              <h3>Dental Implants</h3>
+              <p>Permanent, natural-feeling replacements for missing teeth, placed by an oral implantologist so you can eat, speak and smile with confidence.</p>
+            </article>
+            <article class="svc reveal">
+              <div class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="#0a6f63" stroke-width="1.7"/><path d="M16 16l5 5M11 8v3l2.2 2.2" stroke="#0a6f63" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+              <h3>Advanced Treatments</h3>
+              <p>Comprehensive diagnosis and advanced restorative procedures for complex dental problems, using up-to-date clinical techniques.</p>
+            </article>
+            <article class="svc reveal">
+              <div class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20.5S4 15.4 4 9.6A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8 2.6c0 5.8-8 10.9-8 10.9Z" stroke="#0a6f63" stroke-width="1.7" stroke-linejoin="round"/></svg></div>
+              <h3>Pediatric Dental Care</h3>
+              <p>Friendly, gentle dentistry for children — first check-ups, cavity care and habit guidance in a calm setting that puts young patients at ease.</p>
+            </article>
+            <article class="svc reveal">
+              <div class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 14c2.5 3.4 5.2 5 8 5s5.5-1.6 8-5" stroke="#0a6f63" stroke-width="1.7" stroke-linecap="round"/><path d="M6 5l1.2 2.8L10 9l-2.8 1.2L6 13 4.8 10.2 2 9l2.8-1.2L6 5Zm12.5 1 0.9 2.1L21.5 9l-2.1.9L18.5 12l-.9-2.1L15.5 9l2.1-.9.9-2.1Z" fill="#0a6f63"/></svg></div>
+              <h3>Smile Makeovers</h3>
+              <p>A personalised plan combining whitening, shaping and restorative work to redesign your smile — natural-looking, never overdone.</p>
+            </article>
+            <article class="svc reveal">
+              <div class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 15c3-2.2 6-3.3 9-3.3s6 1.1 9 3.3M3 15c2 3 5 4.6 9 4.6s7-1.6 9-4.6M6.5 11.5v6M12 11.7v7M17.5 11.5v6" stroke="#0a6f63" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+              <h3>Invisible Aligners</h3>
+              <p>Straighten your teeth discreetly with clear aligners, planned from a precise intraoral digital scan — no messy impressions, no visible braces.</p>
+            </article>
+            <article class="svc reveal">
+              <div class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="#0a6f63" stroke-width="1.7"/><path d="M8.5 13.5c1 1.6 2.1 2.4 3.5 2.4s2.5-.8 3.5-2.4M9 9.2h.01M15 9.2h.01" stroke="#0a6f63" stroke-width="1.9" stroke-linecap="round"/></svg></div>
+              <h3>Cosmetic Dentistry</h3>
+              <p>Veneers, bonding and professional whitening to correct chips, stains and gaps — small changes that make a big difference to your smile.</p>
+            </article>
+            <article class="svc reveal">
+              <div class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.2c-1.5-1.5-3.6-2-5.4-1.3C4.2 2.8 3 5 3.4 7.6c.3 2 1.2 3.4 1.8 5.4.5 1.7.8 4.4 1.2 6.2.2 1 .6 1.8 1.4 1.8 1.3 0 1.3-1.9 1.7-3.2.3-1 .7-1.9 1.5-1.9s1.2.9 1.5 1.9c.4 1.3.4 3.2 1.7 3.2.8 0 1.2-.8 1.4-1.8.4-1.8.7-4.5 1.2-6.2.6-2 1.5-3.4 1.8-5.4.4-2.6-.8-4.8-3.2-5.7C15.6 1.2 13.5 1.7 12 3.2Z" stroke="#0a6f63" stroke-width="1.7"/><path d="M12 8v6M9.5 17.5c.8-1 1.6-1 2.5 0 .9-1 1.7-1 2.5 0" stroke="#0a6f63" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+              <h3>Root Canal Treatment</h3>
+              <p>Gentle, precise root canal therapy that relieves tooth pain and saves your natural tooth, finished with a strong, well-fitted restoration.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======= About the doctor ======= -->
+      <section id="doctor" class="alt">
+        <div class="wrap about-grid">
+          <div class="doc-card reveal">
+            <div class="mono" aria-hidden="true">SG</div>
+            <h3>Dr. Shetal Gupta</h3>
+            <p class="role">Periodontist &amp; Oral Implantologist</p>
+            <ul>
+              <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke="#7fd1bd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>BDS, MDS — qualified in dentistry with a master's specialisation</li>
+              <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke="#7fd1bd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Specialist in periodontics — expert care for gums and the supporting structures of the teeth</li>
+              <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke="#7fd1bd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Oral implantologist — dental implant treatment at the clinic</li>
+              <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke="#7fd1bd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Registered with the Haryana State Dental Council</li>
+            </ul>
+          </div>
+          <div class="about-copy reveal">
+            <div class="sec-rule"></div>
+            <h2>Meet Your Doctor</h2>
+            <p>At Dr. Shetal Gupta Dental Clinic, your treatment is led personally by <strong>Dr. Shetal Gupta (BDS, MDS)</strong> — a <strong>Periodontist &amp; Oral Implantologist</strong> registered with the Haryana State Dental Council.</p>
+            <p>Her specialisation means the clinic goes deeper than routine dentistry: healthy gums are the foundation of every lasting result, whether the goal is saving a painful tooth with a root canal, replacing a missing one with an implant, or quietly straightening a smile with invisible aligners planned on a digital scan.</p>
+            <div class="about-points">
+              <div class="about-point">
+                <span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke="#0a6f63" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <p><b>Specialist-led care.</b> Gum and implant treatment by a trained periodontist — not a generalist add-on.</p>
+              </div>
+              <div class="about-point">
+                <span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke="#0a6f63" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <p><b>Digital-first planning.</b> Intraoral digital scanning for accurate, comfortable aligner and restoration work.</p>
+              </div>
+              <div class="about-point">
+                <span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke="#0a6f63" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <p><b>Care for every age.</b> From a child's first check-up to complete smile makeovers for adults.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======= Gallery (SVG art only) ======= -->
+      <section id="gallery">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <div class="sec-rule"></div>
+            <h2>Inside the Clinic</h2>
+            <p>A calm, modern space in Sector 22's Main Market — designed around patient comfort and precise, digital dentistry.</p>
+          </div>
+          <div class="gal-grid">
+            <figure class="gal reveal">
+              <svg viewBox="0 0 300 210" role="img" aria-label="Illustration of the treatment suite">
+                <rect width="300" height="210" fill="#eef7f4"/><rect y="160" width="300" height="50" fill="#d7efe9"/>
+                <rect x="24" y="30" width="86" height="60" rx="8" fill="#fff"/><rect x="33" y="39" width="68" height="42" rx="5" fill="#bfe6da"/>
+                <path d="M84 148c18-4 30-13 38-26l8-12c2.4-3.6 7-4.8 10.6-2.4l3.4 2.3c3.6 2.4 4.7 7.2 2.4 10.8l-9.4 14.2c-10.6 16-28 26.4-49 30.4l-4-17.3Z" fill="#0a6f63"/>
+                <rect x="70" y="160" width="86" height="10" rx="5" fill="#075e55"/><rect x="98" y="169" width="9" height="20" fill="#064e47"/><rect x="76" y="188" width="54" height="7" rx="3.5" fill="#064e47"/>
+                <path d="M196 26v44" stroke="#064e47" stroke-width="5" stroke-linecap="round"/><path d="M196 68l26 26" stroke="#064e47" stroke-width="5" stroke-linecap="round"/>
+                <ellipse cx="232" cy="104" rx="19" ry="10.5" transform="rotate(45 232 104)" fill="#c9a24b"/><circle cx="232" cy="104" r="4.4" fill="#fff3cf"/>
+                <path d="M256 44l2.6 6.4L265 53l-6.4 2.6L256 62l-2.6-6.4L247 53l6.4-2.6L256 44Z" fill="#0e8577"/>
+              </svg>
+              <figcaption><span>01</span> Treatment Suite</figcaption>
+            </figure>
+            <figure class="gal reveal">
+              <svg viewBox="0 0 300 210" role="img" aria-label="Illustration of a dental implant">
+                <rect width="300" height="210" fill="#eef7f4"/>
+                <circle cx="150" cy="105" r="72" fill="#fff"/>
+                <circle cx="150" cy="105" r="72" fill="none" stroke="#d7efe9" stroke-width="2"/>
+                <path d="M118 62c6-8 18-9 24-3 4 4 12 4 16 0 6-6 18-5 24 3 6 7 4 16 1 24-2 6-4 12-5 18-.6 4-1.6 7-4.6 7-4.4 0-4.4-6.4-5.7-10.7-1-3.4-2.4-6.4-5.3-6.4s-4.3 3-5.3 6.4c-1.3 4.3-1.3 10.7-5.7 10.7-3 0-4-3-4.6-7-1-6-3-12-5-18-3-8-5-17 1-24Z" fill="#fff" stroke="#0a6f63" stroke-width="3"/>
+                <rect x="140" y="118" width="20" height="9" rx="3" fill="#c9a24b"/>
+                <path d="M143 127h14l-1.6 10h-10.8L143 127Zm1.2 12h11.6l-1.4 9h-8.8l-1.4-9Zm1.2 11h9.2l-2 9.5c-.3 1.6-4.9 1.6-5.2 0l-2-9.5Z" fill="#0e8577"/>
+                <path d="M64 66l2.2 5.4L71.6 73.6l-5.4 2.2L64 81.2l-2.2-5.4-5.4-2.2 5.4-2.2L64 66Zm172 74 2.2 5.4 5.4 2.2-5.4 2.2-2.2 5.4-2.2-5.4-5.4-2.2 5.4-2.2 2.2-5.4Z" fill="#7fd1bd"/>
+              </svg>
+              <figcaption><span>02</span> Implant Dentistry</figcaption>
+            </figure>
+            <figure class="gal reveal">
+              <svg viewBox="0 0 300 210" role="img" aria-label="Illustration of a digital intraoral scan">
+                <rect width="300" height="210" fill="#eef7f4"/>
+                <rect x="52" y="34" width="150" height="106" rx="10" fill="#064e47"/>
+                <rect x="62" y="44" width="130" height="76" rx="6" fill="#0e8577"/>
+                <path d="M76 96c10-14 24-20 38-16 10 3 16 10 26 12 8 1.6 16-1 24-6" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+                <circle cx="96" cy="66" r="4" fill="#7fd1bd"/><circle cx="128" cy="58" r="4" fill="#7fd1bd"/><circle cx="158" cy="70" r="4" fill="#7fd1bd"/>
+                <rect x="72" y="128" width="52" height="5" rx="2.5" fill="#7fd1bd"/><rect x="134" y="128" width="30" height="5" rx="2.5" fill="#3f7d72"/>
+                <rect x="112" y="140" width="30" height="8" fill="#04302c"/><rect x="92" y="148" width="70" height="7" rx="3.5" fill="#04302c"/>
+                <path d="M202 118l34-20c5-3 11-1 13 4l2 5c1.6 4-.4 8.6-4.2 10.4l-38 17-6.2-16.4Z" fill="#fff" stroke="#0a6f63" stroke-width="3"/>
+                <circle cx="212" cy="122" r="4.5" fill="#c9a24b"/>
+                <path d="M238 160c14 4 26 2 36-6" stroke="#0a6f63" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="1 9"/>
+              </svg>
+              <figcaption><span>03</span> Digital Scanning</figcaption>
+            </figure>
+            <figure class="gal reveal">
+              <svg viewBox="0 0 300 210" role="img" aria-label="Illustration of a confident, healthy smile">
+                <rect width="300" height="210" fill="#eef7f4"/>
+                <circle cx="150" cy="102" r="74" fill="#ffe4c2"/>
+                <circle cx="122" cy="88" r="6.5" fill="#064e47"/><circle cx="178" cy="88" r="6.5" fill="#064e47"/>
+                <path d="M112 122c10 16 23 24 38 24s28-8 38-24" stroke="#064e47" stroke-width="5" fill="none" stroke-linecap="round"/>
+                <path d="M122 128c8 10 17 15 28 15s20-5 28-15-6 4-10 8c-5 4-11 6-18 6s-13-2-18-6c-4-4-18-14-10-8Z" fill="#fff"/>
+                <circle cx="98" cy="112" r="8" fill="#f6c9d4" opacity="0.8"/><circle cx="202" cy="112" r="8" fill="#f6c9d4" opacity="0.8"/>
+                <path d="M150 8c8-5 18-4 24 2-7 1-13 4-17 9-4-4-6-7-7-11Zm-56 22c2-9 9-15 17-16-3 6-4 12-2 18-6 0-11-1-15-2Zm112 0c-2-9-9-15-17-16 3 6 4 12 2 18 6 0 11-1 15-2Z" fill="#0a6f63"/>
+                <path d="M56 168l2.6 6.4 6.4 2.6-6.4 2.6L56 186l-2.6-6.4-6.4-2.6 6.4-2.6L56 168Zm188-14 2.2 5.4 5.4 2.2-5.4 2.2-2.2 5.4-2.2-5.4-5.4-2.2 5.4-2.2 2.2-5.4Z" fill="#0e8577"/>
+              </svg>
+              <figcaption><span>04</span> Smile Makeovers</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======= Testimonials ======= -->
+      <section id="reviews" class="alt">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <div class="sec-rule"></div>
+            <h2>What Patients Say</h2>
+            <p>Kind words shared by patients after their visits to the clinic.</p>
+          </div>
+          <div class="testi-grid">
+            <figure class="testi reveal">
+              <div class="qmark" aria-hidden="true">&ldquo;</div>
+              <blockquote>“My gum treatment was explained step by step before anything began. No rushing, no confusion — my gums feel healthy again.”</blockquote>
+              <figcaption>— A patient · Gum care</figcaption>
+            </figure>
+            <figure class="testi reveal">
+              <div class="qmark" aria-hidden="true">&ldquo;</div>
+              <blockquote>“Got my implant done here. The whole process was planned properly and the result feels just like my own tooth.”</blockquote>
+              <figcaption>— Google review · Dental implant</figcaption>
+            </figure>
+            <figure class="testi reveal">
+              <div class="qmark" aria-hidden="true">&ldquo;</div>
+              <blockquote>“Took my daughter for her check-up and she wasn't scared at all. Gentle doctor, clean clinic, honest advice.”</blockquote>
+              <figcaption>— A patient · Family visit</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======= Visit us ======= -->
+      <section id="visit">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <div class="sec-rule"></div>
+            <h2>Visit Us</h2>
+            <p>Walk in during clinic hours, or reach out first — call or message on WhatsApp to plan your visit.</p>
+          </div>
+          <div class="visit-grid">
+            <div class="visit-card reveal">
+              <h3>Clinic Details</h3>
+              <div class="visit-row">
+                <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="#0a6f63" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" fill="#0a6f63"/></svg></span>
+                <div>
+                  <p class="lbl">Address</p>
+                  <p class="val">House No. 569, Ground Floor, Sector 22,<br />Main Market Road, Faridabad, Haryana</p>
+                </div>
+              </div>
+              <div class="visit-row">
+                <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 3h3l1.5 4.5-2.3 1.7a12.6 12.6 0 0 0 6 6l1.7-2.3L21 14.4v3A2.6 2.6 0 0 1 18.4 20 15.4 15.4 0 0 1 4 5.6 2.6 2.6 0 0 1 6.6 3Z" fill="#0a6f63"/></svg></span>
+                <div>
+                  <p class="lbl">Phone</p>
+                  <p class="val"><a href="tel:+919899453993">+91 98994 53993</a></p>
+                  <p class="sub">Tap to call the clinic directly</p>
+                </div>
+              </div>
+              <div class="visit-row">
+                <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="#0a6f63" stroke-width="1.8"/><path d="M9.5 10.2 12 7.5l2.5 2.7M12 7.5V14" stroke="#0a6f63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <div>
+                  <p class="lbl">Find Us</p>
+                  <p class="val"><a href="https://www.google.com/maps/search/?api=1&amp;query=Dr.+Shetal+Gupta+Dental+Clinic+Sector+22+Faridabad" target="_blank" rel="noopener">Get directions on Google Maps →</a></p>
+                  <p class="sub">In the Sector 22 main market, Faridabad</p>
+                </div>
+              </div>
+              <div class="visit-ctas">
+                <a class="btn btn-teal" href="tel:+919899453993">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 3h3l1.5 4.5-2.3 1.7a12.6 12.6 0 0 0 6 6l1.7-2.3L21 14.4v3A2.6 2.6 0 0 1 18.4 20 15.4 15.4 0 0 1 4 5.6 2.6 2.6 0 0 1 6.6 3Z" fill="currentColor"/></svg>
+                  Call +91 98994 53993
+                </a>
+                <a class="btn btn-wa" href="https://wa.me/919899453993" target="_blank" rel="noopener">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.1.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.3.3.1.5.1.6-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+                  Book on WhatsApp
+                </a>
+              </div>
+            </div>
+            <div class="visit-card hours-card reveal">
+              <h3>Clinic Hours</h3>
+              <div class="hours-line"><span>Morning session</span><b>10:00 AM – 2:00 PM</b></div>
+              <div class="hours-line"><span>Evening session</span><b>5:00 – 8:00 PM</b></div>
+              <p class="note" id="hoursNote">Two sessions a day — walk in during either, or call ahead to plan your visit.</p>
+              <div class="hours-line" style="margin-top:10px;"><span>Doctor</span><b>Dr. Shetal Gupta</b></div>
+              <div class="hours-line"><span>Specialisation</span><b>Periodontist &amp; Implantologist</b></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ======= Footer ======= -->
+    <footer>
+      <div class="wrap">
+        <div class="foot-in">
+          <div>
+            <p class="f-name">Dr. Shetal Gupta Dental Clinic</p>
+            <p class="f-sub">House No. 569, Ground Floor, Sector 22, Main Market Road, Faridabad, Haryana · Open 10:00 AM – 2:00 PM &amp; 5:00 – 8:00 PM</p>
+          </div>
+          <div>
+            <a href="tel:+919899453993">+91 98994 53993</a><br />
+            <a href="https://wa.me/919899453993" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          </div>
+        </div>
+        <p class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</p>
+      </div>
+    </footer>
+
+    <!-- ======= Mobile action bar ======= -->
+    <div class="mobile-bar">
+      <a class="btn btn-teal" href="tel:+919899453993">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 3h3l1.5 4.5-2.3 1.7a12.6 12.6 0 0 0 6 6l1.7-2.3L21 14.4v3A2.6 2.6 0 0 1 18.4 20 15.4 15.4 0 0 1 4 5.6 2.6 2.6 0 0 1 6.6 3Z" fill="currentColor"/></svg>
+        Call Now
+      </a>
+      <a class="btn btn-wa" href="https://wa.me/919899453993" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.1.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.3.3.1.5.1.6-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+
+    <script>
+      // Live open/closed indicator based on the clinic's two daily sessions.
+      (function () {
+        var dot = document.getElementById('statusDot');
+        var text = document.getElementById('statusText');
+        if (!dot || !text) return;
+        var now = new Date();
+        var mins = now.getHours() * 60 + now.getMinutes();
+        var morning = mins >= 600 && mins < 840;   // 10:00 AM – 2:00 PM
+        var evening = mins >= 1020 && mins < 1200; // 5:00 – 8:00 PM
+        if (morning || evening) {
+          text.textContent = 'Open now · ' + (morning ? 'Morning session till 2:00 PM' : 'Evening session till 8:00 PM');
+        } else {
+          dot.classList.add('closed');
+          var next = mins < 600 ? 'Opens today at 10:00 AM' : (mins < 1020 ? 'Opens today at 5:00 PM' : 'Opens tomorrow at 10:00 AM');
+          text.textContent = 'Currently closed · ' + next + ' · Call or WhatsApp anytime';
+        }
+      })();
+    </script>
+  </body>
+</html>

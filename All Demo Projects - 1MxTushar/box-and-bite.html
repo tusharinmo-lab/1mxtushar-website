@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Box & Bite | Cloud Kitchen, Delhi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;line-height:1.6;overflow-x:hidden}
+img{max-width:100%}
+
+body{background:#141210;color:#f5efe4;font-family:'Space Grotesk',sans-serif}
+.nav{position:sticky;top:0;z-index:50;background:rgba(20,18,16,.92);backdrop-filter:blur(8px);border-bottom:1px solid #2c2822}
+.nav-inner{max-width:1140px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px}
+.brand{font-size:1.4rem;color:#fff;text-decoration:none;font-weight:700;letter-spacing:-.5px}
+.brand b{color:#ff6b2c}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{color:#cfc6b4;text-decoration:none;font-size:.92rem;font-weight:500}
+.nav-links a:hover{color:#ff6b2c}
+.btn-nav{background:#ff6b2c;color:#141210!important;padding:9px 20px;border-radius:10px;font-weight:700}
+.nav-toggle{display:none;background:none;border:none;color:#fff;font-size:1.6rem;cursor:pointer}
+.hero{min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:70px 22px;position:relative;overflow:hidden;background:radial-gradient(700px 400px at 20% 20%,rgba(255,107,44,.22),transparent 60%),radial-gradient(600px 400px at 85% 80%,rgba(255,180,60,.14),transparent 60%),#141210}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:26px 26px}
+.hero-in{position:relative;z-index:2;max-width:760px}
+.pill{display:inline-block;background:rgba(255,107,44,.15);border:1px solid #ff6b2c;color:#ff8c4f;padding:7px 18px;border-radius:30px;font-size:.8rem;font-weight:700;letter-spacing:1.5px}
+.hero h1{font-size:clamp(2.8rem,7vw,5rem);line-height:1.02;margin:22px 0;letter-spacing:-2px;font-weight:700}
+.hero h1 .hl{color:#ff6b2c}
+.hero p{color:#b9ae97;font-size:1.08rem;max-width:52ch;margin:0 auto}
+.cta-row{display:flex;gap:14px;margin-top:32px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:15px 34px;border-radius:12px;text-decoration:none;font-weight:700;font-size:.95rem}
+.btn-fire{background:#ff6b2c;color:#141210;box-shadow:0 14px 34px rgba(255,107,44,.4)}
+.btn-line{border:2px solid #4a4438;color:#f5efe4}
+.meta-row{display:flex;gap:34px;justify-content:center;margin-top:44px;flex-wrap:wrap}
+.meta-row div{text-align:center}
+.meta-row b{font-size:1.7rem;color:#ffb43c;display:block}
+.meta-row span{font-size:.82rem;color:#8f8570;letter-spacing:1px}
+section{padding:70px 22px}
+.wrap{max-width:1140px;margin:0 auto}
+.sec-title{font-size:clamp(1.9rem,4vw,2.6rem);text-align:center;letter-spacing:-1px}
+.sec-sub{text-align:center;color:#8f8570;max-width:56ch;margin:10px auto 42px}
+.combos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.combo{background:#1e1a16;border:1px solid #2e2921;border-radius:18px;padding:30px 26px;position:relative;overflow:hidden}
+.combo::after{content:"";position:absolute;top:-60px;right:-60px;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,rgba(255,107,44,.28),transparent 70%)}
+.combo .tag{position:absolute;top:18px;right:18px;background:#ff6b2c;color:#141210;font-size:.72rem;font-weight:800;padding:5px 12px;border-radius:20px;letter-spacing:1px}
+.combo h3{font-size:1.4rem;margin-bottom:6px}
+.combo .for{color:#8f8570;font-size:.88rem;margin-bottom:14px}
+.combo ul{list-style:none;margin-bottom:18px}
+.combo li{padding:6px 0;color:#cfc6b4;font-size:.93rem}
+.combo li::before{content:"\25B8  ";color:#ff6b2c}
+.combo .price{font-size:1.9rem;font-weight:800;color:#ffb43c}
+.combo .price s{font-size:1rem;color:#6d6455;font-weight:400;margin-left:8px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
+.step{background:#1e1a16;border:1px solid #2e2921;border-radius:16px;padding:26px 20px;text-align:center}
+.step .n{font-size:2rem;font-weight:800;color:#ff6b2c}
+.step h3{margin:10px 0 6px;font-size:1.05rem}
+.step p{color:#8f8570;font-size:.88rem}
+.tracker{background:linear-gradient(135deg,#ff6b2c,#ff9a3c);border-radius:22px;padding:50px 40px;color:#141210;text-align:center}
+.tracker h2{font-size:clamp(1.7rem,3.6vw,2.4rem);letter-spacing:-1px;margin-bottom:8px}
+.tracker p{font-weight:500;max-width:52ch;margin:0 auto 26px}
+.track-steps{display:flex;justify-content:center;gap:0;max-width:640px;margin:0 auto;flex-wrap:wrap}
+.tstep{flex:1;min-width:120px;position:relative;padding-top:34px;font-weight:700;font-size:.85rem}
+.tstep::before{content:attr(data-n);position:absolute;top:0;left:50%;transform:translateX(-50%);width:30px;height:30px;border-radius:50%;background:#141210;color:#ffb43c;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:800}
+.testis{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.testi{background:#1e1a16;border-radius:16px;padding:26px;border:1px solid #2e2921}
+.testi .q{font-style:italic;color:#d8cdb6}
+.testi .who{margin-top:14px;font-weight:700;color:#ffb43c;font-size:.9rem}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;max-width:960px;margin:36px auto 0}
+.contact-card{background:#1e1a16;border:1px solid #2e2921;border-radius:16px;padding:30px}
+.contact-card h3{color:#ff8c4f;margin:14px 0 6px;font-size:1rem}
+.contact-card h3:first-child{margin-top:0}
+.contact-card p{color:#b9ae97}
+.cta-card{text-align:center;display:flex;flex-direction:column;justify-content:center}
+.btn-call{background:#ff6b2c;color:#141210;margin:6px}
+.btn-wa{background:#25d366;color:#0b3d1e;margin:6px}
+.footer{background:#0d0b09;color:#6d6455;text-align:center;padding:26px 20px;font-size:.85rem}
+.footer .badge{color:#ffb43c;font-weight:600}
+@media(max-width:820px){.combos,.steps,.testis,.contact-grid{grid-template-columns:1fr}.nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#141210;flex-direction:column;padding:18px;gap:16px;border-bottom:1px solid #2c2822}.nav-links.open{display:flex}.nav-toggle{display:block}.tstep{min-width:45%}}
+.reveal{opacity:0;transform:translateY(24px);transition:all .7s ease}
+.reveal.vis{opacity:1;transform:none}
+
+</style>
+</head>
+<body>
+<nav class="nav "><div class="nav-inner">
+<a class="brand" href="#top"><b>BOX</b> &amp; BITE</a>
+<button class="nav-toggle" aria-label="Menu">&#9776;</button>
+<div class="nav-links"><a href="#combos">Combos</a><a href="#how">How It Works</a><a href="#track">Tracking</a><a href="#reviews">Reviews</a><a class="btn-nav" href="#contact">Book Now</a></div>
+</div></nav>
+<header class="hero" id="top"><div class="hero-in">
+<span class="pill">&#9889; CLOUD KITCHEN &bull; DELHI</span>
+<h1>Hungry now?<br>Eating in <span class="hl">30 minutes.</span></h1>
+<p>No dining room, no waiting — just a kitchen obsessed with speed. Order a combo, track it live from flame to doorstep.</p>
+<div class="cta-row"><a class="btn btn-fire" href="#combos">Order a Combo</a><a class="btn btn-line" href="#track">Track My Order</a></div>
+<div class="meta-row"><div><b>28 min</b><span>AVG DELIVERY</span></div><div><b>4.7 &#9733;</b><span>12,400 RATINGS</span></div><div><b>15k+</b><span>ORDERS / MONTH</span></div></div>
+</div></header>
+<section id="combos"><div class="wrap">
+<h2 class="sec-title reveal">Combo Deals</h2><p class="sec-sub reveal">Built for one hungry human or the whole gang. Prices include GST, no hidden charges.</p>
+<div class="combos reveal">
+<div class="combo"><span class="tag">BESTSELLER</span><h3>&#127828; Solo Bite Box</h3><p class="for">For 1 &bull; lunch or dinner</p><ul><li>1 loaded burger or wrap</li><li>Peri-peri fries</li><li>Cold coffee / iced tea</li><li>Chocolate brownie bite</li></ul><div class="price">&#8377;199 <s>&#8377;299</s></div></div>
+<div class="combo"><span class="tag">VALUE</span><h3>&#127881; Family Feast</h3><p class="for">For 4 &bull; weekend sorted</p><ul><li>2 large pizzas / 4 biryanis</li><li>Garlic bread + fries platter</li><li>4 beverages</li><li>Gulab jamun (8 pc)</li></ul><div class="price">&#8377;499 <s>&#8377;799</s></div></div>
+<div class="combo"><span class="tag">11PM–4AM</span><h3>&#127769; Midnight Munchies</h3><p class="for">For 2 &bull; night owls only</p><ul><li>2 cheesy garlic maggi bowls</li><li>Chicken wings (6 pc)</li><li>2 thickshakes</li><li>Free delivery, always</li></ul><div class="price">&#8377;249 <s>&#8377;379</s></div></div>
+</div></div></section>
+<section id="how" style="padding-top:0"><div class="wrap">
+<h2 class="sec-title reveal">Flame to Door in 4 Steps</h2><p class="sec-sub reveal">A kitchen engineered like a pit crew.</p>
+<div class="steps reveal">
+<div class="step"><div class="n">01</div><h3>You tap</h3><p>Order on WhatsApp or call — under 60 seconds.</p></div>
+<div class="step"><div class="n">02</div><h3>We fire</h3><p>Your food hits the flame within 3 minutes.</p></div>
+<div class="step"><div class="n">03</div><h3>You track</h3><p>Live status: cooking, packed, on the way.</p></div>
+<div class="step"><div class="n">04</div><h3>You feast</h3><p>Hot at your door in ~28 minutes.</p></div>
+</div></div></section>
+<section id="track" style="padding-top:0"><div class="wrap"><div class="tracker reveal">
+<h2>&#128666; Live Order Tracking</h2>
+<p>Every order gets a tracking link on WhatsApp. Here's what you'll see, minute by minute.</p>
+<div class="track-steps">
+<div class="tstep" data-n="1">Order received</div>
+<div class="tstep" data-n="2">On the flame</div>
+<div class="tstep" data-n="3">Packed &amp; sealed</div>
+<div class="tstep" data-n="4">Rider at your door</div>
+</div></div></div></section>
+<section id="reviews"><div class="wrap">
+<h2 class="sec-title reveal">Delhi Keeps Ordering</h2><p class="sec-sub reveal">&nbsp;</p>
+<div class="testis reveal">
+<div class="testi"><p class="q">"Ordered at 1:40 AM, eating by 2:05. The midnight combo is dangerously good."</p><p class="who">Aditya Rao &#9733;&#9733;&#9733;&#9733;&#9733;</p></div>
+<div class="testi"><p class="q">"Family feast fed four of us with leftovers. Tracking updates felt like watching a match."</p><p class="who">Simran Kaur &#9733;&#9733;&#9733;&#9733;&#9733;</p></div>
+<div class="testi"><p class="q">"Bite box at &#8377;199 is the best lunch deal in South Delhi, no contest."</p><p class="who">Farhan Sheikh &#9733;&#9733;&#9733;&#9733;&#9734;</p></div>
+</div></div></section>
+<section id="contact" style="padding-top:0"><div class="wrap">
+<h2 class="sec-title reveal">Order Now</h2><p class="sec-sub reveal">Open 11 AM – 4 AM, all days. Delivering across South &amp; Central Delhi.</p>
+<div class="contact-grid reveal">
+<div class="contact-card"><h3>&#128205; Kitchen</h3><p>42, Shahpur Jat, Near Siri Fort, New Delhi 110049</p><h3>&#128336; Hours</h3><p>11:00 AM – 4:00 AM, every day</p></div>
+<div class="contact-card cta-card"><h3>Fastest: WhatsApp us</h3><p style="margin-bottom:12px">Send "HUNGRY" and your combo name.</p><div class="cta-row"><a class="btn btn-call" href="tel:+919810045231">&#128222; +91 98100 45231</a><a class="btn btn-wa" href="https://wa.me/917060398511?text=Hi%20Box%20%26%20Bite!%20HUNGRY%20-%20I%27d%20like%20to%20order." target="_blank" rel="noopener">&#128172; WhatsApp Order</a></div></div>
+</div></div></section>
+<footer class="footer "><p class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</p><p class="fine">&copy; 2026. Demo concept site.</p></footer>
+<script>
+
+document.querySelectorAll('.nav-toggle').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelector('.nav-links').classList.toggle('open');
+  });
+});
+document.querySelectorAll('.nav-links a').forEach(function(a){
+  a.addEventListener('click',function(){document.querySelector('.nav-links').classList.remove('open');});
+});
+var rev=document.querySelectorAll('.reveal');
+function showRev(){rev.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<window.innerHeight-60){e.classList.add('vis');}});}
+window.addEventListener('scroll',showRev);showRev();
+
+</script>
+</body>
+</html>

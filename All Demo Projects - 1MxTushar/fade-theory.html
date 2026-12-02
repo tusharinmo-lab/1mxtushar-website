@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fade Theory | Barbershop, Delhi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;line-height:1.6;overflow-x:hidden}
+img{max-width:100%}
+
+body{background:#0d0d0d;color:#e8e2d4}
+.nav{position:sticky;top:0;z-index:50;background:rgba(13,13,13,.94);backdrop-filter:blur(8px);border-bottom:1px solid #c9a24b}
+.nav-inner{max-width:1140px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px}
+.brand{font-family:'Cinzel',serif;font-size:1.45rem;color:#c9a24b;text-decoration:none;letter-spacing:2px}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{color:#b8ad93;text-decoration:none;font-size:.92rem;letter-spacing:1px}
+.nav-links a:hover{color:#c9a24b}
+.btn-nav{background:#c9a24b;color:#0d0d0d!important;padding:9px 20px;border-radius:2px;font-weight:700}
+.nav-toggle{display:none;background:none;border:none;color:#c9a24b;font-size:1.6rem;cursor:pointer}
+.hero{text-align:center;padding:110px 22px 90px;background:radial-gradient(700px 380px at 50% 10%,rgba(201,162,75,.16),transparent 65%),#0d0d0d;position:relative;overflow:hidden}
+.hero::before{content:"\2702";position:absolute;font-size:22rem;opacity:.05;left:50%;top:40px;transform:translateX(-50%) rotate(-20deg)}
+.eyebrow{color:#c9a24b;letter-spacing:5px;font-size:.75rem;font-weight:700}
+.hero h1{font-family:'Cinzel',serif;font-size:clamp(2.6rem,6.5vw,4.6rem);line-height:1.1;margin:20px 0;letter-spacing:3px}
+.hero h1 .g{color:#c9a24b}
+.hero p{color:#9a8f76;max-width:52ch;margin:0 auto;font-size:1.05rem}
+.cta-row{display:flex;gap:14px;margin-top:32px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:15px 36px;border-radius:2px;text-decoration:none;font-weight:700;font-size:.95rem;letter-spacing:1px}
+.btn-gold{background:#c9a24b;color:#0d0d0d}
+.btn-dark{border:1px solid #c9a24b;color:#c9a24b}
+.divider{display:flex;align-items:center;gap:16px;max-width:400px;margin:44px auto 0;color:#c9a24b}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:#c9a24b;opacity:.5}
+section{padding:70px 22px}
+.wrap{max-width:1140px;margin:0 auto}
+.sec-title{font-family:'Cinzel',serif;font-size:clamp(1.8rem,4vw,2.5rem);text-align:center;letter-spacing:2px;color:#e8e2d4}
+.sec-sub{text-align:center;color:#8a7f66;max-width:56ch;margin:10px auto 42px}
+.services{max-width:820px;margin:0 auto}
+.svc{display:flex;align-items:center;gap:20px;padding:22px 10px;border-bottom:1px solid #2a2620}
+.svc .ic{font-size:2rem;width:56px;height:56px;flex:none;border:1px solid #c9a24b;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.svc .tx{flex:1}
+.svc h3{font-family:'Cinzel',serif;letter-spacing:1px;font-size:1.15rem;color:#e8e2d4}
+.svc p{color:#8a7f66;font-size:.9rem}
+.svc .pr{font-family:'Cinzel',serif;color:#c9a24b;font-size:1.4rem;white-space:nowrap}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.gtile{background:#161513;border:1px solid #2a2620;border-radius:8px;padding:34px 18px;text-align:center;transition:border-color .3s}
+.gtile:hover{border-color:#c9a24b}
+.gtile .e{font-size:2.8rem}
+.gtile h3{font-family:'Cinzel',serif;font-size:.95rem;letter-spacing:1px;margin-top:12px;color:#d8cfae}
+.barbers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.bcard{background:#161513;border:1px solid #2a2620;border-radius:8px;padding:34px 26px;text-align:center}
+.bcard .face{width:90px;height:90px;margin:0 auto;border-radius:50%;background:radial-gradient(circle at 35% 30%,#c9a24b,#7a5f22);display:flex;align-items:center;justify-content:center;font-size:2.4rem}
+.bcard h3{font-family:'Cinzel',serif;letter-spacing:1px;margin:16px 0 4px}
+.bcard .role{color:#c9a24b;font-size:.82rem;letter-spacing:2px}
+.bcard p{color:#8a7f66;font-size:.88rem;margin-top:10px}
+.booking{background:linear-gradient(135deg,#161513,#1e1a12);border:1px solid #c9a24b;border-radius:12px;padding:54px 40px;max-width:860px;margin:0 auto}
+.booking h2{font-family:'Cinzel',serif;letter-spacing:2px;text-align:center;font-size:clamp(1.6rem,3.4vw,2.2rem);margin-bottom:8px}
+.booking .sub{text-align:center;color:#8a7f66;margin-bottom:30px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-grid input,.form-grid select{background:#0d0d0d;border:1px solid #3a332a;color:#e8e2d4;padding:14px 16px;border-radius:4px;font-size:.95rem;font-family:'Inter',sans-serif;width:100%}
+.form-grid input:focus,.form-grid select:focus{outline:none;border-color:#c9a24b}
+.book-btn{grid-column:1/-1;background:#c9a24b;color:#0d0d0d;border:none;padding:16px;font-size:1rem;font-weight:800;letter-spacing:2px;border-radius:4px;cursor:pointer;font-family:'Inter',sans-serif}
+.book-btn:hover{background:#d9b45c}
+#book-ok{display:none;text-align:center;color:#c9a24b;font-weight:700;margin-top:16px}
+.testis{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.testi{background:#161513;border-radius:8px;padding:28px 26px;border:1px solid #2a2620}
+.testi .q{font-style:italic;color:#c9bfa8}
+.testi .who{margin-top:14px;font-weight:700;color:#c9a24b;font-size:.9rem;letter-spacing:1px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;max-width:960px;margin:36px auto 0}
+.contact-card{background:#161513;border:1px solid #2a2620;border-radius:8px;padding:30px}
+.contact-card h3{color:#c9a24b;margin:14px 0 6px;font-size:1rem;letter-spacing:1px;font-family:'Cinzel',serif}
+.contact-card h3:first-child{margin-top:0}
+.contact-card p{color:#9a8f76}
+.cta-card{text-align:center;display:flex;flex-direction:column;justify-content:center}
+.btn-call{background:#c9a24b;color:#0d0d0d;margin:6px}
+.btn-wa{background:#25d366;color:#0b3d1e;margin:6px}
+.footer{background:#080808;color:#6d6350;text-align:center;padding:26px 20px;font-size:.85rem;border-top:1px solid #2a2620}
+.footer .badge{color:#c9a24b;font-weight:600}
+@media(max-width:820px){.gallery{grid-template-columns:1fr 1fr}.barbers,.testis,.contact-grid,.form-grid{grid-template-columns:1fr}.nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#0d0d0d;flex-direction:column;padding:18px;gap:16px;border-bottom:1px solid #c9a24b}.nav-links.open{display:flex}.nav-toggle{display:block}}
+.reveal{opacity:0;transform:translateY(24px);transition:all .7s ease}
+.reveal.vis{opacity:1;transform:none}
+
+</style>
+</head>
+<body>
+<nav class="nav "><div class="nav-inner">
+<a class="brand" href="#top">FADE THEORY</a>
+<button class="nav-toggle" aria-label="Menu">&#9776;</button>
+<div class="nav-links"><a href="#services">Services</a><a href="#styles">Styles</a><a href="#barbers">Barbers</a><a href="#booking">Book</a><a class="btn-nav" href="#contact">Book Now</a></div>
+</div></nav>
+<header class="hero" id="top">
+<p class="eyebrow">EST. 2019 &bull; HAUZ KHAS VILLAGE</p>
+<h1>SHARP LOOKS.<br><span class="g">SHARPER FADES.</span></h1>
+<p>Delhi's gentleman's grooming lounge — precision fades, hot-towel shaves and beard architecture, by appointment only.</p>
+<div class="cta-row"><a class="btn btn-gold" href="#booking">Book a Chair</a><a class="btn btn-dark" href="#services">View Services</a></div>
+<div class="divider">&#10022; &#10022; &#10022;</div>
+</header>
+<section id="services"><div class="wrap">
+<h2 class="sec-title reveal">Services &amp; Pricing</h2><p class="sec-sub reveal">Every service ends with a hot towel and styling. No rush, ever.</p>
+<div class="services reveal">
+<div class="svc"><div class="ic">&#128135;</div><div class="tx"><h3>Signature Skin Fade</h3><p>Precision fade, razor line-up, styling — 45 min</p></div><div class="pr">&#8377;399</div></div>
+<div class="svc"><div class="ic">&#129680;</div><div class="tx"><h3>Royal Hot-Towel Shave</h3><p>Traditional straight razor, essential oils — 30 min</p></div><div class="pr">&#8377;299</div></div>
+<div class="svc"><div class="ic">&#129492;</div><div class="tx"><h3>Beard Sculpt &amp; Detail</h3><p>Shape, trim, beard oil ritual — 30 min</p></div><div class="pr">&#8377;349</div></div>
+<div class="svc"><div class="ic">&#11088;</div><div class="tx"><h3>The Full Theory</h3><p>Cut + shave + beard + facial cleanup — 90 min</p></div><div class="pr">&#8377;899</div></div>
+<div class="svc"><div class="ic">&#127891;</div><div class="tx"><h3>Groom Membership</h3><p>2 cuts + 2 beard trims monthly, priority chairs</p></div><div class="pr">&#8377;1,499/mo</div></div>
+</div></div></section>
+<section id="styles" style="padding-top:0"><div class="wrap">
+<h2 class="sec-title reveal">Style Gallery</h2><p class="sec-sub reveal">Show your barber — we'll handle the rest.</p>
+<div class="gallery reveal">
+<div class="gtile"><div class="e">&#128102;</div><h3>LOW TAPER FADE</h3></div>
+<div class="gtile"><div class="e">&#129333;</div><h3>TEXTURED CROP</h3></div>
+<div class="gtile"><div class="e">&#128104;</div><h3>CLASSIC POMPADOUR</h3></div>
+<div class="gtile"><div class="e">&#129492;</div><h3>BEARD + BALD FADE</h3></div>
+<div class="gtile"><div class="e">&#128103;</div><h3>CURLY TOP FADE</h3></div>
+<div class="gtile"><div class="e">&#128115;</div><h3>BUZZ + LINE UP</h3></div>
+<div class="gtile"><div class="e">&#129334;</div><h3>SLICK BACK</h3></div>
+<div class="gtile"><div class="e">&#128117;</div><h3>MID DROP FADE</h3></div>
+</div></div></section>
+<section id="barbers" style="padding-top:0"><div class="wrap">
+<h2 class="sec-title reveal">Master Barbers</h2><p class="sec-sub reveal">8+ years with clippers in hand, each.</p>
+<div class="barbers reveal">
+<div class="bcard"><div class="face">&#128135;</div><h3>Rohan "Razor" Das</h3><p class="role">FADE SPECIALIST</p><p>Skin fades so clean they look photoshopped. 11 years.</p></div>
+<div class="bcard"><div class="face">&#129680;</div><h3>Imran Sheikh</h3><p class="role">SHAVE ARTIST</p><p>Old-school straight razor shaves, the way they should be.</p></div>
+<div class="bcard"><div class="face">&#129492;</div><h3>Kabir Anand</h3><p class="role">BEARD ARCHITECT</p><p>Beard shaping and colour — Delhi's bearded trust him.</p></div>
+</div></div></section>
+<section id="booking" style="padding-top:0"><div class="wrap"><div class="booking reveal">
+<h2>Book Your Chair</h2><p class="sub">Pick a slot — we confirm on WhatsApp within 15 minutes.</p>
+<form class="form-grid" id="book-form">
+<input type="text" placeholder="Your name" required>
+<input type="tel" placeholder="Phone number" required>
+<select required><option value="">Select service</option><option>Signature Skin Fade — ₹399</option><option>Royal Hot-Towel Shave — ₹299</option><option>Beard Sculpt & Detail — ₹349</option><option>The Full Theory — ₹899</option></select>
+<select required><option value="">Preferred barber</option><option>No preference</option><option>Rohan "Razor" Das</option><option>Imran Sheikh</option><option>Kabir Anand</option></select>
+<input type="date" required style="color-scheme:dark">
+<select required><option value="">Time slot</option><option>11 AM – 1 PM</option><option>1 PM – 3 PM</option><option>3 PM – 5 PM</option><option>5 PM – 7 PM</option><option>7 PM – 9 PM</option></select>
+<button class="book-btn" type="submit">REQUEST BOOKING</button>
+</form>
+<p id="book-ok">Request received! We'll confirm your chair on WhatsApp shortly.</p>
+</div></div></section>
+<section id="reviews"><div class="wrap">
+<h2 class="sec-title reveal">In the Chair</h2><p class="sec-sub reveal">&nbsp;</p>
+<div class="testis reveal">
+<div class="testi"><p class="q">"Rohan's fades are surgical. I've stopped trusting anyone else with my hair."</p><p class="who">ARMAN KHAN &#9733;&#9733;&#9733;&#9733;&#9733;</p></div>
+<div class="testi"><p class="q">"Hot-towel shave felt like a spa for my face. Walked out feeling like a new man."</p><p class="who">SIDHARTH BEDI &#9733;&#9733;&#9733;&#9733;&#9733;</p></div>
+<div class="testi"><p class="q">"Booked online, confirmed on WhatsApp in 10 minutes. Zero waiting at the shop."</p><p class="who">YASH THAKUR &#9733;&#9733;&#9733;&#9733;&#9734;</p></div>
+</div></div></section>
+<section id="contact" class="contact reveal">
+<h2 class="sec-title">Visit the Lounge</h2>
+<div class="contact-grid">
+<div class="contact-card">
+<h3>&#128205; Find Us</h3><p>12, Hauz Khas Village, Near Deer Park, New Delhi 110016</p>
+<h3>&#128336; Hours</h3><p>11:00 AM – 9:00 PM &bull; Closed Tuesdays</p>
+</div>
+<div class="contact-card cta-card">
+<h3>Reserve Your Table</h3>
+<p>Call us or ping us on WhatsApp — we reply within minutes.</p>
+<div class="cta-row">
+<a class="btn btn-call" href="tel:+919811122334">&#128222; +91 98111 22334</a>
+<a class="btn btn-wa" href="https://wa.me/917060398511?text=Hi%20Fade%20Theory!%20I%27d%20like%20to%20book%20a%20chair." target="_blank" rel="noopener">&#128172; WhatsApp Us</a>
+</div></div></div></section><footer class="footer "><p class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</p><p class="fine">&copy; 2026. Demo concept site.</p></footer>
+<script>
+
+document.querySelectorAll('.nav-toggle').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelector('.nav-links').classList.toggle('open');
+  });
+});
+document.querySelectorAll('.nav-links a').forEach(function(a){
+  a.addEventListener('click',function(){document.querySelector('.nav-links').classList.remove('open');});
+});
+var rev=document.querySelectorAll('.reveal');
+function showRev(){rev.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<window.innerHeight-60){e.classList.add('vis');}});}
+window.addEventListener('scroll',showRev);showRev();
+
+var f=document.getElementById('book-form');
+if(f){f.addEventListener('submit',function(e){e.preventDefault();document.getElementById('book-ok').style.display='block';f.reset();});}
+
+</script>
+</body>
+</html>

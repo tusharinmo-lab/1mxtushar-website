@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Rootcare Dental Clinic — Greater Noida West</title>
+    <meta name="description" content="Rootcare Dental Clinic, led by Dr. Akanksha Singh, at Gaur World Smart Street, Greater Noida West. General dentistry, root canals, implants, braces & aligners, cosmetic and kids dentistry." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f4fafa;
+        --surface: #ffffff;
+        --surface-2: #e7f3f3;
+        --ink: #10333a;
+        --ink-soft: #40606a;
+        --teal: #0e6e7e;
+        --teal-deep: #0a4f5e;
+        --teal-bright: #17a2b8;
+        --mint: #d9f0ec;
+        --mint-ink: #0c5a4a;
+        --line: #d3e4e4;
+        --amber: #e8a13a;
+        --wa: #1faa55;
+        --wa-deep: #178a44;
+        --shadow: 0 10px 30px rgba(10, 79, 94, 0.10);
+        --radius: 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0a1d21;
+          --surface: #102a30;
+          --surface-2: #14333b;
+          --ink: #e8f4f4;
+          --ink-soft: #a9c6cb;
+          --teal: #3fb8cc;
+          --teal-deep: #7fd4e2;
+          --teal-bright: #4cc3d6;
+          --mint: #123f3a;
+          --mint-ink: #9fe3d2;
+          --line: #23454d;
+          --amber: #f0b45a;
+          --wa: #25c05f;
+          --wa-deep: #1faa55;
+          --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Public Sans", system-ui, -apple-system, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3, .display { font-family: "Bricolage Grotesque", "Public Sans", sans-serif; line-height: 1.15; letter-spacing: -0.01em; }
+      a { color: var(--teal); }
+      img, svg { display: block; max-width: 100%; }
+      .wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+
+      /* ---------- Top bar ---------- */
+      .topbar {
+        position: sticky; top: 0; z-index: 50;
+        background: color-mix(in srgb, var(--surface) 92%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .topbar-in { display: flex; align-items: center; gap: 1rem; padding: 0.65rem 0; }
+      .brand { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--ink); margin-right: auto; }
+      .brand-name { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 1.25rem; line-height: 1; }
+      .brand-name span { color: var(--teal); }
+      .brand-sub { font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); font-weight: 600; }
+      .nav { display: none; gap: 1.4rem; }
+      .nav a { color: var(--ink-soft); text-decoration: none; font-weight: 600; font-size: 0.95rem; padding: 0.5rem 0; }
+      .nav a:hover { color: var(--teal); }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+        min-height: 44px; padding: 0.65rem 1.25rem; border-radius: 999px;
+        font-weight: 700; font-size: 0.95rem; text-decoration: none; border: 1px solid transparent;
+        transition: transform 0.15s ease, background 0.15s ease;
+      }
+      .btn:active { transform: scale(0.98); }
+      .btn-call { background: var(--teal); color: #fff; }
+      .btn-call:hover { background: var(--teal-deep); }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { background: var(--wa-deep); }
+      .btn-ghost { background: transparent; color: var(--teal); border-color: var(--teal); }
+      .btn-ghost:hover { background: var(--surface-2); }
+      @media (min-width: 860px) { .nav { display: flex; } }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: 3rem 0 3.5rem; overflow: hidden; }
+      .hero-grid { display: grid; gap: 2.5rem; align-items: center; }
+      @media (min-width: 900px) { .hero-grid { grid-template-columns: 1.05fr 0.95fr; } }
+      .hero-tag {
+        display: inline-flex; align-items: center; gap: 0.45rem;
+        background: var(--mint); color: var(--mint-ink);
+        font-size: 0.82rem; font-weight: 700; padding: 0.4rem 0.85rem; border-radius: 999px;
+      }
+      .hero h1 { font-size: clamp(2.3rem, 6vw, 3.6rem); font-weight: 800; margin: 1rem 0 1rem; }
+      .hero h1 .accent { color: var(--teal); }
+      .hero p.lede { font-size: 1.08rem; color: var(--ink-soft); max-width: 34rem; margin: 0 0 1.6rem; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+      .hero-points { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-top: 1.6rem; padding: 0; list-style: none; }
+      .hero-points li { display: flex; align-items: center; gap: 0.45rem; font-size: 0.92rem; font-weight: 600; color: var(--ink-soft); }
+      .hero-points svg { flex: none; }
+      .hero-art {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 28px;
+        box-shadow: var(--shadow); padding: 1.1rem;
+      }
+      .hero-art figcaption { display: flex; justify-content: space-between; align-items: center; padding: 0.9rem 0.3rem 0.2rem; }
+      .hero-art .doc-name { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 1.05rem; }
+      .hero-art .doc-role { font-size: 0.85rem; color: var(--ink-soft); }
+
+      /* ---------- Sections ---------- */
+      section { padding: 3.4rem 0; }
+      .sec-head { max-width: 40rem; margin-bottom: 2rem; }
+      .sec-head h2 { font-size: clamp(1.7rem, 4vw, 2.3rem); font-weight: 700; margin: 0 0 0.5rem; }
+      .sec-head p { color: var(--ink-soft); margin: 0; }
+      .tint { background: var(--surface-2); }
+
+      /* ---------- Services ---------- */
+      .svc-grid { display: grid; gap: 1.1rem; grid-template-columns: 1fr; }
+      @media (min-width: 640px) { .svc-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (min-width: 980px) { .svc-grid { grid-template-columns: repeat(3, 1fr); } }
+      .svc {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 1.5rem; display: flex; flex-direction: column; gap: 0.55rem;
+      }
+      .svc .icon {
+        width: 52px; height: 52px; border-radius: 14px; background: var(--mint);
+        display: grid; place-items: center; margin-bottom: 0.3rem;
+      }
+      .svc h3 { margin: 0; font-size: 1.15rem; font-weight: 700; }
+      .svc p { margin: 0; color: var(--ink-soft); font-size: 0.95rem; flex: 1; }
+      .svc .price { display: flex; align-items: baseline; gap: 0.4rem; margin-top: 0.4rem; }
+      .svc .price b { font-family: "Bricolage Grotesque", sans-serif; font-size: 1.25rem; color: var(--teal); }
+      .svc .price span { font-size: 0.82rem; color: var(--ink-soft); font-weight: 600; }
+      .note { font-size: 0.85rem; color: var(--ink-soft); margin-top: 1.2rem; }
+
+      /* ---------- Why / steps ---------- */
+      .steps { display: grid; gap: 1.1rem; }
+      @media (min-width: 860px) { .steps { grid-template-columns: repeat(3, 1fr); } }
+      .step { border-top: 3px solid var(--teal); padding-top: 1rem; }
+      .step .num { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 1.6rem; color: var(--teal); }
+      .step h3 { margin: 0.3rem 0 0.35rem; font-size: 1.1rem; }
+      .step p { margin: 0; color: var(--ink-soft); font-size: 0.95rem; }
+
+      /* ---------- Gallery ---------- */
+      .gal-grid { display: grid; gap: 1.1rem; grid-template-columns: 1fr; }
+      @media (min-width: 640px) { .gal-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (min-width: 980px) { .gal-grid { grid-template-columns: repeat(4, 1fr); } }
+      .gal { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+      .gal figcaption { padding: 0.85rem 1rem 1rem; }
+      .gal figcaption b { font-family: "Bricolage Grotesque", sans-serif; display: block; font-size: 1rem; }
+      .gal figcaption span { font-size: 0.86rem; color: var(--ink-soft); }
+
+      /* ---------- Testimonials ---------- */
+      .tst-grid { display: grid; gap: 1.1rem; }
+      @media (min-width: 860px) { .tst-grid { grid-template-columns: repeat(3, 1fr); } }
+      .tst { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; display: flex; flex-direction: column; gap: 0.8rem; }
+      .stars { color: var(--amber); letter-spacing: 0.15em; font-size: 1rem; }
+      .tst blockquote { margin: 0; font-size: 0.98rem; flex: 1; }
+      .tst .who { display: flex; align-items: center; gap: 0.7rem; }
+      .avatar {
+        width: 42px; height: 42px; border-radius: 50%; flex: none;
+        display: grid; place-items: center; font-weight: 800; font-family: "Bricolage Grotesque", sans-serif;
+        background: var(--mint); color: var(--mint-ink);
+      }
+      .tst .who b { display: block; font-size: 0.95rem; line-height: 1.3; }
+      .tst .who span { font-size: 0.82rem; color: var(--ink-soft); }
+
+      /* ---------- Visit ---------- */
+      .visit-grid { display: grid; gap: 1.5rem; }
+      @media (min-width: 900px) { .visit-grid { grid-template-columns: 1fr 1fr; align-items: stretch; } }
+      .visit-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.7rem; box-shadow: var(--shadow); }
+      .visit-card h3 { margin: 0 0 1rem; font-size: 1.25rem; }
+      .info-row { display: flex; gap: 0.8rem; padding: 0.7rem 0; border-bottom: 1px dashed var(--line); }
+      .info-row:last-of-type { border-bottom: none; }
+      .info-row svg { flex: none; margin-top: 0.2rem; }
+      .info-row b { display: block; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); }
+      .info-row p { margin: 0.1rem 0 0; }
+      .hours { width: 100%; border-collapse: collapse; font-size: 0.97rem; }
+      .hours td { padding: 0.55rem 0; border-bottom: 1px dashed var(--line); }
+      .hours tr:last-child td { border-bottom: none; }
+      .hours td:last-child { text-align: right; font-weight: 600; }
+      .visit-ctas { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.4rem; }
+      .map-link { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; min-height: 40px; }
+
+      /* ---------- Footer ---------- */
+      footer { border-top: 1px solid var(--line); background: var(--surface); padding: 2.2rem 0 6.5rem; }
+      @media (min-width: 860px) { footer { padding-bottom: 2.2rem; } }
+      .foot-grid { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: space-between; align-items: flex-start; }
+      .foot-grid p { margin: 0.3rem 0 0; color: var(--ink-soft); font-size: 0.92rem; max-width: 26rem; }
+      .badge {
+        margin-top: 1.8rem; padding-top: 1.2rem; border-top: 1px dashed var(--line);
+        font-size: 0.88rem; color: var(--ink-soft); text-align: center;
+      }
+      .badge b { color: var(--ink); }
+
+      /* ---------- Mobile action bar ---------- */
+      .mobile-bar {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+        display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem;
+        padding: 0.6rem 0.8rem calc(0.6rem + env(safe-area-inset-bottom));
+        background: color-mix(in srgb, var(--surface) 94%, transparent);
+        backdrop-filter: blur(10px); border-top: 1px solid var(--line);
+      }
+      @media (min-width: 860px) { .mobile-bar { display: none; } }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar-in">
+        <a class="brand" href="#top" aria-label="Rootcare Dental Clinic — home">
+          <svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="12" fill="#0e6e7e"/><path d="M24 10c-2.2-1.8-5-2.6-7.4-1.7C13 9.6 11.4 13 12 16.6c.5 3 1.8 5.4 2.6 8.4.7 2.6 1.1 5.6 1.8 8.3.3 1.3 2 1.4 2.5.2.8-2 1.2-5.6 2.4-7.4.4-.6 1-.9 1.7-.9s1.3.3 1.7.9c1.2 1.8 1.6 5.4 2.4 7.4.5 1.2 2.2 1.1 2.5-.2.7-2.7 1.1-5.7 1.8-8.3.8-3 2.1-5.4 2.6-8.4.6-3.6-1-7-4.6-8.3C29 7.4 26.2 8.2 24 10z" fill="#fff"/></svg>
+          <span>
+            <span class="brand-name">Root<span>care</span></span><br />
+            <span class="brand-sub">Dental Clinic</span>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Sections">
+          <a href="#services">Services</a>
+          <a href="#gallery">Clinic</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#visit">Visit Us</a>
+        </nav>
+        <a class="btn btn-call" href="tel:+919115011820">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call Now
+        </a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ============ HERO ============ -->
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <span class="hero-tag">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#0c5a4a" aria-hidden="true"><path d="M12 2l2.4 6.2L21 9l-5 4.4 1.5 6.6L12 16.7 6.5 20 8 13.4 3 9l6.6-.8z"/></svg>
+              Greater Noida West
+            </span>
+            <h1>Gentle dentistry for <span class="accent">healthier, happier</span> smiles</h1>
+            <p class="lede">Rootcare Dental Clinic, led by Dr. Akanksha Singh, offers complete dental care for the whole family — from routine check-ups and root canal treatment to implants, braces and smile makeovers.</p>
+            <div class="hero-ctas">
+              <a class="btn btn-wa" href="https://wa.me/919115011820?text=Hello%20Rootcare%20Dental%20Clinic%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35zM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.82 9.82 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.43 9.88-9.89 9.88zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41z"/></svg>
+                Book on WhatsApp
+              </a>
+              <a class="btn btn-ghost" href="tel:+919115011820">Call +91 91150 11820</a>
+            </div>
+            <ul class="hero-points">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0e6e7e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Gentle, comfort-first treatment</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0e6e7e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Clear pricing, explained upfront</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0e6e7e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Open all 7 days</li>
+            </ul>
+          </div>
+          <figure class="hero-art" style="margin:0">
+            <svg viewBox="0 0 520 380" role="img" aria-label="Illustration of a bright, modern dental treatment room" style="border-radius:18px">
+              <rect width="520" height="380" fill="#e7f3f3"/>
+              <rect x="0" y="300" width="520" height="80" fill="#cfe7e7"/>
+              <circle cx="440" cy="70" r="34" fill="#ffd98a"/>
+              <rect x="30" y="40" width="130" height="150" rx="10" fill="#ffffff"/>
+              <rect x="42" y="52" width="106" height="126" rx="6" fill="#bfe3ee"/>
+              <line x1="95" y1="52" x2="95" y2="178" stroke="#ffffff" stroke-width="5"/>
+              <line x1="42" y1="115" x2="148" y2="115" stroke="#ffffff" stroke-width="5"/>
+              <!-- dental chair -->
+              <path d="M150 300 L205 215 Q212 205 224 208 L300 226 Q312 229 310 241 L306 262 L395 262 Q410 262 414 276 L420 300 Z" fill="#0e6e7e"/>
+              <rect x="180" y="288" width="230" height="14" rx="7" fill="#0a4f5e"/>
+              <path d="M205 215 L188 168 Q185 156 196 152 L214 146 Q225 143 228 154 L238 205 Z" fill="#17a2b8"/>
+              <!-- lamp -->
+              <line x1="430" y1="60" x2="380" y2="150" stroke="#40606a" stroke-width="7" stroke-linecap="round"/>
+              <line x1="380" y1="150" x2="330" y2="185" stroke="#40606a" stroke-width="7" stroke-linecap="round"/>
+              <ellipse cx="318" cy="196" rx="26" ry="14" transform="rotate(35 318 196)" fill="#e8a13a"/>
+              <circle cx="312" cy="202" r="6" fill="#fff3d6"/>
+              <!-- plant -->
+              <rect x="462" y="262" width="34" height="40" rx="5" fill="#c96f2e"/>
+              <path d="M479 262 C460 240 458 224 466 208 C478 222 480 240 479 262 Z" fill="#2e9e6b"/>
+              <path d="M479 262 C492 244 502 232 514 228 C512 246 498 258 479 262 Z" fill="#37b67c"/>
+              <!-- tooth mascot -->
+              <g transform="translate(88,238)">
+                <path d="M30 4 C24 -2 14 -4 8 1 C1 6 -1 15 1 23 C3 30 6 35 7 41 C8 46 9 52 11 57 C12 60 16 60 17 57 C19 52 20 45 23 41 C24 39 27 39 28 41 C31 45 32 52 34 57 C35 60 39 60 40 57 C42 52 43 46 44 41 C45 35 48 30 49 23 C51 15 49 6 43 1 C37 -4 36 4 30 4 Z" fill="#ffffff" stroke="#0e6e7e" stroke-width="2.5"/>
+                <circle cx="18" cy="22" r="2.6" fill="#10333a"/>
+                <circle cx="33" cy="22" r="2.6" fill="#10333a"/>
+                <path d="M19 30 Q25.5 36 32 30" fill="none" stroke="#10333a" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="11" cy="28" r="3.4" fill="#f6b8c1" opacity="0.8"/>
+                <circle cx="40" cy="28" r="3.4" fill="#f6b8c1" opacity="0.8"/>
+              </g>
+              <g font-family="Public Sans, sans-serif" font-size="13" fill="#40606a">
+                <rect x="330" y="316" width="160" height="34" rx="17" fill="#ffffff"/>
+                <text x="410" y="338" text-anchor="middle" font-weight="700" fill="#0e6e7e">Gaur World Smart Street</text>
+              </g>
+            </svg>
+            <figcaption>
+              <div>
+                <div class="doc-name">Dr. Akanksha Singh</div>
+                <div class="doc-role">Lead Dentist · Rootcare Dental Clinic</div>
+              </div>
+              <a class="btn btn-call" href="#visit" style="min-height:40px;padding:0.45rem 1rem;font-size:0.88rem">Visit Us</a>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- ============ SERVICES ============ -->
+      <section id="services" class="tint">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Our treatments &amp; prices</h2>
+            <p>Clear, upfront pricing for the treatments families in Greater Noida West ask us about most. Your exact plan and cost are confirmed after a check-up — before treatment begins.</p>
+          </div>
+          <div class="svc-grid">
+            <article class="svc">
+              <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0e6e7e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+              <h3>General Dentistry</h3>
+              <p>Consultation, digital check-ups, ultrasonic cleaning &amp; polishing, tooth-coloured fillings and extractions — the everyday care that keeps small problems small.</p>
+              <div class="price"><span>Consultation</span><b>₹300</b></div>
+              <div class="price" style="margin-top:0"><span>Cleaning &amp; polishing from</span><b>₹999</b></div>
+            </article>
+            <article class="svc">
+              <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0e6e7e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M12 8c-2 0-3-1.5-3-3"/><path d="M12 8c2 0 3-1.5 3-3"/><path d="M9 21c0-3 1-5 3-5s3 2 3 5"/></svg></div>
+              <h3>Root Canal Treatment</h3>
+              <p>Save an infected or deeply decayed tooth with gentle rotary RCT, finished with a natural-looking crown to restore strength and function.</p>
+              <div class="price"><span>Root canal from</span><b>₹4,500</b></div>
+              <div class="price" style="margin-top:0"><span>Crown from</span><b>₹3,500</b></div>
+            </article>
+            <article class="svc">
+              <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0e6e7e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg></div>
+              <h3>Cosmetic Dentistry</h3>
+              <p>Professional teeth whitening, veneers and complete smile designing to fix stains, chips and gaps — planned around your face, not a template.</p>
+              <div class="price"><span>Teeth whitening from</span><b>₹7,999</b></div>
+              <div class="price" style="margin-top:0"><span>Veneers from</span><b>₹8,500</b><span>/ tooth</span></div>
+            </article>
+            <article class="svc">
+              <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0e6e7e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l-1 5H9z"/><path d="M9.5 8h5l-.6 4h-3.8z"/><path d="M10.4 12h3.2l-.5 3.5h-2.2z"/><path d="M10.9 15.5h2.2L12 21z"/></svg></div>
+              <h3>Dental Implants</h3>
+              <p>Permanent, fixed replacements for missing teeth that look, feel and work like your own — so you can eat, speak and smile with confidence again.</p>
+              <div class="price"><span>Implant + crown from</span><b>₹24,999</b></div>
+            </article>
+            <article class="svc">
+              <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0e6e7e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14c2.5 2 5.3 3 8 3s5.5-1 8-3"/><path d="M4 14V9.5M20 14V9.5"/><rect x="7" y="11" width="3.4" height="3.4" rx="0.8"/><rect x="13.6" y="11" width="3.4" height="3.4" rx="0.8"/><path d="M3 12.7h18"/></svg></div>
+              <h3>Braces &amp; Aligners</h3>
+              <p>Metal and ceramic braces for teens and adults, plus near-invisible clear aligners that straighten teeth without food restrictions or visible wires.</p>
+              <div class="price"><span>Braces from</span><b>₹28,000</b></div>
+              <div class="price" style="margin-top:0"><span>Clear aligners from</span><b>₹59,999</b></div>
+            </article>
+            <article class="svc">
+              <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0e6e7e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.3-9.2C1.3 8.3 3.2 5 6.4 5c2 0 3.4 1.1 4.1 2.3h3c.7-1.2 2.1-2.3 4.1-2.3 3.2 0 5.1 3.3 3.7 6.8C19.5 16.4 12 21 12 21z" transform="scale(0.92) translate(1,0)"/></svg></div>
+              <h3>Kids Dentistry</h3>
+              <p>Friendly, fear-free visits for little ones: fluoride applications, sealants, fillings and habit counselling, with plenty of patience and praise.</p>
+              <div class="price"><span>Kids check-up from</span><b>₹300</b></div>
+              <div class="price" style="margin-top:0"><span>Fluoride application from</span><b>₹799</b></div>
+            </article>
+          </div>
+          <p class="note">Prices are indicative starting prices for this demo. Final cost depends on your diagnosis and treatment plan, which is explained clearly before any procedure begins.</p>
+        </div>
+      </section>
+
+      <!-- ============ HOW IT WORKS ============ -->
+      <section>
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Your first visit, made simple</h2>
+            <p>Three easy steps from booking to a clear plan for your smile.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">01</div>
+              <h3>Book in a minute</h3>
+              <p>Call us or tap the WhatsApp button and pick a time that suits you — morning to evening, Monday to Saturday, and Sunday mornings too.</p>
+            </div>
+            <div class="step">
+              <div class="num">02</div>
+              <h3>Check-up &amp; honest advice</h3>
+              <p>Your teeth are examined carefully, the findings are explained in simple words, and your treatment options and costs are laid out before anything starts.</p>
+            </div>
+            <div class="step">
+              <div class="num">03</div>
+              <h3>Gentle treatment &amp; aftercare</h3>
+              <p>Treatment is carried out with care for your comfort, and you leave with simple aftercare guidance for home.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ GALLERY ============ -->
+      <section id="gallery" class="tint">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Inside Rootcare</h2>
+            <p>Illustrated glimpses of a calm clinic space designed to make dental visits feel easy — for adults and children alike.</p>
+          </div>
+          <div class="gal-grid">
+            <figure class="gal">
+              <svg viewBox="0 0 300 210" role="img" aria-label="Illustration of the clinic reception and waiting lounge">
+                <rect width="300" height="210" fill="#dcefe8"/>
+                <rect y="160" width="300" height="50" fill="#bcdcd2"/>
+                <rect x="24" y="42" width="120" height="66" rx="8" fill="#0e6e7e"/>
+                <text x="84" y="72" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="16" fill="#ffffff">Rootcare</text>
+                <text x="84" y="92" text-anchor="middle" font-family="Public Sans, sans-serif" font-size="10" fill="#bfe3ee">DENTAL CLINIC</text>
+                <rect x="170" y="118" width="110" height="14" rx="7" fill="#8a5a33"/>
+                <rect x="178" y="132" width="10" height="30" fill="#6f4525"/>
+                <rect x="262" y="132" width="10" height="30" fill="#6f4525"/>
+                <rect x="30" y="128" width="52" height="34" rx="9" fill="#17a2b8"/>
+                <rect x="90" y="128" width="52" height="34" rx="9" fill="#3fb8cc"/>
+                <circle cx="228" cy="66" r="20" fill="#ffd98a"/>
+                <path d="M228 96 C214 82 212 68 218 54 C228 66 230 80 228 96 Z" fill="#2e9e6b"/>
+                <path d="M228 96 C240 84 250 78 258 76 C256 90 244 94 228 96 Z" fill="#37b67c"/>
+                <rect x="222" y="94" width="13" height="24" rx="3" fill="#c96f2e"/>
+              </svg>
+              <figcaption><b>Reception &amp; Lounge</b><span>A comfortable waiting area for patients and families.</span></figcaption>
+            </figure>
+            <figure class="gal">
+              <svg viewBox="0 0 300 210" role="img" aria-label="Illustration of a modern dental operatory with chair and light">
+                <rect width="300" height="210" fill="#e7f3f3"/>
+                <rect y="168" width="300" height="42" fill="#cfe7e7"/>
+                <path d="M60 168 L95 105 Q100 95 112 98 L165 110 Q176 113 174 124 L172 138 L232 138 Q245 138 248 150 L252 168 Z" fill="#0e6e7e"/>
+                <rect x="82" y="160" width="160" height="10" rx="5" fill="#0a4f5e"/>
+                <path d="M95 105 L84 70 Q81 59 91 56 L104 52 Q114 50 117 60 L124 98 Z" fill="#17a2b8"/>
+                <line x1="252" y1="26" x2="216" y2="84" stroke="#40606a" stroke-width="5" stroke-linecap="round"/>
+                <line x1="216" y1="84" x2="182" y2="102" stroke="#40606a" stroke-width="5" stroke-linecap="round"/>
+                <ellipse cx="172" cy="110" rx="19" ry="10" transform="rotate(32 172 110)" fill="#e8a13a"/>
+                <rect x="24" y="30" width="56" height="72" rx="6" fill="#ffffff"/>
+                <rect x="31" y="37" width="42" height="40" rx="4" fill="#bfe3ee"/>
+                <path d="M52 44 C47 40 41 41 39 46 C37 51 39 55 40 59 C41 62 41 65 42 68 C42 70 44 70 45 68 C46 65 46 62 48 60 C48 59 50 59 51 60 C52 62 53 65 54 68 C54 70 56 70 57 68 C58 65 58 62 59 59 C60 55 62 51 60 46 C58 41 57 44 52 44 Z" fill="#ffffff" stroke="#0e6e7e" stroke-width="1.6"/>
+                <rect x="31" y="82" width="42" height="5" rx="2.5" fill="#d3e4e4"/>
+                <rect x="31" y="91" width="30" height="5" rx="2.5" fill="#d3e4e4"/>
+              </svg>
+              <figcaption><b>Treatment Room</b><span>Modern dental chair and focused treatment light.</span></figcaption>
+            </figure>
+            <figure class="gal">
+              <svg viewBox="0 0 300 210" role="img" aria-label="Illustration of sterilised dental instruments on a tray">
+                <rect width="300" height="210" fill="#fdf3e0"/>
+                <rect y="168" width="300" height="42" fill="#f3e2bd"/>
+                <rect x="38" y="96" width="224" height="58" rx="12" fill="#cfd8dc"/>
+                <rect x="48" y="105" width="204" height="40" rx="8" fill="#eceff1"/>
+                <g stroke="#546e7a" stroke-width="4" stroke-linecap="round">
+                  <line x1="78" y1="140" x2="104" y2="112"/>
+                  <line x1="118" y1="140" x2="138" y2="112"/>
+                  <line x1="160" y1="140" x2="172" y2="112"/>
+                </g>
+                <circle cx="108" cy="108" r="6" fill="#0e6e7e"/>
+                <circle cx="142" cy="108" r="6" fill="#17a2b8"/>
+                <circle cx="176" cy="108" r="6" fill="#e8a13a"/>
+                <rect x="196" y="112" width="40" height="26" rx="6" fill="#0e6e7e"/>
+                <path d="M206 125 h20 M216 118 v14" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round"/>
+                <g transform="translate(232,36)">
+                  <rect width="40" height="52" rx="7" fill="#ffffff" stroke="#0e6e7e" stroke-width="2"/>
+                  <path d="M20 10 C16 6 10 6 8 10 C5 15 7 19 8 23 C9 26 9 29 10 32 C10 34 12 34 13 32 C14 29 14 26 16 24 C16 23 18 23 19 24 C20 26 21 29 22 32 C22 34 24 34 25 32 C26 29 26 26 27 23 C28 19 30 15 27 10 C25 6 24 10 20 10 Z" fill="#d9f0ec"/>
+                  <path d="M13 40 h14" stroke="#0e6e7e" stroke-width="2.4" stroke-linecap="round"/>
+                </g>
+                <text x="52" y="66" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="17" fill="#10333a">Clean &amp; organised,</text>
+                <text x="52" y="88" font-family="Public Sans, sans-serif" font-size="12.5" fill="#40606a">instruments laid out ready for every appointment</text>
+              </svg>
+              <figcaption><b>Hygiene First</b><span>Clean instruments, ready for every appointment.</span></figcaption>
+            </figure>
+            <figure class="gal">
+              <svg viewBox="0 0 300 210" role="img" aria-label="Illustration of a child's friendly first dental visit">
+                <rect width="300" height="210" fill="#e9f6ee"/>
+                <rect y="168" width="300" height="42" fill="#cdeeda"/>
+                <circle cx="72" cy="52" r="17" fill="#ffd98a"/>
+                <g transform="translate(108,58)">
+                  <path d="M42 6 C34 -3 20 -5 11 2 C2 9 -1 21 2 31 C4 40 8 46 10 55 C11 61 13 69 15 76 C16 80 21 80 23 76 C25 69 27 59 31 53 C33 50 38 50 40 53 C44 59 46 69 48 76 C50 80 55 80 56 76 C58 69 59 61 60 55 C62 46 66 40 68 31 C71 21 68 9 59 2 C50 -5 50 6 42 6 Z" fill="#ffffff" stroke="#0e6e7e" stroke-width="3"/>
+                  <circle cx="26" cy="30" r="3.6" fill="#10333a"/>
+                  <circle cx="46" cy="30" r="3.6" fill="#10333a"/>
+                  <path d="M27 41 Q36 49 45 41" fill="none" stroke="#10333a" stroke-width="3" stroke-linecap="round"/>
+                  <circle cx="17" cy="39" r="4.6" fill="#f6b8c1" opacity="0.85"/>
+                  <circle cx="55" cy="39" r="4.6" fill="#f6b8c1" opacity="0.85"/>
+                </g>
+                <g transform="translate(196,120)">
+                  <circle cx="18" cy="0" r="13" fill="#f2c29b"/>
+                  <path d="M5 -6 Q18 -22 31 -6 Q31 -14 18 -15 Q5 -14 5 -6Z" fill="#5b3a24"/>
+                  <path d="M2 44 L6 14 Q18 6 30 14 L34 44 Z" fill="#e8a13a"/>
+                  <path d="M10 22 Q18 28 26 22" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+                </g>
+                <path d="M60 130 q10 -12 20 0 q-10 6 -20 0Z" fill="#3fb8cc"/>
+                <circle cx="246" cy="52" r="5" fill="#17a2b8"/>
+                <circle cx="262" cy="74" r="3.6" fill="#e8a13a"/>
+                <circle cx="40" cy="104" r="3.6" fill="#17a2b8"/>
+              </svg>
+              <figcaption><b>Kids Love It Here</b><span>Gentle first visits that build happy habits.</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TESTIMONIALS ============ -->
+      <section id="reviews">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>What patients say</h2>
+            <p>Sample reviews written for this demo, in the words of patients across Greater Noida West and Noida Extension.</p>
+          </div>
+          <div class="tst-grid">
+            <article class="tst">
+              <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+              <blockquote>“I was nervous about getting a root canal, but every step was explained before starting and the treatment was far more comfortable than I expected. I would happily recommend this clinic to my neighbours.”</blockquote>
+              <div class="who">
+                <span class="avatar" aria-hidden="true">P</span>
+                <div><b>Priya Verma</b><span>Root Canal Treatment · Gaur City</span></div>
+              </div>
+            </article>
+            <article class="tst">
+              <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+              <blockquote>“We came here for my father's implant consultation. The plan and costs were explained clearly, with no pressure to decide on the spot. That honesty is exactly what a family looks for.”</blockquote>
+              <div class="who">
+                <span class="avatar" aria-hidden="true">R</span>
+                <div><b>Rohit Chauhan</b><span>Implant Consultation · Noida Extension</span></div>
+              </div>
+            </article>
+            <article class="tst">
+              <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+              <blockquote>“My young daughter used to be scared of dentists, but the friendly approach here won her over. Her check-up was gentle and unhurried — just what kids need for a good first experience.”</blockquote>
+              <div class="who">
+                <span class="avatar" aria-hidden="true">S</span>
+                <div><b>Sunita Gupta</b><span>Kids Dentistry · Greater Noida West</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ VISIT US ============ -->
+      <section id="visit" class="tint">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Visit Us</h2>
+            <p>We're easy to reach at Gaur World Smart Street. Book ahead on WhatsApp, or just walk in.</p>
+          </div>
+          <div class="visit-grid">
+            <div class="visit-card">
+              <h3>Clinic details</h3>
+              <div class="info-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0e6e7e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div>
+                  <b>Address</b>
+                  <p>Rootcare Dental Clinic,<br />Gaur World Smart Street,<br />Greater Noida West, UP, India</p>
+                  <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Rootcare+Dental+Clinic+Gaur+World+Smart+Street+Greater+Noida+West" target="_blank" rel="noopener">Get directions
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+                  </a>
+                </div>
+              </div>
+              <div class="info-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0e6e7e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <div>
+                  <b>Call us</b>
+                  <p><a href="tel:+919115011820" style="font-weight:700;text-decoration:none">+91 91150 11820</a></p>
+                </div>
+              </div>
+              <div class="info-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0e6e7e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+                <div>
+                  <b>Your dentist</b>
+                  <p>Dr. Akanksha Singh</p>
+                </div>
+              </div>
+              <div class="visit-ctas">
+                <a class="btn btn-call" href="tel:+919115011820">Call the Clinic</a>
+                <a class="btn btn-wa" href="https://wa.me/919115011820?text=Hello%20Rootcare%20Dental%20Clinic%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">WhatsApp Us</a>
+              </div>
+            </div>
+            <div class="visit-card">
+              <h3>Opening hours</h3>
+              <table class="hours">
+                <tr><td>Monday</td><td>10:00 AM – 8:00 PM</td></tr>
+                <tr><td>Tuesday</td><td>10:00 AM – 8:00 PM</td></tr>
+                <tr><td>Wednesday</td><td>10:00 AM – 8:00 PM</td></tr>
+                <tr><td>Thursday</td><td>10:00 AM – 8:00 PM</td></tr>
+                <tr><td>Friday</td><td>10:00 AM – 8:00 PM</td></tr>
+                <tr><td>Saturday</td><td>10:00 AM – 8:00 PM</td></tr>
+                <tr><td>Sunday</td><td>10:00 AM – 2:00 PM</td></tr>
+              </table>
+              <p style="color:var(--ink-soft);font-size:0.93rem;margin:1.1rem 0 0">In dental pain right now? Call us on <a href="tel:+919115011820" style="font-weight:700">+91 91150 11820</a> and we will guide you on the next step.</p>
+              <p style="margin:1rem 0 0"><span id="openStatus" style="display:inline-flex;align-items:center;gap:0.45rem;font-weight:700;font-size:0.92rem"></span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <span class="brand-name" style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.2rem">Root<span style="color:var(--teal)">care</span> Dental Clinic</span>
+            <p>Complete, gentle dental care for the whole family — led by Dr. Akanksha Singh at Gaur World Smart Street, Greater Noida West.</p>
+          </div>
+          <div>
+            <p style="margin:0"><a href="tel:+919115011820" style="font-weight:700;text-decoration:none">+91 91150 11820</a><br />
+            Mon–Sat 10 AM – 8 PM · Sun 10 AM – 2 PM</p>
+          </div>
+        </div>
+        <p class="badge">Demo website crafted by <b>Tushar Sharma</b> • <b>@1mxtushar</b></p>
+      </div>
+    </footer>
+
+    <div class="mobile-bar">
+      <a class="btn btn-call" href="tel:+919115011820">Call Now</a>
+      <a class="btn btn-wa" href="https://wa.me/919115011820?text=Hello%20Rootcare%20Dental%20Clinic%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+
+    <script>
+      (function () {
+        // Live open/closed indicator based on the clinic's published hours (IST).
+        var el = document.getElementById('openStatus');
+        if (!el) return;
+        try {
+          var now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Kolkata' }));
+          var day = now.getDay(); // 0 = Sunday
+          var mins = now.getHours() * 60 + now.getMinutes();
+          var open = 10 * 60;
+          var close = (day === 0) ? 14 * 60 : 20 * 60;
+          var isOpen = mins >= open && mins < close;
+          var dot = document.createElement('span');
+          dot.style.cssText = 'width:10px;height:10px;border-radius:50%;flex:none;background:' + (isOpen ? '#1faa55' : '#d35450');
+          el.appendChild(dot);
+          el.appendChild(document.createTextNode(isOpen ? 'Open now — walk in or book ahead' : 'Currently closed — WhatsApp us to book'));
+        } catch (e) { /* indicator is decorative; ignore */ }
+      })();
+    </script>
+  </body>
+</html>

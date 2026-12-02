@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FlowBoard — Project Management Your Team Will Actually Use | Free 14-Day Trial</title>
+<meta name="description" content="FlowBoard — simple, fast project management for Indian teams. Kanban, timelines, reports. Plans from ₹499/user/month. Start your free 14-day trial.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--bg2:#f4f9fb;--ink:#0f1e2e;--mut:#5c6f84;--blue:#2563eb;--teal:#0d9488;--line:#e3ecf2;--card:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3{letter-spacing:-.03em;font-weight:800}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.logo{font-weight:800;font-size:1.35rem;display:flex;align-items:center;gap:9px}
+.logo .mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--blue),var(--teal));display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:.95rem}
+.links{display:flex;gap:26px;align-items:center}
+.links a{color:var(--mut);text-decoration:none;font-weight:600;font-size:.93rem}
+.links a:hover{color:var(--blue)}
+.btn{display:inline-block;padding:13px 30px;border-radius:12px;text-decoration:none;font-weight:700;font-size:.94rem;transition:.2s;border:none;cursor:pointer}
+.btn-blue{background:linear-gradient(135deg,var(--blue),#1d4ed8);color:#fff;box-shadow:0 10px 26px rgba(37,99,235,.32)}
+.btn-blue:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(37,99,235,.42)}
+.btn-ghost{border:2px solid var(--line);color:var(--ink);background:#fff}
+.btn-ghost:hover{border-color:var(--blue);color:var(--blue)}
+.hamb{display:none;background:none;border:none;color:var(--blue);font-size:1.6rem;cursor:pointer}
+.hero{background:linear-gradient(180deg,#eef6fb 0%,#fff 100%);padding:80px 0 60px;text-align:center;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;top:-120px;left:50%;transform:translateX(-50%);width:900px;height:420px;background:radial-gradient(ellipse,rgba(37,99,235,.14),transparent 70%)}
+.hero .pill{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--teal);font-weight:700;font-size:.8rem;padding:8px 20px;border-radius:40px;margin-bottom:20px;box-shadow:0 4px 14px rgba(13,148,136,.1)}
+.hero h1{font-size:clamp(2.5rem,5.6vw,4.3rem);line-height:1.06;max-width:20ch;margin:0 auto;position:relative}
+.hero h1 .grad{background:linear-gradient(90deg,var(--blue),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);max-width:56ch;margin:18px auto 30px;font-size:1.12rem;position:relative}
+.hero-ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative}
+.hero .fine{font-size:.82rem;color:var(--mut);margin-top:16px;position:relative}
+.app-shot{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 34px 80px rgba(15,30,46,.14);margin:50px auto 0;max-width:960px;overflow:hidden;text-align:left}
+.app-bar{display:flex;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line);background:#fafcfe;align-items:center}
+.app-bar .t{font-size:.82rem;color:var(--mut);font-weight:600;margin-left:8px}
+.kanban{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:22px;background:#f7fafc}
+.col{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
+.col h4{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin-bottom:12px;display:flex;justify-content:space-between}
+.col h4 .n{background:#eef2f7;border-radius:20px;padding:1px 10px}
+.task{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:8px;padding:12px 14px;margin-bottom:10px;font-size:.85rem;box-shadow:0 2px 8px rgba(15,30,46,.05)}
+.task.teal{border-left-color:var(--teal)}
+.task.amber{border-left-color:#f59e0b}
+.task .tg{font-size:.7rem;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.06em}
+.task .who{display:flex;justify-content:space-between;margin-top:8px;font-size:.75rem;color:var(--mut)}
+.logos{background:#fff;padding:30px 0;border-bottom:1px solid var(--line)}
+.logos .row{display:flex;gap:48px;justify-content:center;flex-wrap:wrap;color:#9fb0c2;font-weight:700;font-size:.95rem;letter-spacing:.05em}
+.features{padding:80px 0 30px}
+.sec-t{text-align:center;margin-bottom:44px}
+.sec-t .k{color:var(--teal);font-weight:800;text-transform:uppercase;letter-spacing:.2em;font-size:.76rem}
+.sec-t h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-top:8px}
+.sec-t p{color:var(--mut);max-width:58ch;margin:10px auto 0}
+.f-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.f-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px 28px;transition:.25s}
+.f-card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(37,99,235,.1);border-color:#c9dcfa}
+.f-card .ic{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#e3eefa,#d7f5f1);display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:16px}
+.f-card h3{font-size:1.18rem;margin-bottom:8px}
+.f-card p{color:var(--mut);font-size:.93rem}
+.howit{background:var(--bg2);padding:74px 0}
+.tabs{display:flex;gap:10px;justify-content:center;margin:30px 0;flex-wrap:wrap}
+.tab{padding:11px 26px;border-radius:40px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:.9rem;cursor:pointer;color:var(--mut)}
+.tab.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tab-panel{display:none;max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:38px;text-align:center}
+.tab-panel.active{display:block}
+.tab-panel .big{font-size:3rem;margin-bottom:14px}
+.tab-panel h3{font-size:1.35rem;margin-bottom:8px}
+.tab-panel p{color:var(--mut)}
+.pricing{padding:80px 0}
+.p-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px;align-items:stretch}
+.p-card{background:#fff;border:2px solid var(--line);border-radius:20px;padding:36px 32px;display:flex;flex-direction:column;transition:.25s;position:relative}
+.p-card:hover{transform:translateY(-6px);box-shadow:0 22px 50px rgba(37,99,235,.12)}
+.p-card.pop{border-color:var(--blue);box-shadow:0 22px 50px rgba(37,99,235,.16)}
+.p-card .flag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:linear-gradient(90deg,var(--blue),var(--teal));color:#fff;font-size:.72rem;font-weight:800;padding:6px 20px;border-radius:30px;text-transform:uppercase;letter-spacing:.1em}
+.p-card h3{font-size:1.25rem}
+.p-card .for{color:var(--mut);font-size:.88rem;margin:4px 0 18px}
+.p-card .amt{font-size:2.6rem;font-weight:800}
+.p-card .amt small{font-size:.9rem;color:var(--mut);font-weight:400}
+.p-card ul{list-style:none;margin:22px 0;flex:1;color:var(--mut);font-size:.93rem}
+.p-card li{margin:10px 0;padding-left:28px;position:relative}
+.p-card li:before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
+.testi{background:var(--bg2);padding:74px 0}
+.t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.t-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px}
+.t-card .st{color:#f59e0b;margin-bottom:10px}
+.t-card p{font-style:italic;margin-bottom:18px;color:var(--ink)}
+.t-card .who{display:flex;gap:12px;align-items:center}
+.av{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800}
+.a1{background:var(--blue)}.a2{background:var(--teal)}.a3{background:#7c3aed}
+.t-card small{color:var(--mut);display:block}
+.trial{background:linear-gradient(120deg,#1e3a8a,#0d9488);border-radius:26px;padding:56px;color:#fff;text-align:center;margin:74px 0}
+.trial h2{font-size:clamp(1.9rem,3.8vw,2.8rem);margin-bottom:12px}
+.trial p{color:#d3e8ff;margin-bottom:28px;max-width:52ch;margin-left:auto;margin-right:auto}
+.trial .btn{background:#fff;color:var(--blue)}
+.trial .btn:hover{transform:translateY(-2px)}
+.trial .fine{font-size:.82rem;color:#bcd8ff;margin-top:16px}
+.contact{padding:0 0 74px;text-align:center}
+.contact h2{font-size:clamp(1.8rem,3.4vw,2.5rem);margin-bottom:10px}
+.contact p{color:var(--mut);margin-bottom:26px}
+.cbtns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-wa{background:#1faa53;color:#fff}
+footer{background:#0f1e2e;color:#8fa3b8;padding:36px 0;text-align:center;font-size:.9rem}
+footer .badge{display:inline-block;margin-top:12px;border:1px solid #2a3f56;color:#c9dcf0;padding:8px 20px;border-radius:30px;font-size:.82rem}
+@media(max-width:900px){.f-grid,.p-grid,.t-grid{grid-template-columns:1fr}.kanban{grid-template-columns:1fr}.links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:20px;gap:16px;border-bottom:1px solid var(--line)}.links.open{display:flex}.hamb{display:block}}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav-in">
+<div class="logo"><span class="mark">◈</span> FlowBoard</div>
+<button class="hamb" id="hamb" aria-label="Menu">☰</button>
+<div class="links" id="links">
+<a href="#features">Features</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#trial" class="btn btn-blue" style="padding:10px 22px">Start Free Trial</a>
+</div></div></nav>
+
+<header class="hero"><div class="wrap">
+<div class="pill">✨ New: AI task summaries are here</div>
+<h1>Project management your team will <span class="grad">actually use.</span></h1>
+<p>Boards, timelines and reports in one calm workspace — built for Indian teams, priced in rupees, with support that replies in minutes.</p>
+<div class="hero-ctas"><a href="#trial" class="btn btn-blue">Start Free 14-Day Trial</a><a href="#how" class="btn btn-ghost">▶ Watch 2-min Demo</a></div>
+<div class="fine">No credit card required · Free for up to 5 users, forever</div>
+<div class="app-shot reveal">
+<div class="app-bar"><span style="width:12px;height:12px;border-radius:50%;background:#f87171;display:inline-block"></span><span style="width:12px;height:12px;border-radius:50%;background:#fbbf24;display:inline-block"></span><span style="width:12px;height:12px;border-radius:50%;background:#34d399;display:inline-block"></span><span class="t">app.flowboard.in — Diwali Campaign Board</span></div>
+<div class="kanban">
+<div class="col"><h4>To do <span class="n">3</span></h4><div class="task"><div class="tg">Design</div>Festive homepage banners<div class="who"><span>👩 Priya</span><span>Oct 20</span></div></div><div class="task teal"><div class="tg" style="color:var(--teal)">Content</div>Diwali email sequence (5 mails)<div class="who"><span>👨 Rahul</span><span>Oct 22</span></div></div></div>
+<div class="col"><h4>In progress <span class="n">2</span></h4><div class="task amber"><div class="tg" style="color:#d97706">Ads</div>Meta Diwali sale creatives<div class="who"><span>👩 Sana</span><span>Oct 19</span></div></div><div class="task"><div class="tg">Dev</div>Checkout offer logic<div class="who"><span>👨 Arjun</span><span>Oct 21</span></div></div></div>
+<div class="col"><h4>Done <span class="n">4</span></h4><div class="task teal"><div class="tg" style="color:var(--teal)">Done ✓</div>Product photoshoot<div class="who"><span>👩 Meera</span><span>Oct 15</span></div></div><div class="task teal"><div class="tg" style="color:var(--teal)">Done ✓</div>Inventory sync check<div class="who"><span>👨 Vikram</span><span>Oct 16</span></div></div></div>
+</div></div>
+</div></header>
+
+<div class="logos"><div class="wrap"><div class="row"><span>ZENVY</span><span>KitePay</span><span>DHANLAXMI</span><span>OrbitEd</span><span>CRAFTHAUS</span><span>Nimbu</span></div></div></div>
+
+<section class="features" id="features"><div class="wrap">
+<div class="sec-t"><div class="k">Features</div><h2>Everything you need. Nothing you don't.</h2><p>FlowBoard replaces 4 tools with one workspace your team opens every morning.</p></div>
+<div class="f-grid">
+<div class="f-card reveal"><div class="ic">📋</div><h3>Kanban &amp; timelines</h3><p>Drag-and-drop boards, Gantt timelines and calendar views. Switch in one click.</p></div>
+<div class="f-card reveal"><div class="ic">🤖</div><h3>AI summaries</h3><p>Monday-morning digest of what moved, what's stuck, who needs help — auto-written.</p></div>
+<div class="f-card reveal"><div class="ic">📊</div><h3>Reports that matter</h3><p>Velocity, workload and deadline-risk reports. Export to Excel in one click.</p></div>
+<div class="f-card reveal"><div class="ic">💬</div><h3>Built-in chat</h3><p>Discuss tasks where they live. No more "which WhatsApp group was that in?"</p></div>
+<div class="f-card reveal"><div class="ic">🔗</div><h3>50+ integrations</h3><p>Slack, Google Drive, GitHub, Tally, Razorpay — connected in minutes.</p></div>
+<div class="f-card reveal"><div class="ic">🔒</div><h3>India-first security</h3><p>Data hosted in Mumbai. SSO, audit logs and role-based access on every plan.</p></div>
+</div></div></section>
+
+<section class="howit" id="how"><div class="wrap">
+<div class="sec-t"><div class="k">How it works</div><h2>Up and running in an afternoon</h2></div>
+<div class="tabs"><button class="tab active" data-t="t1">1 · Import</button><button class="tab" data-t="t2">2 · Organise</button><button class="tab" data-t="t3">3 · Automate</button></div>
+<div class="tab-panel active" id="t1"><div class="big">📥</div><h3>Bring your chaos with you</h3><p>One-click import from Trello, Asana, Excel or Jira. Most teams migrate in under an hour — free assisted migration on annual plans.</p></div>
+<div class="tab-panel" id="t2"><div class="big">🗂️</div><h3>Boards your way</h3><p>Start from 40+ templates — marketing sprints, client onboarding, hiring pipelines. Custom fields, tags and priorities included.</p></div>
+<div class="tab-panel" id="t3"><div class="big">⚡</div><h3>Automate the boring</h3><p>Auto-assign tasks, deadline reminders on WhatsApp, status updates to Slack. Set rules once, save hours weekly.</p></div>
+</div></section>
+
+<section class="pricing" id="pricing"><div class="wrap">
+<div class="sec-t"><div class="k">Pricing</div><h2>Honest pricing, in rupees</h2><p>Start free. Upgrade when your team grows. Cancel anytime — your data stays exportable forever.</p></div>
+<div class="p-grid">
+<div class="p-card reveal"><h3>Starter</h3><div class="for">For freelancers &amp; tiny teams</div><div class="amt">₹0 <small>/ forever</small></div><ul><li>Up to 5 users</li><li>3 projects, kanban view</li><li>100 MB storage</li><li>Community support</li></ul><a href="#trial" class="btn btn-ghost" style="text-align:center">Start Free</a></div>
+<div class="p-card pop reveal"><div class="flag">Most popular</div><h3>Growth</h3><div class="for">For growing teams</div><div class="amt">₹499 <small>/ user / month</small></div><ul><li>Unlimited projects &amp; views</li><li>AI summaries &amp; automations</li><li>Timeline + workload reports</li><li>WhatsApp reminders</li><li>Priority chat support</li></ul><a href="#trial" class="btn btn-blue" style="text-align:center">Start 14-Day Trial</a></div>
+<div class="p-card reveal"><h3>Enterprise</h3><div class="for">For companies with compliance needs</div><div class="amt">Custom</div><ul><li>SSO / SAML &amp; audit logs</li><li>Dedicated success manager</li><li>On-premise option</li><li>99.99% uptime SLA</li><li>Onboarding &amp; training</li></ul><a href="#trial" class="btn btn-ghost" style="text-align:center">Talk to Sales</a></div>
+</div></div></section>
+
+<section class="testi"><div class="wrap">
+<div class="sec-t"><div class="k">Loved by teams</div><h2>4.8/5 from 2,300+ reviews</h2></div>
+<div class="t-grid">
+<div class="t-card reveal"><div class="st">★★★★★</div><p>"We moved 40 people off spreadsheets in a week. The WhatsApp deadline reminders alone saved our Diwali campaign."</p><div class="who"><div class="av a1">PN</div><div><b>Priya Nair</b><small>Ops Head, KitePay · Bengaluru</small></div></div></div>
+<div class="t-card reveal"><div class="st">★★★★★</div><p>"Finally, a PM tool priced for Indian startups. Support replied at 11 PM before our launch. Unheard of."</p><div class="who"><div class="av a2">RS</div><div><b>Rohan Shekhawat</b><small>Founder, ZenVY · Jaipur</small></div></div></div>
+<div class="t-card reveal"><div class="st">★★★★★</div><p>"The AI Monday digest is scary good. My standup prep went from 30 minutes to 5."</p><div class="who"><div class="av a3">AI</div><div><b>Ananya Iyer</b><small>PM, OrbitEd · Chennai</small></div></div></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="trial reveal" id="trial">
+<h2>Try FlowBoard free for 14 days</h2>
+<p>Full Growth plan, no credit card, cancel in one click. Your whole team can be onboarded before lunch.</p>
+<a href="#trial" class="btn" style="padding:16px 44px;font-size:1.05rem" onclick="return startTrial(event)">Start My Free Trial →</a>
+<div class="fine">Join 12,000+ Indian teams · Made in Noida 🇮🇳</div>
+</div></div></section>
+
+<section class="contact"><div class="wrap">
+<h2>Questions? Talk to a human.</h2>
+<p>4th Floor, Cyber Towers, Sector 62, Noida · Support 9 AM – 9 PM IST, all days</p>
+<div class="cbtns"><a class="btn btn-blue" href="tel:+919876543218">📞 +91 98765 43218</a><a class="btn btn-wa" href="https://wa.me/917060398511">💬 WhatsApp</a></div>
+</div></section>
+
+<footer><div class="wrap">© 2026 FlowBoard Technologies Pvt. Ltd. · Noida, India<br><span class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</span></div></footer>
+
+<script>
+document.getElementById('hamb').addEventListener('click',function(){document.getElementById('links').classList.toggle('open')});
+document.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('active')});document.querySelectorAll('.tab-panel').forEach(function(x){x.classList.remove('active')});t.classList.add('active');document.getElementById(t.getAttribute('data-t')).classList.add('active')})});
+function startTrial(e){e.preventDefault();var box=document.querySelector('.trial');box.innerHTML='<div style="padding:20px"><div style="font-size:3rem">🎉</div><h2 style="margin:12px 0">You\'re in!</h2><p>Check your inbox — your workspace link and login are on the way.</p></div>';return false}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>

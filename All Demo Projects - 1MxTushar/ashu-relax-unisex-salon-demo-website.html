@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Ashu Relax Unisex Salon — Pitampura, Delhi | Since 1991</title>
+<meta name="description" content="Ashu Relax Unisex Salon, Pitampura, Delhi — hair, grooming, facials, massage & makeup since 1991. Look Good, Feel Great." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#fdfaf3;
+    --bg-soft:#f6efe0;
+    --surface:#ffffff;
+    --ink:#17130c;
+    --ink-soft:#4c4436;
+    --muted:#7d7260;
+    --gold:#b8860b;
+    --gold-deep:#8f6608;
+    --gold-soft:#e9d9a8;
+    --gold-pale:#f3e9c8;
+    --line:#e5dcc4;
+    --black:#14100a;
+    --black-2:#1e1912;
+    --on-black:#f5edd8;
+    --on-black-soft:#c9bc9a;
+    --wa:#1f9d55;
+    --wa-deep:#177a40;
+    --shadow:0 14px 34px rgba(60,44,8,.10);
+    --radius:14px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#100d08;
+      --bg-soft:#17130c;
+      --surface:#1b1712;
+      --ink:#f2ead6;
+      --ink-soft:#d5c9ab;
+      --muted:#a99c7e;
+      --gold:#d9a92c;
+      --gold-deep:#e8bb45;
+      --gold-soft:#5a4a1c;
+      --gold-pale:#2a2312;
+      --line:#38301f;
+      --black:#0a0805;
+      --black-2:#14100a;
+      --on-black:#f5edd8;
+      --on-black-soft:#c9bc9a;
+      --shadow:0 14px 34px rgba(0,0,0,.45);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.serif{font-family:"Playfair Display",Georgia,"Times New Roman",serif}
+  a{color:inherit}
+  img,svg{display:block}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  section{padding:72px 0}
+  @media (max-width:640px){section{padding:52px 0}}
+
+  .kicker{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:.78rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-deep);
+  }
+  .kicker::before,.kicker::after{content:"";width:26px;height:1px;background:var(--gold)}
+  h2.title{font-size:clamp(1.9rem,4.4vw,2.7rem);font-weight:600;margin:12px 0 10px;line-height:1.15}
+  .lede{color:var(--ink-soft);max-width:640px}
+  .center{text-align:center}
+  .center .lede{margin-left:auto;margin-right:auto}
+  .center .kicker{justify-content:center}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+  .brand-mark{
+    width:42px;height:42px;flex:none;border-radius:50%;
+    background:var(--black);color:var(--gold-soft);
+    display:flex;align-items:center;justify-content:center;
+    font-family:"Playfair Display",serif;font-weight:700;font-size:1.05rem;
+    border:1.5px solid var(--gold);
+  }
+  .brand-name{font-family:"Playfair Display",serif;font-weight:700;font-size:1.12rem;line-height:1.15}
+  .brand-sub{font-size:.68rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep)}
+  .top-actions{display:flex;gap:10px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    min-height:46px;padding:10px 22px;border-radius:999px;
+    font-weight:700;font-size:.95rem;text-decoration:none;border:1.5px solid transparent;
+    transition:transform .15s ease, background .15s ease, color .15s ease;
+    cursor:pointer;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn svg{width:18px;height:18px;flex:none}
+  .btn-gold{background:var(--gold);color:#171106}
+  .btn-gold:hover{background:var(--gold-deep);color:#fff8e6}
+  .btn-wa{background:var(--wa);color:#fff}
+  .btn-wa:hover{background:var(--wa-deep)}
+  .btn-outline{border-color:var(--gold);color:var(--gold-deep);background:transparent}
+  .btn-outline:hover{background:var(--gold-pale)}
+  .btn-ghost-light{border-color:var(--gold-soft);color:var(--on-black);background:transparent}
+  .btn-ghost-light:hover{background:rgba(233,217,168,.12)}
+  .btn-sm{min-height:42px;padding:8px 18px;font-size:.88rem}
+  @media (max-width:560px){ .top-actions .btn span.lbl{display:none} .top-actions .btn{padding:10px 14px} }
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:
+      radial-gradient(900px 420px at 85% -10%, rgba(184,134,11,.20), transparent 60%),
+      radial-gradient(700px 380px at -10% 110%, rgba(184,134,11,.14), transparent 60%),
+      linear-gradient(160deg, var(--black) 0%, var(--black-2) 100%);
+    color:var(--on-black);
+    padding:84px 0 76px;
+    position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto 0 0 0;height:3px;
+    background:linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:48px;align-items:center}
+  @media (max-width:860px){.hero-grid{grid-template-columns:1fr;gap:36px}}
+  .heritage{
+    display:inline-flex;align-items:center;gap:10px;
+    border:1.5px solid var(--gold);border-radius:999px;padding:7px 16px;
+    font-size:.8rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft);
+  }
+  .heritage svg{width:16px;height:16px}
+  .hero h1{font-size:clamp(2.5rem,6.4vw,4.1rem);line-height:1.06;font-weight:700;margin:22px 0 6px}
+  .hero h1 .gold{color:var(--gold);font-style:italic}
+  .tagline{font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(1.15rem,2.6vw,1.45rem);color:var(--gold-soft);margin:10px 0 16px}
+  .hero p.sub{color:var(--on-black-soft);max-width:520px;margin:0 0 30px;font-size:1.02rem}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:30px;color:var(--on-black-soft);font-size:.92rem;font-weight:600}
+  .hero-meta span{display:inline-flex;align-items:center;gap:8px}
+  .hero-meta svg{width:16px;height:16px;color:var(--gold)}
+  .hero-card{
+    background:rgba(255,251,238,.05);
+    border:1px solid rgba(233,217,168,.35);
+    border-radius:18px;padding:28px 26px;
+  }
+  .hero-card h3{margin:0 0 4px;font-size:1.3rem;color:var(--on-black)}
+  .hero-card .hc-sub{color:var(--on-black-soft);font-size:.9rem;margin:0 0 18px}
+  .stat-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .stat{border-top:1px solid rgba(233,217,168,.3);padding-top:14px}
+  .stat b{display:block;font-family:"Playfair Display",serif;font-size:1.9rem;color:var(--gold);line-height:1}
+  .stat span{font-size:.82rem;color:var(--on-black-soft);font-weight:600}
+  .hero-card .btn{width:100%;margin-top:20px}
+
+  /* ---------- about ---------- */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+  @media (max-width:860px){.about-grid{grid-template-columns:1fr;gap:34px}}
+  .about-art{
+    border-radius:18px;background:var(--black);color:var(--on-black);
+    padding:40px 34px;position:relative;overflow:hidden;box-shadow:var(--shadow);
+  }
+  .about-art::before{
+    content:"1991";position:absolute;right:-8px;bottom:-34px;
+    font-family:"Playfair Display",serif;font-size:9rem;font-weight:700;
+    color:rgba(233,217,168,.10);line-height:1;pointer-events:none;
+  }
+  .about-art .big{font-family:"Playfair Display",serif;font-size:2rem;line-height:1.25;margin:0 0 12px}
+  .about-art p{color:var(--on-black-soft);margin:0;max-width:340px}
+  .about-art .seal{
+    width:74px;height:74px;border-radius:50%;border:1.5px solid var(--gold);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    color:var(--gold-soft);margin-bottom:22px;background:rgba(233,217,168,.06);
+  }
+  .seal b{font-family:"Playfair Display",serif;font-size:1.15rem;line-height:1}
+  .seal span{font-size:.55rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800}
+  .about-copy p{color:var(--ink-soft);margin:0 0 16px}
+  .about-points{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+  .about-points li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+  .about-points svg{width:20px;height:20px;flex:none;color:var(--gold);margin-top:2px}
+
+  /* ---------- services ---------- */
+  .services{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+  @media (max-width:920px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:600px){.svc-grid{grid-template-columns:1fr}}
+  .svc{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:24px 22px;box-shadow:0 4px 14px rgba(60,44,8,.05);
+    display:flex;flex-direction:column;gap:8px;
+  }
+  .svc-icon{
+    width:48px;height:48px;border-radius:12px;background:var(--gold-pale);
+    display:flex;align-items:center;justify-content:center;color:var(--gold-deep);
+  }
+  .svc-icon svg{width:26px;height:26px}
+  .svc h3{margin:4px 0 0;font-size:1.18rem;font-weight:600}
+  .svc p{margin:0;color:var(--muted);font-size:.93rem;flex:1}
+  .svc .price{display:flex;align-items:baseline;gap:6px;border-top:1px dashed var(--line);padding-top:12px;margin-top:6px}
+  .svc .price small{color:var(--muted);font-weight:600;font-size:.78rem;text-transform:uppercase;letter-spacing:.08em}
+  .svc .price b{font-family:"Playfair Display",serif;font-size:1.35rem;color:var(--gold-deep)}
+  .price-note{margin-top:22px;color:var(--muted);font-size:.88rem;text-align:center}
+
+  .packages{margin-top:52px;background:var(--black);border-radius:20px;padding:40px 36px;color:var(--on-black)}
+  @media (max-width:640px){.packages{padding:30px 22px}}
+  .packages-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px;margin-bottom:26px}
+  .packages-head h3{font-size:1.7rem;margin:0;color:var(--on-black)}
+  .packages-head p{margin:4px 0 0;color:var(--on-black-soft);max-width:460px;font-size:.95rem}
+  .range-badge{
+    border:1.5px solid var(--gold);color:var(--gold-soft);border-radius:999px;
+    padding:8px 18px;font-weight:800;font-size:.9rem;white-space:nowrap;
+  }
+  .pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media (max-width:860px){.pkg-grid{grid-template-columns:1fr}}
+  .pkg{border:1px solid rgba(233,217,168,.35);border-radius:14px;padding:24px 22px;background:rgba(255,251,238,.04)}
+  .pkg.featured{border-color:var(--gold);background:rgba(233,217,168,.09)}
+  .pkg .pkg-tag{font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+  .pkg h4{font-family:"Playfair Display",serif;font-size:1.3rem;margin:8px 0 2px;color:var(--on-black)}
+  .pkg .pkg-price{font-family:"Playfair Display",serif;font-size:1.8rem;color:var(--gold);margin:6px 0 12px}
+  .pkg .pkg-price small{font-size:.8rem;font-family:"Manrope",sans-serif;color:var(--on-black-soft)}
+  .pkg ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;color:var(--on-black-soft);font-size:.93rem}
+  .pkg li{display:flex;gap:9px}
+  .pkg li svg{width:16px;height:16px;flex:none;color:var(--gold);margin-top:4px}
+  .packages .fineprint{margin:22px 0 0;color:var(--on-black-soft);font-size:.85rem}
+
+  /* ---------- why ---------- */
+  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:38px}
+  @media (max-width:920px){.why-grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:520px){.why-grid{grid-template-columns:1fr}}
+  .why{border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;background:var(--surface)}
+  .why .num{font-family:"Playfair Display",serif;font-size:2rem;color:var(--gold);line-height:1}
+  .why h3{margin:12px 0 6px;font-size:1.15rem;font-weight:600}
+  .why p{margin:0;color:var(--muted);font-size:.93rem}
+
+  /* ---------- gallery (CSS / SVG only) ---------- */
+  .gallery{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:38px}
+  @media (max-width:920px){.gal-grid{grid-template-columns:repeat(2,1fr)}}
+  .tile{
+    border-radius:16px;aspect-ratio:4/5;position:relative;overflow:hidden;
+    display:flex;flex-direction:column;justify-content:flex-end;padding:20px;
+    color:#f7efdb;
+  }
+  .tile svg.art{position:absolute;inset:0;width:100%;height:100%}
+  .tile .cap{position:relative;z-index:2}
+  .tile .cap b{font-family:"Playfair Display",serif;font-size:1.15rem;display:block;line-height:1.25}
+  .tile .cap span{font-size:.8rem;color:rgba(247,239,219,.8);font-weight:600}
+  .tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(10,7,3,.72));z-index:1}
+  .t1{background:linear-gradient(150deg,#2a2113,#14100a)}
+  .t2{background:linear-gradient(150deg,#4a3510,#1e1607)}
+  .t3{background:linear-gradient(150deg,#1d1a24,#0e0c12)}
+  .t4{background:linear-gradient(150deg,#3a2c14,#171106)}
+  .t5{background:linear-gradient(150deg,#241c10,#100c06)}
+  .t6{background:linear-gradient(150deg,#513d13,#201604)}
+  .t7{background:linear-gradient(150deg,#191512,#0b0908)}
+  .t8{background:linear-gradient(150deg,#42320f,#181106)}
+
+  /* ---------- testimonials ---------- */
+  .demo-tag{
+    display:inline-block;background:var(--gold-pale);color:var(--gold-deep);
+    border:1px solid var(--gold-soft);border-radius:999px;padding:5px 14px;
+    font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+  }
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+  @media (max-width:920px){.rev-grid{grid-template-columns:1fr}}
+  .rev{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;box-shadow:0 4px 14px rgba(60,44,8,.05)}
+  .stars{color:var(--gold);display:flex;gap:2px}
+  .stars svg{width:17px;height:17px}
+  .rev p{color:var(--ink-soft);margin:14px 0 18px;font-size:.97rem}
+  .rev-who{display:flex;align-items:center;gap:12px}
+  .avatar{
+    width:42px;height:42px;border-radius:50%;background:var(--black);color:var(--gold-soft);
+    display:flex;align-items:center;justify-content:center;font-family:"Playfair Display",serif;font-weight:700;flex:none;
+  }
+  .rev-who b{display:block;font-size:.95rem;line-height:1.2}
+  .rev-who span{font-size:.8rem;color:var(--muted)}
+
+  /* ---------- visit ---------- */
+  .visit{background:var(--black);color:var(--on-black)}
+  .visit .kicker{color:var(--gold-soft)}
+  .visit h2.title{color:var(--on-black)}
+  .visit-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;margin-top:8px}
+  @media (max-width:860px){.visit-grid{grid-template-columns:1fr;gap:30px}}
+  .visit-item{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid rgba(233,217,168,.22)}
+  .visit-item:last-of-type{border-bottom:none}
+  .visit-item .vi-icon{
+    width:46px;height:46px;flex:none;border-radius:12px;border:1px solid rgba(233,217,168,.4);
+    display:flex;align-items:center;justify-content:center;color:var(--gold);
+  }
+  .vi-icon svg{width:22px;height:22px}
+  .visit-item h3{margin:0 0 3px;font-size:1.08rem;color:var(--on-black)}
+  .visit-item p{margin:0;color:var(--on-black-soft);font-size:.96rem}
+  .visit-item a{color:var(--gold-soft);font-weight:700;text-decoration:none}
+  .visit-item a:hover{text-decoration:underline}
+  .open-pill{display:inline-block;margin-left:8px;background:rgba(31,157,85,.18);color:#7fe0a8;border:1px solid rgba(31,157,85,.5);border-radius:999px;padding:2px 10px;font-size:.75rem;font-weight:800;vertical-align:2px}
+  .visit-cta{display:flex;flex-direction:column;gap:12px;justify-content:center}
+  .visit-cta .btn{min-height:54px;font-size:1rem}
+  .map-frame{
+    border:1px solid rgba(233,217,168,.35);border-radius:16px;padding:22px;
+    background:rgba(255,251,238,.04);
+  }
+  .map-frame h3{margin:0 0 6px;color:var(--on-black);font-size:1.2rem}
+  .map-frame p{margin:0 0 16px;color:var(--on-black-soft);font-size:.93rem}
+
+  /* ---------- footer ---------- */
+  footer{padding:34px 0 40px;background:var(--bg)}
+  .foot-in{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+  .foot-brand{font-family:"Playfair Display",serif;font-weight:700}
+  .foot-note{color:var(--muted);font-size:.88rem}
+  .badge{
+    display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);
+    background:var(--surface);border-radius:999px;padding:9px 18px;
+    font-size:.88rem;font-weight:700;color:var(--ink-soft);
+  }
+  .badge svg{width:15px;height:15px;color:var(--gold)}
+
+  /* sticky mobile call bar */
+  .callbar{
+    position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:10px;
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    background:color-mix(in srgb, var(--bg) 94%, transparent);backdrop-filter:blur(8px);
+    border-top:1px solid var(--line);
+  }
+  .callbar .btn{flex:1}
+  @media (max-width:640px){ .callbar{display:flex} body{padding-bottom:72px} }
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} .btn{transition:none} }
+</style>
+</head>
+<body>
+
+<!-- ======= Top bar ======= -->
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" aria-label="Ashu Relax Unisex Salon — home">
+      <span class="brand-mark">A</span>
+      <span>
+        <span class="brand-name">Ashu Relax</span><br />
+        <span class="brand-sub">Unisex Salon · Est. 1991</span>
+      </span>
+    </a>
+    <div class="top-actions">
+      <a class="btn btn-outline btn-sm" href="tel:+919999964254">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="lbl">Call Now</span>
+      </a>
+      <a class="btn btn-wa btn-sm" href="https://wa.me/919999964254" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        <span class="lbl">WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ======= Hero ======= -->
+<section class="hero" id="top" style="padding-top:84px">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="heritage">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+        Since 1991 · Pitampura, Delhi
+      </span>
+      <h1>Ashu Relax<br /><span class="gold">Unisex Salon</span></h1>
+      <p class="tagline">&ldquo;Look Good, Feel Great&rdquo;</p>
+      <p class="sub">Pitampura&rsquo;s trusted salon for over 25 years — expert hair, grooming, facials and complete relaxation for men and women, all under one roof near Gopal Mandir.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="tel:+919999964254">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call +91 99999 64254
+        </a>
+        <a class="btn btn-wa" href="https://wa.me/919999964254" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          Book on WhatsApp
+        </a>
+        <a class="btn btn-ghost-light" href="#services">View Services</a>
+      </div>
+      <div class="hero-meta">
+        <span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Open daily · 9:00 AM – 9:00 PM
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          HP-3, near Gopal Mandir, Pitampura
+        </span>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="Salon highlights">
+      <h3>A legacy of great looks</h3>
+      <p class="hc-sub">Serving Pitampura families since 1991.</p>
+      <div class="stat-row">
+        <div class="stat"><b>1991</b><span>Established</span></div>
+        <div class="stat"><b>25+</b><span>Years of experience</span></div>
+        <div class="stat"><b>10+</b><span>Services for him &amp; her</span></div>
+        <div class="stat"><b>12 hrs</b><span>Open every day</span></div>
+      </div>
+      <a class="btn btn-gold" href="#visit">Plan Your Visit</a>
+    </aside>
+  </div>
+</section>
+
+<!-- ======= About ======= -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="about-art" aria-hidden="true">
+      <div class="seal"><b>25+</b><span>Years</span></div>
+      <p class="big">Three decades of style, care &amp; trust in the heart of Pitampura.</p>
+      <p>From classic cuts to modern makeovers — one neighbourhood salon that has grown with its customers since 1991.</p>
+    </div>
+    <div class="about-copy">
+      <span class="kicker">Our Story</span>
+      <h2 class="title">A 25+ year legacy of looking good</h2>
+      <p>Ashu Relax Unisex Salon opened its doors in 1991 and has been a Pitampura fixture ever since. What began as a neighbourhood salon has grown into a complete grooming and relaxation destination for men and women — without ever losing the personal touch regulars have trusted for decades.</p>
+      <p>From everyday haircuts and beard grooming to facials, hair colour, rebonding and full-body relaxation, our experienced team pairs time-tested skill with quality branded products like O3+ and Lotus.</p>
+      <ul class="about-points">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+          Established in 1991 — 25+ years serving Pitampura
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+          Complete care for everyone — men &amp; women, all ages
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+          Hair, skin, massage &amp; makeup under one roof
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Services ======= -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="center">
+      <span class="kicker">What We Do</span>
+      <h2 class="title">Services &amp; Packages</h2>
+      <p class="lede">Everything you need to look good and feel great — hair, skin, grooming and relaxation for him and her.</p>
+    </div>
+
+    <div class="svc-grid">
+      <article class="svc">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg></div>
+        <h3>Hair Cut &amp; Style</h3>
+        <p>Classic and trending cuts with a finish styled to suit your face, hair type and lifestyle.</p>
+        <div class="price"><small>Starting at</small><b>₹199</b></div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 2.4-1.2 4.2-2.6 5.4-.9.8-1.4 1.6-1.4 2.6H9c0-1-.5-1.8-1.4-2.6C6.2 13.2 5 11.4 5 9a7 7 0 0 1 7-7z"/><path d="M9 21h6"/><path d="M10 17h4"/></svg></div>
+        <h3>Beard Grooming</h3>
+        <p>Precision beard shaping, trimming and clean-ups for a sharp, well-kept look.</p>
+        <div class="price"><small>Starting at</small><b>₹149</b></div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></div>
+        <h3>Head Massage</h3>
+        <p>A relaxing head massage that melts away stress and leaves you feeling refreshed.</p>
+        <div class="price"><small>Starting at</small><b>₹299</b></div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c5-3 8-7.6 8-12V5l-8-3-8 3v5c0 4.4 3 9 8 12z" opacity="0"/><path d="M2 12c2-1 4-1 6 0s4 1 6 0 4-1 6 0"/><path d="M2 17c2-1 4-1 6 0s4 1 6 0 4-1 6 0"/><path d="M2 7c2-1 4-1 6 0s4 1 6 0 4-1 6 0"/></svg></div>
+        <h3>Body Massage</h3>
+        <p>Full-body relaxation therapy to ease tired muscles and restore your energy.</p>
+        <div class="price"><small>Starting at</small><b>₹799</b></div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.4L12 15l-1.9-4.6L5.5 9l4.6-1.4L12 3z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2z"/></svg></div>
+        <h3>Facials — O3+, Lotus, Whitening</h3>
+        <p>Branded facials for glow, brightness and deep skin nourishment, chosen for your skin type.</p>
+        <div class="price"><small>Starting at</small><b>₹599</b></div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7l2.4 4.9 5.4.8-3.9 3.8 1 5.4L12 15.2l-4.9 2.4 1-5.4L4.2 8.4l5.4-.8L12 2.7z"/></svg></div>
+        <h3>Hair Colour &amp; Spa</h3>
+        <p>Global colour, highlights and nourishing hair spa treatments for shine and strength.</p>
+        <div class="price"><small>Starting at</small><b>₹999</b></div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16"/><path d="M9 4v16"/><path d="M14 4v16"/><path d="M19 4v16" opacity=".45"/></svg></div>
+        <h3>Hair Rebonding</h3>
+        <p>Sleek, smooth, straight hair with professional rebonding that lasts.</p>
+        <div class="price"><small>Starting at</small><b>₹2,499</b></div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 11V6.5a1.5 1.5 0 0 0-3 0V11m0-5.5v-2a1.5 1.5 0 0 0-3 0V11m0-7.5a1.5 1.5 0 0 0-3 0V12m6-1a1.5 1.5 0 0 1 3 0v3c0 4-2.5 7-6.5 7S6 18.5 5 15.5L3.6 11c-.3-1 .3-2 1.3-2.2.7-.1 1.4.3 1.7 1L7 11"/></svg></div>
+        <h3>Manicure &amp; Pedicure</h3>
+        <p>Complete hand and foot care — cleansing, shaping and a polished finish.</p>
+        <div class="price"><small>Starting at</small><b>₹399</b></div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
+        <h3>D-Tan</h3>
+        <p>Gentle de-tan treatments that lift sun damage and bring back your natural tone.</p>
+        <div class="price"><small>Starting at</small><b>₹349</b></div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v4l-1 2H10L9 7V3z"/><path d="M10 9c-2 1.5-3 3.6-3 6a5 5 0 0 0 10 0c0-2.4-1-4.5-3-6"/><path d="M9.5 21h5"/></svg></div>
+        <h3>Basic Makeup</h3>
+        <p>Polished party and occasion makeup for a fresh, camera-ready look.</p>
+        <div class="price"><small>Starting at</small><b>₹799</b></div>
+      </article>
+    </div>
+    <p class="price-note">Starting-at prices shown are indicative for this demo — please confirm the exact price for your service when you call or visit.</p>
+
+    <!-- Packages -->
+    <div class="packages">
+      <div class="packages-head">
+        <div>
+          <h3>Men&rsquo;s Grooming Packages</h3>
+          <p>Value bundles that combine our most-loved services — published package range ₹100–₹2,500.</p>
+        </div>
+        <span class="range-badge">Packages ₹100 – ₹2,500</span>
+      </div>
+      <div class="pkg-grid">
+        <div class="pkg">
+          <span class="pkg-tag">Everyday Essential</span>
+          <h4>Fresh &amp; Clean</h4>
+          <div class="pkg-price">₹499 <small>/ package</small></div>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Hair cut &amp; style</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Beard trim &amp; shape</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Hair wash &amp; finish</li>
+          </ul>
+        </div>
+        <div class="pkg featured">
+          <span class="pkg-tag">Most Popular</span>
+          <h4>Relax &amp; Refresh</h4>
+          <div class="pkg-price">₹1,299 <small>/ package</small></div>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Hair cut, beard &amp; styling</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Express facial or D-Tan</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Head massage</li>
+          </ul>
+        </div>
+        <div class="pkg">
+          <span class="pkg-tag">Complete Indulgence</span>
+          <h4>The Royal Relax</h4>
+          <div class="pkg-price">₹2,499 <small>/ package</small></div>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Full grooming — hair &amp; beard</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Premium O3+ / Lotus facial</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Body massage + mani-pedi</li>
+          </ul>
+        </div>
+      </div>
+      <p class="fineprint">Package prices above are illustrative examples within the salon&rsquo;s published ₹100–₹2,500 men&rsquo;s package range. Ask in-store for today&rsquo;s package menu.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Why choose us ======= -->
+<section id="why">
+  <div class="wrap">
+    <div class="center">
+      <span class="kicker">Why Ashu Relax</span>
+      <h2 class="title">Why Choose Us</h2>
+      <p class="lede">A salon Pitampura has trusted for over three decades — and keeps coming back to.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why">
+        <div class="num">01</div>
+        <h3>Trusted Since 1991</h3>
+        <p>Over 25 years in the same neighbourhood — generations of families trust us with their look.</p>
+      </div>
+      <div class="why">
+        <div class="num">02</div>
+        <h3>Experienced Team</h3>
+        <p>Seasoned stylists and therapists who know hair, skin and relaxation inside out.</p>
+      </div>
+      <div class="why">
+        <div class="num">03</div>
+        <h3>Luxury with Care</h3>
+        <p>Branded products like O3+ and Lotus, hygienic tools and a calm, premium setting.</p>
+      </div>
+      <div class="why">
+        <div class="num">04</div>
+        <h3>For Everyone</h3>
+        <p>A true unisex salon — complete grooming and wellness for men and women, open all seven days.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Gallery (CSS / SVG only) ======= -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="center">
+      <span class="kicker">Inside the Salon</span>
+      <h2 class="title">The Ashu Relax Experience</h2>
+      <p class="lede">A glimpse of the craft and calm waiting for you at Pitampura.</p>
+    </div>
+    <div class="gal-grid">
+      <div class="tile t1">
+        <svg class="art" viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <circle cx="150" cy="52" r="46" fill="none" stroke="#c9a227" stroke-width="1.4" opacity=".55"/>
+          <circle cx="150" cy="52" r="30" fill="none" stroke="#c9a227" stroke-width="1" opacity=".35"/>
+          <g stroke="#e9d9a8" stroke-width="3" stroke-linecap="round" fill="none">
+            <circle cx="66" cy="86" r="13"/><circle cx="66" cy="140" r="13"/>
+            <line x1="150" y1="52" x2="76" y2="128"/><line x1="150" y1="176" x2="76" y2="98"/>
+          </g>
+        </svg>
+        <div class="cap"><b>Precision Haircuts</b><span>Sharp cuts, styled to you</span></div>
+      </div>
+      <div class="tile t2">
+        <svg class="art" viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g fill="none" stroke="#e9d9a8" stroke-width="2.4" stroke-linecap="round">
+            <path d="M100 44c16 20 24 34 24 50a24 24 0 1 1-48 0c0-16 8-30 24-50z"/>
+            <path d="M100 74c8 10 12 17 12 25a12 12 0 1 1-24 0c0-8 4-15 12-25z" opacity=".6"/>
+          </g>
+          <circle cx="52" cy="196" r="4" fill="#c9a227"/><circle cx="148" cy="196" r="4" fill="#c9a227"/>
+          <line x1="30" y1="196" x2="170" y2="196" stroke="#c9a227" stroke-width="1" opacity=".5"/>
+        </svg>
+        <div class="cap"><b>Signature Facials</b><span>O3+ · Lotus · Whitening</span></div>
+      </div>
+      <div class="tile t3">
+        <svg class="art" viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g fill="none" stroke="#e9d9a8" stroke-width="2.2" stroke-linecap="round">
+            <path d="M40 70q15-12 30 0t30 0 30 0 30 0"/>
+            <path d="M40 105q15-12 30 0t30 0 30 0 30 0" opacity=".7"/>
+            <path d="M40 140q15-12 30 0t30 0 30 0 30 0" opacity=".45"/>
+          </g>
+          <circle cx="100" cy="52" r="7" fill="#c9a227"/>
+        </svg>
+        <div class="cap"><b>Colour &amp; Rebonding</b><span>Smooth, glossy transformations</span></div>
+      </div>
+      <div class="tile t4">
+        <svg class="art" viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g fill="none" stroke="#e9d9a8" stroke-width="2.2" stroke-linecap="round">
+            <circle cx="100" cy="92" r="34"/>
+            <path d="M78 84q10-8 22 0M100 84q10-8 22 0" opacity=".8"/>
+            <path d="M84 118q16 10 32 0"/>
+          </g>
+          <path d="M52 168h96" stroke="#c9a227" stroke-width="1.4" opacity=".6"/>
+          <path d="M66 184h68" stroke="#c9a227" stroke-width="1.4" opacity=".4"/>
+        </svg>
+        <div class="cap"><b>Beard Grooming</b><span>Detailed, sharp, refined</span></div>
+      </div>
+      <div class="tile t5">
+        <svg class="art" viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g fill="none" stroke="#e9d9a8" stroke-width="2.2" stroke-linecap="round">
+            <path d="M100 50c10 14 15 24 15 36a15 15 0 1 1-30 0c0-12 5-22 15-36z"/>
+            <path d="M58 150c14-8 28-8 42 0s28 8 42 0" />
+            <path d="M58 176c14-8 28-8 42 0s28 8 42 0" opacity=".6"/>
+          </g>
+        </svg>
+        <div class="cap"><b>Massage &amp; Relaxation</b><span>Head &amp; full-body therapies</span></div>
+      </div>
+      <div class="tile t6">
+        <svg class="art" viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g fill="none" stroke="#e9d9a8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M100 46l7.5 15.5 17 2.4-12.3 12 2.9 16.9L100 85l-15.1 7.8 2.9-16.9-12.3-12 17-2.4L100 46z"/>
+          </g>
+          <circle cx="100" cy="150" r="26" fill="none" stroke="#c9a227" stroke-width="1.4" opacity=".6"/>
+          <circle cx="100" cy="150" r="17" fill="none" stroke="#c9a227" stroke-width="1" opacity=".4"/>
+        </svg>
+        <div class="cap"><b>Occasion Makeup</b><span>Party-ready, polished looks</span></div>
+      </div>
+      <div class="tile t7">
+        <svg class="art" viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g fill="none" stroke="#e9d9a8" stroke-width="2.2" stroke-linecap="round">
+            <rect x="62" y="52" width="76" height="96" rx="10"/>
+            <line x1="62" y1="78" x2="138" y2="78" opacity=".6"/>
+            <circle cx="126" cy="126" r="4" fill="#c9a227" stroke="none"/>
+          </g>
+          <path d="M84 178h32" stroke="#c9a227" stroke-width="1.4" opacity=".6"/>
+        </svg>
+        <div class="cap"><b>Mani-Pedi Studio</b><span>Complete hand &amp; foot care</span></div>
+      </div>
+      <div class="tile t8">
+        <svg class="art" viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <text x="100" y="118" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="52" fill="#e9d9a8" font-weight="700">1991</text>
+          <line x1="46" y1="140" x2="154" y2="140" stroke="#c9a227" stroke-width="1.4"/>
+          <text x="100" y="166" text-anchor="middle" font-family="Manrope, sans-serif" font-size="10" letter-spacing="2" fill="#c9a227">EST · PITAMPURA</text>
+        </svg>
+        <div class="cap"><b>Since 1991</b><span>25+ years of trust</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Testimonials (sample / demo) ======= -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="center">
+      <span class="kicker">Kind Words</span>
+      <h2 class="title">What Customers Say</h2>
+      <p class="lede"><span class="demo-tag">Sample reviews — shown for demo purposes</span></p>
+    </div>
+    <div class="rev-grid">
+      <article class="rev">
+        <div class="stars" aria-label="5 star sample rating">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.7l2.4 4.9 5.4.8-3.9 3.8 1 5.4L12 15.2l-4.9 2.4 1-5.4L4.2 8.4l5.4-.8L12 2.7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.7l2.4 4.9 5.4.8-3.9 3.8 1 5.4L12 15.2l-4.9 2.4 1-5.4L4.2 8.4l5.4-.8L12 2.7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.7l2.4 4.9 5.4.8-3.9 3.8 1 5.4L12 15.2l-4.9 2.4 1-5.4L4.2 8.4l5.4-.8L12 2.7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.7l2.4 4.9 5.4.8-3.9 3.8 1 5.4L12 15.2l-4.9 2.4 1-5.4L4.2 8.4l5.4-.8L12 2.7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.7l2.4 4.9 5.4.8-3.9 3.8 1 5.4L12 15.2l-4.9 2.4 1-5.4L4.2 8.4l5.4-.8L12 2.7z"/></svg>
+        </div>
+        <p>&ldquo;Sample review: Been coming here for my haircut and beard trim for years. Consistent quality and a genuinely relaxing head massage.&rdquo;</p>
+        <div class="rev-who">
+          <span class="avatar">R</span>
+          <span><b>Sample Customer</b><span>Demo review · Haircut &amp; Beard</span></span>
+        </div>
+      </article>
+      <article class="rev">
+        <div class="stars" aria-label="5 star sample rating">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.7l2.4 4.9 5.4.8-3.9 3.8 1 5.4L12 15.2l-4.9 2.4 1-5.4L4.2 8.4l5.4-.8L12 2.7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.7l2.4 4.9 5.4.8-3.9 3.8 1 5.4L12 15.2l-4.9 2.4 1-5.4L4.2 8.4l5.4-.8L12 2.7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.7l2.4 4.9 5.4.8-3.9 3.8 1 5.4L12 15.2l-4.9 2.4 1-5.4L4.2 8.4l5.4-.8L12 2.7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.7l2.4 4.9 5.4.8-3.9 3.8 1 5.4L12 15.2l-4.9 2.4 1-5.4L4.2 8.4l5.4-.8L12 2.7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.7l2.4 4.9 5.4.8-3.9 3.8 1 5.4L12 15.2l-4.9 2.4 1-5.4L4.2 8.4l5.4-.8L12 2.7z"/></svg>
+        </div>
+        <p>&ldquo;Sample review: The O3+ facial before my sister&rsquo;s wedding gave me a lovely glow. Staff explained every step and never rushed.&rdquo;</p>
+        <div class="rev-who">
+          <span class="avatar">P</span>
+          <span><b>Sample Customer</b><span>Demo review · Facial</span></span>
+        </div>
+      </article>
+      <article class="rev">
+        <div class="stars" aria-label="5 star sample rating">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.7l2.4 4.9 5.4.8-3.9 3.8 1 5.4L12 15.2l-4.9 2.4 1-5.4L4.2 8.4l5.4-.8L12 2.7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.7l2.4 4.9 5.4.8-3.9 3.8 1 5.4L12 15.2l-4.9 2.4 1-5.4L4.2 8.4l5.4-.8L12 2.7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.7l2.4 4.9 5.4.8-3.9 3.8 1 5.4L12 15.2l-4.9 2.4 1-5.4L4.2 8.4l5.4-.8L12 2.7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.7l2.4 4.9 5.4.8-3.9 3.8 1 5.4L12 15.2l-4.9 2.4 1-5.4L4.2 8.4l5.4-.8L12 2.7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.7l2.4 4.9 5.4.8-3.9 3.8 1 5.4L12 15.2l-4.9 2.4 1-5.4L4.2 8.4l5.4-.8L12 2.7z"/></svg>
+        </div>
+        <p>&ldquo;Sample review: Took the full grooming package — great value, unhurried service, and I walked out feeling completely refreshed.&rdquo;</p>
+        <div class="rev-who">
+          <span class="avatar">A</span>
+          <span><b>Sample Customer</b><span>Demo review · Grooming Package</span></span>
+        </div>
+      </article>
+    </div>
+    <p class="price-note">These testimonials are sample text included only to demonstrate this demo website&rsquo;s layout — they are not real customer reviews.</p>
+  </div>
+</section>
+
+<!-- ======= Visit us ======= -->
+<section class="visit" id="visit">
+  <div class="wrap">
+    <span class="kicker">Find Us</span>
+    <h2 class="title">Visit Us in Pitampura</h2>
+    <div class="visit-grid">
+      <div>
+        <div class="visit-item">
+          <span class="vi-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div>
+            <h3>Address</h3>
+            <p>Ashu Relax Unisex Salon<br />HP-3, near Gopal Mandir,<br />Pitampura, New Delhi 110034</p>
+          </div>
+        </div>
+        <div class="visit-item">
+          <span class="vi-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+          <div>
+            <h3>Opening Hours <span class="open-pill" id="openPill" hidden>Open now</span></h3>
+            <p>Monday – Sunday<br />9:00 AM – 9:00 PM</p>
+          </div>
+        </div>
+        <div class="visit-item">
+          <span class="vi-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <div>
+            <h3>Call to Book</h3>
+            <p><a href="tel:+919999964254">+91 99999 64254</a><br />Walk-ins welcome, appointments preferred.</p>
+          </div>
+        </div>
+      </div>
+      <div class="visit-cta">
+        <div class="map-frame">
+          <h3>Get Directions</h3>
+          <p>We&rsquo;re easy to find — HP-3, right near Gopal Mandir in Pitampura, North-West Delhi.</p>
+          <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ashu+Relax+Unisex+Salon%2C+HP-3%2C+near+Gopal+Mandir%2C+Pitampura%2C+New+Delhi+110034" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+            Open in Google Maps
+          </a>
+        </div>
+        <a class="btn btn-wa" href="https://wa.me/919999964254" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          Chat on WhatsApp
+        </a>
+        <a class="btn btn-ghost-light" href="tel:+919999964254">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call +91 99999 64254
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Footer ======= -->
+<footer>
+  <div class="wrap foot-in">
+    <div>
+      <div class="foot-brand">Ashu Relax Unisex Salon</div>
+      <div class="foot-note">HP-3, near Gopal Mandir, Pitampura, New Delhi 110034 · Since 1991</div>
+    </div>
+    <span class="badge">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7l2.4 4.9 5.4.8-3.9 3.8 1 5.4L12 15.2l-4.9 2.4 1-5.4L4.2 8.4l5.4-.8L12 2.7z"/></svg>
+      Demo website crafted by Tushar Sharma • @1mxtushar
+    </span>
+  </div>
+</footer>
+
+<!-- ======= Sticky mobile call bar ======= -->
+<div class="callbar" aria-hidden="false">
+  <a class="btn btn-gold" href="tel:+919999964254">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="18" height="18"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call Now
+  </a>
+  <a class="btn btn-wa" href="https://wa.me/919999964254" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<script>
+  // Show an "Open now" pill when the viewer's local time is within 9 AM – 9 PM.
+  (function () {
+    var pill = document.getElementById('openPill');
+    if (!pill) return;
+    var h = new Date().getHours();
+    if (h >= 9 && h < 21) pill.hidden = false;
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Spartan Gym, Noida — Strength training, cardio, weight loss, personal training & Zumba. Train like a warrior." />
+<link rel="icon" href="data:," />
+<title>Spartan Gym — Noida | Train Like a Warrior</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#0a0908;
+    --bg-2:#121010;
+    --bg-3:#181514;
+    --panel:#161311;
+    --line:#2a2320;
+    --ink:#f4efe9;
+    --muted:#a89c90;
+    --faint:#6f6459;
+    --red:#e63312;
+    --red-dark:#b02208;
+    --orange:#ff7a1a;
+    --gold:#ffb03a;
+    --wa:#25d366;
+    --radius:14px;
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ scroll-behavior:smooth; }
+  html,body{ overflow-x:hidden; max-width:100%; }
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Barlow", system-ui, sans-serif;
+    font-size:17px;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{ max-width:100%; }
+  a{ color:inherit; }
+  ::selection{ background:var(--red); color:#fff; }
+
+  .wrap{ width:min(1180px, 92vw); margin:0 auto; }
+
+  /* ---------- Top bar ---------- */
+  header.site{
+    position:sticky; top:0; z-index:50;
+    background:rgba(10,9,8,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between; gap:16px;
+    padding:12px 0;
+  }
+  .brand{ display:flex; align-items:center; gap:11px; text-decoration:none; }
+  .brand .mark{
+    width:40px; height:40px; flex:none;
+    display:grid; place-items:center;
+    background:var(--red);
+    clip-path:polygon(50% 0, 100% 22%, 100% 78%, 50% 100%, 0 78%, 0 22%);
+  }
+  .brand .mark svg{ width:24px; height:24px; }
+  .brand .name{
+    font-family:"Anton", sans-serif; font-size:1.28rem; letter-spacing:.06em; line-height:1;
+  }
+  .brand .name span{ color:var(--red); }
+  .brand .sub{
+    font-family:"Barlow Condensed", sans-serif; font-size:.72rem; letter-spacing:.34em;
+    color:var(--muted); text-transform:uppercase; margin-top:3px;
+  }
+  .nav-links{ display:flex; gap:28px; align-items:center; }
+  .nav-links a{
+    font-family:"Barlow Condensed", sans-serif; font-weight:600; letter-spacing:.14em;
+    text-transform:uppercase; font-size:.92rem; text-decoration:none; color:var(--muted);
+  }
+  .nav-links a:hover{ color:var(--ink); }
+  .nav-cta{
+    display:inline-flex; align-items:center; gap:8px;
+    background:var(--red); color:#fff !important; padding:9px 18px;
+    border-radius:6px; font-weight:700 !important;
+  }
+  .nav-cta:hover{ background:var(--red-dark); }
+  @media (max-width:760px){ .nav-links a:not(.nav-cta){ display:none; } }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;
+    background:
+      repeating-linear-gradient(-45deg, transparent 0 46px, rgba(255,255,255,.014) 46px 47px),
+      radial-gradient(720px 420px at 82% 18%, rgba(230,51,18,.16), transparent 62%),
+      radial-gradient(520px 380px at 8% 88%, rgba(255,122,26,.08), transparent 60%),
+      var(--bg);
+    border-bottom:1px solid var(--line);
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid; grid-template-columns:1.08fr .92fr; gap:32px; align-items:center;
+    padding:64px 0 72px;
+  }
+  .hero .kicker{
+    display:inline-flex; align-items:center; gap:10px;
+    font-family:"Barlow Condensed", sans-serif; font-weight:700; letter-spacing:.3em;
+    text-transform:uppercase; font-size:.85rem; color:var(--orange);
+  }
+  .hero .kicker::before{ content:""; width:34px; height:2px; background:var(--red); }
+  .hero h1{
+    font-family:"Anton", sans-serif;
+    font-size:clamp(3.4rem, 9.5vw, 6.6rem);
+    line-height:.94; letter-spacing:.01em; text-transform:uppercase;
+    margin:18px 0 6px;
+  }
+  .hero h1 .stroke{
+    color:transparent;
+    -webkit-text-stroke:2px var(--red);
+  }
+  .hero h1 .hot{ color:var(--red); }
+  .hero .tagline{
+    font-family:"Barlow Condensed", sans-serif; font-size:clamp(1.25rem, 3vw, 1.6rem);
+    font-weight:600; letter-spacing:.05em; color:var(--ink); margin-top:14px;
+  }
+  .hero .lede{ color:var(--muted); max-width:52ch; margin-top:12px; }
+  .hero-cta{ display:flex; flex-wrap:wrap; gap:14px; margin-top:30px; }
+  .btn{
+    display:inline-flex; align-items:center; gap:10px;
+    font-family:"Barlow Condensed", sans-serif; font-weight:700; letter-spacing:.12em;
+    text-transform:uppercase; font-size:1rem; text-decoration:none;
+    padding:14px 26px; border-radius:6px; border:1px solid transparent;
+    transition:transform .15s ease, background .15s ease, border-color .15s ease;
+  }
+  .btn:active{ transform:translateY(1px); }
+  .btn-red{ background:var(--red); color:#fff; }
+  .btn-red:hover{ background:var(--red-dark); }
+  .btn-ghost{ border-color:var(--line); color:var(--ink); background:rgba(255,255,255,.02); }
+  .btn-ghost:hover{ border-color:var(--red); }
+  .btn-wa{ background:var(--wa); color:#06281a; }
+  .btn-wa:hover{ background:#1eb856; }
+  .hero-stats{
+    display:flex; gap:0; margin-top:42px; border-top:1px solid var(--line);
+    padding-top:22px; flex-wrap:wrap;
+  }
+  .stat{ padding-right:34px; margin-right:34px; border-right:1px solid var(--line); }
+  .stat:last-child{ border-right:0; margin-right:0; padding-right:0; }
+  .stat b{
+    display:block; font-family:"Anton", sans-serif; font-size:1.7rem; letter-spacing:.03em;
+  }
+  .stat b em{ font-style:normal; color:var(--red); }
+  .stat span{
+    font-family:"Barlow Condensed", sans-serif; letter-spacing:.18em; text-transform:uppercase;
+    font-size:.78rem; color:var(--faint);
+  }
+
+  .hero-art{ position:relative; display:grid; place-items:center; }
+  .hero-art .halo{
+    position:absolute; width:min(430px, 88%); aspect-ratio:1; border-radius:50%;
+    background:radial-gradient(circle, rgba(230,51,18,.22), rgba(230,51,18,.05) 55%, transparent 72%);
+  }
+  .hero-art .ring{
+    position:absolute; width:min(470px, 96%); aspect-ratio:1; border-radius:50%;
+    border:1px dashed rgba(255,176,58,.28);
+    animation:spin 46s linear infinite;
+  }
+  @keyframes spin{ to{ transform:rotate(360deg); } }
+  .hero-art svg.helmet{ width:min(400px, 82%); height:auto; position:relative; filter:drop-shadow(0 26px 40px rgba(0,0,0,.55)); }
+  .hero-chip{
+    position:absolute; z-index:2;
+    background:var(--bg-3); border:1px solid var(--line); border-radius:8px;
+    padding:9px 14px; font-family:"Barlow Condensed", sans-serif; font-weight:700;
+    letter-spacing:.12em; text-transform:uppercase; font-size:.82rem;
+    display:flex; align-items:center; gap:8px;
+    box-shadow:0 14px 28px rgba(0,0,0,.45);
+  }
+  .hero-chip .dot{ width:8px; height:8px; border-radius:50%; background:var(--orange); }
+  .chip-a{ top:9%; left:2%; }
+  .chip-b{ bottom:10%; right:0; }
+  @media (max-width:900px){
+    .hero-grid{ grid-template-columns:1fr; padding:46px 0 56px; }
+    .hero-art{ order:-1; }
+    .hero-art svg.helmet{ width:min(280px, 66vw); }
+    .chip-a{ top:2%; left:0; }
+    .chip-b{ bottom:2%; }
+  }
+
+  /* ---------- Sections ---------- */
+  section{ padding:76px 0; }
+  section.alt{ background:var(--bg-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .sec-head{ max-width:640px; margin-bottom:40px; }
+  .sec-head .kicker{
+    font-family:"Barlow Condensed", sans-serif; font-weight:700; letter-spacing:.3em;
+    text-transform:uppercase; font-size:.82rem; color:var(--orange);
+    display:flex; align-items:center; gap:10px;
+  }
+  .sec-head .kicker::before{ content:""; width:30px; height:2px; background:var(--red); }
+  .sec-head h2{
+    font-family:"Anton", sans-serif; font-size:clamp(2rem, 5vw, 3rem);
+    text-transform:uppercase; letter-spacing:.02em; line-height:1.05; margin-top:12px;
+  }
+  .sec-head p{ color:var(--muted); margin-top:10px; }
+
+  /* Programs */
+  .programs{ display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:16px; }
+  .program{
+    background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+    padding:24px 22px; position:relative; overflow:hidden;
+  }
+  .program::after{
+    content:""; position:absolute; inset:auto -30% -55% auto; width:150px; height:150px;
+    background:radial-gradient(circle, rgba(230,51,18,.14), transparent 70%);
+  }
+  .program .ic{
+    width:48px; height:48px; border-radius:10px; display:grid; place-items:center;
+    background:rgba(230,51,18,.12); border:1px solid rgba(230,51,18,.35); margin-bottom:16px;
+  }
+  .program .ic svg{ width:26px; height:26px; }
+  .program h3{
+    font-family:"Barlow Condensed", sans-serif; font-size:1.3rem; font-weight:700;
+    letter-spacing:.05em; text-transform:uppercase;
+  }
+  .program p{ color:var(--muted); font-size:.95rem; margin-top:6px; }
+
+  /* Plans */
+  .plans-head{ margin:56px 0 26px; display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; }
+  .plans-head h3{
+    font-family:"Anton", sans-serif; font-size:clamp(1.5rem, 3.6vw, 2.1rem);
+    text-transform:uppercase; letter-spacing:.02em;
+  }
+  .plans-head span{ color:var(--faint); font-family:"Barlow Condensed", sans-serif; letter-spacing:.14em; text-transform:uppercase; font-size:.85rem; }
+  .plans{ display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:18px; align-items:stretch; }
+  .plan{
+    background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+    padding:30px 26px; display:flex; flex-direction:column; position:relative;
+  }
+  .plan.featured{ border-color:var(--red); background:linear-gradient(180deg, rgba(230,51,18,.1), var(--panel) 55%); }
+  .plan .tag{
+    position:absolute; top:-13px; left:24px; background:var(--red); color:#fff;
+    font-family:"Barlow Condensed", sans-serif; font-weight:700; letter-spacing:.16em;
+    text-transform:uppercase; font-size:.72rem; padding:4px 12px; border-radius:4px;
+  }
+  .plan .pname{
+    font-family:"Barlow Condensed", sans-serif; font-weight:700; letter-spacing:.22em;
+    text-transform:uppercase; font-size:.95rem; color:var(--muted);
+  }
+  .plan .price{ margin-top:12px; display:flex; align-items:baseline; gap:6px; }
+  .plan .price b{ font-family:"Anton", sans-serif; font-size:2.6rem; letter-spacing:.02em; }
+  .plan .price span{ color:var(--faint); font-family:"Barlow Condensed", sans-serif; letter-spacing:.1em; text-transform:uppercase; font-size:.85rem; }
+  .plan .per{ color:var(--muted); font-size:.92rem; margin-top:2px; }
+  .plan ul{ list-style:none; margin:20px 0 26px; display:grid; gap:10px; }
+  .plan li{ display:flex; gap:10px; color:var(--muted); font-size:.96rem; }
+  .plan li svg{ flex:none; margin-top:3px; }
+  .plan .btn{ margin-top:auto; justify-content:center; }
+
+  /* Gallery */
+  .gallery{ display:grid; grid-template-columns:repeat(4, 1fr); gap:16px; }
+  .tile{
+    border-radius:var(--radius); border:1px solid var(--line); overflow:hidden;
+    aspect-ratio:1; position:relative; display:grid; place-items:center;
+  }
+  .tile svg.art{ width:62%; height:auto; }
+  .tile .cap{
+    position:absolute; left:0; right:0; bottom:0; padding:26px 16px 12px;
+    background:linear-gradient(transparent, rgba(0,0,0,.72));
+    font-family:"Barlow Condensed", sans-serif; font-weight:700; letter-spacing:.2em;
+    text-transform:uppercase; font-size:.82rem;
+  }
+  .tile-a{ background:radial-gradient(120% 120% at 20% 10%, #3a130c, #17110e 70%); }
+  .tile-b{ background:radial-gradient(120% 120% at 80% 15%, #2c2417, #141110 70%); }
+  .tile-c{ background:radial-gradient(120% 120% at 25% 85%, #33150d, #120e0c 70%); }
+  .tile-d{ background:radial-gradient(120% 120% at 75% 80%, #241d12, #100d0b 70%); }
+  @media (max-width:820px){ .gallery{ grid-template-columns:repeat(2, 1fr); } }
+
+  /* Testimonials */
+  .quotes{ display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:18px; }
+  .quote{
+    background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+    padding:28px 26px; display:flex; flex-direction:column; gap:16px;
+  }
+  .quote .stars{ color:var(--gold); letter-spacing:4px; font-size:1rem; }
+  .quote p{ color:#d9d0c6; font-size:1.02rem; }
+  .quote .who{ display:flex; align-items:center; gap:13px; margin-top:auto; }
+  .avatar{
+    width:46px; height:46px; flex:none; border-radius:50%;
+    display:grid; place-items:center;
+    font-family:"Anton", sans-serif; font-size:1rem; color:#fff;
+    background:linear-gradient(135deg, var(--red), var(--orange));
+  }
+  .quote .who b{ display:block; font-family:"Barlow Condensed", sans-serif; font-size:1.05rem; letter-spacing:.05em; }
+  .quote .who span{ color:var(--faint); font-size:.86rem; }
+  .quote .result{
+    align-self:flex-start; border:1px solid rgba(255,176,58,.4); color:var(--gold);
+    border-radius:999px; padding:3px 12px; font-family:"Barlow Condensed", sans-serif;
+    font-weight:700; letter-spacing:.12em; font-size:.78rem; text-transform:uppercase;
+  }
+
+  /* Visit */
+  .visit{ display:grid; grid-template-columns:1fr 1fr; gap:20px; align-items:stretch; }
+  .visit-card{
+    background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+    padding:30px 28px;
+  }
+  .visit-card h3{
+    font-family:"Barlow Condensed", sans-serif; font-size:1.35rem; font-weight:700;
+    letter-spacing:.06em; text-transform:uppercase; margin-bottom:18px;
+    display:flex; align-items:center; gap:10px;
+  }
+  .visit-card h3 svg{ flex:none; }
+  .visit-row{ display:flex; gap:12px; padding:11px 0; border-top:1px dashed var(--line); }
+  .visit-row:first-of-type{ border-top:0; }
+  .visit-row b{ min-width:86px; font-family:"Barlow Condensed", sans-serif; letter-spacing:.14em; text-transform:uppercase; font-size:.85rem; color:var(--faint); padding-top:2px; }
+  .visit-row span{ color:var(--ink); }
+  .visit-actions{ display:flex; flex-direction:column; gap:14px; justify-content:center; }
+  .big-call{
+    display:flex; align-items:center; gap:16px; text-decoration:none;
+    background:var(--red); border-radius:var(--radius); padding:22px 24px; color:#fff;
+    transition:background .15s ease;
+  }
+  .big-call:hover{ background:var(--red-dark); }
+  .big-call .n{ font-family:"Anton", sans-serif; font-size:clamp(1.4rem, 4.6vw, 1.9rem); letter-spacing:.04em; line-height:1.1; }
+  .big-call .l{ font-family:"Barlow Condensed", sans-serif; letter-spacing:.2em; text-transform:uppercase; font-size:.8rem; opacity:.85; }
+  .big-wa{
+    display:flex; align-items:center; justify-content:center; gap:12px; text-decoration:none;
+    background:rgba(37,211,102,.1); border:1px solid rgba(37,211,102,.45); color:#7ce8a8;
+    border-radius:var(--radius); padding:18px 24px;
+    font-family:"Barlow Condensed", sans-serif; font-weight:700; letter-spacing:.14em;
+    text-transform:uppercase; font-size:1.05rem;
+  }
+  .big-wa:hover{ background:rgba(37,211,102,.18); }
+  @media (max-width:820px){ .visit{ grid-template-columns:1fr; } }
+
+  /* Footer */
+  footer{
+    border-top:1px solid var(--line); background:#070606;
+    padding:38px 0 30px;
+  }
+  .foot{ display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; align-items:center; }
+  .foot .fbrand{ font-family:"Anton", sans-serif; letter-spacing:.06em; font-size:1.1rem; }
+  .foot .fbrand span{ color:var(--red); }
+  .foot .fnav{ display:flex; gap:22px; flex-wrap:wrap; }
+  .foot .fnav a{
+    color:var(--muted); text-decoration:none; font-family:"Barlow Condensed", sans-serif;
+    letter-spacing:.14em; text-transform:uppercase; font-size:.88rem; font-weight:600;
+  }
+  .foot .fnav a:hover{ color:var(--ink); }
+  .badge{
+    margin-top:26px; padding-top:20px; border-top:1px dashed var(--line);
+    text-align:center; color:var(--muted); font-size:.92rem;
+  }
+  .badge b{ color:var(--ink); font-weight:600; }
+
+  /* Floating WhatsApp */
+  .wa-float{
+    position:fixed; right:18px; bottom:18px; z-index:60;
+    width:56px; height:56px; border-radius:50%; background:var(--wa);
+    display:grid; place-items:center; box-shadow:0 12px 26px rgba(0,0,0,.5);
+    text-decoration:none;
+  }
+  .wa-float:hover{ background:#1eb856; }
+
+  /* Entrance motion is transform-only on the hero art; content is always
+     fully visible so nothing depends on scroll position or JS to appear. */
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    .hero-art .ring{ animation:none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Spartan Gym home">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2 L19 5 V11 C19 16.5 16 20 12 22 C8 20 5 16.5 5 11 V5 Z" fill="#fff" opacity=".95"/><path d="M12 5.2 L16.4 7.4 V11.2 C16.4 14.6 14.6 17 12 18.4 C9.4 17 7.6 14.6 7.6 11.2 V7.4 Z" fill="#e63312"/><path d="M12 8 L13.1 10.6 L15.9 10.9 L13.8 12.8 L14.4 15.5 L12 13.9 L9.6 15.5 L10.2 12.8 L8.1 10.9 L10.9 10.6 Z" fill="#fff"/></svg>
+      </span>
+      <span>
+        <span class="name">SPARTAN <span>GYM</span></span>
+        <span class="sub" style="display:block">Noida &bull; Est. for Warriors</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#programs">Programs</a>
+      <a href="#plans">Plans</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#stories">Stories</a>
+      <a href="#visit">Visit</a>
+      <a class="nav-cta" href="tel:+918882770000">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+        Call Now
+      </a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top" style="padding:0">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Noida&rsquo;s Battle Ground for Fitness</span>
+      <h1>Train<br/>Like a<br/><span class="stroke">Spartan</span><span class="hot">.</span></h1>
+      <p class="tagline">No excuses. No shortcuts. Just iron, sweat &amp; glory.</p>
+      <p class="lede">Spartan Gym is where Noida comes to get strong. Heavy iron, certified coaches, and a floor full of people who refuse to stay average &mdash; whether your war is with the barbell, the weighing scale, or your own limits.</p>
+      <div class="hero-cta">
+        <a class="btn btn-red" href="#plans">See Membership Plans</a>
+        <a class="btn btn-ghost" href="https://wa.me/918882770000" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="#25d366" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>
+          Free Trial on WhatsApp
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>500<em>+</em></b><span>Active Members</span></div>
+        <div class="stat"><b>12<em>+</em></b><span>Expert Trainers</span></div>
+        <div class="stat"><b>5 AM<em>&ndash;10 PM</em></b><span>Open Mon&ndash;Sat</span></div>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <div class="halo"></div>
+      <div class="ring"></div>
+      <!-- Spartan helmet artwork -->
+      <svg class="helmet" viewBox="0 0 320 340" fill="none" role="img" aria-label="Spartan helmet illustration">
+        <!-- crest -->
+        <path d="M160 8 C196 8 224 34 232 74 C236 96 232 118 224 132 L204 118 C210 96 208 66 196 46 C186 30 174 22 160 22 C146 22 134 30 124 46 C112 66 110 96 116 118 L96 132 C88 118 84 96 88 74 C96 34 124 8 160 8 Z" fill="#e63312"/>
+        <path d="M160 22 C174 22 186 30 196 46 C208 66 210 96 204 118 L192 110 C196 88 194 64 186 50 C178 37 170 32 160 32 Z" fill="#ff7a1a" opacity=".55"/>
+        <!-- dome -->
+        <path d="M84 118 C84 74 116 44 160 44 C204 44 236 74 236 118 L236 168 C236 176 230 182 222 182 L98 182 C90 182 84 176 84 168 Z" fill="#2b2320"/>
+        <path d="M84 118 C84 74 116 44 160 44 L160 182 L98 182 C90 182 84 176 84 168 Z" fill="#3a2f2a"/>
+        <path d="M160 44 C204 44 236 74 236 118 L236 128 L84 128 L84 118 C84 74 116 44 160 44 Z" fill="#171210" opacity=".55"/>
+        <!-- brow band -->
+        <rect x="84" y="128" width="152" height="12" fill="#ffb03a"/>
+        <rect x="84" y="128" width="76" height="12" fill="#ff7a1a"/>
+        <!-- eye slits -->
+        <path d="M104 152 L146 152 L142 166 L108 166 Z" fill="#0a0908"/>
+        <path d="M176 152 L218 152 L214 166 L172 166 Z" fill="#0a0908"/>
+        <!-- nose guard -->
+        <path d="M152 140 L168 140 L166 196 L160 202 L154 196 Z" fill="#241c19"/>
+        <!-- cheek guards -->
+        <path d="M84 182 L128 182 L124 236 C123 248 114 256 103 254 L92 252 C87 251 84 247 84 242 Z" fill="#2b2320"/>
+        <path d="M236 182 L192 182 L196 236 C197 248 206 256 217 254 L228 252 C233 251 236 247 236 242 Z" fill="#241c19"/>
+        <path d="M96 196 L120 196 L118 208 L97 208 Z" fill="#ffb03a" opacity=".8"/>
+        <path d="M200 196 L224 196 L223 208 L202 208 Z" fill="#ffb03a" opacity=".8"/>
+        <!-- chin / beard plate -->
+        <path d="M132 190 L188 190 L182 262 C180 282 172 296 160 304 C148 296 140 282 138 262 Z" fill="#1d1715"/>
+        <path d="M146 206 L174 206 L172 214 L148 214 Z M148 226 L172 226 L171 234 L149 234 Z M151 246 L169 246 L168 254 L152 254 Z" fill="#e63312" opacity=".85"/>
+        <!-- spear accents -->
+        <path d="M36 300 L64 96 L78 300 Z" fill="#3a2f2a"/>
+        <path d="M64 62 L78 96 L50 96 Z" fill="#ffb03a"/>
+        <path d="M284 300 L256 96 L242 300 Z" fill="#33291f"/>
+        <path d="M256 62 L270 96 L242 96 Z" fill="#ffb03a"/>
+        <!-- ground slash -->
+        <path d="M60 318 L260 318 L268 330 L52 330 Z" fill="#e63312"/>
+      </svg>
+      <div class="hero-chip chip-a"><span class="dot"></span> Strength &bull; Cardio &bull; Zumba</div>
+      <div class="hero-chip chip-b"><span class="dot"></span> First Workout Free</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROGRAMS + PLANS ============ -->
+<section id="programs">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Pick Your Battle</span>
+      <h2>Programs built<br/>for every warrior</h2>
+      <p>Five battle-tested programs under one roof. Every membership includes access to all of them &mdash; train your way, every day.</p>
+    </div>
+
+    <div class="programs">
+      <article class="program reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="2" stroke-linecap="round"><path d="M6.5 6.5v11M3.5 8.5v7M17.5 6.5v11M20.5 8.5v7M6.5 12h11"/></svg></div>
+        <h3>Strength Training</h3>
+        <p>Free weights, plate-loaded machines &amp; power racks. Structured progressive programs to build raw, lasting power.</p>
+      </article>
+      <article class="program reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 8.6a5 5 0 0 0-7.1 0L12 10.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21l8.8-8.8a5 5 0 0 0 0-7.1z"/><path d="M4 12h4l2-3 3 6 2-3h5"/></svg></div>
+        <h3>Cardio &amp; Conditioning</h3>
+        <p>Treadmills, spin bikes, cross trainers &amp; HIIT circuits that torch calories and build a fighter&rsquo;s engine.</p>
+      </article>
+      <article class="program reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c1.5 2.5 5 4.6 5 8a5 5 0 0 1-10 0c0-1.5.5-2.7 1.2-3.9.6 1 1.3 1.7 2.3 2.1C10.2 7 10.8 4.9 12 3z"/><path d="M12 21a3 3 0 0 1-3-3c0-1.7 1.3-2.6 3-4 1.7 1.4 3 2.3 3 4a3 3 0 0 1-3 3z"/></svg></div>
+        <h3>Weight Loss</h3>
+        <p>Coach-led fat-loss plans with diet charts, weekly weigh-ins &amp; habit tracking &mdash; real kilos off, kept off.</p>
+      </article>
+      <article class="program reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7.5" r="3.2"/><path d="M5 21c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></div>
+        <h3>Personal Training</h3>
+        <p>One-on-one coaching, custom programming &amp; nutrition. The fastest route from where you are to where you want to be.</p>
+      </article>
+      <article class="program reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v11.5"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15.5" r="2.5"/></svg></div>
+        <h3>Zumba &amp; Group Classes</h3>
+        <p>High-energy Zumba, aerobics &amp; group sessions every morning and evening. Fitness that feels like a party.</p>
+      </article>
+    </div>
+
+    <div class="plans-head reveal" id="plans">
+      <h3>Membership Plans</h3>
+      <span>Simple pricing &bull; No hidden charges</span>
+    </div>
+    <div class="plans">
+      <article class="plan reveal">
+        <span class="pname">Monthly</span>
+        <div class="price"><b>&#8377;1,500</b><span>/ month</span></div>
+        <p class="per">Perfect for trying the Spartan life.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Full gym floor access</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>All group classes included</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Locker facility</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>1 fitness assessment</li>
+        </ul>
+        <a class="btn btn-ghost" href="https://wa.me/918882770000" target="_blank" rel="noopener">Join Monthly</a>
+      </article>
+
+      <article class="plan featured reveal">
+        <span class="tag">Most Popular</span>
+        <span class="pname">Quarterly</span>
+        <div class="price"><b>&#8377;3,500</b><span>/ 3 months</span></div>
+        <p class="per">Just &#8377;1,167 a month &mdash; the warrior&rsquo;s favourite.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Everything in Monthly</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Personalised diet chart</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Monthly body-composition check</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Steam &amp; shower access</li>
+        </ul>
+        <a class="btn btn-red" href="https://wa.me/918882770000" target="_blank" rel="noopener">Join Quarterly</a>
+      </article>
+
+      <article class="plan reveal">
+        <span class="pname">Yearly</span>
+        <div class="price"><b>&#8377;10,000</b><span>/ 12 months</span></div>
+        <p class="per">Only &#8377;833 a month &mdash; best value, full commitment.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Everything in Quarterly</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>2 personal training sessions</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Pause up to 15 days free</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Bring-a-friend Fridays</li>
+        </ul>
+        <a class="btn btn-ghost" href="https://wa.me/918882770000" target="_blank" rel="noopener">Join Yearly</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="alt" id="gallery">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Inside the Arena</span>
+      <h2>The Spartan arsenal</h2>
+      <p>A floor loaded with iron and machines for every kind of training day &mdash; heavy, fast, or fun.</p>
+    </div>
+    <div class="gallery">
+      <div class="tile tile-a reveal">
+        <svg class="art" viewBox="0 0 200 200" fill="none" aria-label="Dumbbell artwork">
+          <rect x="18" y="78" width="20" height="44" rx="5" fill="#e63312"/>
+          <rect x="42" y="66" width="18" height="68" rx="5" fill="#ff7a1a"/>
+          <rect x="140" y="66" width="18" height="68" rx="5" fill="#ff7a1a"/>
+          <rect x="162" y="78" width="20" height="44" rx="5" fill="#e63312"/>
+          <rect x="58" y="92" width="84" height="16" rx="4" fill="#f4efe9"/>
+          <path d="M30 150 L170 150" stroke="#ffb03a" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 10"/>
+        </svg>
+        <span class="cap">Free Weights Zone</span>
+      </div>
+      <div class="tile tile-b reveal">
+        <svg class="art" viewBox="0 0 200 200" fill="none" aria-label="Barbell artwork">
+          <rect x="8" y="95" width="184" height="9" rx="4" fill="#f4efe9"/>
+          <circle cx="52" cy="100" r="30" fill="#e63312"/>
+          <circle cx="52" cy="100" r="19" fill="#b02208"/>
+          <circle cx="52" cy="100" r="7" fill="#f4efe9"/>
+          <circle cx="148" cy="100" r="30" fill="#e63312"/>
+          <circle cx="148" cy="100" r="19" fill="#b02208"/>
+          <circle cx="148" cy="100" r="7" fill="#f4efe9"/>
+          <circle cx="78" cy="100" r="21" fill="#3a2f2a"/>
+          <circle cx="122" cy="100" r="21" fill="#3a2f2a"/>
+          <path d="M52 44 L52 34 M148 44 L148 34" stroke="#ffb03a" stroke-width="4" stroke-linecap="round"/>
+          <path d="M38 38 h28 M134 38 h28" stroke="#ffb03a" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <span class="cap">Power Lifting Rack</span>
+      </div>
+      <div class="tile tile-c reveal">
+        <svg class="art" viewBox="0 0 200 200" fill="none" aria-label="Spartan helmet artwork">
+          <path d="M100 18 C124 18 142 38 148 62 L134 52 C130 34 118 24 100 24 C82 24 70 34 66 52 L52 62 C58 38 76 18 100 18 Z" fill="#e63312"/>
+          <path d="M56 66 C56 42 74 26 100 26 C126 26 144 42 144 66 L144 96 L56 96 Z" fill="#3a2f2a"/>
+          <rect x="56" y="88" width="88" height="7" fill="#ffb03a"/>
+          <path d="M68 104 L90 104 L88 112 L70 112 Z M110 104 L132 104 L130 112 L112 112 Z" fill="#0a0908"/>
+          <path d="M95 96 L105 96 L104 126 L100 130 L96 126 Z" fill="#241c19"/>
+          <path d="M56 96 L82 96 L80 128 C79 136 73 140 66 139 C60 138 56 134 56 128 Z" fill="#2b2320"/>
+          <path d="M144 96 L118 96 L120 128 C121 136 127 140 134 139 C140 138 144 134 144 128 Z" fill="#241c19"/>
+          <path d="M86 104 L114 104 L110 148 C108 160 104 168 100 172 C96 168 92 160 90 148 Z" fill="#1d1715"/>
+          <path d="M70 168 L130 168 L134 178 L66 178 Z" fill="#e63312"/>
+        </svg>
+        <span class="cap">Spartan Spirit</span>
+      </div>
+      <div class="tile tile-d reveal">
+        <svg class="art" viewBox="0 0 200 200" fill="none" aria-label="Muscle silhouette artwork">
+          <path d="M100 30 a15 15 0 1 1 .01 0 Z" fill="#f4efe9"/>
+          <path d="M100 50 C88 50 80 56 76 66 L58 92 C53 99 55 108 61 111 C67 114 74 111 78 104 L86 90 L86 140 C86 148 92 152 100 152 C108 152 114 148 114 140 L114 90 L122 104 C126 111 133 114 139 111 C145 108 147 99 142 92 L124 66 C120 56 112 50 100 50 Z" fill="#e63312"/>
+          <path d="M76 66 C70 74 66 84 66 94 L78 104 L86 90 L86 76 C83 72 80 68 76 66 Z" fill="#ff7a1a"/>
+          <path d="M124 66 C130 74 134 84 134 94 L122 104 L114 90 L114 76 C117 72 120 68 124 66 Z" fill="#ff7a1a"/>
+          <path d="M58 168 L142 168" stroke="#ffb03a" stroke-width="5" stroke-linecap="round"/>
+          <path d="M74 158 L126 158" stroke="#f4efe9" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+        </svg>
+        <span class="cap">Built, Not Born</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section id="stories">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">War Stories</span>
+      <h2>Real members.<br/>Real transformations.</h2>
+      <p>They walked in as beginners. They stayed, they fought, they changed. Here&rsquo;s what a few of our Spartans say.</p>
+    </div>
+    <div class="quotes">
+      <article class="quote reveal">
+        <div class="stars" aria-label="5 star rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>&ldquo;I joined at 92 kg, honestly just to kill time after office. The trainers made me a proper diet chart and tracked me every week. Six months later I&rsquo;m 74 kg &mdash; and for the first time in my life, I actually look forward to Mondays at the gym.&rdquo;</p>
+        <span class="result">Lost 18 kg in 6 months</span>
+        <div class="who">
+          <span class="avatar" aria-hidden="true">RS</span>
+          <span><b>Rohit Sharma</b><span>Member since 2024 &bull; Sector 62, Noida</span></span>
+        </div>
+      </article>
+      <article class="quote reveal">
+        <div class="stars" aria-label="5 star rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>&ldquo;As a woman I was nervous about joining a hardcore gym, but the morning Zumba batch changed everything. The energy is amazing, the trainers correct your form, and I&rsquo;ve gained strength I didn&rsquo;t know I had. My back pain is gone too!&rdquo;</p>
+        <span class="result">Stronger &amp; pain-free</span>
+        <div class="who">
+          <span class="avatar" aria-hidden="true">PG</span>
+          <span><b>Priya Gupta</b><span>Member since 2023 &bull; Sector 18, Noida</span></span>
+        </div>
+      </article>
+      <article class="quote reveal">
+        <div class="stars" aria-label="5 star rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>&ldquo;I took personal training for my wedding. In 4 months I added visible muscle, my deadlift went from 60 to 140 kg, and my fianc&eacute;e couldn&rsquo;t believe the photos. Worth every rupee &mdash; this place treats you like family, not a membership number.&rdquo;</p>
+        <span class="result">+80 kg on deadlift</span>
+        <div class="who">
+          <span class="avatar" aria-hidden="true">AV</span>
+          <span><b>Arjun Verma</b><span>Member since 2025 &bull; Sector 39, Noida</span></span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT US ============ -->
+<section class="alt" id="visit">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Join the Ranks</span>
+      <h2>Visit us in Noida</h2>
+      <p>Walk in for a free trial workout &mdash; no appointment needed. Just bring your workout shoes and your fighting spirit.</p>
+    </div>
+    <div class="visit">
+      <div class="visit-card reveal">
+        <h3>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          Find the Arena
+        </h3>
+        <div class="visit-row"><b>Address</b><span>Spartan Gym, RN 39, Noida,<br/>Uttar Pradesh, India</span></div>
+        <div class="visit-row"><b>Hours</b><span>5:00 AM &ndash; 10:00 PM<br/>Monday &ndash; Saturday (Sunday closed)</span></div>
+        <div class="visit-row"><b>Phone</b><span>+91 88827 70000</span></div>
+        <div class="visit-row"><b>Batches</b><span>Morning 5&ndash;11 AM &bull; Evening 4&ndash;10 PM<br/>Zumba: 7 AM &amp; 6 PM</span></div>
+      </div>
+      <div class="visit-actions reveal">
+        <a class="big-call" href="tel:+918882770000">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="#fff" aria-hidden="true" style="flex:none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+          <span>
+            <span class="l" style="display:block">Call the gym</span>
+            <span class="n">+91 88827 70000</span>
+          </span>
+        </a>
+        <a class="big-wa" href="https://wa.me/918882770000" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="#25d366" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>
+          Chat on WhatsApp
+        </a>
+        <p style="color:var(--faint); font-size:.92rem; text-align:center;">Ask about plans, book a free trial, or just say <i>&ldquo;I&rsquo;m ready.&rdquo;</i></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="fbrand">SPARTAN <span>GYM</span> &bull; NOIDA</span>
+      <nav class="fnav" aria-label="Footer">
+        <a href="#programs">Programs</a>
+        <a href="#plans">Plans</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Visit Us</a>
+        <a href="tel:+918882770000">+91 88827 70000</a>
+      </nav>
+    </div>
+    <p class="badge">Demo website crafted by <b>Tushar Sharma</b> &bull; @1mxtushar</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/918882770000" target="_blank" rel="noopener" aria-label="Chat with Spartan Gym on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#06281a" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>
+</a>
+
+</body>
+</html>

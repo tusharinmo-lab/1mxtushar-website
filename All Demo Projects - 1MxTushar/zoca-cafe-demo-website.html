@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="ZOCA Cafe — Sector 18, Noida. Espresso bar, all-day breakfast, burgers, shakes & good vibes. Open daily 11 AM – 11 PM." />
+    <link rel="icon" href="data:," />
+    <title>ZOCA Cafe — Sector 18, Noida</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #fff8f0;
+        --bg-alt: #ffeedd;
+        --surface: #ffffff;
+        --ink: #241611;
+        --ink-soft: #5d463c;
+        --accent: #ff4d24;
+        --accent-deep: #d63a16;
+        --pop: #ffc531;
+        --teal: #0e7c6b;
+        --line: #f0dcc8;
+        --shadow: 0 18px 40px rgba(120, 52, 20, 0.14);
+        --nav-bg: rgba(255, 248, 240, 0.92);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #1c110c;
+          --bg-alt: #281811;
+          --surface: #2c1a12;
+          --ink: #fdf0e3;
+          --ink-soft: #d9bda8;
+          --accent: #ff6a3d;
+          --accent-deep: #ff8a5f;
+          --pop: #ffc531;
+          --teal: #3ec9ae;
+          --line: #4a2d1e;
+          --shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+          --nav-bg: rgba(28, 17, 12, 0.92);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Outfit", system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3, .display { font-family: "Bricolage Grotesque", "Outfit", sans-serif; }
+      a { color: inherit; }
+      img, svg { display: block; max-width: 100%; }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Nav ---------- */
+      .nav {
+        position: sticky; top: 0; z-index: 50;
+        background: var(--nav-bg);
+        backdrop-filter: blur(10px);
+        border-bottom: 2px solid var(--ink);
+      }
+      .nav-inner {
+        display: flex; align-items: center; gap: 18px;
+        padding: 12px 0;
+      }
+      .logo {
+        font-family: "Bricolage Grotesque", sans-serif;
+        font-weight: 800; font-size: 1.7rem; letter-spacing: 0.02em;
+        text-decoration: none; line-height: 1;
+      }
+      .logo span { color: var(--accent); }
+      .logo small {
+        display: block; font-family: "Outfit", sans-serif; font-weight: 600;
+        font-size: 0.58rem; letter-spacing: 0.32em; text-transform: uppercase;
+        color: var(--ink-soft); margin-top: 3px;
+      }
+      .nav-links {
+        display: flex; gap: 26px; margin-left: auto;
+        font-weight: 600; font-size: 0.98rem;
+      }
+      .nav-links a { text-decoration: none; padding: 4px 2px; border-bottom: 3px solid transparent; }
+      .nav-links a:hover { border-bottom-color: var(--pop); color: var(--accent-deep); }
+      .btn {
+        display: inline-flex; align-items: center; gap: 8px;
+        font-weight: 700; text-decoration: none; cursor: pointer;
+        border: 2px solid var(--ink); border-radius: 999px;
+        padding: 10px 22px; font-size: 0.98rem;
+        transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+      }
+      .btn-accent { background: var(--accent); color: #fff; box-shadow: 4px 4px 0 var(--ink); }
+      .btn-accent:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
+      .btn-ghost { background: var(--surface); color: var(--ink); }
+      .btn-ghost:hover { background: var(--pop); }
+      .btn-wa { background: #25d366; color: #0b3d20; border-color: var(--ink); box-shadow: 4px 4px 0 var(--ink); }
+      .btn-wa:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
+      .nav-call { margin-left: 6px; padding: 8px 18px; font-size: 0.92rem; }
+      @media (max-width: 720px) {
+        .nav-links { display: none; }
+        .nav-call { margin-left: auto; }
+      }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        position: relative; overflow: hidden;
+        background:
+          radial-gradient(560px 320px at 88% -40px, var(--pop) 0%, transparent 62%),
+          radial-gradient(700px 420px at -120px 110%, rgba(255, 77, 36, 0.28) 0%, transparent 60%),
+          var(--bg);
+        border-bottom: 2px solid var(--ink);
+      }
+      .hero-inner {
+        display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px;
+        align-items: center; padding: 64px 0 72px;
+      }
+      .hero-tag {
+        display: inline-block; background: var(--ink); color: var(--bg);
+        font-weight: 700; font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase;
+        padding: 6px 14px; border-radius: 999px; margin-bottom: 20px;
+      }
+      .hero h1 {
+        font-size: clamp(2.7rem, 6.4vw, 4.6rem);
+        font-weight: 800; line-height: 0.98; margin: 0 0 18px;
+        letter-spacing: -0.01em;
+      }
+      .hero h1 .hl { color: var(--accent); }
+      .hero h1 .hl2 {
+        background: linear-gradient(transparent 62%, var(--pop) 62%);
+        padding: 0 4px;
+      }
+      .hero p.lede { font-size: 1.16rem; color: var(--ink-soft); max-width: 34rem; margin: 0 0 28px; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; }
+      .hero-meta {
+        display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 30px;
+        font-weight: 600; font-size: 0.95rem; color: var(--ink-soft);
+      }
+      .hero-meta b { color: var(--ink); }
+      .hero-art {
+        background: var(--surface); border: 2px solid var(--ink); border-radius: 26px;
+        box-shadow: 10px 10px 0 var(--accent);
+        padding: 22px; transform: rotate(2deg);
+      }
+      .hero-art figcaption {
+        font-family: "Bricolage Grotesque", sans-serif; font-weight: 700;
+        text-align: center; margin-top: 14px; font-size: 1.05rem;
+      }
+      @media (max-width: 860px) {
+        .hero-inner { grid-template-columns: 1fr; padding: 44px 0 52px; }
+        .hero-art { transform: rotate(0deg); max-width: 440px; }
+      }
+
+      /* ---------- Marquee ---------- */
+      .marquee {
+        background: var(--accent); color: #fff; border-bottom: 2px solid var(--ink);
+        overflow: hidden; white-space: nowrap; padding: 10px 0;
+        font-family: "Bricolage Grotesque", sans-serif; font-weight: 700;
+        letter-spacing: 0.06em; font-size: 0.98rem;
+      }
+      .marquee-track { display: inline-block; animation: slide 26s linear infinite; }
+      .marquee span { margin: 0 18px; }
+      @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+      @media (prefers-reduced-motion: reduce) {
+        .marquee-track { animation: none; }
+        html { scroll-behavior: auto; }
+      }
+
+      /* ---------- Sections ---------- */
+      section { padding: 72px 0; scroll-margin-top: 84px; }
+      .sec-head { max-width: 640px; margin-bottom: 38px; }
+      .sec-head h2 { font-size: clamp(2rem, 4.4vw, 3rem); font-weight: 800; margin: 0 0 10px; line-height: 1.05; }
+      .sec-head p { color: var(--ink-soft); font-size: 1.06rem; margin: 0; }
+      .sec-alt { background: var(--bg-alt); border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); }
+
+      /* ---------- Menu ---------- */
+      .menu-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 30px; }
+      .tab {
+        font-family: "Outfit", sans-serif; font-weight: 700; font-size: 0.95rem;
+        padding: 9px 20px; border-radius: 999px; cursor: pointer;
+        border: 2px solid var(--ink); background: var(--surface); color: var(--ink);
+        transition: background 0.15s ease, color 0.15s ease;
+      }
+      .tab:hover { background: var(--pop); }
+      .tab.active { background: var(--ink); color: var(--bg); }
+      .menu-panel { display: none; }
+      .menu-panel.active { display: block; }
+      .menu-grid {
+        display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px;
+      }
+      @media (max-width: 720px) { .menu-grid { grid-template-columns: 1fr; } }
+      .dish {
+        background: var(--surface); border: 2px solid var(--ink); border-radius: 18px;
+        padding: 18px 20px; box-shadow: var(--shadow);
+        display: flex; flex-direction: column; gap: 4px;
+      }
+      .dish-top { display: flex; align-items: baseline; gap: 10px; }
+      .dish h3 { font-size: 1.14rem; font-weight: 700; margin: 0; }
+      .dots { flex: 1; border-bottom: 2px dotted var(--line); transform: translateY(-4px); }
+      .price { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; color: var(--accent-deep); font-size: 1.12rem; white-space: nowrap; }
+      .dish p { margin: 0; color: var(--ink-soft); font-size: 0.94rem; }
+      .tag {
+        align-self: flex-start; margin-top: 8px;
+        background: var(--pop); color: #4a2c00; font-size: 0.72rem; font-weight: 700;
+        letter-spacing: 0.08em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px;
+      }
+      .tag.green { background: var(--teal); color: #fff; }
+      .menu-note { margin-top: 26px; color: var(--ink-soft); font-size: 0.95rem; }
+
+      /* ---------- Gallery ---------- */
+      .gallery-grid {
+        display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+      }
+      @media (max-width: 900px) { .gallery-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 540px) { .gallery-grid { grid-template-columns: 1fr; } }
+      .tile {
+        border: 2px solid var(--ink); border-radius: 20px; overflow: hidden;
+        background: var(--surface); box-shadow: var(--shadow);
+      }
+      .tile .art { aspect-ratio: 4 / 3; }
+      .tile figcaption {
+        padding: 12px 16px; font-weight: 600; font-size: 0.96rem;
+        display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      }
+      .tile figcaption small { color: var(--ink-soft); font-weight: 500; }
+
+      /* ---------- Testimonials ---------- */
+      .quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+      @media (max-width: 900px) { .quotes { grid-template-columns: 1fr; } }
+      .quote {
+        background: var(--surface); border: 2px solid var(--ink); border-radius: 20px;
+        padding: 24px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 14px;
+      }
+      .stars { color: var(--pop); letter-spacing: 3px; font-size: 1.05rem; }
+      .stars svg { display: inline-block; vertical-align: -2px; }
+      .quote p { margin: 0; font-size: 1.02rem; }
+      .who { display: flex; align-items: center; gap: 12px; margin-top: auto; }
+      .avatar {
+        width: 42px; height: 42px; border-radius: 50%; flex: none;
+        display: grid; place-items: center; font-weight: 800;
+        font-family: "Bricolage Grotesque", sans-serif; color: #fff;
+        border: 2px solid var(--ink);
+      }
+      .who b { display: block; line-height: 1.2; }
+      .who span { color: var(--ink-soft); font-size: 0.86rem; }
+
+      /* ---------- Visit ---------- */
+      .visit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: stretch; }
+      @media (max-width: 820px) { .visit-grid { grid-template-columns: 1fr; } }
+      .visit-card {
+        background: var(--surface); border: 2px solid var(--ink); border-radius: 22px;
+        padding: 28px; box-shadow: var(--shadow);
+      }
+      .visit-card h3 { margin: 0 0 14px; font-size: 1.3rem; font-weight: 800; }
+      .visit-card address { font-style: normal; font-size: 1.06rem; line-height: 1.6; }
+      .hours { list-style: none; margin: 0; padding: 0; }
+      .hours li {
+        display: flex; justify-content: space-between; gap: 16px;
+        padding: 9px 0; border-bottom: 2px dotted var(--line); font-size: 1rem;
+      }
+      .hours li:last-child { border-bottom: none; }
+      .hours b { font-weight: 700; }
+      .visit-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+      .open-now {
+        display: inline-flex; align-items: center; gap: 8px; font-weight: 700;
+        background: var(--bg-alt); border: 2px solid var(--ink); border-radius: 999px;
+        padding: 6px 14px; font-size: 0.9rem; margin-bottom: 16px;
+      }
+      .open-now i { width: 9px; height: 9px; border-radius: 50%; background: #22c55e; display: inline-block; }
+
+      /* ---------- Footer ---------- */
+      footer {
+        background: var(--ink); color: var(--bg); padding: 44px 0 34px;
+      }
+      .foot-inner { display: flex; flex-wrap: wrap; gap: 22px; align-items: flex-start; justify-content: space-between; }
+      .foot-logo { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 1.6rem; }
+      .foot-logo span { color: var(--accent); }
+      footer p { margin: 6px 0 0; opacity: 0.82; font-size: 0.95rem; max-width: 34rem; }
+      .foot-links { display: flex; gap: 22px; font-weight: 600; }
+      .foot-links a { text-decoration: none; }
+      .foot-links a:hover { color: var(--pop); }
+      .badge {
+        margin-top: 30px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.22);
+        display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: space-between;
+        font-size: 0.92rem;
+      }
+      .badge b { color: var(--pop); font-weight: 700; }
+    </style>
+  </head>
+  <body>
+
+    <!-- ============ NAV ============ -->
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="logo" href="#top">ZOCA<span>.</span><small>Cafe · Noida</small></a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="#menu">Menu</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#visit">Visit Us</a>
+        </nav>
+        <a class="btn btn-accent nav-call" href="tel:+917011375543">Call Us</a>
+      </div>
+    </header>
+
+    <!-- ============ HERO ============ -->
+    <div class="hero" id="top">
+      <div class="wrap hero-inner">
+        <div>
+          <span class="hero-tag">Sector 18 · Noida</span>
+          <h1>Good coffee.<br />Great <span class="hl">vibes</span>.<br /><span class="hl2">Zero boring.</span></h1>
+          <p class="lede">ZOCA is your corner of Sector 18 for slow-brewed espresso, all-day breakfast, loaded burgers and shakes worth the brain-freeze — made fresh, served loud.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-accent" href="#menu">See Menu</a>
+            <a class="btn btn-wa" href="https://wa.me/917011375543" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.03h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.81-1.96-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.45.07-.68.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.81-1.19.34-.59.34-1.1.24-1.2-.1-.11-.23-.17-.48-.29z"/></svg>
+              WhatsApp Us
+            </a>
+          </div>
+          <div class="hero-meta">
+            <span><b>Open daily</b> · 11 AM – 11 PM</span>
+            <span><b>Find us</b> · Wave Silver Tower, Sec 18</span>
+          </div>
+        </div>
+        <figure class="hero-art" style="margin:0">
+          <svg viewBox="0 0 400 300" role="img" aria-label="Illustration of a ZOCA latte with heart latte art, steam and a croissant">
+            <rect x="0" y="0" width="400" height="300" rx="14" fill="#ffe3c2"/>
+            <circle cx="330" cy="52" r="30" fill="#ffc531"/>
+            <circle cx="58" cy="238" r="16" fill="#ff4d24" opacity="0.75"/>
+            <circle cx="356" cy="238" r="10" fill="#0e7c6b" opacity="0.8"/>
+            <!-- steam -->
+            <path d="M168 62c-8-14 8-20 0-34" stroke="#ff4d24" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <path d="M204 66c-8-14 8-20 0-34" stroke="#0e7c6b" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <path d="M240 62c-8-14 8-20 0-34" stroke="#ffc531" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <!-- saucer -->
+            <ellipse cx="205" cy="238" rx="128" ry="16" fill="#241611" opacity="0.12"/>
+            <ellipse cx="205" cy="230" rx="118" ry="14" fill="#ffffff" stroke="#241611" stroke-width="3"/>
+            <!-- cup -->
+            <path d="M105 108 h200 l-16 104 a14 14 0 0 1 -14 12 H135 a14 14 0 0 1 -14 -12 Z" fill="#ffffff" stroke="#241611" stroke-width="4"/>
+            <path d="M305 128 q44 6 36 38 q-7 30 -48 26" fill="none" stroke="#241611" stroke-width="9" stroke-linecap="round"/>
+            <!-- coffee surface -->
+            <ellipse cx="205" cy="110" rx="98" ry="15" fill="#8a4b23"/>
+            <ellipse cx="205" cy="110" rx="98" ry="15" fill="none" stroke="#241611" stroke-width="3"/>
+            <!-- heart latte art -->
+            <path d="M205 128 c-16-16-38-6-38 9 c0 14 20 22 38 34 c18-12 38-20 38-34 c0-15-22-25-38-9z" fill="#fdf3e3"/>
+            <!-- ZOCA band -->
+            <rect x="121" y="168" width="168" height="30" fill="#ff4d24"/>
+            <text x="205" y="190" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="19" fill="#ffffff" letter-spacing="4">ZOCA</text>
+            <!-- croissant -->
+            <g transform="translate(38 196)">
+              <path d="M6 34 q10-26 34-20 q6-12 20-12 q14 0 20 12 q24-6 34 20 q-14 14-32 8 q-8 8-22 8 q-14 0-22-8 q-18 6-32-8z" fill="#e79b3c" stroke="#241611" stroke-width="3.5"/>
+              <path d="M38 16 q-4 14 2 26 M82 16 q4 14-2 26" stroke="#b96f1e" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+            </g>
+            <!-- beans -->
+            <g fill="#6b3410">
+              <ellipse cx="330" cy="196" rx="9" ry="12" transform="rotate(24 330 196)"/>
+              <ellipse cx="352" cy="212" rx="9" ry="12" transform="rotate(-18 352 212)"/>
+            </g>
+            <path d="M330 186 q4 10 0 20 M352 202 q-4 10 0 20" stroke="#3d1d05" stroke-width="2.5" fill="none"/>
+          </svg>
+          <figcaption>The ZOCA Signature Latte — poured fresh, all day.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marqueeTrack">
+        <span>ESPRESSO BAR</span><span>✦</span><span>ALL-DAY BREAKFAST</span><span>✦</span><span>SMASH BURGERS</span><span>✦</span><span>THICK SHAKES</span><span>✦</span><span>FRESH BAKES</span><span>✦</span><span>OPEN TILL 11 PM</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- ============ MENU ============ -->
+    <section id="menu">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>The Menu</h2>
+          <p>Small menu, big flavours. Everything is made to order — pick your category and dig in.</p>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button class="tab active" role="tab" aria-selected="true" data-target="panel-espresso">Espresso Bar</button>
+          <button class="tab" role="tab" aria-selected="false" data-target="panel-breakfast">All-Day Breakfast</button>
+          <button class="tab" role="tab" aria-selected="false" data-target="panel-burgers">Burgers &amp; Bites</button>
+          <button class="tab" role="tab" aria-selected="false" data-target="panel-shakes">Shakes &amp; Coolers</button>
+        </div>
+
+        <div class="menu-panel active" id="panel-espresso" role="tabpanel">
+          <div class="menu-grid">
+            <article class="dish">
+              <div class="dish-top"><h3>Espresso</h3><span class="dots"></span><span class="price">₹99</span></div>
+              <p>Double shot of our house blend — bold, chocolatey, straight up.</p>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Cappuccino</h3><span class="dots"></span><span class="price">₹149</span></div>
+              <p>Classic thirds — espresso, steamed milk and a cloud of foam, dusted with cocoa.</p>
+              <span class="tag">Bestseller</span>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>ZOCA Signature Latte</h3><span class="dots"></span><span class="price">₹179</span></div>
+              <p>Silky latte with our secret caramel-butterscotch swirl and heart latte art.</p>
+              <span class="tag">House Special</span>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Vietnamese Cold Brew</h3><span class="dots"></span><span class="price">₹199</span></div>
+              <p>18-hour steeped cold brew layered over condensed milk. Strong and smooth.</p>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Mocha Frappe</h3><span class="dots"></span><span class="price">₹189</span></div>
+              <p>Blended espresso, Belgian chocolate and vanilla ice cream, whipped top.</p>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Matcha Latte</h3><span class="dots"></span><span class="price">₹209</span></div>
+              <p>Ceremonial-grade matcha whisked into creamy milk — hot or iced.</p>
+              <span class="tag green">New</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="panel-breakfast" role="tabpanel">
+          <div class="menu-grid">
+            <article class="dish">
+              <div class="dish-top"><h3>Masala Maggi Bowl</h3><span class="dots"></span><span class="price">₹129</span></div>
+              <p>The hostel classic, levelled up — veggies, peri-peri sprinkle, cheese on top.</p>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Loaded English Breakfast</h3><span class="dots"></span><span class="price">₹349</span></div>
+              <p>Eggs your way, grilled chicken sausages, baked beans, hash browns and sourdough toast.</p>
+              <span class="tag">Bestseller</span>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Peri Peri Aloo Paratha Plate</h3><span class="dots"></span><span class="price">₹179</span></div>
+              <p>Two stuffed parathas with white butter, curd and pickle — desi comfort, cafe style.</p>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Blueberry Pancakes</h3><span class="dots"></span><span class="price">₹229</span></div>
+              <p>Fluffy stack of three, blueberry compote, maple drizzle and a butter curl.</p>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Avocado Sourdough Toast</h3><span class="dots"></span><span class="price">₹259</span></div>
+              <p>Smashed avo, chilli flakes, seeds and a poached egg on toasted sourdough.</p>
+              <span class="tag green">Fresh</span>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Cheesy Garlic Bread</h3><span class="dots"></span><span class="price">₹159</span></div>
+              <p>Golden, garlicky, unapologetically cheesy. The table always orders two.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="panel-burgers" role="tabpanel">
+          <div class="menu-grid">
+            <article class="dish">
+              <div class="dish-top"><h3>ZOCA Smash Burger</h3><span class="dots"></span><span class="price">₹249</span></div>
+              <p>Double smashed patty, cheddar, house sauce and pickles in a toasted brioche bun.</p>
+              <span class="tag">Bestseller</span>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Peri Peri Chicken Burger</h3><span class="dots"></span><span class="price">₹269</span></div>
+              <p>Flame-grilled chicken slathered in peri peri, crunchy slaw, garlic aioli.</p>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Paneer Crunch Burger</h3><span class="dots"></span><span class="price">₹219</span></div>
+              <p>Crispy fried paneer patty, mint mayo and onions — the veg crowd favourite.</p>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Loaded Peri Peri Fries</h3><span class="dots"></span><span class="price">₹169</span></div>
+              <p>Cheese sauce, peri peri dust, jalapeños and spring onions over crispy fries.</p>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Alfredo Pasta</h3><span class="dots"></span><span class="price">₹279</span></div>
+              <p>Penne folded through a creamy white sauce with exotic veggies and garlic bread.</p>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Arrabbiata Pasta</h3><span class="dots"></span><span class="price">₹259</span></div>
+              <p>Tangy tomato-basil sauce with a chilli kick. Add grilled chicken for ₹80.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="panel-shakes" role="tabpanel">
+          <div class="menu-grid">
+            <article class="dish">
+              <div class="dish-top"><h3>KitKat Thick Shake</h3><span class="dots"></span><span class="price">₹229</span></div>
+              <p>Chocolate shake blended with KitKat, crowned with whipped cream and wafer sticks.</p>
+              <span class="tag">Bestseller</span>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Oreo Cookie Shake</h3><span class="dots"></span><span class="price">₹219</span></div>
+              <p>Cookies-and-cream indulgence with a crushed Oreo rim.</p>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Mango Madness Shake</h3><span class="dots"></span><span class="price">₹199</span></div>
+              <p>Alphonso mangoes and vanilla ice cream — summer in a glass, all year round.</p>
+              <span class="tag green">Seasonal Star</span>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Virgin Mint Mojito</h3><span class="dots"></span><span class="price">₹149</span></div>
+              <p>Muddled mint and lime topped with soda — the refresher between coffees.</p>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Blue Lagoon Cooler</h3><span class="dots"></span><span class="price">₹139</span></div>
+              <p>Electric blue citrus cooler over crushed ice. Made for the ’gram.</p>
+            </article>
+            <article class="dish">
+              <div class="dish-top"><h3>Watermelon Fresh Press</h3><span class="dots"></span><span class="price">₹129</span></div>
+              <p>Cold-pressed watermelon with a hint of black salt and mint. Nothing added.</p>
+            </article>
+          </div>
+        </div>
+
+        <p class="menu-note">Prices include all taxes. Oat / soy milk swap on any coffee — just ₹40 extra. Ask our crew about today’s bake of the day.</p>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section id="gallery" class="sec-alt">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Straight Off the Feed</h2>
+          <p>The corners, cups and plates that keep Sector 18 coming back — illustrated in-house, just like our menu.</p>
+        </div>
+        <div class="gallery-grid">
+
+          <figure class="tile" style="margin:0">
+            <svg class="art" viewBox="0 0 400 300" role="img" aria-label="Illustration of an iced coffee glass">
+              <rect width="400" height="300" fill="#ffd9a8"/>
+              <circle cx="70" cy="60" r="26" fill="#ff4d24" opacity="0.8"/>
+              <circle cx="340" cy="240" r="34" fill="#0e7c6b" opacity="0.25"/>
+              <path d="M150 70 l14 180 a10 10 0 0 0 10 10 h52 a10 10 0 0 0 10-10 l14-180z" fill="#fff" stroke="#241611" stroke-width="4"/>
+              <path d="M155 120 l10 128 a8 8 0 0 0 8 8 h54 a8 8 0 0 0 8-8 l10-128z" fill="#b06a2c"/>
+              <path d="M155 120 h90 l-3 34 h-84z" fill="#7c4322"/>
+              <g fill="#fdf3e3" stroke="#241611" stroke-width="2.5">
+                <rect x="172" y="128" width="26" height="26" rx="6" transform="rotate(12 185 141)"/>
+                <rect x="206" y="140" width="24" height="24" rx="6" transform="rotate(-10 218 152)"/>
+                <rect x="182" y="168" width="24" height="24" rx="6" transform="rotate(6 194 180)"/>
+              </g>
+              <path d="M238 30 l-16 62" stroke="#ff4d24" stroke-width="9" stroke-linecap="round"/>
+              <path d="M120 262 h160" stroke="#241611" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+            <figcaption>Iced Vietnamese Cold Brew <small>₹199</small></figcaption>
+          </figure>
+
+          <figure class="tile" style="margin:0">
+            <svg class="art" viewBox="0 0 400 300" role="img" aria-label="Illustration of a stacked smash burger">
+              <rect width="400" height="300" fill="#cdeac0"/>
+              <circle cx="330" cy="58" r="24" fill="#ffc531"/>
+              <circle cx="56" cy="230" r="20" fill="#ff4d24" opacity="0.55"/>
+              <ellipse cx="200" cy="248" rx="130" ry="12" fill="#241611" opacity="0.12"/>
+              <path d="M92 236 h216 a8 8 0 0 1 8 8 v4 H84 v-4 a8 8 0 0 1 8-8z" fill="#fff" stroke="#241611" stroke-width="3.5"/>
+              <path d="M104 214 q96-16 192 0 l-6 18 q-90 12-180 0z" fill="#e0a354" stroke="#241611" stroke-width="3.5"/>
+              <path d="M100 196 q100-14 200 0 q4 12-6 16 q-94-12-188 0 q-10-4-6-16z" fill="#7a4a1f" stroke="#241611" stroke-width="3"/>
+              <path d="M102 176 q50 18 98 2 q50 16 98-2 l0 14 q-50 14-98 0 q-48 14-98 0z" fill="#ffc531" stroke="#241611" stroke-width="3"/>
+              <path d="M96 158 q104-22 208 0 q0 16-14 18 q-90-14-180 0 q-14-2-14-18z" fill="#4c9a4c" stroke="#241611" stroke-width="3"/>
+              <path d="M104 160 a96 62 0 0 1 192 0z" fill="#e8b264" stroke="#241611" stroke-width="4"/>
+              <g fill="#fff3d6">
+                <ellipse cx="150" cy="118" rx="5" ry="2.6" transform="rotate(-18 150 118)"/>
+                <ellipse cx="205" cy="104" rx="5" ry="2.6" transform="rotate(10 205 104)"/>
+                <ellipse cx="252" cy="120" rx="5" ry="2.6" transform="rotate(-8 252 120)"/>
+                <ellipse cx="178" cy="132" rx="5" ry="2.6" transform="rotate(22 178 132)"/>
+                <ellipse cx="228" cy="134" rx="5" ry="2.6" transform="rotate(-24 228 134)"/>
+              </g>
+            </svg>
+            <figcaption>ZOCA Smash Burger <small>₹249</small></figcaption>
+          </figure>
+
+          <figure class="tile" style="margin:0">
+            <svg class="art" viewBox="0 0 400 300" role="img" aria-label="Illustration of a chocolate thick shake with whipped cream">
+              <rect width="400" height="300" fill="#ffd3e0"/>
+              <circle cx="66" cy="66" r="30" fill="#ff4d24" opacity="0.3"/>
+              <circle cx="344" cy="70" r="18" fill="#0e7c6b" opacity="0.5"/>
+              <path d="M158 108 l10 138 a10 10 0 0 0 10 10 h44 a10 10 0 0 0 10-10 l10-138z" fill="#fff" stroke="#241611" stroke-width="4"/>
+              <path d="M163 132 l8 112 a8 8 0 0 0 8 8 h42 a8 8 0 0 0 8-8 l8-112z" fill="#5b3220"/>
+              <path d="M150 108 q50-22 100 0 q-6 16-24 14 q-8 10-26 10 q-18 0-26-10 q-18 2-24-14z" fill="#fff" stroke="#241611" stroke-width="3.5"/>
+              <circle cx="200" cy="82" r="15" fill="#d21f3c" stroke="#241611" stroke-width="3.5"/>
+              <path d="M200 68 q4-12 14-14" stroke="#0e7c6b" stroke-width="4" fill="none" stroke-linecap="round"/>
+              <path d="M236 44 l-8 52" stroke="#ff4d24" stroke-width="9" stroke-linecap="round"/>
+              <rect x="176" y="176" width="48" height="16" rx="4" fill="#3c2417" transform="rotate(-4 200 184)"/>
+              <g fill="#fff"><circle cx="182" cy="184" r="2.4"/><circle cx="196" cy="182" r="2.4"/><circle cx="210" cy="185" r="2.4"/></g>
+              <path d="M128 262 h144" stroke="#241611" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+            <figcaption>KitKat Thick Shake <small>₹229</small></figcaption>
+          </figure>
+
+          <figure class="tile" style="margin:0">
+            <svg class="art" viewBox="0 0 400 300" role="img" aria-label="Illustration of a croissant and coffee breakfast plate">
+              <rect width="400" height="300" fill="#d7ecff"/>
+              <circle cx="338" cy="52" r="26" fill="#ffc531"/>
+              <ellipse cx="186" cy="196" rx="140" ry="58" fill="#fff" stroke="#241611" stroke-width="4"/>
+              <ellipse cx="186" cy="192" rx="112" ry="42" fill="none" stroke="#f0dcc8" stroke-width="4"/>
+              <g transform="translate(96 142)">
+                <path d="M6 44 q10-32 40-25 q7-15 24-15 q17 0 24 15 q30-7 40 25 q-16 17-38 10 q-10 10-26 10 q-16 0-26-10 q-22 7-38-10z" fill="#e79b3c" stroke="#241611" stroke-width="4"/>
+                <path d="M46 22 q-5 17 2 32 M94 22 q5 17-2 32" stroke="#b96f1e" stroke-width="4" fill="none" stroke-linecap="round"/>
+              </g>
+              <circle cx="286" cy="168" r="34" fill="#ff4d24" stroke="#241611" stroke-width="4"/>
+              <circle cx="286" cy="168" r="24" fill="#8a4b23"/>
+              <path d="M286 178 c-8-8-19-3-19 4 c0 7 10 11 19 17 c9-6 19-10 19-17 c0-7-11-12-19-4z" fill="#fdf3e3"/>
+              <path d="M262 116 c-6-10 6-14 0-24 M292 112 c-6-10 6-14 0-24" stroke="#0e7c6b" stroke-width="5" fill="none" stroke-linecap="round"/>
+              <g fill="#6b3410"><ellipse cx="120" cy="238" rx="8" ry="11" transform="rotate(20 120 238)"/><ellipse cx="252" cy="244" rx="8" ry="11" transform="rotate(-16 252 244)"/></g>
+            </svg>
+            <figcaption>Butter Croissant &amp; Espresso <small>Morning combo</small></figcaption>
+          </figure>
+
+          <figure class="tile" style="margin:0">
+            <svg class="art" viewBox="0 0 400 300" role="img" aria-label="Illustration of a blue lagoon cooler with lemon slice">
+              <rect width="400" height="300" fill="#ffe9f4"/>
+              <circle cx="60" cy="238" r="26" fill="#ffc531" opacity="0.7"/>
+              <circle cx="346" cy="52" r="20" fill="#ff4d24" opacity="0.5"/>
+              <path d="M156 84 l12 164 a10 10 0 0 0 10 10 h44 a10 10 0 0 0 10-10 l12-164z" fill="#fff" stroke="#241611" stroke-width="4"/>
+              <path d="M161 118 l10 128 a8 8 0 0 0 8 8 h42 a8 8 0 0 0 8-8 l10-128z" fill="#2e9be6"/>
+              <path d="M161 118 h78 l-2 26 h-74z" fill="#7cc7f5"/>
+              <g fill="#eaf7ff" stroke="#241611" stroke-width="2.5">
+                <rect x="176" y="150" width="24" height="24" rx="6" transform="rotate(14 188 162)"/>
+                <rect x="204" y="172" width="22" height="22" rx="6" transform="rotate(-12 215 183)"/>
+                <rect x="180" y="196" width="22" height="22" rx="6" transform="rotate(8 191 207)"/>
+              </g>
+              <path d="M228 40 l-6 56" stroke="#0e7c6b" stroke-width="9" stroke-linecap="round"/>
+              <g transform="translate(268 74)">
+                <circle r="26" fill="#ffe066" stroke="#241611" stroke-width="3.5"/>
+                <circle r="19" fill="#fff3b0"/>
+                <path d="M0-19 V19 M-17-9 L17 9 M-17 9 L17-9" stroke="#f2c230" stroke-width="3"/>
+              </g>
+              <path d="M126 264 h148" stroke="#241611" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+            <figcaption>Blue Lagoon Cooler <small>₹139</small></figcaption>
+          </figure>
+
+          <figure class="tile" style="margin:0">
+            <svg class="art" viewBox="0 0 400 300" role="img" aria-label="Illustration of the cafe corner with a ZOCA sign, plant and seating">
+              <rect width="400" height="300" fill="#efe3ff"/>
+              <rect x="0" y="238" width="400" height="62" fill="#d9c6f5"/>
+              <rect x="96" y="38" width="208" height="64" rx="12" fill="#241611"/>
+              <text x="200" y="84" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="38" fill="#ffc531" letter-spacing="6">ZOCA</text>
+              <circle cx="122" cy="70" r="5" fill="#ff4d24"/><circle cx="278" cy="70" r="5" fill="#ff4d24"/>
+              <path d="M122 38 v-16 M278 38 v-16" stroke="#241611" stroke-width="4"/>
+              <!-- pendant lamps -->
+              <path d="M84 0 v34 M316 0 v34" stroke="#241611" stroke-width="4"/>
+              <path d="M64 58 a20 16 0 0 1 40 0z" fill="#ff4d24" stroke="#241611" stroke-width="3.5"/>
+              <path d="M296 58 a20 16 0 0 1 40 0z" fill="#ff4d24" stroke="#241611" stroke-width="3.5"/>
+              <circle cx="84" cy="62" r="5" fill="#ffc531"/><circle cx="316" cy="62" r="5" fill="#ffc531"/>
+              <!-- table + chairs -->
+              <rect x="140" y="196" width="120" height="10" rx="5" fill="#8a4b23" stroke="#241611" stroke-width="3"/>
+              <rect x="194" y="206" width="12" height="44" fill="#241611"/>
+              <rect x="168" y="250" width="64" height="8" rx="4" fill="#241611"/>
+              <path d="M104 176 v60 M104 196 h28 M132 176 v60" stroke="#241611" stroke-width="7" fill="none" stroke-linecap="round"/>
+              <path d="M296 176 v60 M268 196 h28 M268 176 v60" stroke="#241611" stroke-width="7" fill="none" stroke-linecap="round"/>
+              <!-- cups on table -->
+              <path d="M168 172 h22 l-3 20 h-16z" fill="#fff" stroke="#241611" stroke-width="3"/>
+              <path d="M216 168 h24 l-3 24 h-18z" fill="#ffc531" stroke="#241611" stroke-width="3"/>
+              <!-- plant -->
+              <path d="M330 250 h44 l-6-34 h-32z" fill="#0e7c6b" stroke="#241611" stroke-width="3.5"/>
+              <path d="M352 216 q-4-30-26-36 q2 26 26 36z M352 216 q0-34 22-42 q4 28-22 42z M352 216 q-16-24-36-22 q8 22 36 22z" fill="#35a06f" stroke="#241611" stroke-width="3"/>
+            </svg>
+            <figcaption>The Corner Seat <small>Best for long chats</small></figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section id="reviews">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Noida Keeps Talking</h2>
+          <p>Real words from the regulars who found us between metro rides and deadline crunches.</p>
+        </div>
+        <div class="quotes">
+          <article class="quote">
+            <div class="stars" aria-label="Rated 5 out of 5">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg>
+            </div>
+            <p>“The cold brew here genuinely fixed my afternoon slumps. Two minutes from the Sector 18 metro, great music, and the staff actually remember my order.”</p>
+            <div class="who">
+              <span class="avatar" style="background:#ff4d24">AR</span>
+              <div><b>Ananya Rao</b><span>Designer, Sector 62</span></div>
+            </div>
+          </article>
+          <article class="quote">
+            <div class="stars" aria-label="Rated 5 out of 5">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg>
+            </div>
+            <p>“Smash burger + KitKat shake is my Friday ritual now. Prices are student-friendly and the place looks straight out of an Instagram moodboard.”</p>
+            <div class="who">
+              <span class="avatar" style="background:#0e7c6b">KV</span>
+              <div><b>Kabir Verma</b><span>Student, Amity University</span></div>
+            </div>
+          </article>
+          <article class="quote">
+            <div class="stars" aria-label="Rated 5 out of 5">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg>
+            </div>
+            <p>“Booked the corner table for a team catch-up and ended up staying three hours. Fast Wi-Fi, endless refills of good coffee, zero pressure to leave.”</p>
+            <div class="who">
+              <span class="avatar" style="background:#b97f10">MS</span>
+              <div><b>Meera Shah</b><span>Product Manager, Sector 16</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VISIT ============ -->
+    <section id="visit" class="sec-alt">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Visit Us</h2>
+          <p>Walk in for a quick espresso or settle in for the evening — we’re right in the heart of Sector 18.</p>
+        </div>
+        <div class="visit-grid">
+          <div class="visit-card">
+            <h3>Find the Cafe</h3>
+            <address>
+              ZOCA Cafe<br />
+              Shop No 10, Wave Silver Tower,<br />
+              Sector 18, Noida
+            </address>
+            <div class="visit-ctas">
+              <a class="btn btn-accent" href="tel:+917011375543">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
+                +91 70113 75543
+              </a>
+              <a class="btn btn-wa" href="https://wa.me/917011375543" target="_blank" rel="noopener">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.03h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.81-1.96-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.45.07-.68.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.81-1.19.34-.59.34-1.1.24-1.2-.1-.11-.23-.17-.48-.29z"/></svg>
+                Chat on WhatsApp
+              </a>
+            </div>
+          </div>
+          <div class="visit-card">
+            <span class="open-now"><i></i><span id="openStatus">Open today · 11 AM – 11 PM</span></span>
+            <h3>Opening Hours</h3>
+            <ul class="hours">
+              <li><span>Monday</span><b>11:00 AM – 11:00 PM</b></li>
+              <li><span>Tuesday</span><b>11:00 AM – 11:00 PM</b></li>
+              <li><span>Wednesday</span><b>11:00 AM – 11:00 PM</b></li>
+              <li><span>Thursday</span><b>11:00 AM – 11:00 PM</b></li>
+              <li><span>Friday</span><b>11:00 AM – 11:00 PM</b></li>
+              <li><span>Saturday</span><b>11:00 AM – 11:00 PM</b></li>
+              <li><span>Sunday</span><b>11:00 AM – 11:00 PM</b></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+      <div class="wrap">
+        <div class="foot-inner">
+          <div>
+            <div class="foot-logo">ZOCA<span>.</span></div>
+            <p>Espresso bar, all-day breakfast, burgers &amp; shakes in Sector 18, Noida. Come for the coffee, stay for the vibe.</p>
+          </div>
+          <nav class="foot-links" aria-label="Footer">
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#visit">Visit Us</a>
+          </nav>
+        </div>
+        <div class="badge">
+          <span>Demo website crafted by <b>Tushar Sharma</b> • @1mxtushar</span>
+          <span>© 2026 ZOCA Cafe — demo concept</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Menu category tabs
+      (function () {
+        var tabs = document.querySelectorAll(".tab");
+        tabs.forEach(function (tab) {
+          tab.addEventListener("click", function () {
+            tabs.forEach(function (t) {
+              t.classList.remove("active");
+              t.setAttribute("aria-selected", "false");
+              document.getElementById(t.getAttribute("data-target")).classList.remove("active");
+            });
+            tab.classList.add("active");
+            tab.setAttribute("aria-selected", "true");
+            document.getElementById(tab.getAttribute("data-target")).classList.add("active");
+          });
+        });
+
+        // Duplicate marquee content for a seamless loop
+        var track = document.getElementById("marqueeTrack");
+        if (track) track.innerHTML += track.innerHTML;
+
+        // Live open/closed hint based on the listed hours (11:00–23:00 local)
+        var status = document.getElementById("openStatus");
+        if (status) {
+          var h = new Date().getHours();
+          if (h >= 11 && h < 23) {
+            status.textContent = "Open now · Closes 11:00 PM";
+          } else if (h < 11) {
+            status.textContent = "Opens today at 11:00 AM";
+          } else {
+            status.textContent = "Closed · Opens tomorrow at 11:00 AM";
+          }
+        }
+      })();
+    </script>
+  </body>
+</html>

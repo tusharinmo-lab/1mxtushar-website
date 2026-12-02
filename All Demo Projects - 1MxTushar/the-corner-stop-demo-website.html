@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="The Corner Stop — a cozy independent cafe in Lajpat Nagar II, New Delhi. Fresh-brewed coffee, warm snacks and homemade desserts." />
+    <link rel="icon" href="data:," />
+    <title>The Corner Stop — Cozy Cafe in Lajpat Nagar, New Delhi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --cream: #faf3e8;
+        --cream-deep: #f3e7d3;
+        --paper: #fffaf2;
+        --ink: #2e1d12;
+        --ink-soft: #5a4633;
+        --coffee: #6f4e37;
+        --coffee-dark: #4a3221;
+        --caramel: #c07b3e;
+        --caramel-soft: #e8c98f;
+        --sage: #7d8c5c;
+        --line: #e2d2ba;
+        --header-bg: rgba(250, 243, 232, 0.92);
+        --card: #fffaf2;
+        --shadow: 0 10px 30px rgba(74, 50, 33, 0.12);
+        --wa: #1faa59;
+        --wa-dark: #128c4b;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --cream: #1d130c;
+          --cream-deep: #241811;
+          --paper: #2a1c11;
+          --ink: #f3e7d3;
+          --ink-soft: #cdb59c;
+          --coffee: #d9a066;
+          --coffee-dark: #e8c98f;
+          --caramel: #d99a52;
+          --caramel-soft: #8a5a2e;
+          --line: #443322;
+          --header-bg: rgba(29, 19, 12, 0.92);
+          --card: #2a1c11;
+          --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "DM Sans", system-ui, sans-serif;
+        background: var(--cream);
+        color: var(--ink);
+        line-height: 1.6;
+      }
+      h1, h2, h3, .brand-name { font-family: "Playfair Display", Georgia, serif; }
+      a { color: inherit; }
+      img, svg { display: block; }
+
+      /* ---------- Sticky nav ---------- */
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: var(--header-bg);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 0.7rem 1.25rem;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        text-decoration: none;
+        margin-right: auto;
+      }
+      .brand-mark {
+        width: 38px; height: 38px;
+        border-radius: 50%;
+        background: var(--coffee);
+        color: #fff7ea;
+        display: grid; place-items: center;
+        flex: none;
+      }
+      .brand-name { font-size: 1.3rem; font-weight: 700; letter-spacing: 0.01em; }
+      .brand-sub { display: block; font-family: "DM Sans", sans-serif; font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-soft); }
+      .nav-links { display: flex; gap: 1.4rem; align-items: center; }
+      .nav-links a {
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 0.95rem;
+        color: var(--ink-soft);
+      }
+      .nav-links a:hover { color: var(--caramel); }
+      .nav-cta {
+        background: var(--coffee);
+        color: #fff7ea !important;
+        padding: 0.5rem 1rem;
+        border-radius: 999px;
+        font-weight: 600;
+      }
+      .nav-cta:hover { background: var(--coffee-dark); }
+      @media (max-width: 640px) {
+        .nav-links a:not(.nav-cta) { display: none; }
+      }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 3.5rem 1.25rem 3rem;
+        display: grid;
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 2.5rem;
+        align-items: center;
+      }
+      .hero h1 {
+        font-size: clamp(2.4rem, 5.5vw, 3.8rem);
+        line-height: 1.08;
+        margin: 0 0 1rem;
+        font-weight: 700;
+      }
+      .hero h1 em { color: var(--caramel); font-style: italic; }
+      .hero p.lede { font-size: 1.13rem; color: var(--ink-soft); margin: 0 0 1.8rem; max-width: 34rem; }
+      .hero-meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; font-size: 0.92rem; color: var(--ink-soft); margin-bottom: 1.9rem; }
+      .hero-meta span { display: inline-flex; align-items: center; gap: 0.4rem; }
+      .hero-meta svg { color: var(--caramel); }
+      .cta-row { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+      .btn {
+        display: inline-flex; align-items: center; gap: 0.55rem;
+        padding: 0.85rem 1.6rem;
+        border-radius: 999px;
+        font-weight: 600; font-size: 1rem;
+        text-decoration: none;
+        transition: transform 0.15s ease, background 0.15s ease;
+      }
+      .btn:hover { transform: translateY(-2px); }
+      .btn-primary { background: var(--coffee); color: #fff7ea; box-shadow: var(--shadow); }
+      .btn-primary:hover { background: var(--coffee-dark); }
+      .btn-outline { border: 2px solid var(--coffee); color: var(--coffee); }
+      .btn-outline:hover { background: var(--cream-deep); }
+      .hero-art {
+        background: linear-gradient(160deg, var(--cream-deep), var(--caramel-soft));
+        border-radius: 28px;
+        padding: 2rem;
+        box-shadow: var(--shadow);
+      }
+      @media (max-width: 820px) {
+        .hero { grid-template-columns: 1fr; padding-top: 2.2rem; }
+        .hero-art { max-width: 460px; }
+      }
+
+      /* ---------- Sections ---------- */
+      section { padding: 3.2rem 1.25rem; }
+      .wrap { max-width: 1120px; margin: 0 auto; }
+      .section-head { text-align: center; max-width: 40rem; margin: 0 auto 2.4rem; }
+      .section-head h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); margin: 0 0 0.5rem; }
+      .section-head p { color: var(--ink-soft); margin: 0; }
+      .rule { width: 54px; height: 3px; background: var(--caramel); border-radius: 2px; margin: 0.9rem auto 0; }
+
+      /* ---------- Menu ---------- */
+      #menu { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .menu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+      @media (max-width: 900px) { .menu-grid { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; } }
+      .menu-cat {
+        background: var(--cream);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 1.6rem 1.5rem 1.2rem;
+      }
+      .menu-cat h3 {
+        margin: 0 0 0.2rem;
+        font-size: 1.35rem;
+        display: flex; align-items: center; gap: 0.55rem;
+      }
+      .menu-cat h3 svg { color: var(--caramel); }
+      .menu-cat .cat-note { font-size: 0.88rem; color: var(--ink-soft); margin: 0 0 1.1rem; }
+      .dish { padding: 0.65rem 0; border-top: 1px dashed var(--line); }
+      .dish:first-of-type { border-top: none; }
+      .dish-row { display: flex; align-items: baseline; gap: 0.5rem; }
+      .dish-name { font-weight: 600; }
+      .dish-dots { flex: 1; border-bottom: 2px dotted var(--line); transform: translateY(-4px); }
+      .dish-price { font-weight: 700; color: var(--coffee); white-space: nowrap; }
+      .dish-desc { font-size: 0.88rem; color: var(--ink-soft); margin: 0.15rem 0 0; }
+      .tag {
+        display: inline-block; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em;
+        text-transform: uppercase; color: var(--sage);
+        border: 1px solid var(--sage); border-radius: 999px; padding: 0.05rem 0.5rem; margin-left: 0.4rem;
+        vertical-align: 2px;
+      }
+
+      /* ---------- Gallery ---------- */
+      .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; }
+      @media (max-width: 900px) { .gallery-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 460px) { .gallery-grid { grid-template-columns: 1fr; } }
+      .tile { border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); background: var(--paper); }
+      .tile figcaption { padding: 0.8rem 1rem; font-weight: 600; font-size: 0.95rem; display: flex; justify-content: space-between; align-items: center; }
+      .tile figcaption span { font-weight: 400; font-size: 0.82rem; color: var(--ink-soft); }
+      figure { margin: 0; }
+
+      /* ---------- Testimonials ---------- */
+      #reviews { background: var(--cream-deep); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+      @media (max-width: 900px) { .quotes { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; } }
+      .quote {
+        background: var(--card);
+        border-radius: 18px;
+        padding: 1.7rem 1.6rem;
+        box-shadow: var(--shadow);
+        display: flex; flex-direction: column; gap: 0.9rem;
+      }
+      .stars { display: flex; gap: 0.15rem; color: var(--caramel); }
+      .quote p { margin: 0; font-size: 1rem; }
+      .quote footer { margin-top: auto; display: flex; align-items: center; gap: 0.7rem; }
+      .avatar {
+        width: 42px; height: 42px; border-radius: 50%; flex: none;
+        display: grid; place-items: center;
+        font-family: "Playfair Display", serif; font-weight: 700; font-size: 1.05rem;
+        background: var(--coffee); color: #fff7ea;
+      }
+      .quote footer .who { font-weight: 600; line-height: 1.25; }
+      .quote footer .who small { display: block; font-weight: 400; color: var(--ink-soft); font-size: 0.82rem; }
+
+      /* ---------- Visit ---------- */
+      .visit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; align-items: stretch; }
+      @media (max-width: 820px) { .visit-grid { grid-template-columns: 1fr; } }
+      .visit-card {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 1.8rem;
+      }
+      .visit-card h3 { margin: 0 0 1.1rem; font-size: 1.4rem; }
+      .visit-line { display: flex; gap: 0.8rem; margin-bottom: 1.1rem; }
+      .visit-line svg { color: var(--caramel); flex: none; margin-top: 0.2rem; }
+      .visit-line strong { display: block; }
+      .visit-line p { margin: 0; color: var(--ink-soft); }
+      .visit-line a { color: var(--coffee); font-weight: 600; text-decoration: none; }
+      .visit-line a:hover { text-decoration: underline; }
+      .hours { width: 100%; border-collapse: collapse; font-size: 0.98rem; }
+      .hours td { padding: 0.5rem 0; border-top: 1px dashed var(--line); }
+      .hours tr:first-child td { border-top: none; }
+      .hours td:last-child { text-align: right; font-weight: 600; color: var(--coffee); }
+      .open-badge {
+        display: inline-block; background: var(--sage); color: #fff;
+        font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;
+        border-radius: 999px; padding: 0.2rem 0.7rem; margin-left: 0.5rem; vertical-align: 2px;
+      }
+      .visit-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 0.4rem; }
+      .btn-wa { background: var(--wa); color: #fff; box-shadow: var(--shadow); }
+      .btn-wa:hover { background: var(--wa-dark); }
+      .btn-call { background: var(--coffee); color: #fff7ea; }
+      .btn-call:hover { background: var(--coffee-dark); }
+
+      /* ---------- Footer ---------- */
+      footer.site {
+        background: var(--coffee-dark);
+        color: #f3e7d3;
+        padding: 2.6rem 1.25rem 2rem;
+        text-align: center;
+      }
+      @media (prefers-color-scheme: dark) {
+        footer.site { background: #120a05; }
+      }
+      footer.site .foot-brand { font-family: "Playfair Display", serif; font-size: 1.5rem; font-weight: 700; margin: 0 0 0.3rem; }
+      footer.site p { margin: 0.2rem 0; color: #d9c4a8; font-size: 0.95rem; }
+      .demo-badge {
+        display: inline-block;
+        margin-top: 1.4rem;
+        border: 1px solid rgba(243, 231, 211, 0.4);
+        border-radius: 999px;
+        padding: 0.45rem 1.1rem;
+        font-size: 0.88rem;
+        color: #f3e7d3;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="nav" aria-label="Main">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/></svg>
+          </span>
+          <span>
+            <span class="brand-name">The Corner Stop</span>
+            <span class="brand-sub">Cafe · Lajpat Nagar</span>
+          </span>
+        </a>
+        <div class="nav-links">
+          <a href="#menu">Menu</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#visit">Visit Us</a>
+          <a class="nav-cta" href="tel:+919560084412">Call Us</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <div class="hero">
+        <div>
+          <h1>Your neighbourhood corner for <em>great coffee</em> &amp; slow mornings.</h1>
+          <p class="lede">Tucked into Lajpat Nagar II, The Corner Stop brews small-batch coffee, bakes fresh every morning, and keeps a seat by the window saved for you.</p>
+          <div class="hero-meta">
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+              Loved by locals
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              Open daily · 10 AM – 10 PM
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Lajpat Nagar II, New Delhi
+            </span>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://wa.me/919560084412" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41z"/></svg>
+              Order on WhatsApp
+            </a>
+            <a class="btn btn-outline" href="#visit">Visit Us</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 400 320" width="100%" role="img" aria-label="Illustration of a steaming cup of coffee">
+            <ellipse cx="200" cy="282" rx="130" ry="14" fill="#000" opacity="0.10"/>
+            <path d="M96 150 h208 l-16 118 a20 20 0 0 1 -20 17 H132 a20 20 0 0 1 -20 -17 Z" fill="#6f4e37"/>
+            <path d="M96 150 h208 l-4 30 H100 Z" fill="#8a6248"/>
+            <path d="M304 168 q52 6 46 48 q-5 38 -54 40" fill="none" stroke="#6f4e37" stroke-width="16" stroke-linecap="round"/>
+            <ellipse cx="200" cy="150" rx="104" ry="16" fill="#3d2716"/>
+            <ellipse cx="200" cy="148" rx="88" ry="12" fill="#5a3a22"/>
+            <path d="M168 146 q10 -8 20 0 q10 8 20 0 q10 -8 20 0" fill="none" stroke="#e8c98f" stroke-width="5" stroke-linecap="round"/>
+            <path d="M158 96 q10 -14 0 -28 M200 100 q10 -14 0 -28 M242 96 q10 -14 0 -28" fill="none" stroke="#c07b3e" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+            <g fill="#4a3221">
+              <ellipse cx="70" cy="262" rx="13" ry="9" transform="rotate(-24 70 262)"/>
+              <ellipse cx="330" cy="272" rx="13" ry="9" transform="rotate(20 330 272)"/>
+              <ellipse cx="52" cy="238" rx="11" ry="8" transform="rotate(14 52 238)"/>
+            </g>
+            <path d="M64 258 q6 5 12 1 M324 268 q6 5 12 1" stroke="#e8c98f" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Menu -->
+      <section id="menu">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>From the Counter</h2>
+            <p>Small menu, made fresh all day. Prices include everything — no surprises at the till.</p>
+            <div class="rule"></div>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-cat">
+              <h3>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/></svg>
+                Coffee &amp; Brews
+              </h3>
+              <p class="cat-note">Beans ground to order, your choice of milk.</p>
+              <div class="dish">
+                <div class="dish-row"><span class="dish-name">Espresso</span><span class="dish-dots"></span><span class="dish-price">₹90</span></div>
+                <p class="dish-desc">Double shot, rich and straight up.</p>
+              </div>
+              <div class="dish">
+                <div class="dish-row"><span class="dish-name">Cappuccino</span><span class="tag">Bestseller</span><span class="dish-dots"></span><span class="dish-price">₹140</span></div>
+                <p class="dish-desc">Velvety foam, dusted with cocoa.</p>
+              </div>
+              <div class="dish">
+                <div class="dish-row"><span class="dish-name">Cafe Latte</span><span class="dish-dots"></span><span class="dish-price">₹150</span></div>
+                <p class="dish-desc">Smooth, milky, finished with latte art.</p>
+              </div>
+              <div class="dish">
+                <div class="dish-row"><span class="dish-name">Cold Coffee</span><span class="dish-dots"></span><span class="dish-price">₹170</span></div>
+                <p class="dish-desc">Blended thick with a scoop of vanilla.</p>
+              </div>
+              <div class="dish">
+                <div class="dish-row"><span class="dish-name">Masala Chai</span><span class="dish-dots"></span><span class="dish-price">₹70</span></div>
+                <p class="dish-desc">Slow-brewed with ginger and cardamom.</p>
+              </div>
+            </div>
+
+            <div class="menu-cat">
+              <h3>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16a8 8 0 0 1-16 0Z"/><path d="M12 11c0-3 2-4 4-5"/><path d="M5 3c1.5 1 2 2.5 2 4M12 2c1.5 1 2 2.5 2 4M19 3c1.5 1 2 2.5 2 4"/></svg>
+                Snacks &amp; Bites
+              </h3>
+              <p class="cat-note">Toasted, grilled and baked through the day.</p>
+              <div class="dish">
+                <div class="dish-row"><span class="dish-name">Grilled Veg Sandwich</span><span class="dish-dots"></span><span class="dish-price">₹120</span></div>
+                <p class="dish-desc">Triple-layer, mint chutney, beetroot crunch.</p>
+              </div>
+              <div class="dish">
+                <div class="dish-row"><span class="dish-name">Paneer Tikka Wrap</span><span class="tag">Bestseller</span><span class="dish-dots"></span><span class="dish-price">₹180</span></div>
+                <p class="dish-desc">Smoky paneer, onions and mint mayo in a soft roti.</p>
+              </div>
+              <div class="dish">
+                <div class="dish-row"><span class="dish-name">Peri Peri Fries</span><span class="dish-dots"></span><span class="dish-price">₹110</span></div>
+                <p class="dish-desc">Crisp fries tossed in peri peri spice.</p>
+              </div>
+              <div class="dish">
+                <div class="dish-row"><span class="dish-name">Butter Croissant</span><span class="dish-dots"></span><span class="dish-price">₹90</span></div>
+                <p class="dish-desc">Flaky, golden, baked in-house every morning.</p>
+              </div>
+              <div class="dish">
+                <div class="dish-row"><span class="dish-name">Maggi Masala Bowl</span><span class="dish-dots"></span><span class="dish-price">₹100</span></div>
+                <p class="dish-desc">The hostel favourite, loaded with veggies.</p>
+              </div>
+            </div>
+
+            <div class="menu-cat">
+              <h3>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16"/><path d="M5 21v-6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v6"/><path d="M12 13V9"/><circle cx="12" cy="7" r="2"/><path d="M7 13c-1.5-1.2-1.5-3 0-4M17 13c1.5-1.2 1.5-3 0-4"/></svg>
+                Desserts
+              </h3>
+              <p class="cat-note">Something sweet to close the loop.</p>
+              <div class="dish">
+                <div class="dish-row"><span class="dish-name">Choco Truffle Slice</span><span class="dish-dots"></span><span class="dish-price">₹130</span></div>
+                <p class="dish-desc">Dense dark chocolate, ganache top.</p>
+              </div>
+              <div class="dish">
+                <div class="dish-row"><span class="dish-name">Baked Cheesecake</span><span class="dish-dots"></span><span class="dish-price">₹190</span></div>
+                <p class="dish-desc">New York style with a berry drizzle.</p>
+              </div>
+              <div class="dish">
+                <div class="dish-row"><span class="dish-name">Banana Walnut Loaf</span><span class="tag">Fresh Daily</span><span class="dish-dots"></span><span class="dish-price">₹80</span></div>
+                <p class="dish-desc">Toasted, served warm with butter.</p>
+              </div>
+              <div class="dish">
+                <div class="dish-row"><span class="dish-name">Affogato</span><span class="dish-dots"></span><span class="dish-price">₹160</span></div>
+                <p class="dish-desc">Vanilla ice cream drowned in hot espresso.</p>
+              </div>
+              <div class="dish">
+                <div class="dish-row"><span class="dish-name">Seasonal Fruit Sundae</span><span class="dish-dots"></span><span class="dish-price">₹150</span></div>
+                <p class="dish-desc">Market fruit, whipped cream, roasted nuts.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section id="gallery">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>A Little Corner of Calm</h2>
+            <p>Sunlit tables, the smell of fresh bakes, and coffee worth slowing down for.</p>
+            <div class="rule"></div>
+          </div>
+          <div class="gallery-grid">
+            <figure class="tile">
+              <svg viewBox="0 0 300 220" width="100%" role="img" aria-label="Illustration of latte art in a cup">
+                <rect width="300" height="220" fill="#f3e7d3"/>
+                <circle cx="150" cy="112" r="72" fill="#fffaf2"/>
+                <circle cx="150" cy="112" r="60" fill="#6f4e37"/>
+                <circle cx="150" cy="112" r="46" fill="#8a6248"/>
+                <path d="M150 138 c-16 -12 -22 -22 -16 -30 c4 -6 12 -5 16 1 c4 -6 12 -7 16 -1 c6 8 0 18 -16 30z" fill="#f3e7d3"/>
+                <path d="M138 96 q12 -8 24 0" stroke="#f3e7d3" stroke-width="4" fill="none" stroke-linecap="round"/>
+                <path d="M132 160 q18 8 36 0" stroke="#c07b3e" stroke-width="4" fill="none" stroke-linecap="round"/>
+              </svg>
+              <figcaption>Signature Latte Art <span>₹150</span></figcaption>
+            </figure>
+            <figure class="tile">
+              <svg viewBox="0 0 300 220" width="100%" role="img" aria-label="Illustration of a croissant on a plate">
+                <rect width="300" height="220" fill="#e8c98f"/>
+                <ellipse cx="150" cy="168" rx="98" ry="16" fill="#fffaf2"/>
+                <path d="M62 150 q10 -52 62 -58 q14 -14 26 -14 q12 0 26 14 q52 6 62 58 q-40 20 -88 20 q-48 0 -88 -20z" fill="#c07b3e"/>
+                <path d="M104 96 q-6 30 4 58 M150 80 q-4 34 0 78 M196 96 q6 30 -4 58" stroke="#8a5326" stroke-width="5" fill="none" stroke-linecap="round"/>
+                <path d="M84 128 q66 22 132 0" stroke="#e0a458" stroke-width="5" fill="none" stroke-linecap="round"/>
+                <circle cx="66" cy="52" r="4" fill="#fffaf2" opacity="0.8"/><circle cx="238" cy="40" r="3" fill="#fffaf2" opacity="0.8"/><circle cx="206" cy="66" r="3" fill="#fffaf2" opacity="0.7"/>
+              </svg>
+              <figcaption>Morning Bakes <span>from ₹80</span></figcaption>
+            </figure>
+            <figure class="tile">
+              <svg viewBox="0 0 300 220" width="100%" role="img" aria-label="Illustration of a cafe window seat">
+                <rect width="300" height="220" fill="#4a3221"/>
+                <rect x="38" y="26" width="224" height="140" rx="10" fill="#f7e8cd"/>
+                <rect x="38" y="26" width="224" height="140" rx="10" fill="none" stroke="#2e1d12" stroke-width="6"/>
+                <line x1="150" y1="26" x2="150" y2="166" stroke="#2e1d12" stroke-width="6"/>
+                <circle cx="94" cy="66" r="17" fill="#e8b04b"/>
+                <path d="M176 130 q24 -34 54 -30 q-4 28 -30 40 q-14 6 -24 -10z" fill="#7d8c5c"/>
+                <path d="M196 138 q6 -22 24 -30" stroke="#5d6c40" stroke-width="4" fill="none" stroke-linecap="round"/>
+                <rect x="24" y="166" width="252" height="12" rx="6" fill="#2e1d12"/>
+                <path d="M108 200 h84 l-6 14 h-72z" fill="#6f4e37"/>
+                <path d="M118 186 q4 -8 10 0 M150 182 q4 -8 10 0" stroke="#c07b3e" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              </svg>
+              <figcaption>The Window Seat <span>best at 4 PM</span></figcaption>
+            </figure>
+            <figure class="tile">
+              <svg viewBox="0 0 300 220" width="100%" role="img" aria-label="Illustration of a slice of chocolate cake">
+                <rect width="300" height="220" fill="#f3e7d3"/>
+                <ellipse cx="150" cy="182" rx="104" ry="14" fill="#fffaf2"/>
+                <path d="M78 178 L96 92 h118 l10 86z" fill="#4a3221"/>
+                <path d="M96 92 h118 l3 22 H94z" fill="#6f4e37"/>
+                <path d="M92 140 h128 l2 20 H90z" fill="#c07b3e" opacity="0.85"/>
+                <path d="M104 92 q8 14 16 2 q8 12 16 0 q8 12 16 0 q8 12 16 0 q8 12 16 0 q8 12 14 2" stroke="#2e1d12" stroke-width="5" fill="none" stroke-linecap="round"/>
+                <circle cx="156" cy="72" r="13" fill="#b03a2e"/>
+                <path d="M156 60 q4 -10 14 -12" stroke="#5d6c40" stroke-width="4" fill="none" stroke-linecap="round"/>
+                <circle cx="106" cy="166" r="4" fill="#e8c98f"/><circle cx="196" cy="128" r="4" fill="#e8c98f"/><circle cx="150" cy="168" r="4" fill="#e8c98f"/>
+              </svg>
+              <figcaption>Choco Truffle Slice <span>₹130</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section id="reviews">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>What the Neighbourhood Says</h2>
+            <p>Regulars, first-timers and everyone in between.</p>
+            <div class="rule"></div>
+          </div>
+          <div class="quotes">
+            <article class="quote">
+              <div class="stars" aria-label="Rated 5 out of 5">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+              </div>
+              <p>"The cappuccino here ruined every other cafe for me. It's my daily stop before work — the staff even remember my order now."</p>
+              <footer>
+                <span class="avatar" aria-hidden="true">A</span>
+                <span class="who">Ananya Verma<small>Lajpat Nagar resident</small></span>
+              </footer>
+            </article>
+            <article class="quote">
+              <div class="stars" aria-label="Rated 5 out of 5">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+              </div>
+              <p>"Brought my parents here on a Sunday and we ended up staying two hours. The paneer tikka wrap and masala chai combo is unbeatable at this price."</p>
+              <footer>
+                <span class="avatar" aria-hidden="true">R</span>
+                <span class="who">Rohit Malhotra<small>Weekend regular</small></span>
+              </footer>
+            </article>
+            <article class="quote">
+              <div class="stars" aria-label="Rated 5 out of 5">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+              </div>
+              <p>"A quiet little corner to read, work, or just watch the world go by. Their banana walnut loaf, toasted warm, is pure comfort."</p>
+              <footer>
+                <span class="avatar" aria-hidden="true">S</span>
+                <span class="who">Sara Khan<small>Freelance designer</small></span>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visit Us -->
+      <section id="visit">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Visit Us</h2>
+            <p>Drop by for a cup, or get your favourites started on WhatsApp before you arrive.</p>
+            <div class="rule"></div>
+          </div>
+          <div class="visit-grid">
+            <div class="visit-card">
+              <h3>Find the Corner</h3>
+              <div class="visit-line">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div>
+                  <strong>The Corner Stop</strong>
+                  <p>2, Block M Lajpat Nagar 2 Rd,<br />Lajpat Nagar II, New Delhi</p>
+                </div>
+              </div>
+              <div class="visit-line">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <div>
+                  <strong>Call or WhatsApp</strong>
+                  <p><a href="tel:+919560084412">+91 95600 84412</a></p>
+                </div>
+              </div>
+              <div class="visit-actions">
+                <a class="btn btn-wa" href="https://wa.me/919560084412" target="_blank" rel="noopener">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41z"/></svg>
+                  Chat on WhatsApp
+                </a>
+                <a class="btn btn-call" href="tel:+919560084412">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  Call the Cafe
+                </a>
+              </div>
+            </div>
+            <div class="visit-card">
+              <h3>Opening Hours <span class="open-badge">Open Daily</span></h3>
+              <table class="hours">
+                <tr><td>Monday</td><td>10:00 AM – 10:00 PM</td></tr>
+                <tr><td>Tuesday</td><td>10:00 AM – 10:00 PM</td></tr>
+                <tr><td>Wednesday</td><td>10:00 AM – 10:00 PM</td></tr>
+                <tr><td>Thursday</td><td>10:00 AM – 10:00 PM</td></tr>
+                <tr><td>Friday</td><td>10:00 AM – 10:00 PM</td></tr>
+                <tr><td>Saturday</td><td>10:00 AM – 10:00 PM</td></tr>
+                <tr><td>Sunday</td><td>10:00 AM – 10:00 PM</td></tr>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <p class="foot-brand">The Corner Stop</p>
+      <p>2, Block M Lajpat Nagar 2 Rd, Lajpat Nagar II, New Delhi · +91 95600 84412</p>
+      <p>Open every day, 10 AM – 10 PM. Come say hello.</p>
+      <span class="demo-badge">Demo website crafted by Tushar Sharma • @1mxtushar</span>
+    </footer>
+  </body>
+</html>

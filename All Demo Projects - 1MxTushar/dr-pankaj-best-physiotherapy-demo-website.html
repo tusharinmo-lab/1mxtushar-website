@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Dr. Pankaj Best Physiotherapy, Uttam Nagar, Delhi — physiotherapy & rehabilitation for back pain, joint pain, sports injuries, stroke rehab and more. Move Better – Feel Better – Live Better." />
+    <link rel="icon" href="data:," />
+    <title>Dr. Pankaj Best Physiotherapy — Uttam Nagar, Delhi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f6f2ea;
+        --bg-soft: #efe9dc;
+        --surface: #fffdf8;
+        --surface-2: #f1ebdd;
+        --ink: #1c2b26;
+        --muted: #5c6d64;
+        --brand: #0c4a3e;
+        --brand-deep: #08382f;
+        --teal: #14705c;
+        --teal-soft: #dcebe2;
+        --sage: #8fb8a4;
+        --amber: #c07f2e;
+        --amber-soft: #f3e3c8;
+        --line: #ddd3bf;
+        --wa: #1faa55;
+        --wa-deep: #128c46;
+        --shadow: 0 18px 40px -22px rgba(8, 56, 47, .35);
+        --radius: 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0d1713;
+          --bg-soft: #101f19;
+          --surface: #15241e;
+          --surface-2: #1a2c25;
+          --ink: #e9efe9;
+          --muted: #a3b5aa;
+          --brand: #2f8a70;
+          --brand-deep: #0a2e26;
+          --teal: #4cb294;
+          --teal-soft: #1d3a30;
+          --sage: #6f9c86;
+          --amber: #d99a45;
+          --amber-soft: #3a2d18;
+          --line: #2a3d34;
+          --shadow: 0 18px 40px -22px rgba(0, 0, 0, .7);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 16.5px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3 { font-family: "Newsreader", Georgia, serif; font-weight: 600; line-height: 1.12; margin: 0; letter-spacing: -.01em; }
+      p { margin: 0; }
+      a { color: var(--teal); }
+      img, svg { display: block; }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- top bar ---------- */
+      .topbar {
+        position: sticky; top: 0; z-index: 40;
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .topbar-in { display: flex; align-items: center; gap: 18px; padding: 10px 0; }
+      .brandmark { display: flex; align-items: center; gap: 11px; text-decoration: none; color: var(--ink); min-height: 44px; }
+      .brandmark .mono {
+        width: 42px; height: 42px; flex: none; border-radius: 12px;
+        background: var(--brand); color: #fff;
+        display: grid; place-items: center;
+        font-family: "Newsreader", serif; font-weight: 600; font-size: 19px;
+      }
+      .brandmark b { font-size: 15.5px; line-height: 1.2; display: block; }
+      .brandmark span { font-size: 12px; color: var(--muted); display: block; letter-spacing: .04em; }
+      nav.main { margin-left: auto; display: flex; gap: 4px; }
+      nav.main a {
+        color: var(--ink); text-decoration: none; font-weight: 600; font-size: 14.5px;
+        padding: 10px 13px; border-radius: 10px; min-height: 40px; display: inline-flex; align-items: center;
+      }
+      nav.main a:hover { background: var(--surface-2); }
+      .topcall {
+        margin-left: 8px; background: var(--brand); color: #fff !important;
+      }
+      .topcall:hover { background: var(--teal) !important; }
+      @media (max-width: 760px) { nav.main a:not(.topcall) { display: none; } }
+
+      /* ---------- hero ---------- */
+      .hero { position: relative; overflow: hidden; background: linear-gradient(180deg, var(--bg-soft), var(--bg)); }
+      .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 44px; align-items: center; padding: 58px 0 64px; }
+      @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; padding: 40px 0 48px; gap: 30px; } }
+      .hero .place {
+        display: inline-flex; align-items: center; gap: 8px;
+        font-size: 13px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase;
+        color: var(--brand); background: var(--teal-soft);
+        padding: 7px 13px; border-radius: 999px; margin-bottom: 20px;
+      }
+      @media (prefers-color-scheme: dark) { .hero .place { color: var(--teal); } }
+      .hero h1 { font-size: clamp(38px, 5.4vw, 58px); }
+      .hero h1 em { font-style: italic; color: var(--teal); }
+      .tagline {
+        margin-top: 18px; font-family: "Newsreader", serif; font-size: clamp(20px, 2.6vw, 26px);
+        color: var(--ink);
+      }
+      .tagline b { color: var(--brand); font-weight: 600; }
+      @media (prefers-color-scheme: dark) { .tagline b { color: var(--teal); } }
+      .hero .sub { margin-top: 14px; color: var(--muted); max-width: 34em; }
+      .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+      .btn {
+        display: inline-flex; align-items: center; gap: 9px;
+        min-height: 52px; padding: 13px 22px; border-radius: 14px;
+        font-weight: 800; font-size: 16px; text-decoration: none; border: 1px solid transparent;
+        transition: transform .15s ease, background .15s ease;
+      }
+      .btn:active { transform: scale(.98); }
+      .btn svg { width: 20px; height: 20px; flex: none; }
+      .btn-call { background: var(--brand); color: #fff; box-shadow: var(--shadow); }
+      .btn-call:hover { background: var(--teal); }
+      .btn-wa { background: var(--wa); color: #fff; box-shadow: var(--shadow); }
+      .btn-wa:hover { background: var(--wa-deep); }
+      .btn-ghost { background: var(--surface); color: var(--ink); border-color: var(--line); }
+      .btn-ghost:hover { border-color: var(--sage); }
+      .hero-points { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 26px; color: var(--muted); font-size: 14.5px; font-weight: 600; }
+      .hero-points li { list-style: none; display: flex; align-items: center; gap: 7px; }
+      .hero-points ul { display: contents; }
+      .hero-points svg { width: 17px; height: 17px; color: var(--teal); flex: none; }
+
+      .hero-art {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 26px;
+        box-shadow: var(--shadow); padding: 10px; position: relative;
+      }
+      .hero-art svg { width: 100%; height: auto; border-radius: 18px; }
+      .hero-card {
+        position: absolute; left: 22px; bottom: 22px; right: 22px;
+        background: color-mix(in srgb, var(--surface) 92%, transparent);
+        backdrop-filter: blur(6px);
+        border: 1px solid var(--line); border-radius: 14px; padding: 13px 16px;
+        display: flex; align-items: center; gap: 13px;
+      }
+      .hero-card .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--wa); flex: none; box-shadow: 0 0 0 5px color-mix(in srgb, var(--wa) 22%, transparent); }
+      .hero-card b { font-size: 15px; display: block; line-height: 1.3; }
+      .hero-card span { font-size: 13.5px; color: var(--muted); }
+
+      /* ---------- sections ---------- */
+      section { padding: 68px 0; }
+      section.tint { background: var(--bg-soft); }
+      .sec-head { max-width: 640px; margin-bottom: 36px; }
+      .sec-head .kicker {
+        font-size: 12.5px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase;
+        color: var(--amber); margin-bottom: 10px; display: block;
+      }
+      .sec-head h2 { font-size: clamp(28px, 3.6vw, 38px); }
+      .sec-head p { margin-top: 12px; color: var(--muted); }
+
+      /* about */
+      .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 44px; align-items: start; }
+      @media (max-width: 860px) { .about-grid { grid-template-columns: 1fr; } }
+      .doc-card {
+        background: var(--brand-deep); color: #eef5f0; border-radius: 24px; padding: 30px 28px;
+        position: relative; overflow: hidden;
+      }
+      .doc-card::after {
+        content: ""; position: absolute; right: -70px; top: -70px; width: 220px; height: 220px;
+        border-radius: 50%; border: 34px solid rgba(255,255,255,.06);
+      }
+      .doc-avatar {
+        width: 84px; height: 84px; border-radius: 50%;
+        background: linear-gradient(140deg, var(--teal), var(--brand));
+        border: 2px solid rgba(255,255,255,.35);
+        display: grid; place-items: center; margin-bottom: 18px;
+      }
+      .doc-avatar svg { width: 46px; height: 46px; color: #dff2e8; }
+      .doc-card h3 { font-size: 27px; color: #fff; }
+      .doc-card .role { color: var(--sage); font-weight: 700; font-size: 14.5px; margin-top: 4px; letter-spacing: .02em; }
+      .doc-card p { color: #c9dcd2; margin-top: 14px; font-size: 15.5px; position: relative; z-index: 1; }
+      .doc-card .doc-cta { margin-top: 22px; display: flex; gap: 10px; flex-wrap: wrap; position: relative; z-index: 1; }
+      .doc-card .btn { min-height: 48px; padding: 11px 18px; font-size: 15px; }
+      .btn-light { background: #fff; color: var(--brand-deep); }
+      .btn-outline-l { background: transparent; color: #fff; border-color: rgba(255,255,255,.45); }
+      .approach { display: grid; gap: 14px; }
+      .approach .step {
+        display: flex; gap: 16px; background: var(--surface); border: 1px solid var(--line);
+        border-radius: var(--radius); padding: 20px 22px;
+      }
+      .approach .num {
+        width: 40px; height: 40px; flex: none; border-radius: 50%;
+        background: var(--teal-soft); color: var(--brand);
+        font-family: "Newsreader", serif; font-weight: 600; font-size: 19px;
+        display: grid; place-items: center;
+      }
+      @media (prefers-color-scheme: dark) { .approach .num { color: var(--teal); } }
+      .approach h3 { font-size: 19px; margin-bottom: 4px; }
+      .approach p { color: var(--muted); font-size: 15px; }
+
+      /* services */
+      .svc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+      @media (max-width: 900px) { .svc-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 560px) { .svc-grid { grid-template-columns: 1fr; } }
+      .svc {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 22px 20px; display: flex; gap: 15px; align-items: flex-start;
+        transition: border-color .15s ease, transform .15s ease;
+      }
+      .svc:hover { border-color: var(--sage); transform: translateY(-2px); }
+      .svc .ic {
+        width: 46px; height: 46px; flex: none; border-radius: 13px;
+        background: var(--teal-soft); display: grid; place-items: center;
+      }
+      .svc .ic svg { width: 24px; height: 24px; color: var(--brand); }
+      @media (prefers-color-scheme: dark) { .svc .ic svg { color: var(--teal); } }
+      .svc h3 { font-size: 18.5px; margin-bottom: 3px; }
+      .svc p { font-size: 14.5px; color: var(--muted); line-height: 1.5; }
+      .svc-note { margin-top: 22px; color: var(--muted); font-size: 15px; }
+      .svc-note a { font-weight: 700; }
+
+      /* gallery */
+      .gal-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+      @media (max-width: 900px) { .gal-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 480px) { .gal-grid { grid-template-columns: 1fr; } }
+      .gal {
+        border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line);
+        background: var(--surface);
+      }
+      .gal svg { width: 100%; height: auto; }
+      .gal figcaption { padding: 13px 16px 15px; }
+      .gal figcaption b { font-size: 15.5px; display: block; }
+      .gal figcaption span { font-size: 13.5px; color: var(--muted); }
+
+      /* testimonials */
+      .tst-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+      @media (max-width: 900px) { .tst-grid { grid-template-columns: 1fr; } }
+      .tst {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 26px 24px; display: flex; flex-direction: column; gap: 14px;
+      }
+      .tst .quote-mark { font-family: "Newsreader", serif; font-size: 44px; line-height: .6; color: var(--amber); }
+      .tst p { font-size: 16px; }
+      .tst footer { margin-top: auto; display: flex; align-items: center; gap: 11px; }
+      .tst .who-av {
+        width: 38px; height: 38px; border-radius: 50%; background: var(--teal-soft);
+        color: var(--brand); font-weight: 800; font-size: 15px; display: grid; place-items: center; flex: none;
+      }
+      @media (prefers-color-scheme: dark) { .tst .who-av { color: var(--teal); } }
+      .tst footer b { font-size: 14.5px; display: block; line-height: 1.3; }
+      .tst footer span { font-size: 13px; color: var(--muted); }
+      .tst-note { margin-top: 18px; font-size: 13.5px; color: var(--muted); }
+
+      /* visit */
+      .visit-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 20px; align-items: stretch; }
+      @media (max-width: 860px) { .visit-grid { grid-template-columns: 1fr; } }
+      .visit-card { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 28px; }
+      .visit-card h3 { font-size: 22px; margin-bottom: 16px; }
+      .addr { display: flex; gap: 13px; margin-bottom: 20px; }
+      .addr svg { width: 22px; height: 22px; color: var(--teal); flex: none; margin-top: 3px; }
+      .addr p { font-size: 16.5px; }
+      .contact-rows { display: grid; gap: 10px; }
+      .contact-rows a {
+        display: flex; align-items: center; gap: 12px; min-height: 52px;
+        padding: 12px 16px; border: 1px solid var(--line); border-radius: 13px;
+        color: var(--ink); text-decoration: none; font-weight: 700; font-size: 15.5px;
+        background: var(--surface);
+      }
+      .contact-rows a:hover { border-color: var(--sage); }
+      .contact-rows svg { width: 20px; height: 20px; color: var(--teal); flex: none; }
+      .contact-rows a small { margin-left: auto; color: var(--muted); font-weight: 600; font-size: 12.5px; }
+      .hours-table { width: 100%; border-collapse: collapse; font-size: 15.5px; }
+      .hours-table td { padding: 11px 4px; border-bottom: 1px solid var(--line); }
+      .hours-table tr:last-child td { border-bottom: none; }
+      .hours-table td:last-child { text-align: right; font-weight: 700; }
+      .hours-note {
+        margin-top: 14px; font-size: 13.5px; color: var(--muted);
+        background: var(--amber-soft); border-radius: 10px; padding: 10px 13px;
+      }
+      .visit-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+
+      /* footer */
+      footer.site { border-top: 1px solid var(--line); background: var(--bg-soft); padding: 34px 0 96px; }
+      .foot-grid { display: flex; flex-wrap: wrap; gap: 14px 34px; align-items: flex-start; justify-content: space-between; }
+      .foot-grid .fbrand b { font-family: "Newsreader", serif; font-size: 19px; display: block; }
+      .foot-grid .fbrand span { color: var(--muted); font-size: 14px; }
+      .foot-links { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+      .foot-links a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 14.5px; padding: 8px 2px; min-height: 36px; display: inline-flex; align-items: center; }
+      .badge {
+        margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--line);
+        font-size: 14px; color: var(--muted); text-align: center;
+      }
+
+      /* floating call bar (mobile) */
+      .floatbar {
+        position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 50;
+        display: none; gap: 10px;
+      }
+      .floatbar a { flex: 1; justify-content: center; min-height: 54px; border-radius: 15px; font-size: 15.5px; }
+      @media (max-width: 760px) { .floatbar { display: flex; } }
+
+      .reveal { transform: translateY(14px); transition: transform .55s ease; }
+      .reveal.in { transform: none; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .reveal { transform: none; transition: none; }
+        .svc, .btn { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ======================= TOP BAR ======================= -->
+    <header class="topbar">
+      <div class="wrap topbar-in">
+        <a class="brandmark" href="#top" aria-label="Dr. Pankaj Best Physiotherapy — home">
+          <span class="mono">P</span>
+          <span>
+            <b>Dr. Pankaj Best Physiotherapy</b>
+            <span>Uttam Nagar · New Delhi</span>
+          </span>
+        </a>
+        <nav class="main" aria-label="Main">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Clinic</a>
+          <a href="#visit">Visit Us</a>
+          <a class="topcall" href="tel:+916396704469">Call Now</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ======================= HERO ======================= -->
+    <div class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="place">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Physiotherapy Clinic · Uttam Nagar, Delhi
+          </span>
+          <h1>Dr. Pankaj <em>Best Physiotherapy</em></h1>
+          <p class="tagline"><b>Move Better</b> – <b>Feel Better</b> – <b>Live Better</b></p>
+          <p class="sub">Hands-on physiotherapy and rehabilitation for pain, injury and movement problems — personal care by Dr. Pankaj Kumar, PT, at Kiran Garden, Uttam Nagar.</p>
+          <div class="cta-row">
+            <a class="btn btn-call" href="tel:+916396704469">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Call +91 63967 04469
+            </a>
+            <a class="btn btn-wa" href="https://wa.me/916396704469" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35ZM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 9.88 9.89c0 5.45-4.43 9.88-9.89 9.88Zm8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41Z"/></svg>
+              WhatsApp Us
+            </a>
+          </div>
+          <div class="hero-points">
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> One-to-one assessment</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Personal exercise plans</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Rehab after surgery &amp; stroke</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <!-- Illustrated movement / recovery artwork (SVG only) -->
+          <svg viewBox="0 0 520 420" role="img" aria-label="Illustration of a person stretching with guidance arcs">
+            <rect width="520" height="420" fill="#dcebe2"/>
+            <circle cx="430" cy="70" r="120" fill="#cfe3d5"/>
+            <circle cx="70" cy="360" r="110" fill="#e9dfc8"/>
+            <path d="M0 340 Q 130 300 260 340 T 520 330 V420 H0 Z" fill="#bcd6c4"/>
+            <path d="M0 372 Q 150 338 300 372 T 520 366 V420 H0 Z" fill="#0c4a3e" opacity=".16"/>
+            <!-- guidance arcs -->
+            <path d="M120 300 A 150 150 0 0 1 400 285" fill="none" stroke="#14705c" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" opacity=".65"/>
+            <path d="M160 315 A 115 115 0 0 1 368 302" fill="none" stroke="#c07f2e" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" opacity=".7"/>
+            <!-- mat -->
+            <rect x="140" y="330" width="250" height="14" rx="7" fill="#c07f2e"/>
+            <!-- figure: gentle standing stretch -->
+            <circle cx="262" cy="118" r="17" fill="#0c4a3e"/>
+            <path d="M262 135 C 258 175 256 205 262 240" stroke="#0c4a3e" stroke-width="13" stroke-linecap="round" fill="none"/>
+            <path d="M260 152 C 232 138 214 118 208 92" stroke="#0c4a3e" stroke-width="11" stroke-linecap="round" fill="none"/>
+            <path d="M264 152 C 292 140 312 124 322 100" stroke="#14705c" stroke-width="11" stroke-linecap="round" fill="none"/>
+            <path d="M262 240 C 246 272 232 300 224 330" stroke="#0c4a3e" stroke-width="12" stroke-linecap="round" fill="none"/>
+            <path d="M262 240 C 282 268 296 298 302 330" stroke="#14705c" stroke-width="12" stroke-linecap="round" fill="none"/>
+            <!-- plus motifs -->
+            <g fill="#14705c" opacity=".8">
+              <path d="M96 108 h8 v10 h10 v8 H104 v10 h-8 v-10 H86 v-8 h10 Z"/>
+              <path d="M428 196 h6 v8 h8 v6 h-8 v8 h-6 v-8 h-8 v-6 h8 Z"/>
+            </g>
+            <circle cx="118" cy="238" r="6" fill="#c07f2e"/>
+            <circle cx="404" cy="140" r="5" fill="#0c4a3e" opacity=".55"/>
+          </svg>
+          <div class="hero-card">
+            <span class="dot"></span>
+            <div>
+              <b>Now welcoming patients in Uttam Nagar</b>
+              <span>Call or WhatsApp to book your session</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======================= ABOUT ======================= -->
+    <section id="about">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="kicker">Meet Your Physiotherapist</span>
+          <h2>Care that starts with listening</h2>
+          <p>Every recovery is different. Treatment here begins with understanding your pain, your routine and your goals — then building a plan around them.</p>
+        </div>
+        <div class="about-grid">
+          <div class="doc-card reveal">
+            <div class="doc-avatar" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/><path d="M18.5 2.5v4M16.5 4.5h4"/></svg>
+            </div>
+            <h3>Dr. Pankaj Kumar, PT</h3>
+            <p class="role">Expert in Physiotherapy &amp; Rehabilitation</p>
+            <p>Dr. Pankaj Kumar treats everyday aches, sports injuries and long-term conditions with a calm, methodical approach — combining hands-on therapy with guided exercise so progress continues between visits, not just during them.</p>
+            <div class="doc-cta">
+              <a class="btn btn-light" href="tel:+916396704469">Book a Session</a>
+              <a class="btn btn-outline-l" href="#services">View Treatments</a>
+            </div>
+          </div>
+          <div class="approach">
+            <div class="step reveal">
+              <span class="num">1</span>
+              <div>
+                <h3>Assess</h3>
+                <p>A one-to-one evaluation of your pain, posture, strength and range of motion to find the root cause — not just the symptom.</p>
+              </div>
+            </div>
+            <div class="step reveal">
+              <span class="num">2</span>
+              <div>
+                <h3>Treat</h3>
+                <p>Hands-on physiotherapy and guided therapy sessions at the clinic, matched to your condition and comfort level.</p>
+              </div>
+            </div>
+            <div class="step reveal">
+              <span class="num">3</span>
+              <div>
+                <h3>Move &amp; maintain</h3>
+                <p>A simple home exercise programme and posture guidance so you keep improving — and stay better — after treatment ends.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= SERVICES ======================= -->
+    <section id="services" class="tint">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="kicker">Services &amp; Conditions Treated</span>
+          <h2>What we can help with</h2>
+          <p>From a stiff neck after long desk hours to rehabilitation after surgery or stroke — treatment plans are built around your condition and your pace of recovery.</p>
+        </div>
+        <div class="svc-grid" id="svcGrid"></div>
+        <p class="svc-note reveal">Not sure whether physiotherapy can help your problem? <a href="https://wa.me/916396704469" target="_blank" rel="noopener">Ask on WhatsApp</a> or call <a href="tel:+916396704469">+91 63967 04469</a> — describe your symptoms and get honest guidance.</p>
+      </div>
+    </section>
+
+    <!-- ======================= GALLERY ======================= -->
+    <section id="gallery">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="kicker">Inside the Clinic</span>
+          <h2>A calm space to recover in</h2>
+          <p>From hands-on treatment to guided exercise and posture work — a look at the care behind every recovery plan.</p>
+        </div>
+        <div class="gal-grid">
+          <figure class="gal reveal" style="margin:0">
+            <svg viewBox="0 0 400 260" role="img" aria-label="Illustration of a treatment room with a therapy table">
+              <rect width="400" height="260" fill="#dcebe2"/>
+              <rect x="0" y="200" width="400" height="60" fill="#bcd6c4"/>
+              <rect x="36" y="30" width="110" height="80" rx="8" fill="#fffdf8"/>
+              <path d="M52 88 h10 v-14 h14 v-10 H62 V50 H52 v14 H38 v10 h14 Z" fill="#14705c"/>
+              <rect x="78" y="52" width="52" height="7" rx="3.5" fill="#8fb8a4"/>
+              <rect x="78" y="68" width="40" height="7" rx="3.5" fill="#c9dcd2"/>
+              <rect x="60" y="168" width="250" height="16" rx="8" fill="#0c4a3e"/>
+              <rect x="72" y="184" width="12" height="34" fill="#08382f"/>
+              <rect x="286" y="184" width="12" height="34" fill="#08382f"/>
+              <rect x="60" y="152" width="66" height="18" rx="9" fill="#c07f2e"/>
+              <circle cx="330" cy="120" r="30" fill="#e9dfc8"/>
+              <path d="M330 104 v32 M314 120 h32" stroke="#c07f2e" stroke-width="6" stroke-linecap="round"/>
+            </svg>
+            <figcaption><b>Treatment Room</b><span>Private, unhurried therapy sessions</span></figcaption>
+          </figure>
+          <figure class="gal reveal" style="margin:0">
+            <svg viewBox="0 0 400 260" role="img" aria-label="Illustration of guided exercise therapy with a resistance band">
+              <rect width="400" height="260" fill="#f3e3c8"/>
+              <rect x="0" y="206" width="400" height="54" fill="#e6cf9f"/>
+              <rect x="90" y="222" width="220" height="12" rx="6" fill="#c07f2e"/>
+              <circle cx="200" cy="66" r="15" fill="#0c4a3e"/>
+              <path d="M200 82 C 197 112 196 136 200 162" stroke="#0c4a3e" stroke-width="12" stroke-linecap="round" fill="none"/>
+              <path d="M199 96 C 172 88 152 74 144 54" stroke="#0c4a3e" stroke-width="10" stroke-linecap="round" fill="none"/>
+              <path d="M201 96 C 228 88 248 74 256 54" stroke="#14705c" stroke-width="10" stroke-linecap="round" fill="none"/>
+              <path d="M144 54 C 120 44 104 32 98 18" stroke="#c07f2e" stroke-width="6" stroke-linecap="round" fill="none" stroke-dasharray="1 9"/>
+              <path d="M256 54 C 280 44 296 32 302 18" stroke="#c07f2e" stroke-width="6" stroke-linecap="round" fill="none" stroke-dasharray="1 9"/>
+              <path d="M200 162 C 186 184 176 202 172 222" stroke="#0c4a3e" stroke-width="11" stroke-linecap="round" fill="none"/>
+              <path d="M200 162 C 216 184 226 202 230 222" stroke="#14705c" stroke-width="11" stroke-linecap="round" fill="none"/>
+            </svg>
+            <figcaption><b>Exercise Therapy</b><span>Guided movement, step by step</span></figcaption>
+          </figure>
+          <figure class="gal reveal" style="margin:0">
+            <svg viewBox="0 0 400 260" role="img" aria-label="Illustration of posture correction assessment">
+              <rect width="400" height="260" fill="#e9e4f2"/>
+              <rect x="0" y="206" width="400" height="54" fill="#d5cdea"/>
+              <line x1="200" y1="26" x2="200" y2="226" stroke="#7a6ba8" stroke-width="3" stroke-dasharray="4 8"/>
+              <circle cx="206" cy="52" r="15" fill="#0c4a3e"/>
+              <path d="M206 68 C 210 98 212 124 206 152" stroke="#0c4a3e" stroke-width="12" stroke-linecap="round" fill="none"/>
+              <path d="M208 84 C 188 96 176 110 172 128" stroke="#14705c" stroke-width="10" stroke-linecap="round" fill="none"/>
+              <path d="M210 84 C 228 94 240 106 246 122" stroke="#0c4a3e" stroke-width="10" stroke-linecap="round" fill="none"/>
+              <path d="M206 152 C 196 176 190 198 188 220" stroke="#0c4a3e" stroke-width="11" stroke-linecap="round" fill="none"/>
+              <path d="M206 152 C 218 176 226 198 228 220" stroke="#14705c" stroke-width="11" stroke-linecap="round" fill="none"/>
+              <path d="M96 70 a60 60 0 0 1 44 -34" fill="none" stroke="#c07f2e" stroke-width="4" stroke-linecap="round"/>
+              <path d="M300 190 a60 60 0 0 1 -40 30" fill="none" stroke="#14705c" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+            <figcaption><b>Posture Correction</b><span>Small alignment fixes, lasting relief</span></figcaption>
+          </figure>
+          <figure class="gal reveal" style="margin:0">
+            <svg viewBox="0 0 400 260" role="img" aria-label="Illustration of a rehabilitation progress path">
+              <rect width="400" height="260" fill="#dcebe2"/>
+              <path d="M30 218 C 120 218 130 150 200 148 C 270 146 280 66 370 62" fill="none" stroke="#0c4a3e" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 13" opacity=".55"/>
+              <circle cx="42" cy="216" r="13" fill="#c07f2e"/>
+              <circle cx="200" cy="148" r="13" fill="#14705c"/>
+              <circle cx="356" cy="64" r="13" fill="#0c4a3e"/>
+              <path d="M356 40 v-22 M356 18 l20 7 -20 7" fill="none" stroke="#0c4a3e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M36 216 h12 M42 210 v12" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>
+              <path d="M193 148 l5 5 9 -10" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="52" y="96" width="104" height="34" rx="10" fill="#fffdf8"/>
+              <text x="104" y="119" text-anchor="middle" font-family="Manrope, sans-serif" font-size="14" font-weight="700" fill="#0c4a3e">Assess</text>
+              <rect x="222" y="168" width="104" height="34" rx="10" fill="#fffdf8"/>
+              <text x="274" y="191" text-anchor="middle" font-family="Manrope, sans-serif" font-size="14" font-weight="700" fill="#0c4a3e">Recover</text>
+            </svg>
+            <figcaption><b>Rehabilitation</b><span>Milestones on the road back</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= TESTIMONIALS ======================= -->
+    <section id="stories" class="tint">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="kicker">Patient Experiences</span>
+          <h2>The kind of progress patients describe</h2>
+        </div>
+        <div class="tst-grid">
+          <article class="tst reveal">
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <p>My back pain had made even sitting at my desk difficult. With regular sessions and a simple home routine, I am back to working full days comfortably.</p>
+            <footer>
+              <span class="who-av" aria-hidden="true">P</span>
+              <div><b>Patient</b><span>Back pain care</span></div>
+            </footer>
+          </article>
+          <article class="tst reveal">
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <p>After my knee surgery, I was worried I would never climb stairs normally again. The step-by-step rehab plan gave me my confidence — and my movement — back.</p>
+            <footer>
+              <span class="who-av" aria-hidden="true">P</span>
+              <div><b>Patient</b><span>Post-operative rehabilitation</span></div>
+            </footer>
+          </article>
+          <article class="tst reveal">
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <p>My frozen shoulder slowly opened up over the course of treatment. Every exercise was explained patiently, and I always knew what to do at home.</p>
+            <footer>
+              <span class="who-av" aria-hidden="true">P</span>
+              <div><b>Patient</b><span>Frozen shoulder treatment</span></div>
+            </footer>
+          </article>
+        </div>
+        <p class="tst-note reveal">Sample experiences shown to illustrate the style of care at this demo clinic — individual results always vary.</p>
+      </div>
+    </section>
+
+    <!-- ======================= VISIT US ======================= -->
+    <section id="visit">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="kicker">Visit Us</span>
+          <h2>Find the clinic in Uttam Nagar</h2>
+          <p>Walk-ins are welcome, but calling ahead helps you get a slot with minimal waiting.</p>
+        </div>
+        <div class="visit-grid">
+          <div class="visit-card reveal">
+            <h3>Clinic address &amp; contact</h3>
+            <div class="addr">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <p>Shop No. 3, Ground Floor, B16, Main Matiyala Road,<br />near Tyagi Store, Kiran Garden,<br />Uttam Nagar, New Delhi — 110059</p>
+            </div>
+            <div class="contact-rows">
+              <a href="tel:+916396704469">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                +91 63967 04469 <small>Tap to call</small>
+              </a>
+              <a href="mailto:physiopankaj30@gmail.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                physiopankaj30@gmail.com <small>Email</small>
+              </a>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Shop+No.+3,+Ground+Floor,+B16,+Main+Matiyala+Road,+near+Tyagi+Store,+Kiran+Garden,+Uttam+Nagar,+New+Delhi+110059" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                Get Directions <small>Google Maps</small>
+              </a>
+            </div>
+            <div class="visit-actions">
+              <a class="btn btn-call" href="tel:+916396704469">Call the Clinic</a>
+              <a class="btn btn-wa" href="https://wa.me/916396704469" target="_blank" rel="noopener">Chat on WhatsApp</a>
+            </div>
+          </div>
+          <div class="visit-card reveal">
+            <h3>Opening hours</h3>
+            <table class="hours-table">
+              <tr><td>Monday</td><td>9:00 AM – 8:00 PM</td></tr>
+              <tr><td>Tuesday</td><td>9:00 AM – 8:00 PM</td></tr>
+              <tr><td>Wednesday</td><td>9:00 AM – 8:00 PM</td></tr>
+              <tr><td>Thursday</td><td>9:00 AM – 8:00 PM</td></tr>
+              <tr><td>Friday</td><td>9:00 AM – 8:00 PM</td></tr>
+              <tr><td>Saturday</td><td>9:00 AM – 8:00 PM</td></tr>
+              <tr><td>Sunday</td><td>By appointment</td></tr>
+            </table>
+            <p class="hours-note">Indicative hours for this demo page — please call <a href="tel:+916396704469" style="color:inherit;font-weight:700">+91 63967 04469</a> to confirm today's timings before visiting.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= FOOTER ======================= -->
+    <footer class="site">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div class="fbrand">
+            <b>Dr. Pankaj Best Physiotherapy</b>
+            <span>Move Better – Feel Better – Live Better · Uttam Nagar, New Delhi</span>
+          </div>
+          <div class="foot-links">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Clinic</a>
+            <a href="#visit">Visit Us</a>
+            <a href="tel:+916396704469">+91 63967 04469</a>
+          </div>
+        </div>
+        <p class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</p>
+      </div>
+    </footer>
+
+    <!-- floating mobile actions -->
+    <div class="floatbar" aria-hidden="false">
+      <a class="btn btn-call" href="tel:+916396704469">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="19" height="19" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call Now
+      </a>
+      <a class="btn btn-wa" href="https://wa.me/916396704469" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+
+    <script>
+      // ---- Services data (exactly the clinic's listed treatments) ----
+      var ICONS = {
+        spine: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18"/><path d="M8 5.5h8M7.5 9h9M7.5 12.5h9M8 16h8M9 19.5h6"/></svg>',
+        neck: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5.5" r="2.6"/><path d="M12 8v3M9 21v-4a3 3 0 0 1 6 0v4M6.5 13.5 9 11M17.5 13.5 15 11"/></svg>',
+        shoulder: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="7" r="3"/><path d="M9.5 9.5 15 15l4.5 1.5M15 15l-1 5.5"/></svg>',
+        knee: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v6l3 3-2 4v5M15 3v5"/><circle cx="12" cy="12" r="1.6"/></svg>',
+        joint: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="7" r="3.2"/><circle cx="17" cy="17" r="3.2"/><path d="M9.5 9.5 12 12M12 12l2.5 2.5"/></svg>',
+        posture: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18" stroke-dasharray="3 3"/><circle cx="13.5" cy="5" r="2"/><path d="M13.5 7c.6 3 .6 5 0 8M13.5 15l-1 6M13.5 15l2.5 5"/></svg>',
+        sport: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2Z"/></svg>',
+        neuro: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg>',
+        postop: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9A5.5 5.5 0 0 1 12 6.5 5.5 5.5 0 0 1 21.5 12C19.5 16.4 12 21 12 21Z"/><path d="M12 9v6M9 12h6"/></svg>',
+        wave: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12c2.5 0 2.5-5 5-5s2.5 10 5 10 2.5-10 5-10 2.5 5 5 5"/></svg>',
+        leg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v7l4 4-1.5 7M14 4l3 5 4 2M11 14l5-1"/></svg>',
+        arm: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5c5 0 8 2 10 6l5 6M14 11l-4 1M6 19l3-4"/></svg>',
+        foot: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3c3 1 4 4 4 7l5 3c2 1.2 2 4 0 5H8c-2.5 0-4-1.5-4-4V8c0-3 1-4.5 3-5Z"/></svg>',
+        move: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="4.5" r="1.8"/><path d="M13 7l-2.5 5L7 15M10.5 12l3 2 1 5M13 9l3.5 1.5L19 13"/></svg>'
+      };
+      var SERVICES = [
+        { icon: 'spine',    name: 'Back Pain',                 text: 'Relief for lower and upper back pain, stiffness and strain from work, lifting or long hours of sitting.' },
+        { icon: 'neck',     name: 'Neck Pain',                 text: 'Gentle treatment for neck stiffness, strain and pain that travels into the shoulders and arms.' },
+        { icon: 'shoulder', name: 'Shoulder Pain',             text: 'Care for painful, stiff or weak shoulders affecting lifting, reaching and everyday movement.' },
+        { icon: 'knee',     name: 'Knee Pain',                 text: 'Support for knee pain from wear and tear, injury or weakness — so walking and stairs get easier.' },
+        { icon: 'joint',    name: 'Joint & Muscle Pain',       text: 'Assessment and therapy for aching joints and muscles anywhere in the body.' },
+        { icon: 'posture',  name: 'Posture Correction',        text: 'Fix the desk-and-phone posture habits behind recurring neck, shoulder and back pain.' },
+        { icon: 'sport',    name: 'Sports Injury Rehab',       text: 'Structured rehabilitation to get you back to your sport safely after sprains, strains and injuries.' },
+        { icon: 'neuro',    name: 'Stroke & Paralysis Rehab',  text: 'Patient, progressive rehabilitation to rebuild strength, balance and independence after stroke.' },
+        { icon: 'postop',   name: 'Post-Operative Rehab',      text: 'Guided recovery after surgery — restoring movement, strength and confidence step by step.' },
+        { icon: 'neck',     name: 'Cervical Spondylitis',      text: 'Targeted therapy for neck pain, stiffness and nerve symptoms linked to cervical spondylitis.' },
+        { icon: 'wave',     name: 'Sciatica',                  text: 'Treatment for radiating leg pain, tingling and numbness caused by sciatic nerve irritation.' },
+        { icon: 'knee',     name: 'ACL Injury',                text: 'Rehabilitation for ACL injuries — before or after surgery — focused on stability and strength.' },
+        { icon: 'shoulder', name: 'Frozen Shoulder',           text: 'Gradual mobilisation and exercise to thaw a stiff, painful shoulder and restore its range.' },
+        { icon: 'arm',      name: 'Tennis Elbow',              text: 'Relief for outer elbow pain from gripping, lifting and repetitive arm use.' },
+        { icon: 'foot',     name: 'Plantar Fasciitis',         text: 'Care for heel and sole pain that makes the first steps of the morning the hardest.' },
+        { icon: 'neuro',    name: 'Neurological Rehab',        text: 'Rehabilitation support for neurological conditions affecting movement, balance and coordination.' },
+        { icon: 'move',     name: 'Exercise Therapy',          text: 'Personalised exercise programmes that build strength and flexibility — the foundation of lasting recovery.' }
+      ];
+      var grid = document.getElementById('svcGrid');
+      SERVICES.forEach(function (s) {
+        var card = document.createElement('article');
+        card.className = 'svc reveal';
+        card.innerHTML = '<span class="ic">' + ICONS[s.icon] + '</span><div><h3></h3><p></p></div>';
+        card.querySelector('h3').textContent = s.name;
+        card.querySelector('p').textContent = s.text;
+        grid.appendChild(card);
+      });
+
+      // ---- Scroll reveal ----
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!reduce && 'IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+          });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+      } else {
+        document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" href="data:," />
+    <script>document.documentElement.classList.add('js');</script>
+    <title>Hollywood Unisex Salon and Spa — Delhi</title>
+    <meta name="description" content="Hollywood Unisex Salon and Spa — premium hair, skin and spa services on Desh Bandhu Gupta Road, Delhi. Open 10 AM – 9 PM, all days." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --black:#0a0a0a;
+        --black-2:#111110;
+        --black-3:#171614;
+        --gold:#c9a35c;
+        --gold-2:#d4af6a;
+        --gold-soft:rgba(201,163,92,.55);
+        --gold-faint:rgba(201,163,92,.16);
+        --ivory:#faf6ee;
+        --ivory-2:#f3ecdc;
+        --ink:#1c1a16;
+        --ink-soft:#57503f;
+        --cream:#efe8d8;
+        --cream-dim:#b9b0a0;
+        --serif:"Cormorant Garamond", Georgia, serif;
+        --sans:"Jost", "Avenir Next", "Segoe UI", sans-serif;
+      }
+      *{box-sizing:border-box;}
+      html{scroll-behavior:smooth; overflow-x:hidden; overflow-x:clip; max-width:100%;}
+      body{
+        margin:0; overflow-x:hidden; overflow-x:clip; max-width:100%;
+        background:var(--black); color:var(--cream);
+        font-family:var(--sans); font-weight:300; line-height:1.6;
+        -webkit-font-smoothing:antialiased;
+      }
+      img,svg{max-width:100%;}
+      a{color:inherit;}
+      h1,h2,h3{font-family:var(--serif); font-weight:500; margin:0; line-height:1.12;}
+      p{margin:0;}
+      .wrap{max-width:1120px; margin:0 auto; padding:0 22px;}
+
+      /* ---------- gold divider with diamond ---------- */
+      .deco-divider{display:flex; align-items:center; justify-content:center; gap:14px; padding:0 22px;}
+      .deco-divider::before,.deco-divider::after{
+        content:""; height:1px; flex:1; max-width:220px;
+        background:linear-gradient(90deg, transparent, var(--gold-soft));
+      }
+      .deco-divider::after{background:linear-gradient(90deg, var(--gold-soft), transparent);}
+      .deco-divider .diamond{width:9px; height:9px; background:var(--gold); transform:rotate(45deg); flex:none;}
+      .deco-divider .diamond.small{width:5px; height:5px; background:var(--gold-soft);}
+
+      /* ---------- nav ---------- */
+      header{
+        position:sticky; top:0; z-index:60;
+        background:rgba(10,10,10,.92); backdrop-filter:blur(10px);
+        border-bottom:1px solid var(--gold-faint);
+      }
+      .nav{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 22px; max-width:1120px; margin:0 auto;}
+      .brand{font-family:var(--serif); font-size:1.35rem; font-weight:600; letter-spacing:.04em; color:var(--gold-2); text-decoration:none; white-space:nowrap; line-height:1.1;}
+      .brand span{display:block; font-family:var(--sans); font-size:.58rem; font-weight:400; letter-spacing:.42em; text-transform:uppercase; color:var(--cream-dim); margin-top:2px;}
+      .nav-links{display:flex; align-items:center; gap:30px; list-style:none; margin:0; padding:0;}
+      .nav-links a{text-decoration:none; font-size:.82rem; letter-spacing:.18em; text-transform:uppercase; color:var(--cream); transition:color .25s;}
+      .nav-links a:hover{color:var(--gold-2);}
+      .btn-book{
+        font-family:var(--sans); font-size:.8rem; font-weight:500; letter-spacing:.16em; text-transform:uppercase;
+        color:#141210 !important; background:linear-gradient(135deg, var(--gold-2), var(--gold));
+        padding:10px 20px; text-decoration:none; border:1px solid var(--gold-2);
+        transition:transform .2s, box-shadow .2s;
+      }
+      .btn-book:hover{transform:translateY(-1px); box-shadow:0 6px 18px rgba(201,163,92,.35);}
+      .nav-toggle{display:none; background:none; border:1px solid var(--gold-soft); color:var(--gold-2); width:42px; height:42px; cursor:pointer; font-size:1.15rem; line-height:1;}
+      @media (max-width:760px){
+        .nav-toggle{display:block; flex:none;}
+        .nav-links{
+          display:none; position:absolute; top:100%; left:0; right:0;
+          flex-direction:column; align-items:stretch; gap:0;
+          background:rgba(10,10,10,.98); border-bottom:1px solid var(--gold-faint); padding:8px 22px 18px;
+        }
+        .nav-links.open{display:flex;}
+        .nav-links li{border-bottom:1px solid rgba(201,163,92,.1);}
+        .nav-links li:last-child{border-bottom:none; padding-top:14px;}
+        .nav-links a{display:block; padding:12px 0;}
+        .btn-book{display:inline-block !important; text-align:center;}
+        .brand{font-size:1.15rem;}
+      }
+
+      /* ---------- hero ---------- */
+      .hero{
+        position:relative; overflow:hidden; text-align:center;
+        padding:96px 22px 110px;
+        background:
+          radial-gradient(ellipse 70% 55% at 50% 0%, rgba(212,175,106,.22), transparent 65%),
+          radial-gradient(ellipse 45% 40% at 50% 110%, rgba(201,163,92,.12), transparent 70%),
+          linear-gradient(180deg, #0d0c0a 0%, var(--black) 55%, #0d0c0a 100%);
+      }
+      .hero .sunburst{position:absolute; left:50%; top:-190px; transform:translateX(-50%); width:760px; max-width:none; opacity:.5; pointer-events:none;}
+      .hero-frame{
+        position:relative; max-width:820px; margin:0 auto;
+        border:1px solid var(--gold-soft); padding:64px 34px 56px;
+        background:rgba(10,10,10,.35);
+      }
+      .hero-frame::before{
+        content:""; position:absolute; inset:7px; border:1px solid var(--gold-faint); pointer-events:none;
+      }
+      .hero-kicker{font-size:.72rem; letter-spacing:.5em; text-transform:uppercase; color:var(--gold-2); margin-bottom:22px;}
+      .hero h1{font-size:clamp(2.7rem, 7.5vw, 4.6rem); color:var(--ivory); font-weight:500;}
+      .hero h1 em{font-style:italic; color:var(--gold-2);}
+      .hero-sub{max-width:560px; margin:24px auto 0; font-size:1.05rem; color:var(--cream-dim); font-weight:300;}
+      .hero-ctas{display:flex; flex-wrap:wrap; gap:16px; justify-content:center; margin-top:40px;}
+      .btn{
+        display:inline-flex; align-items:center; gap:10px; text-decoration:none;
+        font-size:.85rem; font-weight:500; letter-spacing:.16em; text-transform:uppercase;
+        padding:15px 30px; transition:transform .2s, box-shadow .2s, background .2s;
+      }
+      .btn-gold{background:linear-gradient(135deg, var(--gold-2), var(--gold)); color:#141210; border:1px solid var(--gold-2);}
+      .btn-gold:hover{transform:translateY(-2px); box-shadow:0 10px 26px rgba(201,163,92,.35);}
+      .btn-outline{border:1px solid var(--gold-soft); color:var(--gold-2); background:transparent;}
+      .btn-outline:hover{border-color:var(--gold-2); transform:translateY(-2px);}
+      .hero-meta{margin-top:34px; font-size:.8rem; letter-spacing:.22em; text-transform:uppercase; color:var(--cream-dim);}
+      .hero-meta b{color:var(--gold-2); font-weight:500;}
+      .chevrons{display:flex; justify-content:center; gap:8px; margin-top:44px; opacity:.8;}
+      .chevrons svg{display:block;}
+
+      /* ---------- sections ---------- */
+      section{padding:84px 0;}
+      .section-head{text-align:center; max-width:640px; margin:0 auto 52px;}
+      .section-head .kicker{font-size:.7rem; letter-spacing:.45em; text-transform:uppercase; margin-bottom:14px;}
+      .section-head h2{font-size:clamp(2rem, 5vw, 3rem);}
+      .section-head p{margin-top:14px; font-size:1rem;}
+
+      .dark{background:var(--black-2);}
+      .dark .section-head .kicker{color:var(--gold-2);}
+      .dark .section-head h2{color:var(--ivory);}
+      .dark .section-head p{color:var(--cream-dim);}
+      .light{background:var(--ivory); color:var(--ink);}
+      .light .section-head .kicker{color:#9a7c3f;}
+      .light .section-head h2{color:var(--ink);}
+      .light .section-head p{color:var(--ink-soft);}
+
+      /* ---------- services ---------- */
+      .service-group{margin-bottom:54px;}
+      .service-group:last-child{margin-bottom:0;}
+      .group-title{display:flex; align-items:center; gap:18px; margin-bottom:26px;}
+      .group-title::after{content:""; flex:1; height:1px; background:linear-gradient(90deg, var(--gold-soft), transparent);}
+      .group-title h3{font-size:1.7rem; color:var(--gold-2); letter-spacing:.02em;}
+      .group-title .g-diamond{width:8px; height:8px; background:var(--gold); transform:rotate(45deg); flex:none;}
+      .cards{display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:18px;}
+      .card{
+        position:relative; background:var(--black-3); padding:24px 24px 20px;
+        border:1px solid rgba(201,163,92,.22);
+      }
+      .card::before,.card::after,
+      .card .corner::before,.card .corner::after{
+        content:""; position:absolute; width:14px; height:14px; border-color:var(--gold); border-style:solid;
+      }
+      .card::before{top:-1px; left:-1px; border-width:2px 0 0 2px;}
+      .card::after{top:-1px; right:-1px; border-width:2px 2px 0 0;}
+      .card .corner::before{bottom:-1px; left:-1px; border-width:0 0 2px 2px;}
+      .card .corner::after{bottom:-1px; right:-1px; border-width:0 2px 2px 0;}
+      .card h4{font-family:var(--serif); font-size:1.3rem; font-weight:600; color:var(--ivory); margin:0 0 6px;}
+      .card p{font-size:.92rem; color:var(--cream-dim);}
+      .card .price-row{display:flex; align-items:baseline; justify-content:space-between; margin-top:16px; border-top:1px solid rgba(201,163,92,.15); padding-top:14px;}
+      .card .price{font-family:var(--serif); font-size:1.45rem; font-weight:600; color:var(--gold-2);}
+      .card .price small{font-size:.72rem; font-family:var(--sans); letter-spacing:.14em; text-transform:uppercase; color:var(--cream-dim); font-weight:400;}
+      .card .dur{font-size:.78rem; letter-spacing:.12em; text-transform:uppercase; color:var(--cream-dim);}
+
+      /* ---------- gallery ---------- */
+      .gallery-grid{display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:18px;}
+      .gcard{
+        position:relative; aspect-ratio:4/5; overflow:hidden;
+        border:1px solid rgba(156,124,63,.35);
+        display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px;
+        text-align:center; padding:24px;
+      }
+      .gcard::before{content:""; position:absolute; inset:8px; border:1px solid rgba(201,163,92,.35); pointer-events:none;}
+      .gcard svg{width:74px; height:74px;}
+      .gcard .g-label{font-family:var(--serif); font-size:1.25rem; font-weight:600; color:var(--ivory); letter-spacing:.02em;}
+      .gcard .g-sub{font-size:.75rem; letter-spacing:.24em; text-transform:uppercase; color:rgba(250,246,238,.65);}
+      .g1{background:radial-gradient(circle at 50% 18%, rgba(212,175,106,.35), transparent 60%), linear-gradient(160deg,#241d10,#0d0c0a);}
+      .g2{background:radial-gradient(circle at 80% 10%, rgba(212,175,106,.28), transparent 55%), linear-gradient(200deg,#1c1a2e,#0a0a0a);}
+      .g3{background:radial-gradient(circle at 20% 85%, rgba(212,175,106,.3), transparent 55%), linear-gradient(150deg,#12211c,#0a0a0a);}
+      .g4{background:radial-gradient(circle at 50% 100%, rgba(212,175,106,.32), transparent 60%), linear-gradient(180deg,#26141a,#0a0a0a);}
+      .g5{background:radial-gradient(circle at 85% 80%, rgba(212,175,106,.26), transparent 55%), linear-gradient(210deg,#1d2438,#0a0a0a);}
+      .g6{background:radial-gradient(circle at 15% 15%, rgba(212,175,106,.3), transparent 55%), linear-gradient(140deg,#2a1f0e,#0a0a0a);}
+      .g7{background:radial-gradient(circle at 50% 0%, rgba(212,175,106,.3), transparent 55%), linear-gradient(170deg,#14242b,#0a0a0a);}
+      .g8{background:radial-gradient(circle at 70% 90%, rgba(212,175,106,.28), transparent 55%), linear-gradient(190deg,#251a2e,#0a0a0a);}
+
+      /* ---------- testimonials ---------- */
+      .quotes{display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px;}
+      .quote{
+        background:#fffdf8; border:1px solid #e4d9bf; padding:34px 30px 28px; position:relative;
+        box-shadow:0 10px 30px rgba(28,26,22,.06);
+      }
+      .quote .stars{color:#b08d3e; letter-spacing:.3em; font-size:.95rem; margin-bottom:16px;}
+      .quote blockquote{margin:0; font-family:var(--serif); font-size:1.22rem; font-style:italic; line-height:1.45; color:#33302a;}
+      .quote .who{margin-top:22px; display:flex; align-items:center; gap:14px;}
+      .quote .avatar{
+        width:46px; height:46px; flex:none; border-radius:50%;
+        background:linear-gradient(135deg, var(--gold-2), var(--gold)); color:#181510;
+        display:flex; align-items:center; justify-content:center;
+        font-family:var(--serif); font-weight:600; font-size:1.05rem;
+      }
+      .quote .who b{display:block; font-weight:500; font-size:.95rem; color:var(--ink); letter-spacing:.02em;}
+      .quote .who span{font-size:.78rem; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-soft);}
+
+      /* ---------- visit ---------- */
+      .visit-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:44px; align-items:start;}
+      @media (max-width:820px){ .visit-grid{grid-template-columns:1fr;} }
+      .visit-info h2{font-size:clamp(2rem, 5vw, 2.9rem); color:var(--ivory); margin-bottom:18px;}
+      .visit-info > p{color:var(--cream-dim); max-width:480px;}
+      .info-list{list-style:none; margin:34px 0 0; padding:0;}
+      .info-list li{display:flex; gap:16px; padding:18px 0; border-top:1px solid rgba(201,163,92,.18);}
+      .info-list li:last-child{border-bottom:1px solid rgba(201,163,92,.18);}
+      .info-list .ic{flex:none; width:40px; height:40px; border:1px solid var(--gold-soft); display:flex; align-items:center; justify-content:center;}
+      .info-list .ic svg{width:19px; height:19px;}
+      .info-list b{display:block; font-weight:500; letter-spacing:.16em; text-transform:uppercase; font-size:.72rem; color:var(--gold-2); margin-bottom:4px;}
+      .info-list .val{color:var(--cream); font-size:1rem;}
+      .info-list a.val{text-decoration:none; border-bottom:1px dotted var(--gold-soft);}
+      .info-list a.val:hover{color:var(--gold-2);}
+      .book-panel{
+        border:1px solid var(--gold-soft); padding:38px 32px; text-align:center; position:relative;
+        background:radial-gradient(ellipse 90% 60% at 50% 0%, rgba(212,175,106,.14), transparent 70%), var(--black-3);
+      }
+      .book-panel::before{content:""; position:absolute; inset:7px; border:1px solid var(--gold-faint); pointer-events:none;}
+      .book-panel h3{font-size:1.9rem; color:var(--ivory); margin-bottom:10px;}
+      .book-panel p{color:var(--cream-dim); font-size:.95rem; max-width:340px; margin:0 auto;}
+      .book-panel .btn{width:100%; justify-content:center; margin-top:16px;}
+      .book-panel .btn:first-of-type{margin-top:26px;}
+      .book-note{margin-top:20px; font-size:.78rem; letter-spacing:.18em; text-transform:uppercase; color:var(--cream-dim);}
+
+      /* ---------- footer ---------- */
+      footer{background:#060605; border-top:1px solid var(--gold-faint); padding:44px 22px 36px; text-align:center;}
+      footer .f-brand{font-family:var(--serif); font-size:1.4rem; color:var(--gold-2); font-weight:600;}
+      footer .f-line{margin-top:8px; font-size:.85rem; color:var(--cream-dim);}
+      footer .badge{margin-top:22px; font-size:.8rem; letter-spacing:.06em; color:var(--cream-dim);}
+      footer .badge b{color:var(--gold-2); font-weight:500;}
+
+      /* ---------- reveal (slide-up only: content is never hidden) ---------- */
+      html.js .reveal{transform:translateY(16px); transition:transform .7s ease;}
+      html.js .reveal.in{transform:none;}
+      @media (prefers-reduced-motion: reduce){
+        html{scroll-behavior:auto;}
+        html.js .reveal{transform:none; transition:none;}
+      }
+      @media (max-width:480px){
+        .hero-kicker{letter-spacing:.3em;}
+        .hero-frame{padding:48px 22px 44px;}
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ================= NAV ================= -->
+    <header>
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="#top">Hollywood<span>Unisex Salon &amp; Spa</span></a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#visit">Visit Us</a></li>
+          <li><a class="btn-book" href="#visit">Book Appointment</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top" style="padding-top:96px;">
+      <svg class="sunburst" viewBox="0 0 760 380" fill="none" aria-hidden="true">
+        <g stroke="#c9a35c" stroke-width="1.4">
+          <line x1="380" y1="380" x2="380" y2="30"/>
+          <line x1="380" y1="380" x2="300" y2="42"/>
+          <line x1="380" y1="380" x2="460" y2="42"/>
+          <line x1="380" y1="380" x2="222" y2="72"/>
+          <line x1="380" y1="380" x2="538" y2="72"/>
+          <line x1="380" y1="380" x2="152" y2="118"/>
+          <line x1="380" y1="380" x2="608" y2="118"/>
+          <line x1="380" y1="380" x2="96" y2="182"/>
+          <line x1="380" y1="380" x2="664" y2="182"/>
+          <line x1="380" y1="380" x2="52" y2="262"/>
+          <line x1="380" y1="380" x2="708" y2="262"/>
+          <line x1="380" y1="380" x2="26" y2="352"/>
+          <line x1="380" y1="380" x2="734" y2="352"/>
+        </g>
+        <path d="M 130 380 A 250 250 0 0 1 630 380" stroke="#c9a35c" stroke-width="1.4"/>
+        <path d="M 190 380 A 190 190 0 0 1 570 380" stroke="#c9a35c" stroke-width="1"/>
+        <path d="M 255 380 A 125 125 0 0 1 505 380" stroke="#c9a35c" stroke-width="1"/>
+      </svg>
+      <div class="hero-frame">
+        <p class="hero-kicker">Delhi &nbsp;·&nbsp; Est. for the Spotlight</p>
+        <h1>Where Style<br/>Meets <em>Luxury</em></h1>
+        <p class="hero-sub">A premium unisex salon &amp; spa in the heart of Delhi — precision haircuts, rejuvenating facials and indulgent spa rituals for him and her, under one glamorous roof.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-outline" href="tel:+919870807976">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+            Call Now
+          </a>
+          <a class="btn btn-gold" href="https://wa.me/919870807976" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.7 2.01-1.38.25-.67.25-1.25.17-1.37-.07-.12-.27-.2-.57-.35zM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88zm8.42-18.3A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41z"/></svg>
+            Book on WhatsApp
+          </a>
+        </div>
+        <p class="hero-meta">Open Daily <b>10:00 AM – 9:00 PM</b> &nbsp;·&nbsp; Desh Bandhu Gupta Road</p>
+        <div class="chevrons" aria-hidden="true">
+          <svg width="26" height="12" viewBox="0 0 26 12" fill="none"><path d="M1 1 L13 11 L25 1" stroke="#c9a35c" stroke-width="1.6"/></svg>
+          <svg width="26" height="12" viewBox="0 0 26 12" fill="none"><path d="M1 1 L13 11 L25 1" stroke="#c9a35c" stroke-width="1.6" opacity=".55"/></svg>
+          <svg width="26" height="12" viewBox="0 0 26 12" fill="none"><path d="M1 1 L13 11 L25 1" stroke="#c9a35c" stroke-width="1.6" opacity=".3"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <div class="deco-divider" aria-hidden="true"><span class="diamond small"></span><span class="diamond"></span><span class="diamond small"></span></div>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="dark" id="services">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">The Menu</p>
+          <h2>Services &amp; Pricing</h2>
+          <p>Transparent pricing, premium products and stylists who listen first. Walk in, or reserve your chair on WhatsApp.</p>
+        </div>
+
+        <div class="service-group reveal">
+          <div class="group-title"><span class="g-diamond"></span><h3>Hair</h3></div>
+          <div class="cards">
+            <article class="card"><span class="corner"></span>
+              <h4>Men's Signature Haircut</h4>
+              <p>Consultation, precision cut, wash and style finish tailored to your face shape.</p>
+              <div class="price-row"><span class="price">₹249</span><span class="dur">30 min</span></div>
+            </article>
+            <article class="card"><span class="corner"></span>
+              <h4>Women's Haircut &amp; Styling</h4>
+              <p>Layered, bob or U-cut with wash, blow-dry and a polished finish.</p>
+              <div class="price-row"><span class="price">₹599</span><span class="dur">45 min</span></div>
+            </article>
+            <article class="card"><span class="corner"></span>
+              <h4>Hair Spa Ritual</h4>
+              <p>Deep-nourishing spa cream, steam therapy and a relaxing head massage.</p>
+              <div class="price-row"><span class="price">₹999</span><span class="dur">45 min</span></div>
+            </article>
+            <article class="card"><span class="corner"></span>
+              <h4>Keratin Treatment</h4>
+              <p>Frizz-free, glossy and manageable hair that lasts for months.</p>
+              <div class="price-row"><span class="price">₹2,999 <small>onwards</small></span><span class="dur">2.5 hrs</span></div>
+            </article>
+            <article class="card"><span class="corner"></span>
+              <h4>Global Hair Colour</h4>
+              <p>Full-head colour with ammonia-free shades and a shine gloss finish.</p>
+              <div class="price-row"><span class="price">₹1,499 <small>onwards</small></span><span class="dur">90 min</span></div>
+            </article>
+            <article class="card"><span class="corner"></span>
+              <h4>Highlights &amp; Balayage</h4>
+              <p>Hand-painted dimension — subtle sun-kissed or bold and glamorous.</p>
+              <div class="price-row"><span class="price">₹2,499 <small>onwards</small></span><span class="dur">2 hrs</span></div>
+            </article>
+            <article class="card"><span class="corner"></span>
+              <h4>Beard Styling &amp; Shave</h4>
+              <p>Hot-towel shave, beard sculpting and soothing after-care balm.</p>
+              <div class="price-row"><span class="price">₹149</span><span class="dur">20 min</span></div>
+            </article>
+          </div>
+        </div>
+
+        <div class="service-group reveal">
+          <div class="group-title"><span class="g-diamond"></span><h3>Skin &amp; Grooming</h3></div>
+          <div class="cards">
+            <article class="card"><span class="corner"></span>
+              <h4>Signature Facial</h4>
+              <p>Our house facial — cleanse, exfoliate, massage and mask for instant glow.</p>
+              <div class="price-row"><span class="price">₹999</span><span class="dur">60 min</span></div>
+            </article>
+            <article class="card"><span class="corner"></span>
+              <h4>24K Gold Facial</h4>
+              <p>Gold-leaf infused ritual for radiance, firmness and a red-carpet glow.</p>
+              <div class="price-row"><span class="price">₹1,799</span><span class="dur">75 min</span></div>
+            </article>
+            <article class="card"><span class="corner"></span>
+              <h4>Express Clean-Up</h4>
+              <p>A quick refresh — deep cleansing, blackhead removal and hydration.</p>
+              <div class="price-row"><span class="price">₹399</span><span class="dur">30 min</span></div>
+            </article>
+            <article class="card"><span class="corner"></span>
+              <h4>Waxing — Full Arms &amp; Legs</h4>
+              <p>Smooth, gentle Rica waxing with soothing post-wax care.</p>
+              <div class="price-row"><span class="price">₹599</span><span class="dur">45 min</span></div>
+            </article>
+            <article class="card"><span class="corner"></span>
+              <h4>Classic Manicure</h4>
+              <p>Soak, cuticle care, nail shaping, massage and a buff or polish finish.</p>
+              <div class="price-row"><span class="price">₹449</span><span class="dur">40 min</span></div>
+            </article>
+            <article class="card"><span class="corner"></span>
+              <h4>Spa Pedicure</h4>
+              <p>Warm soak, scrub, tan removal and a relaxing foot massage.</p>
+              <div class="price-row"><span class="price">₹549</span><span class="dur">50 min</span></div>
+            </article>
+          </div>
+        </div>
+
+        <div class="service-group reveal">
+          <div class="group-title"><span class="g-diamond"></span><h3>Spa &amp; Massage</h3></div>
+          <div class="cards">
+            <article class="card"><span class="corner"></span>
+              <h4>Head Massage</h4>
+              <p>Traditional champi with warm herbal oils to melt away stress.</p>
+              <div class="price-row"><span class="price">₹399</span><span class="dur">30 min</span></div>
+            </article>
+            <article class="card"><span class="corner"></span>
+              <h4>Swedish Body Massage</h4>
+              <p>Gentle, flowing strokes that ease tension and restore calm.</p>
+              <div class="price-row"><span class="price">₹1,499</span><span class="dur">60 min</span></div>
+            </article>
+            <article class="card"><span class="corner"></span>
+              <h4>Deep Tissue Massage</h4>
+              <p>Firm pressure for stiff backs, sore shoulders and desk-weary bodies.</p>
+              <div class="price-row"><span class="price">₹1,999</span><span class="dur">60 min</span></div>
+            </article>
+            <article class="card"><span class="corner"></span>
+              <h4>Couple Spa Ritual</h4>
+              <p>A private suite, side-by-side massages and herbal tea to finish.</p>
+              <div class="price-row"><span class="price">₹3,499</span><span class="dur">90 min</span></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="deco-divider" style="background:var(--ivory); padding-top:34px;" aria-hidden="true"><span class="diamond small"></span><span class="diamond"></span><span class="diamond small"></span></div>
+
+    <!-- ================= GALLERY ================= -->
+    <section class="light" id="gallery" style="padding-top:44px;">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Inside Hollywood</p>
+          <h2>The Experience</h2>
+          <p>Step into a world of black marble, warm gold light and quiet luxury — designed for your most glamorous self.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gcard g1 reveal">
+            <svg viewBox="0 0 64 64" fill="none" stroke="#d4af6a" stroke-width="1.6" aria-hidden="true"><circle cx="16" cy="48" r="6"/><circle cx="16" cy="16" r="6"/><line x1="20.5" y1="43" x2="54" y2="14"/><line x1="20.5" y1="21" x2="54" y2="50"/></svg>
+            <div><p class="g-label">Precision Cuts</p><p class="g-sub">The Styling Floor</p></div>
+          </div>
+          <div class="gcard g2 reveal">
+            <svg viewBox="0 0 64 64" fill="none" stroke="#d4af6a" stroke-width="1.6" aria-hidden="true"><rect x="14" y="8" width="6" height="40"/><line x1="20" y1="12" x2="50" y2="12"/><line x1="20" y1="20" x2="50" y2="20"/><line x1="20" y1="28" x2="50" y2="28"/><line x1="20" y1="36" x2="50" y2="36"/><path d="M14 48 h6 v6 a3 3 0 0 1 -6 0 z"/></svg>
+            <div><p class="g-label">Detail &amp; Finish</p><p class="g-sub">Grooming Lounge</p></div>
+          </div>
+          <div class="gcard g3 reveal">
+            <svg viewBox="0 0 64 64" fill="none" stroke="#d4af6a" stroke-width="1.6" aria-hidden="true"><path d="M32 50 C20 42 14 32 16 20 C26 24 30 32 32 40 C34 32 38 24 48 20 C50 32 44 42 32 50 Z"/><path d="M32 50 C28 40 28 30 32 20 C36 30 36 40 32 50 Z"/><path d="M10 54 C20 50 44 50 54 54"/></svg>
+            <div><p class="g-label">Spa Sanctuary</p><p class="g-sub">Lotus Therapy Room</p></div>
+          </div>
+          <div class="gcard g4 reveal">
+            <svg viewBox="0 0 64 64" fill="none" stroke="#d4af6a" stroke-width="1.6" aria-hidden="true"><path d="M14 10 L44 40"/><path d="M44 40 l6 6 a4 4 0 0 1 -6 6 l-6 -6"/><path d="M14 10 l4 -4 M18 14 l-4 4" stroke-linecap="round"/><path d="M24 44 a8 8 0 1 0 8 -8"/></svg>
+            <div><p class="g-label">Classic Shaves</p><p class="g-sub">The Barber's Corner</p></div>
+          </div>
+          <div class="gcard g5 reveal">
+            <svg viewBox="0 0 64 64" fill="none" stroke="#d4af6a" stroke-width="1.6" aria-hidden="true"><ellipse cx="32" cy="28" rx="16" ry="20"/><ellipse cx="32" cy="28" rx="11" ry="15" opacity=".55"/><path d="M24 52 h16 M28 56 h8"/></svg>
+            <div><p class="g-label">Vanity Suite</p><p class="g-sub">Bridal &amp; Makeup</p></div>
+          </div>
+          <div class="gcard g6 reveal">
+            <svg viewBox="0 0 64 64" fill="none" stroke="#d4af6a" stroke-width="1.6" aria-hidden="true"><rect x="24" y="24" width="16" height="30"/><rect x="28" y="16" width="8" height="8"/><path d="M32 16 V10 M26 10 h12"/><circle cx="32" cy="38" r="4"/><path d="M28 48 h8" opacity=".6"/></svg>
+            <div><p class="g-label">Signature Scents</p><p class="g-sub">Fragrance Bar</p></div>
+          </div>
+          <div class="gcard g7 reveal">
+            <svg viewBox="0 0 64 64" fill="none" stroke="#d4af6a" stroke-width="1.6" aria-hidden="true"><path d="M32 8 L38 24 L54 24 L41 33 L46 50 L32 40 L18 50 L23 33 L10 24 L26 24 Z"/></svg>
+            <div><p class="g-label">Star Treatment</p><p class="g-sub">VIP Chair</p></div>
+          </div>
+          <div class="gcard g8 reveal">
+            <svg viewBox="0 0 64 64" fill="none" stroke="#d4af6a" stroke-width="1.6" aria-hidden="true"><path d="M32 54 V30"/><path d="M32 30 C24 22 22 14 24 6 C32 10 34 20 32 30 Z"/><path d="M32 34 C40 28 42 20 41 12 C34 15 31 24 32 34 Z"/><path d="M14 54 h36"/></svg>
+            <div><p class="g-label">Herbal Rituals</p><p class="g-sub">Ayurveda Corner</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="light" id="reviews" style="padding-top:10px;">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Word of Mouth</p>
+          <h2>Loved by Delhi</h2>
+          <p>Real words from the chairs and spa suites of Hollywood.</p>
+        </div>
+        <div class="quotes">
+          <article class="quote reveal">
+            <p class="stars" aria-label="5 star rating">★★★★★</p>
+            <blockquote>"Best haircut I've had in Paharganj side, honestly. The stylist understood exactly what I wanted, and the hot-towel finish felt proper premium. My go-to place now."</blockquote>
+            <div class="who"><span class="avatar">RM</span><div><b>Rohit Malhotra</b><span>Men's Haircut &amp; Beard</span></div></div>
+          </article>
+          <article class="quote reveal">
+            <p class="stars" aria-label="5 star rating">★★★★★</p>
+            <blockquote>"Got the keratin treatment done before my sister's wedding — my hair stayed smooth and shiny for months. The gold facial before the functions gave me such a glow in every photo."</blockquote>
+            <div class="who"><span class="avatar">PS</span><div><b>Priya Sharma</b><span>Keratin &amp; Gold Facial</span></div></div>
+          </article>
+          <article class="quote reveal">
+            <p class="stars" aria-label="5 star rating">★★★★★</p>
+            <blockquote>"Booked the couple spa ritual for our anniversary. Quiet room, great massage, zero rush. We walked out feeling like we'd been on a weekend holiday."</blockquote>
+            <div class="who"><span class="avatar">AM</span><div><b>Arjun Mehta</b><span>Couple Spa Ritual</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="deco-divider" style="background:var(--black-2); padding:34px 22px 0;" aria-hidden="true"><span class="diamond small"></span><span class="diamond"></span><span class="diamond small"></span></div>
+
+    <!-- ================= VISIT US ================= -->
+    <section class="dark" id="visit" style="padding-top:44px;">
+      <div class="wrap">
+        <div class="visit-grid">
+          <div class="visit-info reveal">
+            <h2>Visit Us</h2>
+            <p>Find us on Desh Bandhu Gupta Road, near Hotel City Empire — minutes from New Delhi Railway Station and Connaught Place. Walk-ins welcome, appointments preferred on weekends.</p>
+            <ul class="info-list">
+              <li>
+                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af6a" stroke-width="1.7" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                <div><b>Address</b><span class="val">3529, Desh Bandhu Gupta Rd, near Hotel City Empire, Delhi, DL, IN</span></div>
+              </li>
+              <li>
+                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af6a" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                <div><b>Opening Hours</b><span class="val">10:00 AM – 9:00 PM · Open all days</span></div>
+              </li>
+              <li>
+                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#d4af6a" stroke-width="1.7" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></span>
+                <div><b>Call Us</b><a class="val" href="tel:+919870807976">+91 98708 07976</a></div>
+              </li>
+            </ul>
+          </div>
+          <div class="book-panel reveal">
+            <h3>Book Your Chair</h3>
+            <p>Skip the waiting line — message us on WhatsApp with your service and preferred time, and we'll keep your chair ready.</p>
+            <a class="btn btn-gold" href="https://wa.me/919870807976" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.7 2.01-1.38.25-.67.25-1.25.17-1.37-.07-.12-.27-.2-.57-.35zM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88zm8.42-18.3A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41z"/></svg>
+              Book on WhatsApp
+            </a>
+            <a class="btn btn-outline" href="tel:+919870807976">Call +91 98708 07976</a>
+            <p class="book-note">Open all days · 10 AM – 9 PM</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <p class="f-brand">Hollywood Unisex Salon and Spa</p>
+      <p class="f-line">3529, Desh Bandhu Gupta Rd, near Hotel City Empire, Delhi · Open daily 10:00 AM – 9:00 PM</p>
+      <div class="deco-divider" style="margin-top:26px;" aria-hidden="true"><span class="diamond small"></span><span class="diamond"></span><span class="diamond small"></span></div>
+      <p class="badge">Demo website crafted by <b>Tushar Sharma</b> • @1mxtushar</p>
+    </footer>
+
+    <script>
+      (function () {
+        var toggle = document.getElementById('navToggle');
+        var links = document.getElementById('navLinks');
+        toggle.addEventListener('click', function () {
+          var open = links.classList.toggle('open');
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+          toggle.textContent = open ? '✕' : '☰';
+        });
+        links.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A') {
+            links.classList.remove('open');
+            toggle.setAttribute('aria-expanded', 'false');
+            toggle.textContent = '☰';
+          }
+        });
+
+        var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+        function showAll() {
+          revealEls.forEach(function (el) { el.classList.add('in'); });
+        }
+        if ('IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('in');
+                io.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.05, rootMargin: '600px 0px 600px 0px' });
+          revealEls.forEach(function (el) { io.observe(el); });
+          /* Reveal anything already near the first screens right away. */
+          revealEls.forEach(function (el) {
+            if (el.getBoundingClientRect().top < window.innerHeight * 2.5) {
+              el.classList.add('in');
+              io.unobserve(el);
+            }
+          });
+          /* Safety net: content must never stay hidden. */
+          setTimeout(showAll, 1600);
+        } else {
+          showAll();
+        }
+      })();
+    </script>
+  </body>
+</html>

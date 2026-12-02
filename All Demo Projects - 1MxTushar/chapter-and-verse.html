@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter & Verse — Indie Bookstore in Noida | Curated Shelves & Reading Clubs</title>
+<meta name="description" content="Chapter & Verse, Sector 50 Noida. Independent bookstore with curated shelves, signed editions, reading clubs & author evenings. Order books on WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1e4d3a;--moss:#2f6b4f;--paper:#f6f1e6;--gold:#c8a24e;--ink:#26302a}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Source Sans 3',sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;overflow-x:hidden}
+h1,h2,h3,.serif{font-family:'Libre Baskerville',serif}
+.container{max-width:1180px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:99;background:rgba(246,241,230,.96);backdrop-filter:blur(8px);border-bottom:2px solid var(--forest)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:'Libre Baskerville';font-size:1.35rem;font-weight:700;color:var(--forest)}
+.logo span{color:var(--gold)}
+.nav-links{display:flex;gap:26px;list-style:none}
+.nav-links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem}
+.nav-links a:hover{color:var(--moss)}
+.btn{display:inline-block;background:var(--forest);color:#fff;font-weight:700;padding:13px 28px;border-radius:6px;text-decoration:none;font-size:.88rem;border:1px solid var(--forest);cursor:pointer;transition:.25s}
+.btn:hover{background:var(--moss);border-color:var(--moss)}
+.btn-o{background:transparent;color:var(--forest);border:1px solid var(--forest)}
+.btn-o:hover{background:var(--forest);color:#fff}
+.burger{display:none;background:none;border:none;font-size:1.7rem;cursor:pointer;color:var(--forest)}
+/* HERO — centered */
+.hero{text-align:center;padding:96px 20px 76px;background:
+  radial-gradient(700px 380px at 50% 0%,rgba(46,107,79,.14),transparent 65%),
+  linear-gradient(180deg,#efe7d3,var(--paper));position:relative;overflow:hidden}
+.hero::before{content:"❝";position:absolute;top:30px;left:50%;transform:translateX(-50%);font-family:'Libre Baskerville';font-size:5rem;color:var(--gold);opacity:.4}
+.hero .over{letter-spacing:5px;text-transform:uppercase;font-size:.72rem;color:var(--moss);font-weight:700;margin-top:60px}
+.hero h1{font-size:clamp(2.6rem,7vw,4.8rem);color:var(--forest);line-height:1.15;margin:12px 0}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p{max-width:600px;margin:18px auto 32px;color:#5a665c;font-size:1.08rem;font-style:italic}
+.hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.shelf-deco{display:flex;justify-content:center;gap:8px;margin-top:44px;font-size:2.6rem}
+/* SHELVES */
+section{padding:76px 0}
+.sec-head{margin-bottom:40px}
+.sec-head .over{letter-spacing:4px;text-transform:uppercase;font-size:.72rem;color:var(--moss);font-weight:700}
+.sec-head h2{font-size:clamp(1.9rem,4.5vw,2.8rem);color:var(--forest);margin-top:8px}
+.sec-head p{color:#5a665c;max-width:640px}
+.shelves{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.shelf{background:#fffdf7;border:1px solid #e3d7bd;border-radius:10px;padding:26px 22px;text-align:center;transition:.25s}
+.shelf:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(30,77,58,.14);border-color:var(--moss)}
+.shelf .e{font-size:2.8rem}
+.shelf h3{font-size:1.15rem;color:var(--forest);margin:12px 0 6px}
+.shelf p{font-size:.87rem;color:#5a665c}
+/* BESTSELLERS */
+.best{background:var(--forest);color:#f2ecdc}
+.best .sec-head h2{color:#fff}
+.best .sec-head p{color:#c9d4c5}
+.bgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.book{background:#faf6ec;border-radius:8px;overflow:hidden;color:var(--ink);transition:.25s}
+.book:hover{transform:translateY(-6px)}
+.bcover{height:210px;display:flex;align-items:center;justify-content:center;font-size:4rem;position:relative}
+.bcover .spine{position:absolute;left:0;top:0;bottom:0;width:10px;background:rgba(0,0,0,.18)}
+.bbody{padding:18px}
+.bbody h3{font-size:1.02rem;color:var(--forest);line-height:1.35}
+.bbody .au{font-size:.82rem;color:#7a857c;font-style:italic}
+.prow{display:flex;align-items:center;justify-content:space-between;margin-top:10px}
+.price{font-weight:700;font-size:1.1rem;color:var(--forest)}
+.price s{color:#a8a094;font-size:.88rem;font-weight:400}
+.ord{font-size:.78rem;font-weight:700;color:var(--moss);text-decoration:none;text-transform:uppercase;letter-spacing:1px}
+/* CLUBS */
+.cgrid2{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.club{background:#fffdf7;border:1px solid #e3d7bd;border-top:4px solid var(--gold);border-radius:10px;padding:30px 26px}
+.club .when{display:inline-block;background:var(--forest);color:#fff;font-size:.72rem;font-weight:700;padding:6px 14px;border-radius:20px;letter-spacing:1px;margin-bottom:14px}
+.club h3{font-size:1.3rem;color:var(--forest);margin-bottom:8px}
+.club p{color:#5a665c;font-size:.92rem;margin-bottom:14px}
+.club .fee{font-weight:700;color:var(--moss)}
+/* EVENTS */
+.events{background:#efe7d3}
+.ev{display:flex;gap:22px;background:#fffdf7;border:1px solid #e3d7bd;border-radius:10px;padding:22px;margin-bottom:16px;align-items:center;flex-wrap:wrap}
+.ev .date{background:var(--forest);color:#fff;border-radius:8px;padding:14px 18px;text-align:center;min-width:86px}
+.ev .date b{font-family:'Libre Baskerville';font-size:1.6rem;display:block;line-height:1}
+.ev .date span{font-size:.72rem;letter-spacing:2px;text-transform:uppercase}
+.ev h3{color:var(--forest);font-size:1.15rem}
+.ev p{color:#5a665c;font-size:.9rem}
+/* TESTI */
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tbox{background:#fffdf7;border:1px solid #e3d7bd;border-radius:10px;padding:28px}
+.tbox .stars{color:var(--gold);letter-spacing:2px}
+.tbox p{color:#4c564e;font-style:italic;margin:12px 0;font-size:.93rem}
+.tbox b{color:var(--forest)}.tbox span{color:#8a948c;font-size:.82rem}
+/* CONTACT */
+.contact{background:var(--forest);color:#eef2ea}
+.contact .sec-head h2{color:#fff}
+.contact .sec-head p{color:#c9d4c5}
+.cc{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.cinfo p{margin:12px 0;color:#c9d4c5}
+.cinfo b{color:#fff}
+.cinfo a{color:var(--gold);text-decoration:none;font-weight:700}
+.cbox{background:#173b2c;border:1px solid rgba(200,162,78,.35);border-radius:12px;padding:32px}
+.cbox input,.cbox select{width:100%;background:#102a20;border:1px solid rgba(200,162,78,.35);color:#f2ecdc;padding:13px;margin-bottom:12px;border-radius:6px;font-family:inherit}
+.cbox button{width:100%;background:var(--gold);border-color:var(--gold);color:#1e2a22}
+.cbox button:hover{background:#fff;border-color:#fff}
+footer{background:#122b1f;color:#8fa392;padding:32px 0;text-align:center;font-size:.88rem}
+footer .badge{margin-top:10px;color:#5f7268;font-size:.8rem}
+.reveal{opacity:0;transform:translateY(24px);transition:.6s}
+.reveal.on{opacity:1;transform:none}
+@media(max-width:900px){
+  .shelves,.bgrid{grid-template-columns:1fr 1fr}
+  .cgrid2,.tgrid,.cc{grid-template-columns:1fr}
+  .nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);flex-direction:column;padding:18px 24px;gap:16px;border-bottom:2px solid var(--forest)}
+  .nav-links.open{display:flex}.burger{display:block}
+}
+@media(max-width:560px){.shelves,.bgrid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav><div class="container nav-in">
+  <div class="logo">Chapter <span>&</span> Verse</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#shelves">Shelves</a></li><li><a href="#best">Bestsellers</a></li>
+    <li><a href="#clubs">Clubs</a></li><li><a href="#events">Events</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="btn" href="https://wa.me/917060398511?text=Hi!%20I%20want%20to%20order%20a%20book." target="_blank">Order a Book</a>
+  <button class="burger" id="burger" aria-label="Menu">☰</button>
+</div></nav>
+
+<header class="hero">
+  <div class="over">Independent Bookstore • Sector 50, Noida</div>
+  <h1>Find the book<br>you didn't know <em>you needed.</em></h1>
+  <p>"A reader lives a thousand lives before he dies. The man who never reads lives only one." — every shelf here is hand-picked by people who read.</p>
+  <div class="hero-cta">
+    <a class="btn" href="#best">Browse Bestsellers</a>
+    <a class="btn btn-o" href="#clubs">Join a Reading Club</a>
+  </div>
+  <div class="shelf-deco"><span>📕</span><span>📗</span><span>📘</span><span>📙</span><span>📔</span></div>
+</header>
+
+<section id="shelves"><div class="container">
+  <div class="sec-head reveal"><div class="over">Curated Shelves</div><h2>Shelves with a Point of View</h2><p>No algorithmic bestseller dumps. Our booksellers read everything they recommend.</p></div>
+  <div class="shelves">
+    <div class="shelf reveal"><div class="e">🇮🇳</div><h3>Indian Voices</h3><p>Contemporary Indian fiction & non-fiction, from debut novels to Sahitya Akademi winners.</p></div>
+    <div class="shelf reveal"><div class="e">🌍</div><h3>World Literature</h3><p>Translations and modern classics — Murakami to Marquez, hand-annotated by staff.</p></div>
+    <div class="shelf reveal"><div class="e">🧒</div><h3>Little Readers</h3><p>Picture books to YA, plus a weekend storytelling corner for ages 4–12.</p></div>
+    <div class="shelf reveal"><div class="e">💡</div><h3>Ideas & Business</h3><p>Startup playbooks, biographies and big-idea books for Noida's builders.</p></div>
+  </div>
+</div></section>
+
+<section id="best" class="best"><div class="container">
+  <div class="sec-head reveal"><div class="over" style="color:var(--gold)">Staff Picks</div><h2>This Month's Bestsellers</h2><p>Flat 15% off on all staff picks. Free home delivery in Noida on orders above ₹499.</p></div>
+  <div class="bgrid">
+    <div class="book reveal"><div class="bcover" style="background:linear-gradient(135deg,#8a4b2f,#c97b4a)"><span class="spine"></span>📖</div><div class="bbody"><h3>The Palace of Illusions</h3><div class="au">Chitra Banerjee Divakaruni</div><div class="prow"><div class="price">₹340 <s>₹399</s></div><a class="ord" href="https://wa.me/917060398511?text=I%20want%20to%20order%20'The%20Palace%20of%20Illusions'%20(%E2%82%B9340)">Order →</a></div></div></div>
+    <div class="book reveal"><div class="bcover" style="background:linear-gradient(135deg,#2f5d8a,#5a93c9)"><span class="spine"></span>📖</div><div class="bbody"><h3>Atomic Habits</h3><div class="au">James Clear</div><div class="prow"><div class="price">₹765 <s>₹899</s></div><a class="ord" href="https://wa.me/917060398511?text=I%20want%20to%20order%20'Atomic%20Habits'%20(%E2%82%B9765)">Order →</a></div></div></div>
+    <div class="book reveal"><div class="bcover" style="background:linear-gradient(135deg,#4a6b3a,#7ba45e)"><span class="spine"></span>📖</div><div class="bbody"><h3>The God of Small Things</h3><div class="au">Arundhati Roy</div><div class="prow"><div class="price">₹425 <s>₹499</s></div><a class="ord" href="https://wa.me/917060398511?text=I%20want%20to%20order%20'The%20God%20of%20Small%20Things'%20(%E2%82%B9425)">Order →</a></div></div></div>
+    <div class="book reveal"><div class="bcover" style="background:linear-gradient(135deg,#6b3a5e,#a45e8f)"><span class="spine"></span>📖</div><div class="bbody"><h3>Kafka on the Shore</h3><div class="au">Haruki Murakami</div><div class="prow"><div class="price">₹510 <s>₹599</s></div><a class="ord" href="https://wa.me/917060398511?text=I%20want%20to%20order%20'Kafka%20on%20the%20Shore'%20(%E2%82%B9510)">Order →</a></div></div></div>
+  </div>
+</div></section>
+
+<section id="clubs"><div class="container">
+  <div class="sec-head reveal"><div class="over">Reading Clubs</div><h2>Read Together</h2><p>Monthly clubs hosted in-store with chai & spirited debate. First session free for newcomers.</p></div>
+  <div class="cgrid2">
+    <div class="club reveal"><div class="when">1st Sunday • 11 AM</div><h3>Fiction Circle</h3><p>One novel a month, from literary fiction to page-turning thrillers. October pick: <i>The Midnight Library</i>.</p><div class="fee">₹299/month • includes chai</div></div>
+    <div class="club reveal"><div class="when">3rd Saturday • 4 PM</div><h3>Non-Fiction Forum</h3><p>History, science, economics & ideas. October pick: <i>Sapiens</i> — the debate never ends.</p><div class="fee">₹299/month • includes chai</div></div>
+    <div class="club reveal"><div class="when">Every Sunday • 10 AM</div><h3>Little Verses (Kids)</h3><p>Storytelling, drawing & reading games for ages 4–12. Parents welcome.</p><div class="fee">₹499/month • materials included</div></div>
+  </div>
+  <div style="text-align:center;margin-top:32px"><a class="btn" href="https://wa.me/917060398511?text=Hi!%20I%20want%20to%20join%20a%20reading%20club." target="_blank">Join a Club on WhatsApp</a></div>
+</div></section>
+
+<section id="events" class="events"><div class="container">
+  <div class="sec-head reveal"><div class="over">Upcoming</div><h2>Author Evenings & Events</h2></div>
+  <div class="ev reveal"><div class="date"><b>24</b><span>Oct</span></div><div><h3>Meet the Author: An Evening with a Debut Novelist</h3><p>Reading + Q&A + signed copies. Free entry, RSVP on WhatsApp. 6:30 PM.</p></div></div>
+  <div class="ev reveal"><div class="date"><b>02</b><span>Nov</span></div><div><h3>Poetry Open Mic Night</h3><p>Hindi & English. 15 slots, first come first served. Listeners free. 6:00 PM.</p></div></div>
+  <div class="ev reveal"><div class="date"><b>09</b><span>Nov</span></div><div><h3>Children's Storytelling Sunday</h3><p>Panchatantra tales with puppets. Ages 4–9. ₹199 per child. 10:30 AM.</p></div></div>
+</div></section>
+
+<section id="love"><div class="container">
+  <div class="sec-head reveal"><div class="over">Reader Love</div><h2>What Noida Reads & Says</h2></div>
+  <div class="tgrid">
+    <div class="tbox reveal"><div class="stars">★★★★★</div><p>"Asked for 'something like Murakami but Indian' and the bookseller nailed it in 30 seconds. This is why indie bookstores matter."</p><b>Aditi Sharma</b><br><span>Sector 50, Noida</span></div>
+    <div class="tbox reveal"><div class="stars">★★★★★</div><p>"The Fiction Circle got me reading 12 books this year after a decade-long slump. The chai helps. The people help more."</p><b>Rahul Bansal</b><br><span>Sector 62, Noida</span></div>
+    <div class="tbox reveal"><div class="stars">★★★★★</div><p>"Ordered 8 books on WhatsApp at 9 PM, delivered next morning with a handwritten note. My kids fight over the storytelling Sundays."</p><b>Pooja Reddy</b><br><span>Sector 137, Noida</span></div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="container">
+  <div class="sec-head reveal"><div class="over" style="color:var(--gold)">Visit Us</div><h2>Come Browse the Shelves</h2><p>Filter coffee's on us while you browse. Dogs welcome.</p></div>
+  <div class="cc">
+    <div class="cinfo reveal">
+      <p><b>📍 Store Address</b><br>Chapter & Verse, Shop 14, Ground Floor,<br>Central Market, Sector 50, Noida 201301</p>
+      <p><b>🕐 Timings</b><br>Mon–Sun: 10:00 AM – 9:00 PM</p>
+      <p><b>📞 Phone</b><br><a href="tel:+919818745210">+91 98187 45210</a></p>
+      <div style="display:flex;gap:12px;margin-top:20px;flex-wrap:wrap">
+        <a class="btn" href="tel:+919818745210" style="background:var(--gold);border-color:var(--gold);color:#1e2a22">Call Store</a>
+        <a class="btn btn-o" href="https://wa.me/917060398511?text=Hi%20Chapter%20%26%20Verse!" target="_blank" style="border-color:var(--gold);color:var(--gold)">WhatsApp</a>
+      </div>
+    </div>
+    <div class="cbox reveal">
+      <input type="text" id="fName" placeholder="Your name">
+      <input type="tel" id="fPhone" placeholder="Phone number">
+      <select id="fNeed"><option>I want to…</option><option>Order a book</option><option>Join a reading club</option><option>RSVP for an event</option><option>Sell / donate books</option></select>
+      <button class="btn" onclick="askCb()">Request Callback</button>
+      <p id="fMsg" style="margin-top:10px;color:var(--gold);font-weight:700"></p>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="container">
+  © 2026 Chapter & Verse • Sector 50, Noida • Read dangerously.
+  <div class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</div>
+</div></footer>
+
+<script>
+document.getElementById('burger').addEventListener('click',function(){document.getElementById('navLinks').classList.toggle('open')});
+document.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('navLinks').classList.remove('open')})});
+function askCb(){
+  var n=document.getElementById('fName').value.trim(),p=document.getElementById('fPhone').value.trim();
+  var m=document.getElementById('fMsg');
+  if(!n||!p){m.textContent='Please enter your name and phone number.';return;}
+  m.textContent='Happy reading, '+n+'! We\u2019ll call you back within a few hours. 📚';
+}
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>

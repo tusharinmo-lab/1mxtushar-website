@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YatraWheels Rentals — Self-Drive Car Rental in Noida | Book in 2 Minutes</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--steel:#1e6091;--steel-d:#134a73;--sky:#e8f1f8;--ink:#1a2430;--yel:#ffc300}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+nav{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 2px 14px rgba(30,96,145,.12);display:flex;align-items:center;justify-content:space-between;padding:14px 5%}
+.logo{font-weight:800;font-size:1.35rem;color:var(--steel)}
+.logo span{color:#f4a300}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:.93rem}
+nav a:hover{color:var(--steel)}
+.btn{display:inline-block;background:var(--steel);color:#fff;padding:13px 30px;border-radius:8px;text-decoration:none;font-weight:700;border:none;cursor:pointer;transition:.25s}
+.btn:hover{background:var(--steel-d);transform:translateY(-2px)}
+.btn-y{background:var(--yel);color:#1a1a1a}
+.hero{display:flex;align-items:center;gap:44px;padding:70px 5%;background:linear-gradient(120deg,#fff 55%,var(--sky) 100%)}
+.hero-txt{flex:1}
+.hero-txt .tag{display:inline-block;background:#d9ecf9;color:var(--steel-d);padding:7px 18px;border-radius:20px;font-size:.82rem;font-weight:800;letter-spacing:1px;margin-bottom:16px}
+.hero-txt h1{font-size:2.9rem;font-weight:800;line-height:1.18}
+.hero-txt h1 span{color:var(--steel)}
+.hero-txt p{margin:18px 0 26px;color:#55636f;max-width:480px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-feats{display:flex;gap:26px;margin-top:28px;flex-wrap:wrap;color:#55636f;font-size:.92rem}
+.hero-feats b{color:var(--steel)}
+.hero-art{flex:1;min-width:280px}
+.car{height:330px;border-radius:22px;background:linear-gradient(150deg,#2a7ab5,#134a73);display:flex;align-items:center;justify-content:center;font-size:8.5rem;position:relative;overflow:hidden;box-shadow:0 24px 60px rgba(30,96,145,.3)}
+.car::before{content:'';position:absolute;bottom:44px;left:10%;right:10%;height:14px;background:rgba(0,0,0,.25);border-radius:50%;filter:blur(6px)}
+.car::after{content:'ZERO DEPOSIT • UNLIMITED KM PLANS';position:absolute;bottom:20px;background:var(--yel);color:#1a1a1a;font-weight:800;font-size:.78rem;letter-spacing:1px;padding:8px 20px;border-radius:20px}
+section{padding:76px 5%}
+h2.sec{font-size:2.1rem;font-weight:800;text-align:center}
+p.sub{text-align:center;color:#777;margin:10px auto 42px;max-width:640px}
+.fleet{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;max-width:1150px;margin:0 auto}
+.fcar{border:2px solid #e3edf4;border-radius:16px;overflow:hidden;transition:.25s;background:#fff}
+.fcar:hover{border-color:var(--steel);transform:translateY(-5px);box-shadow:0 16px 40px rgba(30,96,145,.15)}
+.fcar .img{height:170px;display:flex;align-items:center;justify-content:center;font-size:4.2rem;background:linear-gradient(150deg,var(--sky),#cfe2f2)}
+.fcar .bd{padding:22px}
+.fcar .bd h3{font-size:1.2rem}
+.fcar .bd .meta{color:#777;font-size:.86rem;margin:6px 0 12px}
+.fcar .bd .specs{display:flex;gap:12px;font-size:.85rem;color:#55636f;margin-bottom:14px;flex-wrap:wrap}
+.fcar .bd .pr{display:flex;justify-content:space-between;align-items:center}
+.fcar .bd .pr strong{font-size:1.35rem;color:var(--steel)}
+.fcar .bd .pr a{background:var(--steel);color:#fff;text-decoration:none;padding:9px 20px;border-radius:8px;font-weight:700;font-size:.88rem}
+.book{background:var(--steel-d);color:#e3eef7}
+.book h2{color:#fff}
+.bwrap{max-width:720px;margin:0 auto;background:#fff;color:var(--ink);border-radius:18px;padding:38px;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.bwrap .row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.bwrap label{font-size:.82rem;font-weight:700;color:#55636f;display:block;margin-bottom:6px}
+.bwrap select,.bwrap input{width:100%;padding:13px 14px;border:2px solid #e3edf4;border-radius:8px;font-family:inherit;font-size:1rem}
+.bwrap select:focus,.bwrap input:focus{border-color:var(--steel);outline:none}
+.tot{background:var(--sky);border-radius:12px;padding:20px;text-align:center;margin:18px 0}
+.tot .amt{font-size:2rem;font-weight:800;color:var(--steel)}
+.why{background:var(--sky)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;max-width:1100px;margin:0 auto}
+.w{background:#fff;border-radius:14px;padding:28px;text-align:center}
+.w .ic{font-size:2.2rem}.w h3{margin:10px 0 6px}.w p{color:#666;font-size:.93rem}
+.testis{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;max-width:1100px;margin:0 auto}
+.testi{background:#fff;border:1px solid #e3edf4;border-radius:14px;padding:26px;border-top:4px solid var(--steel)}
+.testi .stars{color:#f4a300;letter-spacing:3px}
+.testi p{margin:12px 0;color:#4a5560;font-size:.95rem}
+.testi strong{display:block}.testi small{color:#888}
+.contact{background:var(--ink);color:#dfe8f0;text-align:center}
+.contact h2{color:#fff}
+.cbtns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.cbtns .btn-w{background:#25d366}
+.cbtns .btn-o{background:transparent;border:2px solid #fff}
+footer{background:#0d141c;color:#7d8fa1;text-align:center;padding:26px;font-size:.9rem}
+footer .badge{display:inline-block;margin-top:8px;background:rgba(255,255,255,.07);padding:6px 18px;border-radius:20px;font-size:.8rem}
+#bok{margin-top:14px;font-weight:700;color:var(--steel);text-align:center;display:none}
+@media(max-width:820px){.hero{flex-direction:column}.hero-txt h1{font-size:2.1rem}.car{width:100%;height:270px}nav ul{display:none}.bwrap .row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">🚗 Yatra<span>Wheels</span></div>
+<ul><li><a href="#fleet">Fleet</a></li><li><a href="#book">Book Now</a></li><li><a href="#why">Why Us</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li></ul>
+<a class="btn" href="#book">Instant Booking</a>
+</nav>
+
+<header class="hero">
+<div class="hero-txt">
+<span class="tag">SELF-DRIVE CAR RENTAL • NOIDA</span>
+<h1>Your car, your keys, <span>zero deposit</span> drama</h1>
+<p>Sanitized self-drive cars delivered to your doorstep in Noida & Delhi — hourly, daily or monthly plans with 24×7 roadside assistance.</p>
+<div class="hero-cta">
+<a class="btn" href="#book">Book in 2 Minutes</a>
+<a class="btn btn-y" href="#fleet">View Fleet</a>
+</div>
+<div class="hero-feats">
+<div>✅ <b>No security deposit</b></div>
+<div>✅ <b>Free cancellation</b> till 6 hrs before</div>
+<div>✅ <b>24×7</b> roadside assistance</div>
+</div>
+</div>
+<div class="hero-art"><div class="car">🚙</div></div>
+</header>
+
+<section id="fleet">
+<h2 class="sec">Our Fleet</h2>
+<p class="sub">2023–2025 models • Serviced every 5,000 km • Deep-cleaned after every trip</p>
+<div class="fleet">
+<div class="fcar"><div class="img">🚗</div><div class="bd"><h3>Maruti Swift</h3><div class="meta">Hatchback • Petrol • Manual</div><div class="specs"><span>👥 5 seats</span><span>🧳 2 bags</span><span>⛽ 22 km/l</span></div><div class="pr"><strong>₹1,499<small style="font-size:.8rem;color:#777">/day</small></strong><a href="#book" data-car="Maruti Swift">Book →</a></div></div></div>
+<div class="fcar"><div class="img">🚙</div><div class="bd"><h3>Hyundai Creta</h3><div class="meta">SUV • Diesel • Automatic</div><div class="specs"><span>👥 5 seats</span><span>🧳 4 bags</span><span>⛽ 18 km/l</span></div><div class="pr"><strong>₹2,999<small style="font-size:.8rem;color:#777">/day</small></strong><a href="#book" data-car="Hyundai Creta">Book →</a></div></div></div>
+<div class="fcar"><div class="img">🚐</div><div class="bd"><h3>Toyota Innova Crysta</h3><div class="meta">MUV • Diesel • Automatic</div><div class="specs"><span>👥 7 seats</span><span>🧳 6 bags</span><span>⛽ 14 km/l</span></div><div class="pr"><strong>₹4,499<small style="font-size:.8rem;color:#777">/day</small></strong><a href="#book" data-car="Toyota Innova Crysta">Book →</a></div></div></div>
+<div class="fcar"><div class="img">🏎️</div><div class="bd"><h3>Honda City</h3><div class="meta">Sedan • Petrol • Automatic</div><div class="specs"><span>👥 5 seats</span><span>🧳 3 bags</span><span>⛽ 19 km/l</span></div><div class="pr"><strong>₹2,199<small style="font-size:.8rem;color:#777">/day</small></strong><a href="#book" data-car="Honda City">Book →</a></div></div></div>
+</div>
+</section>
+
+<section id="book" class="book">
+<h2 class="sec">Instant Booking</h2>
+<p class="sub" style="color:#a9c4d8">Pick car & dates — see the total instantly, confirm on WhatsApp</p>
+<div class="bwrap">
+<div class="row">
+<div><label>CAR</label><select id="car"><option value="1499">Maruti Swift — ₹1,499/day</option><option value="2199">Honda City — ₹2,199/day</option><option value="2999" selected>Hyundai Creta — ₹2,999/day</option><option value="4499">Toyota Innova Crysta — ₹4,499/day</option></select></div>
+<div><label>PLAN</label><select id="plan"><option value="1">Daily (24 hrs)</option><option value="0.25">Hourly (₹/4 per hr)</option><option value="27">Monthly (10% off)</option></select></div>
+</div>
+<div class="row">
+<div><label>PICKUP DATE & TIME</label><input type="datetime-local" id="pu"></div>
+<div><label>RETURN DATE & TIME</label><input type="datetime-local" id="rt"></div>
+</div>
+<div class="row">
+<div><label>YOUR NAME</label><input id="nm" placeholder="Full name"></div>
+<div><label>MOBILE</label><input id="ph" pattern="[0-9+ ]{10,15}" placeholder="WhatsApp number"></div>
+</div>
+<div class="tot"><div style="font-size:.85rem;color:#55636f">ESTIMATED TOTAL</div><div class="amt" id="amt">₹0</div><div style="font-size:.8rem;color:#777">Fuel extra • Toll & state tax as applicable</div></div>
+<button class="btn" style="width:100%" onclick="confirm()">Confirm Booking on WhatsApp →</button>
+<div id="bok">Opening WhatsApp with your booking details…</div>
+</div>
+</section>
+
+<section id="why" class="why">
+<h2 class="sec">Why Noida Chooses YatraWheels</h2>
+<p class="sub">Built for people who hate rental fine-print</p>
+<div class="grid">
+<div class="w"><div class="ic">💰</div><h3>Zero Deposit</h3><p>No ₹5,000–10,000 blocked on your card. Just pay the rental.</p></div>
+<div class="w"><div class="ic">🧼</div><h3>Sanitized Every Trip</h3><p>Interior deep-clean + sanitization certificate before each handover.</p></div>
+<div class="w"><div class="ic">🛣️</div><h3>Unlimited KM Plans</h3><p>Delhi–Jaipur–Agra road trips without watching the odometer.</p></div>
+<div class="w"><div class="ic">🆘</div><h3>24×7 Assistance</h3><p>Breakdown anywhere in NCR? Replacement car within 2 hours.</p></div>
+</div>
+</section>
+
+<section id="reviews">
+<h2 class="sec">Rider Reviews</h2>
+<p class="sub">4.8★ from 1,900+ trips</p>
+<div class="testis">
+<div class="testi"><div class="stars">★★★★★</div><p>"Booked a Creta for a Jaipur trip at 11 PM, car reached my Sector 62 home by 7 AM. Spotless car, full tank."</p><strong>Vikas Yadav</strong><small>Sector 62, Noida</small></div>
+<div class="testi"><div class="stars">★★★★★</div><p>"No deposit is a game-changer. Had a tyre puncture near Agra — replacement car arranged in 90 minutes."</p><strong>Farhan Qureshi</strong><small>Sector 137, Noida</small></div>
+<div class="testi"><div class="stars">★★★★★</div><p>"Took the Innova for a family wedding in Lucknow. Driver-quality car, self-drive freedom. Highly recommended."</p><strong>Deepak Srivastava</strong><small>Sector 18, Noida</small></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="sec">Need Help? We're on the Road 24×7</h2>
+<p>Hub: Plot 88, Sector 63, Noida • Open all days, 6 AM – 11 PM</p>
+<div class="cbtns">
+<a class="btn btn-w" href="https://wa.me/917060398511?text=Hi%20YatraWheels!%20I%20want%20to%20book%20a%20car." target="_blank">📲 WhatsApp Booking</a>
+<a class="btn btn-o" href="tel:+919205556666">📞 +91 92055 56666</a>
+</div>
+</section>
+
+<footer>
+YatraWheels Rentals • Drive Noida your way
+<div class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</div>
+</footer>
+
+<script>
+const car=document.getElementById('car'),plan=document.getElementById('plan'),pu=document.getElementById('pu'),rt=document.getElementById('rt'),amt=document.getElementById('amt');
+const now=new Date();now.setMinutes(now.getMinutes()-now.getTimezoneOffset());pu.min=now.toISOString().slice(0,16);rt.min=now.toISOString().slice(0,16);
+document.querySelectorAll('[data-car]').forEach(a=>a.addEventListener('click',()=>{[...car.options].forEach(o=>{if(o.text.startsWith(a.dataset.car))car.value=o.value;});calc();}));
+function calc(){const p=new Date(pu.value),r=new Date(rt.value);
+if(!pu.value||!r||r<=p){amt.textContent='₹0';return;}
+const hrs=(r-p)/36e5,rate=+car.value,mult=+plan.value;
+let total;if(mult===0.25){total=Math.ceil(hrs)*rate*0.25;}else if(mult===27){total=Math.ceil(hrs/24)*rate*0.9;}else{total=Math.ceil(hrs/24)*rate;}
+amt.textContent='₹'+Math.round(total).toLocaleString('en-IN');}
+[car,plan,pu,rt].forEach(e=>e.addEventListener('change',calc));
+function confirm(){const n=document.getElementById('nm').value.trim(),ph=document.getElementById('ph').value.trim();
+if(!n||ph.replace(/\D/g,'').length<10||amt.textContent==='₹0'){alert('Please fill name, valid mobile, and valid pickup/return dates.');return;}
+document.getElementById('bok').style.display='block';
+const c=car.options[car.selectedIndex].text;
+window.open('https://wa.me/917060398511?text='+encodeURIComponent('Hi YatraWheels! Booking request:\nCar: '+c+'\nPickup: '+pu.value+'\nReturn: '+rt.value+'\nTotal: '+amt.textContent+'\nName: '+n),'_blank');}
+</script>
+</body>
+</html>

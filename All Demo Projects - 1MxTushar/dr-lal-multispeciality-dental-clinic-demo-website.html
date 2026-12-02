@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Dr Lal Multispeciality Dental & Implant Clinic, Shahdara, Delhi — Dr. Sumit Lal, Dental Surgeon. Implants, root canal, braces, aligners & painless dentistry since 2011." />
+    <link rel="icon" href="data:," />
+    <title>Dr Lal Multispeciality Dental &amp; Implant Clinic — Shahdara, Delhi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,500&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f7fafa;
+        --surface: #ffffff;
+        --surface-2: #eef5f5;
+        --ink: #12262e;
+        --ink-soft: #47606a;
+        --line: #d9e6e6;
+        --teal: #0a5c63;
+        --teal-deep: #063f4a;
+        --navy: #0a2e3d;
+        --aqua: #17a398;
+        --aqua-soft: #dff3f0;
+        --wa: #1faa55;
+        --wa-deep: #128c46;
+        --gold: #c98f1f;
+        --radius: 14px;
+        --shadow: 0 10px 30px rgba(6, 63, 74, .10);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0a151a;
+          --surface: #10222a;
+          --surface-2: #0d1c23;
+          --ink: #e8f2f3;
+          --ink-soft: #a7bfc6;
+          --line: #23404a;
+          --teal: #2bb3a3;
+          --teal-deep: #0d323c;
+          --navy: #081e29;
+          --aqua: #2bb3a3;
+          --aqua-soft: #12333a;
+          --shadow: 0 10px 30px rgba(0,0,0,.35);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Public Sans", system-ui, -apple-system, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.6;
+        font-size: 16px;
+      }
+      h1, h2, h3 { font-family: "Libre Franklin", "Public Sans", sans-serif; line-height: 1.15; margin: 0; }
+      p { margin: 0; }
+      a { color: var(--teal); }
+      img, svg { max-width: 100%; }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- top bar ---------- */
+      .topbar {
+        position: sticky; top: 0; z-index: 50;
+        background: color-mix(in srgb, var(--surface) 92%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .topbar-in { display: flex; align-items: center; gap: 14px; padding: 10px 0; }
+      .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; color: var(--ink); min-width: 0; }
+      .brand-mark {
+        flex: 0 0 auto; width: 40px; height: 40px; border-radius: 10px;
+        background: var(--teal-deep); display: grid; place-items: center;
+      }
+      .brand-name { font-family: "Libre Franklin", sans-serif; font-weight: 800; font-size: 15px; line-height: 1.2; }
+      .brand-sub { font-size: 11.5px; color: var(--ink-soft); letter-spacing: .04em; text-transform: uppercase; }
+      .topnav { margin-left: auto; display: flex; align-items: center; gap: 4px; }
+      .topnav a.navlink {
+        color: var(--ink-soft); text-decoration: none; font-weight: 600; font-size: 14px;
+        padding: 10px 12px; border-radius: 8px; min-height: 40px; display: inline-flex; align-items: center;
+      }
+      .topnav a.navlink:hover { color: var(--teal); background: var(--surface-2); }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+        font-weight: 700; font-size: 15px; text-decoration: none; border: 0; cursor: pointer;
+        padding: 12px 22px; border-radius: 10px; min-height: 48px; transition: transform .15s ease, background .15s ease;
+      }
+      .btn:active { transform: translateY(1px); }
+      .btn-call { background: var(--teal); color: #fff; }
+      .btn-call:hover { background: var(--teal-deep); }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { background: var(--wa-deep); }
+      .btn-ghost { background: transparent; color: var(--teal); border: 1.5px solid var(--teal); }
+      .btn-sm { padding: 9px 16px; min-height: 42px; font-size: 14px; }
+      @media (max-width: 760px) { .topnav a.navlink { display: none; } }
+
+      /* ---------- hero ---------- */
+      .hero {
+        background: linear-gradient(160deg, var(--navy) 0%, var(--teal-deep) 58%, var(--teal) 130%);
+        color: #eaf6f5; position: relative; overflow: hidden;
+      }
+      .hero-grid-bg {
+        position: absolute; inset: 0; opacity: .14; pointer-events: none;
+        background-image: radial-gradient(circle at 1px 1px, #bfe8e2 1px, transparent 0);
+        background-size: 26px 26px;
+      }
+      .hero-in { position: relative; display: grid; grid-template-columns: 1.25fr .9fr; gap: 44px; padding: 64px 0 56px; align-items: center; }
+      .hero .kicker {
+        display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700;
+        letter-spacing: .06em; text-transform: uppercase; color: #9fe3da;
+        border: 1px solid rgba(159,227,218,.4); padding: 6px 13px; border-radius: 999px;
+      }
+      .hero h1 { font-size: clamp(30px, 4.6vw, 46px); font-weight: 800; color: #fff; margin: 20px 0 14px; }
+      .hero h1 .thin { display: block; font-size: .52em; font-weight: 600; color: #bfe8e2; letter-spacing: .01em; margin-top: 8px; }
+      .hero .tagline { font-size: clamp(16px, 2vw, 19px); color: #d7efec; max-width: 34em; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 26px; }
+      .hero .btn-call { background: #fff; color: var(--teal-deep); }
+      .hero .btn-call:hover { background: #e6f4f2; }
+      .hero-facts { display: flex; flex-wrap: wrap; gap: 10px 26px; font-size: 14px; color: #cfe9e5; }
+      .hero-facts span { display: inline-flex; align-items: center; gap: 7px; }
+      .hero-facts svg { flex: 0 0 auto; }
+      .hero-card {
+        background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18);
+        border-radius: 18px; padding: 26px; color: #eaf6f5;
+      }
+      .hero-card h2 { font-size: 19px; color: #fff; margin-bottom: 6px; }
+      .hero-card p { font-size: 14.5px; color: #cfe9e5; }
+      .hero-card .row { display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-top: 1px solid rgba(255,255,255,.14); font-size: 14.5px; }
+      .hero-card .row b { color: #fff; font-weight: 700; text-align: right; }
+      .hero-card .note { font-size: 12.5px; color: #a9d5cf; margin-top: 10px; }
+      @media (max-width: 860px) { .hero-in { grid-template-columns: 1fr; padding: 44px 0 40px; gap: 30px; } }
+
+      /* ---------- sections ---------- */
+      section { padding: 64px 0; }
+      section.alt { background: var(--surface-2); }
+      .sec-head { max-width: 640px; margin-bottom: 34px; }
+      .sec-head h2 { font-size: clamp(24px, 3.4vw, 33px); font-weight: 800; color: var(--ink); }
+      .sec-head p { color: var(--ink-soft); margin-top: 10px; font-size: 16.5px; }
+      .sec-tag { font-size: 12.5px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--aqua); margin-bottom: 10px; display: block; }
+
+      /* about */
+      .about-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 40px; align-items: start; }
+      @media (max-width: 820px) { .about-grid { grid-template-columns: 1fr; } }
+      .doc-card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 28px; box-shadow: var(--shadow); }
+      .doc-avatar {
+        width: 84px; height: 84px; border-radius: 50%; background: var(--aqua-soft);
+        display: grid; place-items: center; margin-bottom: 16px;
+      }
+      .doc-card h3 { font-size: 22px; }
+      .doc-card .role { color: var(--teal); font-weight: 700; font-size: 14.5px; margin: 4px 0 14px; }
+      .doc-card ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 9px; font-size: 15px; color: var(--ink-soft); }
+      .doc-card ul li { display: flex; gap: 9px; align-items: flex-start; }
+      .doc-card ul svg { flex: 0 0 auto; margin-top: 3px; }
+      .about-copy p { color: var(--ink-soft); font-size: 16.5px; margin-bottom: 16px; }
+      .about-copy p b { color: var(--ink); }
+      .quote {
+        font-family: "Newsreader", Georgia, serif; font-style: italic; font-size: 21px; line-height: 1.45;
+        color: var(--ink); border-left: 3px solid var(--aqua); padding: 4px 0 4px 18px; margin: 22px 0;
+      }
+      .quote small { display: block; font-family: "Public Sans", sans-serif; font-style: normal; font-size: 13.5px; color: var(--ink-soft); margin-top: 8px; }
+      .stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 8px; }
+      .stat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; text-align: center; }
+      .stat b { display: block; font-family: "Libre Franklin", sans-serif; font-size: 24px; color: var(--teal); }
+      .stat span { font-size: 13px; color: var(--ink-soft); }
+      @media (max-width: 480px) { .stat-row { grid-template-columns: 1fr 1fr 1fr; gap: 8px; } .stat b { font-size: 19px; } .stat { padding: 12px 6px; } }
+
+      /* services */
+      .svc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+      .svc {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 22px; display: flex; flex-direction: column; gap: 8px;
+      }
+      .svc .icon {
+        width: 46px; height: 46px; border-radius: 11px; background: var(--aqua-soft);
+        display: grid; place-items: center; margin-bottom: 4px;
+      }
+      .svc h3 { font-size: 17px; }
+      .svc p { font-size: 14.5px; color: var(--ink-soft); flex: 1; }
+      .svc .price { font-size: 14px; color: var(--ink-soft); border-top: 1px dashed var(--line); padding-top: 10px; }
+      .svc .price b { color: var(--teal); font-size: 16px; }
+      .price-note { margin-top: 20px; font-size: 13.5px; color: var(--ink-soft); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; }
+
+      /* why */
+      .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+      .why { background: var(--teal-deep); color: #e6f4f2; border-radius: var(--radius); padding: 24px; }
+      @media (prefers-color-scheme: dark) { .why { background: var(--surface); border: 1px solid var(--line); color: var(--ink); } }
+      .why .icon { width: 44px; height: 44px; border-radius: 10px; background: rgba(255,255,255,.12); display: grid; place-items: center; margin-bottom: 14px; }
+      @media (prefers-color-scheme: dark) { .why .icon { background: var(--aqua-soft); } }
+      .why h3 { font-size: 17px; margin-bottom: 7px; }
+      .why p { font-size: 14.5px; opacity: .88; }
+
+      /* steps */
+      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; counter-reset: step; }
+      @media (max-width: 760px) { .steps { grid-template-columns: 1fr; } }
+      .step { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; position: relative; }
+      .step .num {
+        font-family: "Libre Franklin", sans-serif; font-weight: 800; font-size: 15px; color: #fff;
+        background: var(--teal); width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 14px;
+      }
+      .step h3 { font-size: 17px; margin-bottom: 7px; }
+      .step p { font-size: 14.5px; color: var(--ink-soft); }
+
+      /* gallery */
+      .gal-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+      .gal { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: var(--surface); }
+      .gal figure { margin: 0; }
+      .gal svg { display: block; width: 100%; height: auto; }
+      .gal figcaption { padding: 13px 16px; font-size: 14px; font-weight: 600; }
+      .gal figcaption span { display: block; font-weight: 400; color: var(--ink-soft); font-size: 13px; margin-top: 2px; }
+
+      /* testimonials */
+      .demo-flag {
+        display: inline-flex; align-items: center; gap: 8px; background: #fdf3dd; color: #7a5410;
+        border: 1px solid #ecd9a8; font-size: 13px; font-weight: 700; padding: 7px 14px; border-radius: 999px; margin-bottom: 22px;
+      }
+      @media (prefers-color-scheme: dark) { .demo-flag { background: #2c2410; color: #e8c97a; border-color: #57471d; } }
+      .tst-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+      .tst { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+      .tst .stars { color: var(--gold); letter-spacing: 3px; font-size: 15px; margin-bottom: 10px; }
+      .tst p { font-size: 15px; color: var(--ink-soft); }
+      .tst .who { margin-top: 14px; font-size: 14px; font-weight: 700; color: var(--ink); }
+      .tst .who span { display: block; font-weight: 400; color: var(--ink-soft); font-size: 13px; }
+
+      /* book */
+      .book-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+      @media (max-width: 820px) { .book-grid { grid-template-columns: 1fr; } }
+      .book-form { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 26px; box-shadow: var(--shadow); display: grid; gap: 14px; }
+      .book-form label { font-size: 13.5px; font-weight: 700; display: grid; gap: 6px; }
+      .book-form input, .book-form select {
+        font: inherit; font-size: 15px; font-weight: 400; padding: 11px 13px; min-height: 46px;
+        border: 1px solid var(--line); border-radius: 9px; background: var(--bg); color: var(--ink); width: 100%;
+      }
+      .book-form input:focus, .book-form select:focus { outline: 2px solid var(--aqua); outline-offset: 1px; }
+      .visit-card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 26px; }
+      .visit-card h3 { font-size: 19px; margin-bottom: 14px; }
+      .visit-row { display: flex; gap: 12px; padding: 11px 0; border-top: 1px solid var(--line); font-size: 15px; align-items: flex-start; }
+      .visit-row:first-of-type { border-top: 0; }
+      .visit-row svg { flex: 0 0 auto; margin-top: 2px; }
+      .visit-row b { display: block; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-soft); margin-bottom: 2px; }
+      .visit-row a { font-weight: 600; }
+      .indicative { font-size: 12px; font-weight: 700; color: #7a5410; background: #fdf3dd; border-radius: 5px; padding: 2px 7px; margin-left: 6px; vertical-align: 1px; }
+      @media (prefers-color-scheme: dark) { .indicative { background: #2c2410; color: #e8c97a; } }
+      .visit-ctas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+
+      footer { background: var(--navy); color: #bcd6d2; padding: 34px 0 96px; }
+      @media (min-width: 761px) { footer { padding-bottom: 34px; } }
+      footer .f-in { display: flex; flex-wrap: wrap; gap: 14px 30px; align-items: center; justify-content: space-between; }
+      footer .f-name { color: #fff; font-family: "Libre Franklin", sans-serif; font-weight: 700; font-size: 16px; }
+      footer p { font-size: 13.5px; }
+      footer .badge { font-size: 13.5px; color: #9fe3da; font-weight: 600; }
+
+      /* sticky mobile call bar */
+      .callbar {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: none;
+        background: var(--surface); border-top: 1px solid var(--line); padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+        gap: 10px;
+      }
+      .callbar a { flex: 1; }
+      @media (max-width: 760px) { .callbar { display: flex; } }
+
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ======= Top bar ======= -->
+    <div class="topbar">
+      <div class="wrap topbar-in">
+        <a class="brand" href="#top" aria-label="Dr Lal Multispeciality Dental and Implant Clinic — home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3C9.5 3 8.6 4.4 6.6 4.4 4.4 4.4 3 6 3 8.3c0 3.4 1.7 4.4 2.3 7 .4 1.8.7 5.7 2.4 5.7 1.5 0 1.3-3.6 4.3-3.6s2.8 3.6 4.3 3.6c1.7 0 2-3.9 2.4-5.7.6-2.6 2.3-3.6 2.3-7C21 6 19.6 4.4 17.4 4.4 15.4 4.4 14.5 3 12 3Z" fill="#fff"/></svg>
+          </span>
+          <span>
+            <span class="brand-name">Dr Lal Dental &amp; Implant Clinic</span><br />
+            <span class="brand-sub">Shahdara · Delhi</span>
+          </span>
+        </a>
+        <nav class="topnav" aria-label="Page sections">
+          <a class="navlink" href="#about">About</a>
+          <a class="navlink" href="#services">Services</a>
+          <a class="navlink" href="#visit">Visit Us</a>
+          <a class="btn btn-call btn-sm" href="tel:+919999622100">Call +91 99996 22100</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- ======= Hero ======= -->
+    <header class="hero" id="top">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="wrap hero-in">
+        <div>
+          <span class="kicker">Multispeciality Dental Care · Since 2011</span>
+          <h1>Dr Lal Multispeciality Dental &amp; Implant Clinic
+            <span class="thin">Complete, painless dental care for the whole family — in Ram Nagar, Shahdara.</span>
+          </h1>
+          <p class="tagline">From routine check-ups and painless root canals to implants, braces and complete smile makeovers — modern dentistry with digital X-ray, OPG and an intraoral 3D scanner, all under one roof.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-call" href="tel:+919999622100">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="currentColor"/></svg>
+              Call +91 99996 22100
+            </a>
+            <a class="btn btn-wa" href="https://wa.me/919999622100" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+              WhatsApp Us
+            </a>
+          </div>
+          <div class="hero-facts">
+            <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11Z" stroke="#9fe3da" stroke-width="2"/><circle cx="12" cy="10" r="2.6" fill="#9fe3da"/></svg> Mandoli Road, Shahdara</span>
+            <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#9fe3da" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> CGHS · DGEHS · MCD Empanelled</span>
+            <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#9fe3da" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Painless Dentistry</span>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Clinic at a glance">
+          <h2>Clinic at a glance</h2>
+          <p>Everything you need to know before your first visit.</p>
+          <div class="row"><span>Lead dentist</span><b>Dr. Sumit Lal</b></div>
+          <div class="row"><span>Serving since</span><b>2011</b></div>
+          <div class="row"><span>Empanelment</span><b>CGHS / DGEHS / MCD</b></div>
+          <div class="row"><span>Technology</span><b>OPG · Intraoral 3D Scanner</b></div>
+          <div class="row"><span>Mon–Sat</span><b>10 AM – 8 PM*</b></div>
+          <p class="note">*Timings are indicative — please call or WhatsApp to confirm before visiting.</p>
+        </aside>
+      </div>
+    </header>
+
+    <!-- ======= About ======= -->
+    <section id="about">
+      <div class="wrap">
+        <div class="about-grid">
+          <div class="doc-card reveal">
+            <div class="doc-avatar" aria-hidden="true">
+              <svg width="46" height="46" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" fill="#0a5c63"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5" fill="#0a5c63" opacity=".55"/></svg>
+            </div>
+            <h3>Dr. Sumit Lal</h3>
+            <p class="role">Dental Surgeon · Founder</p>
+            <ul>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#17a398" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Practising in Shahdara since 2011</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#17a398" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Implants, root canals &amp; full-mouth rehabilitation</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#17a398" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Digital workflow — OPG X-ray &amp; intraoral 3D scanning</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#17a398" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Gentle, painless-first approach for anxious patients &amp; kids</li>
+            </ul>
+          </div>
+          <div class="about-copy reveal">
+            <span class="sec-tag">Meet Your Dentist</span>
+            <h2 style="font-size:clamp(24px,3.4vw,33px);font-weight:800;margin-bottom:16px;">A neighbourhood clinic, built on trust since 2011</h2>
+            <p>Dr Lal Multispeciality Dental &amp; Implant Clinic has been caring for families across <b>Shahdara, Ram Nagar and East Delhi</b> for over a decade. What began as a single-chair practice is today a full multispeciality clinic — implants, orthodontics, cosmetic dentistry and kids' dentistry, all in one place.</p>
+            <p>The clinic is <b>empanelled with CGHS, DGEHS and MCD</b>, so government employees and pensioners can get treated with the paperwork handled smoothly. In-house <b>digital X-ray / OPG</b> and an <b>intraoral 3D scanner</b> mean no running to outside labs — diagnosis and treatment planning happen in a single visit, with comfortable, impression-free digital scans.</p>
+            <blockquote class="quote">
+              "Most dental fear comes from not knowing what will happen. We explain every step, show you your own scans, and treat only what is truly needed."
+              <small>— Dr. Sumit Lal, Dental Surgeon</small>
+            </blockquote>
+            <div class="stat-row">
+              <div class="stat"><b>2011</b><span>Clinic established</span></div>
+              <div class="stat"><b>10+</b><span>Speciality services</span></div>
+              <div class="stat"><b>3</b><span>Govt. panels — CGHS, DGEHS, MCD</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Services ======= -->
+    <section class="alt" id="services">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-tag">Our Services</span>
+          <h2>Treatments for every tooth, every age</h2>
+          <p>Transparent, honest dentistry. The prices below are indicative "starting at" figures to help you plan — your exact estimate is confirmed after examination, before treatment begins.</p>
+        </div>
+        <div class="svc-grid">
+          <article class="svc reveal">
+            <span class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3C9.5 3 8.6 4.4 6.6 4.4 4.4 4.4 3 6 3 8.3c0 3.4 1.7 4.4 2.3 7 .4 1.8.7 5.7 2.4 5.7 1.5 0 1.3-3.6 4.3-3.6s2.8 3.6 4.3 3.6c1.7 0 2-3.9 2.4-5.7.6-2.6 2.3-3.6 2.3-7C21 6 19.6 4.4 17.4 4.4 15.4 4.4 14.5 3 12 3Z" stroke="#0a5c63" stroke-width="1.8"/></svg></span>
+            <h3>General Dentistry</h3>
+            <p>Check-ups, ultrasonic cleaning &amp; polishing, tooth-coloured fillings and preventive care to keep small problems small.</p>
+            <p class="price">Starting at <b>₹500</b></p>
+          </article>
+          <article class="svc reveal">
+            <span class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v6M8 21c0-4 1-7 4-9 3 2 4 5 4 9M6 21c.5-3 1.5-5.5 3-7.5M18 21c-.5-3-1.5-5.5-3-7.5" stroke="#0a5c63" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <h3>Root Canal Treatment</h3>
+            <p>Single-visit, rotary RCT with digital X-ray guidance — designed to save your natural tooth, comfortably and painlessly.</p>
+            <p class="price">Starting at <b>₹4,500</b></p>
+          </article>
+          <article class="svc reveal">
+            <span class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 3h8l-1 5H9L8 3ZM9.5 8h5l-.6 3h-3.8L9.5 8ZM10.4 11h3.2l-.5 3h-2.2l-.5-3ZM10.9 14h2.2l-1.1 7-1.1-7Z" stroke="#0a5c63" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+            <h3>Dental Implants</h3>
+            <p>Permanent, natural-feeling replacements for missing teeth — planned digitally with 3D scans for precise placement.</p>
+            <p class="price">Starting at <b>₹20,000</b></p>
+          </article>
+          <article class="svc reveal">
+            <span class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 10c2-3 5-4.5 8-4.5S18 7 20 10l-1.6 8.2a2 2 0 0 1-2 1.6H7.6a2 2 0 0 1-2-1.6L4 10Z" stroke="#0a5c63" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 10h16" stroke="#0a5c63" stroke-width="1.8"/></svg></span>
+            <h3>Crowns &amp; Bridges</h3>
+            <p>Strong, natural-looking ceramic and zirconia crowns that protect weak teeth and restore your bite and smile.</p>
+            <p class="price">Starting at <b>₹3,000</b></p>
+          </article>
+          <article class="svc reveal">
+            <span class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12h18M6 12V9m4 3V9m4 3V9m4 3V9" stroke="#0a5c63" stroke-width="1.8" stroke-linecap="round"/><rect x="4.4" y="10.2" width="3.2" height="3.6" rx="1" fill="#0a5c63"/><rect x="10.4" y="10.2" width="3.2" height="3.6" rx="1" fill="#0a5c63"/><rect x="16.4" y="10.2" width="3.2" height="3.6" rx="1" fill="#0a5c63"/></svg></span>
+            <h3>Braces &amp; Aligners</h3>
+            <p>Metal, ceramic and clear-aligner options to straighten teeth at any age — with a digital preview of your future smile.</p>
+            <p class="price">Starting at <b>₹28,000</b></p>
+          </article>
+          <article class="svc reveal">
+            <span class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l1.7 4.6L18 9.2l-4.3 1.6L12 15.4l-1.7-4.6L6 9.2l4.3-1.6L12 3Z" stroke="#0a5c63" stroke-width="1.7" stroke-linejoin="round"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z" fill="#0a5c63"/></svg></span>
+            <h3>Teeth Whitening</h3>
+            <p>Safe, enamel-friendly professional whitening that lifts years of stains — visible brightness in a single sitting.</p>
+            <p class="price">Starting at <b>₹8,000</b></p>
+          </article>
+          <article class="svc reveal">
+            <span class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6a8 6.5 0 0 0 16 0c0 5-3.5 12-8 12S4 11 4 6Z" stroke="#0a5c63" stroke-width="1.8"/><path d="M8.5 6.5c1 2 2 3 3.5 3s2.5-1 3.5-3" stroke="#0a5c63" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <h3>Smile Designing</h3>
+            <p>A personalised makeover — veneers, contouring and whitening planned digitally around your face, not a template.</p>
+            <p class="price">Starting at <b>₹15,000</b></p>
+          </article>
+          <article class="svc reveal">
+            <span class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="#0a5c63" stroke-width="1.8"/><path d="M9 10.2c.6-1 1.6-1.4 3-1.4s2.4.4 3 1.4M9.2 15.5c.8 1 1.7 1.5 2.8 1.5s2-.5 2.8-1.5" stroke="#0a5c63" stroke-width="1.8" stroke-linecap="round"/><circle cx="9" cy="12" r=".4" fill="#0a5c63"/><circle cx="15" cy="12" r=".4" fill="#0a5c63"/></svg></span>
+            <h3>Kids Dentistry</h3>
+            <p>Friendly, fear-free care for children — fluoride applications, sealants, habit correction and gentle fillings.</p>
+            <p class="price">Starting at <b>₹500</b></p>
+          </article>
+          <article class="svc reveal">
+            <span class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 4h7l3 7-2.5 1L12 8l-2 6-4.5-2L7 4Z" stroke="#0a5c63" stroke-width="1.8" stroke-linejoin="round"/><path d="m16 16 5 5m0-5-5 5" stroke="#0a5c63" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <h3>Tooth Extraction</h3>
+            <p>Painless removal of damaged teeth and surgical wisdom-tooth extraction, with clear aftercare guidance.</p>
+            <p class="price">Starting at <b>₹1,500</b></p>
+          </article>
+          <article class="svc reveal">
+            <span class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2" stroke="#0a5c63" stroke-width="1.8"/><path d="M8.5 13.5c1-2.5 2-4 3.5-4s2.3 1.8 3.5 4M12 20.5v-3.5" stroke="#0a5c63" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <h3>Digital X-Ray / OPG</h3>
+            <p>Low-radiation digital X-rays and full-jaw OPG scans in-house — instant images for accurate, same-visit diagnosis.</p>
+            <p class="price">Starting at <b>₹400</b></p>
+          </article>
+        </div>
+        <p class="price-note">Please note: all prices on this page are <b>illustrative "starting at" figures</b> for guidance only. Final cost depends on your clinical condition and the treatment plan Dr. Lal confirms after examination. CGHS / DGEHS / MCD patients are treated as per panel norms.</p>
+      </div>
+    </section>
+
+    <!-- ======= Why choose us ======= -->
+    <section id="why">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-tag">Why Choose Us</span>
+          <h2>Why Shahdara families choose Dr Lal Dental</h2>
+        </div>
+        <div class="why-grid">
+          <article class="why reveal">
+            <span class="icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 5 5.8v5.4c0 4.4 2.9 7.6 7 9.3 4.1-1.7 7-4.9 7-9.3V5.8L12 3Z" stroke="#9fe3da" stroke-width="1.8" stroke-linejoin="round"/><path d="m9 11.8 2.2 2.2L15.4 9.8" stroke="#9fe3da" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>CGHS · DGEHS · MCD Empanelled</h3>
+            <p>Government employees, pensioners and their families can avail treatment under panel norms — with billing and paperwork support from our desk.</p>
+          </article>
+          <article class="why reveal">
+            <span class="icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M3 12h18" stroke="#9fe3da" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <h3>Intraoral 3D Scanner</h3>
+            <p>No more gagging on putty impressions. A quick digital scan maps your teeth in 3D for precise crowns, aligners and implant planning.</p>
+          </article>
+          <article class="why reveal">
+            <span class="icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="#9fe3da" stroke-width="1.8"/><path d="M12 7.5V12l3 2" stroke="#9fe3da" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <h3>Trusted Since 2011</h3>
+            <p>Over a decade of serving Ram Nagar and East Delhi — generations of the same families return to the same chair, and the same doctor.</p>
+          </article>
+          <article class="why reveal">
+            <span class="icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20.5S4 15.4 4 9.6A4.6 4.6 0 0 1 12 6a4.6 4.6 0 0 1 8 3.6c0 5.8-8 10.9-8 10.9Z" stroke="#9fe3da" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+            <h3>Truly Painless Care</h3>
+            <p>Gentle technique, proper anaesthesia and unhurried appointments. Most root canals and extractions here are single-visit and pain-free.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= First visit steps ======= -->
+    <section class="alt" id="first-visit">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-tag">Your First Visit</span>
+          <h2>Simple, from booking to treatment plan</h2>
+          <p>New to the clinic? Here is exactly what happens — no surprises, no pressure.</p>
+        </div>
+        <div class="steps">
+          <article class="step reveal">
+            <span class="num">1</span>
+            <h3>Book in one minute</h3>
+            <p>Call us on <a href="tel:+919999622100">+91 99996 22100</a> or message on WhatsApp. Tell us your concern and pick a time that suits you — we will confirm your slot right away.</p>
+          </article>
+          <article class="step reveal">
+            <span class="num">2</span>
+            <h3>Examine, scan &amp; explain</h3>
+            <p>Dr. Lal examines your teeth, takes a digital X-ray / OPG or 3D scan if needed, and shows you exactly what is going on — on screen, in simple words.</p>
+          </article>
+          <article class="step reveal">
+            <span class="num">3</span>
+            <h3>Agree the plan &amp; price</h3>
+            <p>You get a clear treatment plan with options and a written estimate before anything begins. Panel patients (CGHS / DGEHS / MCD) get the paperwork sorted at the desk.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Gallery (SVG only) ======= -->
+    <section id="gallery">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-tag">Inside The Clinic</span>
+          <h2>A clean, modern, fully digital setup</h2>
+          <p>Illustrated views of the clinic's treatment areas and technology.</p>
+        </div>
+        <div class="gal-grid">
+          <div class="gal reveal">
+            <figure>
+              <svg viewBox="0 0 320 200" role="img" aria-label="Illustration of a modern dental operatory with chair and overhead light">
+                <rect width="320" height="200" fill="#dff3f0"/>
+                <rect x="0" y="150" width="320" height="50" fill="#0a5c63" opacity=".16"/>
+                <rect x="24" y="26" width="86" height="64" rx="6" fill="#ffffff" opacity=".75"/>
+                <path d="M36 74c8-14 20-22 32-22s24 8 32 22" stroke="#17a398" stroke-width="4" fill="none" stroke-linecap="round"/>
+                <path d="M238 30v44" stroke="#063f4a" stroke-width="5" stroke-linecap="round"/>
+                <path d="M238 74 196 96" stroke="#063f4a" stroke-width="5" stroke-linecap="round"/>
+                <ellipse cx="188" cy="100" rx="17" ry="9" fill="#f4c95d"/>
+                <path d="M70 148c26-4 44-14 60-30l52-8c10-1 18 6 20 16l4 22H84c-10 0-16 0-14 0Z" fill="#0a5c63"/>
+                <path d="M128 118l-16 30M196 126l10 22" stroke="#063f4a" stroke-width="6" stroke-linecap="round"/>
+                <rect x="238" y="118" width="52" height="34" rx="5" fill="#ffffff"/>
+                <path d="M246 135h36M246 144h24" stroke="#17a398" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+              <figcaption>Modern Operatory<span>Ergonomic chairs, overhead operating light &amp; strict sterilisation.</span></figcaption>
+            </figure>
+          </div>
+          <div class="gal reveal">
+            <figure>
+              <svg viewBox="0 0 320 200" role="img" aria-label="Illustration of an intraoral 3D scanner scanning teeth">
+                <rect width="320" height="200" fill="#e8f1fb"/>
+                <rect x="0" y="158" width="320" height="42" fill="#0a2e3d" opacity=".12"/>
+                <rect x="196" y="34" width="96" height="66" rx="7" fill="#0a2e3d"/>
+                <path d="M210 84c8-12 20-18 34-18s26 6 34 18" stroke="#7fd8cf" stroke-width="4" fill="none" stroke-linecap="round"/>
+                <circle cx="244" cy="52" r="4" fill="#7fd8cf"/>
+                <path d="M118 62c14-8 34-8 48 0 4 26-4 44-16 52-6 4-10 12-12 22-1 6-9 6-11 0-3-9-6-16-13-20-13-8-19-28-14-46 2-7 10-4 18-8Z" fill="#ffffff" stroke="#0a5c63" stroke-width="3"/>
+                <path d="M96 92 58 128" stroke="#063f4a" stroke-width="9" stroke-linecap="round"/>
+                <path d="M100 84l14 6M104 100l14-4" stroke="#17a398" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="66" cy="140" r="16" fill="#17a398" opacity=".25"/>
+              </svg>
+              <figcaption>Intraoral 3D Scanning<span>Comfortable, putty-free digital impressions in minutes.</span></figcaption>
+            </figure>
+          </div>
+          <div class="gal reveal">
+            <figure>
+              <svg viewBox="0 0 320 200" role="img" aria-label="Illustration of a digital OPG panoramic X-ray display">
+                <rect width="320" height="200" fill="#0a2e3d"/>
+                <rect x="34" y="30" width="252" height="128" rx="10" fill="#0d3d52"/>
+                <path d="M66 118c14-34 48-52 94-52s80 18 94 52c-30 14-60 20-94 20s-64-6-94-20Z" fill="none" stroke="#7fd8cf" stroke-width="4"/>
+                <path d="M96 92v22M118 82v30M140 78v32M162 78v32M184 80v30M206 84v28M226 90v24" stroke="#eaf6f5" stroke-width="6" stroke-linecap="round"/>
+                <circle cx="160" cy="52" r="5" fill="#f4c95d"/>
+                <path d="M150 178h20M160 158v20" stroke="#7fd8cf" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+              <figcaption>Digital X-Ray &amp; OPG<span>Full-jaw imaging in-house — no outside lab visits.</span></figcaption>
+            </figure>
+          </div>
+          <div class="gal reveal">
+            <figure>
+              <svg viewBox="0 0 320 200" role="img" aria-label="Illustration of a bright, confident smile">
+                <rect width="320" height="200" fill="#fdf3dd"/>
+                <circle cx="160" cy="98" r="62" fill="#ffffff"/>
+                <circle cx="160" cy="98" r="62" fill="none" stroke="#0a5c63" stroke-width="3"/>
+                <path d="M116 104c10 20 26 30 44 30s34-10 44-30c-14 6-28 9-44 9s-30-3-44-9Z" fill="#0a5c63"/>
+                <path d="M122 106c9 15 22 23 38 23s29-8 38-23c-12 4-25 6-38 6s-26-2-38-6Z" fill="#ffffff"/>
+                <path d="M160 112v17M138 110l3 15M182 110l-3 15" stroke="#cfe0e0" stroke-width="2.5"/>
+                <path d="M96 62l-6-12M224 62l6-12M160 30V16" stroke="#c98f1f" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="138" cy="88" r="4" fill="#0a2e3d"/><circle cx="182" cy="88" r="4" fill="#0a2e3d"/>
+              </svg>
+              <figcaption>Smile Designing<span>Digitally planned makeovers — preview before you commit.</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Testimonials (sample) ======= -->
+    <section class="alt" id="reviews">
+      <div class="wrap">
+        <div class="sec-head reveal" style="margin-bottom:18px;">
+          <span class="sec-tag">Patient Words</span>
+          <h2>What patients say about their visits</h2>
+        </div>
+        <span class="demo-flag">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 8v5m0 3.5v.5M10.3 3.8 2.6 17a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 3.8a2 2 0 0 0-3.4 0Z" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Sample reviews — shown for demo purposes only
+        </span>
+        <div class="tst-grid">
+          <article class="tst reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"My root canal was finished in one sitting and I genuinely felt nothing. Dr. Lal showed me the X-ray and explained everything before starting."</p>
+            <p class="who">Sample Patient A <span>Root Canal Treatment · Demo review</span></p>
+          </article>
+          <article class="tst reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"As a CGHS pensioner, the paperwork was handled by the clinic itself. My implant feels like my own tooth. Very reasonable and very honest advice."</p>
+            <p class="who">Sample Patient B <span>Dental Implant · Demo review</span></p>
+          </article>
+          <article class="tst reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"My daughter used to fear dentists. The team made her so comfortable that she now looks forward to her check-ups. The 3D scan was quick and fun for her."</p>
+            <p class="who">Sample Patient C <span>Kids Dentistry · Demo review</span></p>
+          </article>
+        </div>
+        <p style="margin-top:18px;font-size:13.5px;color:var(--ink-soft);">The reviews above are <b>sample/demo testimonials</b> included to show how this section will look with real patient feedback. They are not actual patient reviews.</p>
+      </div>
+    </section>
+
+    <!-- ======= Book + Visit ======= -->
+    <section id="visit">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <span class="sec-tag">Book &amp; Visit</span>
+          <h2>Book an appointment, or just walk in</h2>
+          <p>Fill the quick form and we will open WhatsApp with your details ready to send — or reach us directly using the details alongside.</p>
+        </div>
+        <div class="book-grid">
+          <form class="book-form reveal" id="bookForm">
+            <label>Your name
+              <input type="text" id="fName" name="name" placeholder="e.g. Ramesh Kumar" autocomplete="name" />
+            </label>
+            <label>Treatment needed
+              <select id="fService" name="service">
+                <option>General check-up / cleaning</option>
+                <option>Root Canal Treatment</option>
+                <option>Dental Implant</option>
+                <option>Crowns &amp; Bridges</option>
+                <option>Braces / Aligners</option>
+                <option>Teeth Whitening</option>
+                <option>Smile Designing</option>
+                <option>Kids Dentistry</option>
+                <option>Tooth pain / extraction</option>
+                <option>Digital X-Ray / OPG</option>
+                <option>Other / not sure</option>
+              </select>
+            </label>
+            <label>Preferred day
+              <input type="date" id="fDate" name="date" />
+            </label>
+            <button class="btn btn-wa" type="submit">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+              Book on WhatsApp
+            </button>
+            <p style="font-size:13px;color:var(--ink-soft);">Opens WhatsApp with your appointment request pre-filled — just press send. Prefer talking? Call <a href="tel:+919999622100">+91 99996 22100</a>.</p>
+          </form>
+
+          <div class="visit-card reveal">
+            <h3>Visit Us</h3>
+            <div class="visit-row">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11Z" stroke="#0a5c63" stroke-width="1.9"/><circle cx="12" cy="10" r="2.6" fill="#0a5c63"/></svg>
+              <div><b>Address</b>Dr Lal Multispeciality Dental &amp; Implant Clinic,<br />1/2299, Mandoli Road, near Ravidas Gate,<br />Ram Nagar, Shahdara, Delhi 110032</div>
+            </div>
+            <div class="visit-row">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="#0a5c63"/></svg>
+              <div><b>Phone / WhatsApp</b><a href="tel:+919999622100">+91 99996 22100</a></div>
+            </div>
+            <div class="visit-row">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="#0a5c63" stroke-width="1.9"/><path d="M12 7.5V12l3 2" stroke="#0a5c63" stroke-width="1.9" stroke-linecap="round"/></svg>
+              <div><b>Clinic Hours</b>Mon – Sat: 10:00 AM – 8:00 PM<span class="indicative">Indicative</span><br />Sunday: By appointment<span class="indicative">Indicative</span><br /><span style="font-size:13px;color:var(--ink-soft);">Hours are indicative — please call ahead to confirm.</span></div>
+            </div>
+            <div class="visit-ctas">
+              <a class="btn btn-call btn-sm" href="tel:+919999622100">Call the Clinic</a>
+              <a class="btn btn-wa btn-sm" href="https://wa.me/919999622100" target="_blank" rel="noopener">WhatsApp</a>
+              <a class="btn btn-ghost btn-sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Dr+Lal+Multispeciality+Dental+%26+Implant+Clinic,+1/2299,+Mandoli+Road,+near+Ravidas+Gate,+Ram+Nagar,+Shahdara,+Delhi+110032" target="_blank" rel="noopener">Get Directions</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Footer ======= -->
+    <footer>
+      <div class="wrap f-in">
+        <div>
+          <p class="f-name">Dr Lal Multispeciality Dental &amp; Implant Clinic</p>
+          <p>1/2299, Mandoli Road, near Ravidas Gate, Ram Nagar, Shahdara, Delhi 110032 · <a href="tel:+919999622100" style="color:#9fe3da;">+91 99996 22100</a></p>
+        </div>
+        <p class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</p>
+      </div>
+    </footer>
+
+    <!-- ======= Sticky mobile call bar ======= -->
+    <div class="callbar" role="navigation" aria-label="Quick contact">
+      <a class="btn btn-call" href="tel:+919999622100">Call Now</a>
+      <a class="btn btn-wa" href="https://wa.me/919999622100" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+
+    <script>
+      // Booking form → pre-filled WhatsApp message
+      document.getElementById('bookForm').addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        var name = document.getElementById('fName').value.trim();
+        var service = document.getElementById('fService').value;
+        var dateVal = document.getElementById('fDate').value;
+        var lines = ['Hello Dr Lal Dental Clinic, I would like to book an appointment.'];
+        if (name) lines.push('Name: ' + name);
+        lines.push('Treatment: ' + service);
+        if (dateVal) {
+          var d = new Date(dateVal + 'T00:00:00');
+          if (!isNaN(d)) {
+            lines.push('Preferred day: ' + d.toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }));
+          }
+        }
+        lines.push('Please confirm a suitable time. Thank you.');
+        window.open('https://wa.me/919999622100?text=' + encodeURIComponent(lines.join('\n')), '_blank');
+      });
+    </script>
+  </body>
+</html>

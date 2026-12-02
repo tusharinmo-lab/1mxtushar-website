@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Divine Dental and Aesthetic Clinic — Sector 22, Noida</title>
+    <meta name="description" content="Divine Dental and Aesthetic Clinic, Sector 22 Noida — dental care, skin rejuvenation, anti-aging and advanced facials by Dr. Priya Verma. Healthy Smile | Beautiful Skin | Confident You." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f6fbf9;
+        --surface: #ffffff;
+        --surface-soft: #eef7f4;
+        --ink: #17322f;
+        --ink-soft: #47635e;
+        --teal: #0e7c7b;
+        --teal-deep: #0a5a5c;
+        --teal-pale: #d9efec;
+        --accent: #d98a4b;
+        --accent-deep: #b96f33;
+        --accent-pale: #fbeed9;
+        --line: #d8e8e3;
+        --wa: #1faa55;
+        --wa-deep: #15803d;
+        --shadow: 0 18px 40px -22px rgba(10, 90, 92, .35);
+        --radius: 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0c1a18;
+          --surface: #122824;
+          --surface-soft: #16302b;
+          --ink: #e8f3f0;
+          --ink-soft: #a9c4be;
+          --teal: #2fb3ae;
+          --teal-deep: #7fd6d1;
+          --teal-pale: #1c3d38;
+          --accent: #e5a465;
+          --accent-deep: #f0bc85;
+          --line: #23433d;
+          --shadow: 0 18px 40px -22px rgba(0, 0, 0, .6);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Outfit", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 17px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3 { font-family: "Playfair Display", Georgia, serif; line-height: 1.15; margin: 0; font-weight: 600; }
+      p { margin: 0; }
+      a { color: var(--teal-deep); }
+      .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Top bar ---------- */
+      .topbar {
+        position: sticky; top: 0; z-index: 40;
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 10px 0; }
+      .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; color: var(--ink); min-height: 44px; }
+      .brand-mark {
+        width: 42px; height: 42px; flex: none; border-radius: 12px;
+        background: var(--teal); display: grid; place-items: center;
+      }
+      .brand-mark svg { width: 26px; height: 26px; }
+      .brand-text { line-height: 1.15; }
+      .brand-text strong { font-family: "Playfair Display", Georgia, serif; font-size: 1.06rem; display: block; }
+      .brand-text span { font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); }
+      .topbar-call {
+        display: inline-flex; align-items: center; gap: 8px;
+        background: var(--teal); color: #fff; text-decoration: none;
+        font-weight: 600; font-size: .95rem;
+        padding: 10px 18px; border-radius: 999px; min-height: 44px;
+        white-space: nowrap;
+      }
+      .topbar-call:hover { background: var(--teal-deep); }
+      @media (prefers-color-scheme: dark) { .topbar-call:hover { background: var(--teal); color: #06231f; } }
+      .topbar-call svg { width: 17px; height: 17px; flex: none; }
+
+      /* ---------- Hero ---------- */
+      .hero { position: relative; overflow: hidden; padding: 56px 0 64px; }
+      .hero::before {
+        content: ""; position: absolute; inset: 0; pointer-events: none;
+        background:
+          radial-gradient(560px 380px at 88% -60px, var(--teal-pale), transparent 65%),
+          radial-gradient(420px 300px at -80px 70%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 65%);
+      }
+      .hero-grid { position: relative; display: grid; grid-template-columns: 1.15fr .85fr; gap: 44px; align-items: center; }
+      .hero-eyebrow {
+        display: inline-flex; align-items: center; gap: 8px;
+        border: 1px solid var(--line); background: var(--surface);
+        color: var(--teal-deep); font-size: .85rem; font-weight: 600;
+        padding: 7px 14px; border-radius: 999px; margin-bottom: 20px;
+      }
+      .hero-eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex: none; }
+      .hero h1 { font-size: clamp(2.3rem, 5.4vw, 3.6rem); letter-spacing: -.01em; }
+      .hero h1 em { font-style: italic; color: var(--teal); }
+      .tagline { margin-top: 16px; font-size: 1.14rem; color: var(--ink-soft); font-weight: 500; }
+      .tagline b { color: var(--accent-deep); font-weight: 600; }
+      .hero-sub { margin-top: 12px; color: var(--ink-soft); max-width: 34rem; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+        text-decoration: none; font-weight: 600; font-size: 1rem;
+        padding: 13px 24px; border-radius: 999px; min-height: 50px;
+        border: 1.5px solid transparent; text-align: center;
+      }
+      .btn svg { width: 19px; height: 19px; flex: none; }
+      .btn-call { background: var(--teal); color: #fff; }
+      .btn-call:hover { background: var(--teal-deep); }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { background: var(--wa-deep); }
+      .btn-book { background: transparent; color: var(--teal-deep); border-color: var(--teal); }
+      .btn-book:hover { background: var(--teal-pale); }
+      @media (prefers-color-scheme: dark) {
+        .btn-call { color: #06231f; }
+        .btn-book { color: var(--teal-deep); }
+      }
+      .hero-points { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 26px; color: var(--ink-soft); font-size: .95rem; }
+      .hero-points span { display: inline-flex; align-items: center; gap: 7px; }
+      .hero-points svg { width: 16px; height: 16px; color: var(--teal); flex: none; }
+
+      /* Hero art — pure SVG illustration */
+      .hero-art { position: relative; }
+      .hero-art .frame {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: 26px; box-shadow: var(--shadow); padding: 26px 22px 20px;
+      }
+      .hero-art svg.illo { width: 100%; height: auto; display: block; }
+      .art-caption { display: flex; justify-content: space-between; gap: 10px; margin-top: 14px; font-size: .86rem; color: var(--ink-soft); }
+      .art-caption b { color: var(--ink); font-weight: 600; }
+      .chip-float {
+        position: absolute; display: flex; align-items: center; gap: 9px;
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: 14px; box-shadow: var(--shadow);
+        padding: 10px 14px; font-size: .88rem; font-weight: 600; line-height: 1.25;
+      }
+      .chip-float small { display: block; font-weight: 400; color: var(--ink-soft); font-size: .76rem; }
+      .chip-float .ic { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; flex: none; }
+      .chip-float .ic svg { width: 19px; height: 19px; }
+      .chip-a { top: -18px; left: -14px; }
+      .chip-a .ic { background: var(--teal-pale); color: var(--teal-deep); }
+      .chip-b { bottom: -16px; right: -8px; }
+      .chip-b .ic { background: color-mix(in srgb, var(--accent) 20%, var(--surface)); color: var(--accent-deep); }
+
+      /* ---------- Sections ---------- */
+      section { padding: 62px 0; }
+      .section-head { max-width: 640px; margin-bottom: 34px; }
+      .section-head .kicker {
+        font-size: .82rem; font-weight: 700; letter-spacing: .16em;
+        text-transform: uppercase; color: var(--accent-deep); margin-bottom: 10px;
+      }
+      .section-head h2 { font-size: clamp(1.7rem, 3.6vw, 2.3rem); }
+      .section-head p { margin-top: 10px; color: var(--ink-soft); }
+
+      /* Services */
+      .services-band { background: var(--surface-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .service-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+      .service-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow); }
+      .service-card .head { display: flex; align-items: center; gap: 14px; margin-bottom: 6px; }
+      .service-card .head .ic { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; flex: none; }
+      .service-card .head .ic svg { width: 26px; height: 26px; }
+      .ic-teal { background: var(--teal-pale); color: var(--teal-deep); }
+      .ic-warm { background: color-mix(in srgb, var(--accent) 20%, var(--surface)); color: var(--accent-deep); }
+      .service-card h3 { font-size: 1.35rem; }
+      .service-card .head p { font-size: .9rem; color: var(--ink-soft); }
+      .service-list { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 4px; }
+      .service-list li { display: flex; gap: 11px; align-items: flex-start; padding: 9px 0; border-top: 1px dashed var(--line); font-weight: 500; }
+      .service-list li:first-child { border-top: none; }
+      .service-list svg { width: 18px; height: 18px; flex: none; margin-top: 4px; color: var(--teal); }
+
+      /* Offers */
+      .offers-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+      .offer-card {
+        border-radius: var(--radius); padding: 28px; position: relative; overflow: hidden;
+        background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow);
+      }
+      .offer-card.featured { background: var(--teal); border-color: var(--teal); color: #eafaf7; }
+      .offer-card .ribbon {
+        display: inline-block; font-size: .74rem; font-weight: 700; letter-spacing: .1em;
+        text-transform: uppercase; padding: 5px 11px; border-radius: 999px;
+        background: color-mix(in srgb, var(--accent) 22%, var(--surface)); color: var(--accent-deep); margin-bottom: 16px;
+      }
+      .offer-card.featured .ribbon { background: rgba(255,255,255,.18); color: #fff; }
+      .offer-card h3 { font-size: 1.3rem; margin-bottom: 6px; }
+      .offer-card p { color: var(--ink-soft); font-size: .96rem; }
+      .offer-card.featured p { color: #cdeae5; }
+      .offer-price { font-family: "Playfair Display", Georgia, serif; font-size: 2.5rem; font-weight: 700; margin: 14px 0 4px; color: var(--teal-deep); line-height: 1; }
+      .offer-card.featured .offer-price { color: #fff; }
+      .offer-price small { font-size: 1rem; font-family: "Outfit", sans-serif; font-weight: 500; color: var(--ink-soft); }
+      .offer-card.featured .offer-price small { color: #cdeae5; }
+      .offer-link { display: inline-flex; align-items: center; gap: 7px; margin-top: 16px; font-weight: 600; text-decoration: none; min-height: 40px; }
+      .offer-card.featured .offer-link { color: #fff; }
+      .offer-link svg { width: 16px; height: 16px; }
+
+      /* About / Why */
+      .about-band { background: var(--surface-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 40px; align-items: start; }
+      .doctor-card { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow); padding: 30px; text-align: center; }
+      .doctor-avatar {
+        width: 118px; height: 118px; margin: 0 auto 16px; border-radius: 50%;
+        background: radial-gradient(circle at 32% 28%, var(--teal-pale), var(--teal));
+        display: grid; place-items: center; color: #fff;
+        font-family: "Playfair Display", Georgia, serif; font-size: 2.3rem; font-weight: 700;
+        border: 4px solid var(--surface); outline: 2px solid var(--teal-pale);
+      }
+      .doctor-card h3 { font-size: 1.45rem; }
+      .doctor-card .role { color: var(--accent-deep); font-weight: 600; margin-top: 4px; }
+      .doctor-facts { list-style: none; margin: 20px 0 0; padding: 18px 0 0; border-top: 1px dashed var(--line); display: grid; gap: 12px; text-align: left; }
+      .doctor-facts li { display: flex; gap: 10px; align-items: flex-start; font-size: .97rem; }
+      .doctor-facts svg { width: 19px; height: 19px; flex: none; margin-top: 3px; color: var(--teal); }
+      .why-list { display: grid; gap: 16px; margin-top: 6px; }
+      .why-item { display: flex; gap: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; }
+      .why-item .ic { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; flex: none; }
+      .why-item .ic svg { width: 23px; height: 23px; }
+      .why-item h3 { font-size: 1.12rem; font-family: "Outfit", sans-serif; font-weight: 600; margin-bottom: 3px; }
+      .why-item p { color: var(--ink-soft); font-size: .96rem; }
+
+      /* Testimonials */
+      .stars { color: var(--accent); display: inline-flex; gap: 2px; }
+      .stars svg { width: 18px; height: 18px; }
+      .testi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+      .testi-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow); }
+      .testi-card blockquote { margin: 14px 0 20px; font-size: 1.05rem; line-height: 1.65; }
+      .testi-who { display: flex; align-items: center; gap: 12px; }
+      .testi-who .avatar {
+        width: 44px; height: 44px; border-radius: 50%; flex: none;
+        background: var(--teal-pale); color: var(--teal-deep);
+        display: grid; place-items: center; font-weight: 700; font-size: 1.05rem;
+      }
+      .testi-who b { display: block; line-height: 1.3; }
+      .testi-who span { font-size: .86rem; color: var(--ink-soft); }
+      .g-badge { margin-left: auto; font-weight: 700; font-size: 1.25rem; color: var(--ink-soft); font-family: Georgia, serif; }
+
+      /* Visit */
+      .visit-band { background: var(--teal-deep); color: #eafaf7; }
+      @media (prefers-color-scheme: dark) { .visit-band { background: #0a3537; } }
+      .visit-band .section-head h2 { color: #fff; }
+      .visit-band .section-head .kicker { color: #f0bc85; }
+      .visit-band .section-head p { color: #c4e3de; }
+      .visit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+      .visit-card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.16); border-radius: var(--radius); padding: 28px; }
+      .visit-card h3 { color: #fff; font-size: 1.25rem; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
+      .visit-card h3 svg { width: 21px; height: 21px; color: #f0bc85; flex: none; }
+      .visit-row { display: flex; gap: 11px; align-items: flex-start; padding: 8px 0; }
+      .visit-row svg { width: 19px; height: 19px; flex: none; margin-top: 4px; color: #9fd8d2; }
+      .visit-row a { color: #fff; font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+      .visit-row a:hover { text-decoration: underline; }
+      .visit-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+      .btn-light { background: #fff; color: #0a5a5c; }
+      .btn-light:hover { background: #e6f4f1; }
+      .btn-outline-light { background: transparent; color: #fff; border-color: rgba(255,255,255,.55); }
+      .btn-outline-light:hover { background: rgba(255,255,255,.12); }
+      table.hours { width: 100%; border-collapse: collapse; font-size: .99rem; }
+      table.hours td { padding: 9px 4px; border-bottom: 1px solid rgba(255,255,255,.14); }
+      table.hours tr:last-child td { border-bottom: none; }
+      table.hours td:last-child { text-align: right; font-weight: 600; color: #fff; white-space: nowrap; }
+      table.hours td:first-child { color: #d7efeb; }
+      .closed { color: #f0a35e !important; }
+      .free-note {
+        margin-top: 16px; background: rgba(240,188,133,.14); border: 1px dashed rgba(240,188,133,.55);
+        border-radius: 12px; padding: 13px 16px; font-size: .95rem; color: #ffe3c2;
+      }
+      .free-note b { color: #fff; }
+
+      /* Footer */
+      footer { padding: 34px 0 96px; }
+      .footer-inner { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 24px; }
+      .footer-inner p { color: var(--ink-soft); font-size: .94rem; }
+      .footer-badge { font-weight: 600; color: var(--ink); font-size: .95rem; }
+
+      /* Sticky mobile action bar */
+      .mobile-bar {
+        display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+        background: var(--surface); border-top: 1px solid var(--line);
+        padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+        gap: 10px; box-shadow: 0 -8px 24px -14px rgba(10,90,92,.35);
+      }
+      .mobile-bar a {
+        flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        min-height: 48px; border-radius: 12px; text-decoration: none; font-weight: 600; font-size: .97rem;
+      }
+      .mobile-bar svg { width: 18px; height: 18px; }
+      .mobile-bar .mb-call { background: var(--teal); color: #fff; }
+      .mobile-bar .mb-wa { background: var(--wa); color: #fff; }
+      @media (prefers-color-scheme: dark) { .mobile-bar .mb-call { color: #06231f; } }
+
+      /* ---------- Responsive ---------- */
+      @media (max-width: 900px) {
+        .hero-grid { grid-template-columns: 1fr; gap: 54px; }
+        .hero-art { max-width: 460px; }
+        .service-groups, .testi-grid, .visit-grid, .about-grid { grid-template-columns: 1fr; }
+        .offers-grid { grid-template-columns: 1fr; }
+        .chip-a { left: 2px; }
+        .chip-b { right: 2px; }
+      }
+      @media (max-width: 640px) {
+        body { font-size: 16px; }
+        section { padding: 46px 0; }
+        .hero { padding: 36px 0 52px; }
+        .brand-text span { display: none; }
+        .topbar-call { padding: 9px 14px; font-size: .9rem; }
+        .hero-ctas .btn { flex: 1 1 100%; }
+        .hero-ctas .btn-call, .hero-ctas .btn-wa { flex: 1 1 calc(50% - 6px); padding-left: 10px; padding-right: 10px; }
+        .mobile-bar { display: flex; }
+        footer { padding-bottom: 110px; }
+        .service-card, .offer-card, .testi-card, .visit-card { padding: 22px; }
+        table.hours td:last-child { white-space: normal; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ===== Top bar ===== -->
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <a class="brand" href="#top" aria-label="Divine Dental and Aesthetic Clinic — home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3.2c-1.5-1.5-3.6-2-5.4-1.2C4.2 3 3.4 5.6 4.3 8.1c.7 1.9 1.2 3.9 1.7 6 .4 1.7.8 4.4 2.2 4.4 1.7 0 1.5-3.4 3.8-3.4s2.1 3.4 3.8 3.4c1.4 0 1.8-2.7 2.2-4.4.5-2.1 1-4.1 1.7-6 .9-2.5.1-5.1-2.3-6.1-1.8-.8-3.9-.3-5.4 1.2Z" fill="#fff" opacity=".95"/></svg>
+          </span>
+          <span class="brand-text">
+            <strong>Divine Dental &amp; Aesthetic</strong>
+            <span>Sector 22 · Noida</span>
+          </span>
+        </a>
+        <a class="topbar-call" href="tel:+918797613924">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
+          +91 87976 13924
+        </a>
+      </div>
+    </header>
+
+    <main id="top">
+
+      <!-- ===== Hero ===== -->
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <span class="hero-eyebrow"><span class="dot"></span> Dental &amp; Skin Clinic · Sector 22, Noida</span>
+            <h1>Divine Dental and <em>Aesthetic Clinic</em></h1>
+            <p class="tagline">Healthy Smile <b>|</b> Beautiful Skin <b>|</b> Confident You</p>
+            <p class="hero-sub">Complete dental care and advanced skin &amp; aesthetic treatments under one roof in Noida — led by Dr. Priya Verma, aesthetic &amp; anti-aging specialist trained at AIIMS New Delhi.</p>
+            <div class="hero-ctas">
+              <a class="btn btn-call" href="tel:+918797613924">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
+                Call the Clinic
+              </a>
+              <a class="btn btn-wa" href="https://wa.me/918797613924" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.6-.7c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>
+                WhatsApp Us
+              </a>
+              <a class="btn btn-book" href="https://wa.me/918797613924?text=Hello%2C%20I%20would%20like%20to%20book%20a%20consultation%20at%20Divine%20Dental%20and%20Aesthetic%20Clinic." target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+                Book a Consultation
+              </a>
+            </div>
+            <div class="hero-points">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Open Tue–Sun, 11 AM – 8:30 PM</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Free consultation Sat &amp; Sun</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> AIIMS-trained specialist</span>
+            </div>
+          </div>
+
+          <div class="hero-art" aria-hidden="true">
+            <div class="frame">
+              <svg class="illo" viewBox="0 0 420 300" role="img" aria-label="">
+                <defs>
+                  <linearGradient id="gTeal" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#2fb3ae"/><stop offset="1" stop-color="#0a5a5c"/>
+                  </linearGradient>
+                  <linearGradient id="gWarm" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#f0bc85"/><stop offset="1" stop-color="#d98a4b"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="330" cy="52" r="66" fill="#d9efec"/>
+                <circle cx="52" cy="252" r="46" fill="#fbeed9"/>
+                <circle cx="356" cy="238" r="10" fill="#d98a4b" opacity=".55"/>
+                <circle cx="38" cy="52" r="7" fill="#0e7c7b" opacity=".5"/>
+                <!-- tooth -->
+                <path d="M150 62c-13-13-31-17-46-10-21 9-28 32-20 53 6 16 10 33 14 51 3 14 7 37 19 37 14 0 13-29 32-29s18 29 32 29c12 0 16-23 19-37 4-18 8-35 14-51 8-21-1-44-20-53-15-7-33-3-44 10Z" fill="url(#gTeal)"/>
+                <path d="M112 78c-8 4-13 12-14 21" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".55"/>
+                <!-- sparkle smile arc -->
+                <path d="M238 96c14 12 34 12 48 0" stroke="url(#gWarm)" stroke-width="8" stroke-linecap="round" fill="none"/>
+                <!-- face glow circles -->
+                <circle cx="290" cy="168" r="52" fill="#fff" stroke="#d9efec" stroke-width="3"/>
+                <circle cx="274" cy="158" r="6" fill="#0e7c7b"/>
+                <circle cx="306" cy="158" r="6" fill="#0e7c7b"/>
+                <path d="M272 182c10 9 26 9 36 0" stroke="#d98a4b" stroke-width="5" stroke-linecap="round" fill="none"/>
+                <path d="M238 132l4 10 10 4-10 4-4 10-4-10-10-4 10-4Z" fill="#d98a4b"/>
+                <path d="M330 96l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" fill="#0e7c7b" opacity=".7"/>
+                <path d="M84 216l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" fill="#0e7c7b" opacity=".45"/>
+                <!-- baseline -->
+                <rect x="52" y="262" width="316" height="6" rx="3" fill="#d9efec"/>
+                <rect x="120" y="262" width="120" height="6" rx="3" fill="#0e7c7b" opacity=".65"/>
+              </svg>
+              <div class="art-caption">
+                <span><b>Dental Care</b><br/>Smiles, perfected</span>
+                <span style="text-align:right"><b>Skin &amp; Aesthetics</b><br/>Glow, restored</span>
+              </div>
+            </div>
+            <div class="chip-float chip-a">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c-1.5-1.5-3.6-2-5.4-1.2C4.2 3 3.4 5.6 4.3 8.1c.7 1.9 1.2 3.9 1.7 6 .4 1.7.8 4.4 2.2 4.4 1.7 0 1.5-3.4 3.8-3.4s2.1 3.4 3.8 3.4c1.4 0 1.8-2.7 2.2-4.4.5-2.1 1-4.1 1.7-6 .9-2.5.1-5.1-2.3-6.1-1.8-.8-3.9-.3-5.4 1.2Z"/></svg></span>
+              <span>Scaling &amp; Polishing<small>Now at ₹2,000</small></span>
+            </div>
+            <div class="chip-float chip-b">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg></span>
+              <span>HydraFacial<small>Now at ₹2,500</small></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== Services ===== -->
+      <section class="services-band" id="services">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Our Services</p>
+            <h2>Care for your smile &amp; your skin</h2>
+            <p>From everyday dentistry to advanced aesthetic treatments — everything you need to look and feel your best, in one clinic.</p>
+          </div>
+          <div class="service-groups">
+            <article class="service-card">
+              <div class="head">
+                <span class="ic ic-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c-1.5-1.5-3.6-2-5.4-1.2C4.2 3 3.4 5.6 4.3 8.1c.7 1.9 1.2 3.9 1.7 6 .4 1.7.8 4.4 2.2 4.4 1.7 0 1.5-3.4 3.8-3.4s2.1 3.4 3.8 3.4c1.4 0 1.8-2.7 2.2-4.4.5-2.1 1-4.1 1.7-6 .9-2.5.1-5.1-2.3-6.1-1.8-.8-3.9-.3-5.4 1.2Z"/></svg></span>
+                <div>
+                  <h3>Dental Care</h3>
+                  <p>Gentle, complete dentistry for the whole family</p>
+                </div>
+              </div>
+              <ul class="service-list">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> General Dentistry</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Cosmetic Dentistry</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Root Canal Treatment</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Teeth Whitening</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Aligners</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Dental Scaling &amp; Polishing</li>
+              </ul>
+            </article>
+            <article class="service-card">
+              <div class="head">
+                <span class="ic ic-warm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.7 4.6L18 9.2l-4.3 1.6L12 15.4l-1.7-4.6L6 9.2l4.3-1.6L12 3Z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z"/><path d="M5 16l.6 1.7L7.3 18.3l-1.7.6L5 20.6l-.6-1.7-1.7-.6 1.7-.6L5 16Z"/></svg></span>
+                <div>
+                  <h3>Skin &amp; Aesthetics</h3>
+                  <p>Advanced treatments for radiant, youthful skin</p>
+                </div>
+              </div>
+              <ul class="service-list">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Skin Rejuvenation</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Anti-Aging Treatments</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Laser Hair Removal</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> HydraFacial</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Oxygeneo 3-in-1 Super Facial</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Facial Aesthetic Treatment</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Offers ===== -->
+      <section id="offers">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Special Offers</p>
+            <h2>Limited-period prices, honest care</h2>
+            <p>Current offers at the clinic — book on call or WhatsApp to reserve your slot.</p>
+          </div>
+          <div class="offers-grid">
+            <article class="offer-card">
+              <span class="ribbon">Limited Period</span>
+              <h3>Scaling &amp; Polishing</h3>
+              <p>A complete professional clean for a fresher, brighter smile.</p>
+              <p class="offer-price">₹2,000</p>
+              <a class="offer-link" href="https://wa.me/918797613924?text=Hello%2C%20I%20want%20to%20book%20Scaling%20%26%20Polishing%20at%20%E2%82%B92%2C000." target="_blank" rel="noopener">Book on WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+            <article class="offer-card">
+              <span class="ribbon">Limited Period</span>
+              <h3>HydraFacial</h3>
+              <p>Deep-cleanse, hydrate and glow — the clinic's signature facial.</p>
+              <p class="offer-price">₹2,500</p>
+              <a class="offer-link" href="https://wa.me/918797613924?text=Hello%2C%20I%20want%20to%20book%20a%20HydraFacial%20at%20%E2%82%B92%2C500." target="_blank" rel="noopener">Book on WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+            <article class="offer-card featured">
+              <span class="ribbon">Every Weekend</span>
+              <h3>Free Consultation</h3>
+              <p>Meet Dr. Priya Verma and discuss your dental or skin concerns — no consultation fee.</p>
+              <p class="offer-price">FREE <small>Sat &amp; Sun · 12:30–3:30 PM</small></p>
+              <a class="offer-link" href="tel:+918797613924">Call to reserve <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== About / Why choose us ===== -->
+      <section class="about-band" id="about">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Why Choose Us</p>
+            <h2>Meet the doctor behind Divine</h2>
+          </div>
+          <div class="about-grid">
+            <article class="doctor-card">
+              <div class="doctor-avatar" aria-hidden="true">PV</div>
+              <h3>Dr. Priya Verma</h3>
+              <p class="role">Aesthetic &amp; Anti-Aging Specialist</p>
+              <ul class="doctor-facts">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5Z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg> Trained at AIIMS New Delhi</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-2 7 5.5-3 5.5 3-2-7"/></svg> 8+ years of clinical experience</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-9.5-9C1 8.5 3 5 6.5 5c2 0 3.4 1.1 4.5 2.6h2C14.1 6.1 15.5 5 17.5 5 21 5 23 8.5 21.5 12c-2 4.4-9.5 9-9.5 9Z" transform="scale(.92) translate(1 1)"/></svg> Specialist in aesthetic &amp; anti-aging care</li>
+              </ul>
+            </article>
+            <div class="why-list">
+              <div class="why-item">
+                <span class="ic ic-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c-1.5-1.5-3.6-2-5.4-1.2C4.2 3 3.4 5.6 4.3 8.1c.7 1.9 1.2 3.9 1.7 6 .4 1.7.8 4.4 2.2 4.4 1.7 0 1.5-3.4 3.8-3.4s2.1 3.4 3.8 3.4c1.4 0 1.8-2.7 2.2-4.4.5-2.1 1-4.1 1.7-6 .9-2.5.1-5.1-2.3-6.1-1.8-.8-3.9-.3-5.4 1.2Z"/></svg></span>
+                <div>
+                  <h3>Dental + skin, under one roof</h3>
+                  <p>Your smile and your skin cared for in a single visit — no running between separate clinics.</p>
+                </div>
+              </div>
+              <div class="why-item">
+                <span class="ic ic-warm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5Z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg></span>
+                <div>
+                  <h3>AIIMS-trained expertise</h3>
+                  <p>Dr. Priya Verma brings training from AIIMS New Delhi and 8+ years of experience to every treatment.</p>
+                </div>
+              </div>
+              <div class="why-item">
+                <span class="ic ic-teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg></span>
+                <div>
+                  <h3>Free weekend consultations</h3>
+                  <p>Not sure what you need? Walk in on Saturday or Sunday, 12:30–3:30 PM, and consult for free.</p>
+                </div>
+              </div>
+              <div class="why-item">
+                <span class="ic ic-warm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+                <div>
+                  <h3>Easy to reach in Noida</h3>
+                  <p>Located at B24, First Floor, Sector 22 — open Tuesday to Sunday, 11:00 AM to 8:30 PM.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Testimonials ===== -->
+      <section id="reviews">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Patient Words</p>
+            <h2>Loved by our patients</h2>
+            <p>Real 5-star reviews from Google.</p>
+          </div>
+          <div class="testi-grid">
+            <article class="testi-card">
+              <span class="stars" aria-label="Rated 5 out of 5 stars">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+              </span>
+              <blockquote>"A wonderful experience at the clinic — Dr. Priya and her team are warm, caring and truly professional. I felt looked after at every step of my treatment."</blockquote>
+              <div class="testi-who">
+                <span class="avatar" aria-hidden="true">A</span>
+                <div><b>Ankit Verma</b><span>Google review</span></div>
+                <span class="g-badge" aria-hidden="true">G</span>
+              </div>
+            </article>
+            <article class="testi-card">
+              <span class="stars" aria-label="Rated 5 out of 5 stars">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9 2.9-6Z"/></svg>
+              </span>
+              <blockquote>"Very happy with my visit — Dr. Priya explains everything patiently and the staff is polite and supportive throughout. Highly recommended for anyone looking for good care."</blockquote>
+              <div class="testi-who">
+                <span class="avatar" aria-hidden="true">R</span>
+                <div><b>Rinku Goyal</b><span>Google review</span></div>
+                <span class="g-badge" aria-hidden="true">G</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Visit us ===== -->
+      <section class="visit-band" id="visit">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Visit Us</p>
+            <h2>Drop by the clinic</h2>
+            <p>We're in Sector 22, Noida — call, WhatsApp or email to plan your visit.</p>
+          </div>
+          <div class="visit-grid">
+            <div class="visit-card">
+              <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg> Find Us</h3>
+              <div class="visit-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                <p>Divine Dental and Aesthetic Clinic<br/>B24, First Floor, Sector 22,<br/>Noida, UP</p>
+              </div>
+              <div class="visit-row">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
+                <p>Call us<br/><a href="tel:+918797613924">+91 87976 13924</a></p>
+              </div>
+              <div class="visit-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                <p>Email<br/><a href="mailto:divineclinic2402@gmail.com">divineclinic2402@gmail.com</a></p>
+              </div>
+              <div class="visit-actions">
+                <a class="btn btn-light" href="tel:+918797613924">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
+                  Call Now
+                </a>
+                <a class="btn btn-outline-light" href="https://wa.me/918797613924" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.6-.7c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+            <div class="visit-card">
+              <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg> Opening Hours</h3>
+              <table class="hours">
+                <tr><td>Monday</td><td class="closed">Closed</td></tr>
+                <tr><td>Tuesday</td><td>11:00 AM – 8:30 PM</td></tr>
+                <tr><td>Wednesday</td><td>11:00 AM – 8:30 PM</td></tr>
+                <tr><td>Thursday</td><td>11:00 AM – 8:30 PM</td></tr>
+                <tr><td>Friday</td><td>11:00 AM – 8:30 PM</td></tr>
+                <tr><td>Saturday</td><td>11:00 AM – 8:30 PM</td></tr>
+                <tr><td>Sunday</td><td>11:00 AM – 8:30 PM</td></tr>
+              </table>
+              <p class="free-note"><b>Free consultations</b> every Saturday &amp; Sunday, 12:30–3:30 PM.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+      <div class="wrap footer-inner">
+        <p>Divine Dental and Aesthetic Clinic · B24, First Floor, Sector 22, Noida, UP · <a href="tel:+918797613924">+91 87976 13924</a></p>
+        <p class="footer-badge">Demo website crafted by Tushar Sharma • @1mxtushar</p>
+      </div>
+    </footer>
+
+    <!-- ===== Sticky mobile actions ===== -->
+    <nav class="mobile-bar" aria-label="Quick contact">
+      <a class="mb-call" href="tel:+918797613924">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
+        Call Now
+      </a>
+      <a class="mb-wa" href="https://wa.me/918797613924" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.6-.7c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>
+        WhatsApp
+      </a>
+    </nav>
+
+  </body>
+</html>

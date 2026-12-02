@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pawsh Pets — Pet Grooming Salon | Noida</title>
+<meta name="description" content="Pawsh Pets, Noida — spa-grade pet grooming: baths, haircuts, nail trims & pamper packages. Book your pet's glow-up.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pe:#ff9e6d;--ped:#e06a2d;--crm:#fff3ea;--yl:#ffd166;--pnk:#ff8fa3;--ink:#4a2e1e;--mut:#96755f}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Nunito',sans-serif;background:var(--crm);color:var(--ink);overflow-x:hidden}
+h1,h2,h3{font-family:'Fredoka',sans-serif;font-weight:600}
+nav{position:sticky;top:0;z-index:50;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:13px 6%;box-shadow:0 4px 20px rgba(224,106,45,.15);border-radius:0 0 30px 30px}
+.brand{font-family:'Fredoka',sans-serif;font-size:1.45rem;color:var(--ped)}
+.links{display:flex;gap:22px;align-items:center}
+.links a{color:var(--ink);text-decoration:none;font-weight:700;font-size:.92rem}
+.btn{background:linear-gradient(135deg,var(--pe),var(--ped));color:#fff!important;padding:13px 28px;border-radius:50px;font-weight:800;text-decoration:none;display:inline-block;border:none;cursor:pointer;box-shadow:0 8px 22px rgba(224,106,45,.4);transition:transform .2s;font-family:'Nunito',sans-serif}
+.btn:hover{transform:translateY(-3px) scale(1.03)}
+.hero{background:radial-gradient(600px 300px at 15% 20%,#ffe0c7 0%,transparent 60%),radial-gradient(600px 300px at 85% 80%,#ffd9e0 0%,transparent 60%),var(--crm);text-align:center;padding:90px 6% 70px;position:relative}
+.hero .paw-row{font-size:2.4rem;letter-spacing:14px;margin-bottom:8px}
+.hero h1{font-size:clamp(2.3rem,5.6vw,4rem);color:var(--ped);margin-bottom:10px}
+.hero h1 .hl{background:linear-gradient(135deg,var(--pe),var(--pnk));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);max-width:600px;margin:0 auto 30px;font-size:1.08rem;font-weight:600}
+.cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-ghost{background:#fff;color:var(--ped)!important;border:3px solid var(--pe);box-shadow:none}
+.trust{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+.trust span{background:#fff;border-radius:50px;padding:10px 22px;font-weight:800;font-size:.88rem;color:var(--ped);box-shadow:0 6px 16px rgba(224,106,45,.14)}
+section{padding:72px 6%}
+.wrap{max-width:1140px;margin:0 auto}
+.sec-title{text-align:center;font-size:clamp(1.8rem,3.6vw,2.6rem);color:var(--ped);margin-bottom:8px}
+.sec-sub{text-align:center;color:var(--mut);max-width:600px;margin:0 auto 40px;font-weight:600}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.mcard{background:#fff;border-radius:32px;padding:32px 26px;text-align:center;box-shadow:0 12px 30px rgba(224,106,45,.1);transition:transform .25s}
+.mcard:hover{transform:translateY(-8px) rotate(-1deg)}
+.mcard .ic{font-size:3rem;margin-bottom:10px}
+.mcard h3{color:var(--ped);margin-bottom:8px}
+.mcard p{color:var(--mut);font-size:.9rem;margin-bottom:14px}
+.mcard .price{font-family:'Fredoka',sans-serif;font-size:1.5rem;color:var(--ink)}
+.mcard .price small{font-size:.8rem;color:var(--mut);font-family:'Nunito',sans-serif}
+.pkgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:10px}
+.pkg{background:#fff;border-radius:32px;padding:36px 30px;border:4px dashed var(--pe);text-align:center;position:relative;transition:transform .25s}
+.pkg:hover{transform:scale(1.03)}
+.pkg.hot{border-style:solid;border-color:var(--ped);background:linear-gradient(160deg,#fff,#ffe9d9)}
+.pkg .tag{position:absolute;top:-16px;left:50%;transform:translateX(-50%) rotate(-3deg);background:var(--ped);color:#fff;font-weight:800;font-size:.78rem;padding:6px 18px;border-radius:50px}
+.pkg h3{color:var(--ped);margin-bottom:6px;font-size:1.3rem}
+.pkg .amt{font-family:'Fredoka',sans-serif;font-size:2.2rem;margin:10px 0}
+.pkg ul{list-style:none;color:var(--mut);font-size:.92rem;margin:14px 0;font-weight:600}
+.pkg li{padding:7px 0;border-bottom:1px dashed #f0d9c2}
+.about{background:#fff;border-radius:44px;padding:54px 8%;display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:center;margin:0 4%;box-shadow:0 16px 44px rgba(224,106,45,.12)}
+.about .big{font-size:6rem;text-align:center}
+.about h2{color:var(--ped);margin-bottom:12px}
+.about p{color:var(--mut);margin-bottom:10px;font-weight:600}
+.about .pts{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+.about .pts span{background:var(--crm);color:var(--ped);font-weight:800;font-size:.85rem;padding:8px 18px;border-radius:50px}
+.testis{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.tcard{background:#fff;border-radius:30px;padding:28px;box-shadow:0 10px 26px rgba(224,106,45,.1)}
+.tcard .stars{color:var(--pe);margin-bottom:10px;font-size:1.1rem}
+.tcard p{color:var(--mut);font-style:italic;font-weight:600}
+.tcard .who{margin-top:12px;font-weight:800;color:var(--ped)}
+.tcard .who small{display:block;color:var(--mut);font-weight:600}
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:34px}
+.form{background:#fff;border-radius:32px;padding:36px;box-shadow:0 14px 40px rgba(224,106,45,.14)}
+.form h3{color:var(--ped);margin-bottom:16px}
+.form input,.form select{width:100%;padding:13px 16px;border:2px solid #f5dcc4;border-radius:18px;margin-bottom:14px;font-family:inherit;font-weight:700;color:var(--ink)}
+.form input:focus,.form select:focus{outline:none;border-color:var(--pe)}
+.cinfo{background:linear-gradient(160deg,var(--pe),var(--ped));border-radius:32px;padding:36px;color:#fff}
+.cinfo h3{margin-bottom:14px}
+.cinfo p{margin-bottom:10px;font-weight:600;color:#fff2e8}
+.cinfo a{color:#fff;font-weight:800;text-decoration:none}
+.cbtns{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
+.cbtns .btn{background:#fff;color:var(--ped)!important;box-shadow:none}
+footer{background:var(--ped);color:#ffe4d1;text-align:center;padding:32px 6%;font-size:.9rem;border-radius:40px 40px 0 0}
+footer .badge{margin-top:10px;color:var(--yl);font-size:.85rem}
+@media(max-width:860px){.links a:not(.btn){display:none}.about{grid-template-columns:1fr}.book-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="brand">🐾 Pawsh Pets</div>
+  <div class="links">
+    <a href="#services">Services</a><a href="#packages">Pamper Packs</a><a href="#about">About</a><a href="#book">Book</a>
+    <a class="btn" href="#book">Book Grooming</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="paw-row">🐾 🐶 🐾 🐱 🐾</div>
+  <h1>Spa days for <span class="hl">good boys &amp; girls</span> 🛁</h1>
+  <p>Noida's cutest pet grooming salon — gentle handlers, premium products, and photo-ready makeovers for dogs &amp; cats.</p>
+  <div class="cta-row">
+    <a class="btn" href="#book">✂️ Book a Pamper Session</a>
+    <a class="btn btn-ghost" href="tel:+919871122334">📞 +91 98711 22334</a>
+  </div>
+  <div class="trust"><span>🐕 8,000+ happy pets</span><span>🧴 Vet-approved products</span><span>📸 Free photoshoot</span><span>🏠 Pickup available</span></div>
+</header>
+
+<section id="services"><div class="wrap">
+  <h2 class="sec-title">The service menu 🧾</h2>
+  <p class="sec-sub">Transparent pricing by breed size. No hidden charges, ever.</p>
+  <div class="menu">
+    <div class="mcard"><div class="ic">🛁</div><h3>Luxury Bath</h3><p>Warm-water wash, conditioner, blow-dry &amp; brush-out.</p><div class="price">₹799 <small>onwards</small></div></div>
+    <div class="mcard"><div class="ic">✂️</div><h3>Full Haircut</h3><p>Breed-specific styling by certified groomers.</p><div class="price">₹1,299 <small>onwards</small></div></div>
+    <div class="mcard"><div class="ic">💅</div><h3>Nail Trim &amp; Filing</h3><p>Stress-free nail care with paw balm massage.</p><div class="price">₹299</div></div>
+    <div class="mcard"><div class="ic">👂</div><h3>Ear Cleaning</h3><p>Gentle deep-clean to prevent infections.</p><div class="price">₹249</div></div>
+    <div class="mcard"><div class="ic">🦷</div><h3>Teeth Brushing</h3><p>Fresh breath &amp; healthy gums with pet-safe paste.</p><div class="price">₹349</div></div>
+    <div class="mcard"><div class="ic">🪲</div><h3>De-shedding &amp; Tick Treatment</h3><p>Undercoat removal + anti-tick medicated bath.</p><div class="price">₹999 <small>onwards</small></div></div>
+  </div>
+</div></section>
+
+<section id="packages" style="padding-top:0"><div class="wrap">
+  <h2 class="sec-title">Pamper packages 🎀</h2>
+  <p class="sec-sub">Bundle &amp; save — the full royal treatment in one visit.</p>
+  <div class="pkgs" style="margin-top:44px">
+    <div class="pkg"><h3>Fresh &amp; Clean</h3><div class="amt">₹999</div><ul><li>Luxury bath + blow-dry</li><li>Nail trim</li><li>Ear cleaning</li><li>Perfume spritz</li></ul><a class="btn" href="#book">Choose Fresh</a></div>
+    <div class="pkg hot"><div class="tag">⭐ MOST LOVED</div><h3>Royal Makeover</h3><div class="amt">₹1,999</div><ul><li>Everything in Fresh &amp; Clean</li><li>Full breed haircut</li><li>Teeth brushing</li><li>Paw balm + bow / bandana</li><li>Free photoshoot 📸</li></ul><a class="btn" href="#book">Choose Royal</a></div>
+    <div class="pkg"><h3>Kitty Deluxe 🐱</h3><div class="amt">₹1,499</div><ul><li>Cat-safe gentle bath</li><li>De-shedding brush-out</li><li>Nail trim</li><li>Calming aromatherapy</li></ul><a class="btn" href="#book">Choose Kitty</a></div>
+  </div>
+</div></section>
+
+<section id="about" style="padding-top:0"><div class="wrap">
+  <div class="about">
+    <div class="big">🐶💈🐱</div>
+    <div>
+      <h2>Grooming with love, not fear</h2>
+      <p>Founded in 2020 by pet parents Tanvi &amp; Arjun Mehta, Pawsh Pets is built on one promise: your baby will never be scared here. No cages, no rushed handling — just patient, certified groomers.</p>
+      <p>Every session includes a free health check (skin, ears, nails) and adorable after-photos for your Instagram. 📸</p>
+      <div class="pts"><span>🏅 Certified groomers</span><span>🧴 Organic products</span><span>🚫 Cage-free salon</span><span>📹 Live CCTV for parents</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="sec-title">Pet parents approve 🐾</h2>
+  <div class="testis" style="margin-top:34px">
+    <div class="tcard"><div class="stars">★★★★★</div><p>"My anxious indie Bruno actually WAGS his tail when we reach Pawsh. The groomers are pure magic."</p><div class="who">Kavya Reddy<small>with Bruno (Indie) · Noida</small></div></div>
+    <div class="tcard"><div class="stars">★★★★★</div><p>"The Royal Makeover turned my shaggy Shih Tzu into a show dog. Photos were adorable!"</p><div class="who">Nikhil Bansal<small>with Coco (Shih Tzu) · Delhi</small></div></div>
+    <div class="tcard"><div class="stars">★★★★★</div><p>"Finally a salon that handles cats properly! Miso came home calm and fluffy, not traumatised."</p><div class="who">Ananya Ghosh<small>with Miso (Persian) · Noida</small></div></div>
+  </div>
+</div></section>
+
+<section id="book" style="padding-top:0"><div class="wrap">
+  <h2 class="sec-title">Book your pet's glow-up ✨</h2>
+  <p class="sec-sub">Same-day slots available. Home pickup across Noida &amp; Greater Noida.</p>
+  <div class="book-grid">
+    <form class="form" onsubmit="event.preventDefault();alert('Paw-some! Your grooming slot is booked. We will WhatsApp you the confirmation.');">
+      <h3>🐾 Book now</h3>
+      <input type="text" placeholder="Your name" required>
+      <input type="tel" placeholder="Phone number" required>
+      <input type="text" placeholder="Pet's name & breed (e.g. Coco, Shih Tzu)" required>
+      <select required><option value="">Select service</option><option>Luxury Bath</option><option>Full Haircut</option><option>Fresh & Clean Pack (₹999)</option><option>Royal Makeover (₹1,999)</option><option>Kitty Deluxe (₹1,499)</option></select>
+      <input type="date" required>
+      <button class="btn" type="submit" style="width:100%">Book Pamper Session 🛁</button>
+    </form>
+    <div class="cinfo">
+      <h3>📍 Visit the salon</h3>
+      <p>Ground Floor, C-Block Market,<br>Sector 50, Noida — 201301</p>
+      <p>🕘 Tue–Sun: 10 AM – 8 PM<br>(Monday closed)</p>
+      <p>📞 <a href="tel:+919871122334">+91 98711 22334</a></p>
+      <p>✉️ <a href="mailto:hello@pawshpets.in">hello@pawshpets.in</a></p>
+      <div class="cbtns">
+        <a class="btn" href="tel:+919871122334">📞 Call Now</a>
+        <a class="btn" style="background:linear-gradient(135deg,#25D366,#128C7E)" href="https://wa.me/917060398511?text=Hi%20Pawsh%20Pets%2C%20I%20want%20to%20book%20a%20grooming%20session.">💬 WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<footer>
+  <p>© 2026 Pawsh Pets · Pet Grooming Salon · Noida</p>
+  <p class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</p>
+</footer>
+<script>document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'})}}));</script>
+</body>
+</html>

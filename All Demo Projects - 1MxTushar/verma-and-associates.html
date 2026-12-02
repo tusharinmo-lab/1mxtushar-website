@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verma & Associates — Advocates & Legal Consultants | Delhi</title>
+<meta name="description" content="Verma & Associates, Delhi — trusted advocates for corporate, family, property and criminal law. Book a confidential consultation.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0b3d3a;--teal2:#0f5250;--gold:#d4a94e;--gold2:#f0cf7d;--cream:#fbf7ee;--ink:#123a38;--mut:#5c6f6d;}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:'Playfair Display',serif;color:var(--teal)}
+nav{position:sticky;top:0;z-index:50;background:rgba(11,61,58,.96);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:space-between;padding:14px 6%;box-shadow:0 2px 18px rgba(0,0,0,.25)}
+.brand{font-family:'Playfair Display',serif;color:#fff;font-size:1.35rem;font-weight:800}
+.brand span{color:var(--gold2)}
+.links{display:flex;gap:26px;align-items:center}
+.links a{color:#eef5f4;text-decoration:none;font-size:.92rem;font-weight:500}
+.links a:hover{color:var(--gold2)}
+.btn{background:linear-gradient(135deg,var(--gold),#b98a2e);color:#1d1503!important;padding:11px 24px;border-radius:50px;font-weight:700;text-decoration:none;display:inline-block;border:none;cursor:pointer;box-shadow:0 6px 18px rgba(212,169,78,.4);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.hero{background:radial-gradient(1200px 500px at 50% -10%,#145e59 0%,var(--teal) 55%,#082a28 100%);color:#fff;text-align:center;padding:110px 6% 90px;position:relative;overflow:hidden}
+.hero::after{content:"⚖";position:absolute;right:4%;bottom:-30px;font-size:11rem;opacity:.07;transform:rotate(-12deg)}
+.hero h1{color:#fff;font-size:clamp(2.2rem,5.5vw,3.8rem);margin-bottom:14px}
+.hero h1 em{color:var(--gold2);font-style:normal}
+.hero p{max-width:640px;margin:0 auto 30px;color:#d9e8e7;font-size:1.08rem}
+.hero .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-ghost{border:2px solid var(--gold2);color:var(--gold2)!important;padding:11px 24px;border-radius:50px;font-weight:700;text-decoration:none}
+.trustbar{display:flex;justify-content:center;gap:40px;flex-wrap:wrap;margin-top:44px}
+.trustbar div{text-align:center}
+.trustbar b{font-size:1.8rem;color:var(--gold2);font-family:'Playfair Display',serif}
+.trustbar small{color:#bcd3d1;display:block;font-size:.8rem}
+section{padding:76px 6%}
+.wrap{max-width:1140px;margin:0 auto}
+.sec-title{text-align:center;margin-bottom:12px;font-size:clamp(1.7rem,3.5vw,2.5rem)}
+.sec-sub{text-align:center;color:var(--mut);max-width:600px;margin:0 auto 44px}
+.practices{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.pcard{background:#fff;border-radius:20px;padding:30px 26px;border-top:5px solid var(--gold);box-shadow:0 10px 30px rgba(11,61,58,.1);transition:transform .25s}
+.pcard:hover{transform:translateY(-6px)}
+.pcard .ic{font-size:2.2rem;margin-bottom:12px}
+.pcard h3{margin-bottom:8px;font-size:1.2rem}
+.pcard p{color:var(--mut);font-size:.95rem}
+.about{background:linear-gradient(135deg,#0f5250,#0b3d3a);color:#fff;border-radius:34px;padding:56px 8%;display:grid;grid-template-columns:1.2fr 1fr;gap:44px;align-items:center;margin:0 4%}
+.about h2{color:var(--gold2);margin-bottom:14px}
+.about p{color:#d9e8e7;margin-bottom:12px}
+.adv-card{background:rgba(255,255,255,.08);border:1px solid rgba(212,169,78,.4);border-radius:22px;padding:28px;text-align:center}
+.adv-card .pic{width:120px;height:120px;border-radius:50%;margin:0 auto 14px;background:linear-gradient(135deg,var(--gold),#8a6420);display:flex;align-items:center;justify-content:center;font-size:3rem}
+.testis{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.tcard{background:#fff;border-radius:20px;padding:28px;box-shadow:0 8px 26px rgba(11,61,58,.1);position:relative}
+.tcard::before{content:"“";position:absolute;top:6px;left:20px;font-size:4rem;color:var(--gold2);font-family:'Playfair Display',serif;opacity:.5}
+.tcard p{margin-top:26px;font-style:italic;color:#33484a}
+.tcard .who{margin-top:14px;font-weight:700;color:var(--teal)}
+.tcard .who small{display:block;font-weight:500;color:var(--mut)}
+.fees{background:#fff;border-radius:34px;padding:56px 8%;margin:0 4%;box-shadow:0 12px 40px rgba(11,61,58,.12)}
+.fee-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;margin-top:36px}
+.fee{border:2px solid #e9e0cc;border-radius:20px;padding:30px;text-align:center}
+.fee.hot{border-color:var(--gold);background:linear-gradient(180deg,#fffdf6,#fff8e8);transform:scale(1.03)}
+.fee h3{margin-bottom:8px}
+.fee .amt{font-size:2rem;font-weight:800;color:var(--teal);margin:10px 0;font-family:'Playfair Display',serif}
+.fee ul{list-style:none;color:var(--mut);font-size:.92rem;margin:14px 0}
+.fee li{padding:6px 0;border-bottom:1px dashed #eee2c8}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:36px}
+.form{background:#fff;border-radius:24px;padding:36px;box-shadow:0 10px 30px rgba(11,61,58,.12)}
+.form input,.form select,.form textarea{width:100%;padding:13px 16px;border:2px solid #e6ded0;border-radius:14px;margin-bottom:14px;font-family:inherit;font-size:.95rem}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--gold)}
+.cinfo{background:var(--teal);color:#fff;border-radius:24px;padding:36px}
+.cinfo h3{color:var(--gold2);margin-bottom:16px}
+.cinfo p{margin-bottom:10px;color:#d9e8e7}
+.cinfo a{color:var(--gold2);text-decoration:none}
+.cbtns{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+footer{background:#082a28;color:#bcd3d1;text-align:center;padding:34px 6%;font-size:.9rem}
+footer .badge{margin-top:10px;color:var(--gold2);font-size:.85rem}
+@media(max-width:860px){.links a:not(.btn){display:none}.about{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="brand">Verma <span>&amp; Associates</span></div>
+  <div class="links">
+    <a href="#practice">Practice Areas</a><a href="#about">About</a><a href="#fees">Consultation Fees</a><a href="#contact">Contact</a>
+    <a class="btn" href="#contact">Book Consultation</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <h1>Legal Counsel You Can <em>Trust</em>,<br>Results You Can <em>Count On</em></h1>
+  <p>28 years of courtroom experience across Delhi NCR. From corporate disputes to family matters — we fight for your rights with complete confidentiality.</p>
+  <div class="cta-row">
+    <a class="btn" href="#contact">📅 Book Confidential Consultation</a>
+    <a class="btn-ghost" href="tel:+919811245678">📞 +91 98112 45678</a>
+  </div>
+  <div class="trustbar">
+    <div><b>28+</b><small>Years of Practice</small></div>
+    <div><b>4,200+</b><small>Cases Handled</small></div>
+    <div><b>96%</b><small>Favourable Outcomes</small></div>
+    <div><b>100%</b><small>Confidential</small></div>
+  </div>
+</header>
+
+<section id="practice"><div class="wrap">
+  <h2 class="sec-title">Our Practice Areas</h2>
+  <p class="sec-sub">Comprehensive legal expertise for individuals and businesses across Delhi NCR.</p>
+  <div class="practices">
+    <div class="pcard"><div class="ic">🏢</div><h3>Corporate & Business Law</h3><p>Company incorporation, contracts, M&A, compliance and dispute resolution for startups and enterprises.</p></div>
+    <div class="pcard"><div class="ic">👨‍👩‍👧</div><h3>Family & Matrimonial</h3><p>Divorce, child custody, maintenance and settlement — handled with sensitivity and discretion.</p></div>
+    <div class="pcard"><div class="ic">🏠</div><h3>Property & Real Estate</h3><p>Title verification, RERA disputes, sale deeds, partition suits and builder litigation.</p></div>
+    <div class="pcard"><div class="ic">⚖️</div><h3>Criminal Defence</h3><p>Bail applications, trials and appeals — aggressive defence protecting your liberty at every stage.</p></div>
+    <div class="pcard"><div class="ic">💼</div><h3>Consumer & Civil Litigation</h3><p>Consumer forum cases, recovery suits, injunctions and writ petitions in High Court.</p></div>
+    <div class="pcard"><div class="ic">📜</div><h3>Wills & Succession</h3><p>Will drafting, probate, succession certificates and estate planning for peace of mind.</p></div>
+  </div>
+</div></section>
+
+<section id="about" style="padding-top:0"><div class="wrap">
+  <div class="about">
+    <div>
+      <h2>Adv. Rajesh Verma — Founder</h2>
+      <p>Enrolled with the Bar Council of Delhi in 1997, Mr. Verma has argued landmark matters before the Delhi High Court and Supreme Court of India. The firm combines old-school courtroom craft with modern, transparent client communication.</p>
+      <p>Every consultation is strictly confidential. You speak, we listen — then we give you an honest assessment, not a sales pitch.</p>
+      <a class="btn" href="#contact" style="margin-top:16px">Meet Us in Chamber</a>
+    </div>
+    <div class="adv-card">
+      <div class="pic">👨‍⚖️</div>
+      <h3 style="color:#fff">Adv. Rajesh Verma</h3>
+      <p style="color:var(--gold2)">Founder & Senior Partner<br>Bar Council of Delhi · 28 yrs</p>
+      <p style="font-size:.85rem">Delhi High Court · Supreme Court of India · NCDRC</p>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="sec-title">What Our Clients Say</h2>
+  <p class="sec-sub">Names shared with permission. Every matter handled in strict confidence.</p>
+  <div class="testis">
+    <div class="tcard"><p>Our property dispute dragged on for 6 years with another lawyer. Mr. Verma settled it in 8 months. Honest about timelines, brilliant in court.</p><div class="who">Anil Malhotra<small>Property Dispute · South Delhi</small></div></div>
+    <div class="tcard"><p>During the toughest phase of my life, the firm protected my children's future and my dignity. I cannot thank them enough.</p><div class="who">Priya Nair<small>Family Matter · Gurugram</small></div></div>
+    <div class="tcard"><p>They handle all our startup's contracts and compliance. Professional, fast responses, and they explain everything in plain language.</p><div class="who">Karan Mehta<small>Founder, Tech Startup · Noida</small></div></div>
+  </div>
+</div></section>
+
+<section id="fees" style="padding-top:0"><div class="wrap">
+  <div class="fees">
+    <h2 class="sec-title">Consultation Fees</h2>
+    <p class="sec-sub">Transparent pricing. No hidden charges. Case fees quoted in writing after consultation.</p>
+    <div class="fee-grid">
+      <div class="fee"><h3>Phone Consultation</h3><div class="amt">₹1,500</div><ul><li>30-minute call</li><li>Case assessment</li><li>Next-step guidance</li></ul></div>
+      <div class="fee hot"><h3>In-Chamber Meeting</h3><div class="amt">₹3,000</div><ul><li>1-hour private meeting</li><li>Document review</li><li>Written legal opinion</li></ul></div>
+      <div class="fee"><h3>Business Retainer</h3><div class="amt">₹25,000<span style="font-size:1rem">/mo</span></div><ul><li>Ongoing legal support</li><li>Contract drafting</li><li>Priority response</li></ul></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="contact" style="padding-top:0"><div class="wrap">
+  <h2 class="sec-title">Request a Confidential Consultation</h2>
+  <p class="sec-sub">We respond within 4 working hours. All enquiries are strictly private.</p>
+  <div class="contact-grid">
+    <form class="form" onsubmit="event.preventDefault();alert('Thank you. Our chamber will call you within 4 working hours to confirm your confidential consultation.');">
+      <input type="text" placeholder="Your full name" required>
+      <input type="tel" placeholder="Phone number" required>
+      <select required><option value="">Select matter type</option><option>Corporate / Business</option><option>Family / Matrimonial</option><option>Property / Real Estate</option><option>Criminal Defence</option><option>Consumer / Civil</option><option>Wills & Succession</option></select>
+      <textarea rows="4" placeholder="Briefly describe your matter (confidential)"></textarea>
+      <button class="btn" type="submit" style="width:100%">Request Callback 🔒</button>
+    </form>
+    <div class="cinfo">
+      <h3>Chamber Address</h3>
+      <p>📍 204, Lawyers' Chambers, Block B,<br>Connaught Place, New Delhi — 110001</p>
+      <p>🕘 Mon–Sat: 9:30 AM – 6:30 PM<br>Sunday: by appointment only</p>
+      <p>📞 <a href="tel:+919811245678">+91 98112 45678</a></p>
+      <p>✉️ <a href="mailto:chamber@vermaassociates.in">chamber@vermaassociates.in</a></p>
+      <div class="cbtns">
+        <a class="btn" href="tel:+919811245678">📞 Call Now</a>
+        <a class="btn" style="background:linear-gradient(135deg,#25D366,#128C7E)" href="https://wa.me/917060398511?text=Hello%20Verma%20%26%20Associates%2C%20I%20would%20like%20to%20book%20a%20confidential%20consultation.">💬 WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<footer>
+  <p>© 2026 Verma &amp; Associates, Advocates &amp; Legal Consultants · New Delhi</p>
+  <p class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</p>
+</footer>
+<script>document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'})}}));</script>
+</body>
+</html>

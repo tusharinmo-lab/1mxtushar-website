@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Cottage cafe by La Polo — a cozy cottage-style cafe inside Cottage Emporium, Janpath, Connaught Place, New Delhi. Fresh bakes, comfort food and hot chocolate, open daily 9 AM – 10 PM." />
+    <link rel="icon" href="data:," />
+    <title>Cottage cafe by La Polo — Cozy Cafe in Connaught Place, New Delhi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --cream: #faf3e3;
+        --cream-2: #f3e7cf;
+        --paper: #fffaf0;
+        --ink: #3d2a1a;
+        --ink-soft: #6b5138;
+        --terra: #bc5f36;
+        --terra-deep: #9c4a26;
+        --brown: #4a3220;
+        --sage: #71835c;
+        --sage-deep: #55663f;
+        --sage-soft: #e4ead6;
+        --gold: #d9a441;
+        --line: #e3d3b4;
+        --card: #fffaf0;
+        --shadow: 0 10px 30px rgba(74, 50, 32, 0.12);
+        --nav-bg: rgba(250, 243, 227, 0.92);
+        --wa: #2e7d4f;
+        --wa-deep: #256b42;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --cream: #241a10;
+          --cream-2: #2e2115;
+          --paper: #2e2115;
+          --ink: #f3e7cf;
+          --ink-soft: #cdb894;
+          --terra: #d97e50;
+          --terra-deep: #e08a5c;
+          --brown: #f3e7cf;
+          --sage: #9db183;
+          --sage-deep: #b3c49a;
+          --sage-soft: #39412a;
+          --gold: #e3b45c;
+          --line: #4a3826;
+          --card: #2e2115;
+          --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+          --nav-bg: rgba(36, 26, 16, 0.92);
+          --wa: #3f9e66;
+          --wa-deep: #358757;
+        }
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      html, body { overflow-x: clip; max-width: 100%; }
+      body {
+        margin: 0;
+        font-family: "Nunito", system-ui, -apple-system, sans-serif;
+        background: var(--cream);
+        color: var(--ink);
+        line-height: 1.6;
+        font-size: 16.5px;
+      }
+      img, svg { max-width: 100%; }
+      h1, h2, h3, .serif { font-family: "Fraunces", Georgia, serif; }
+      a { color: var(--terra-deep); }
+      ::selection { background: var(--gold); color: #3d2a1a; }
+
+      .wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+
+      /* ---------- Nav ---------- */
+      .nav {
+        position: sticky; top: 0; z-index: 50;
+        background: var(--nav-bg);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav-inner {
+        display: flex; align-items: center; gap: 1rem;
+        padding: 0.65rem 0;
+      }
+      .brand { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--ink); min-width: 0; }
+      .brand-mark { flex: 0 0 auto; width: 42px; height: 42px; }
+      .brand-text { line-height: 1.15; }
+      .brand-name { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.12rem; display: block; white-space: nowrap; }
+      .brand-sub { font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); font-weight: 700; }
+      .nav-links { display: none; }
+      .nav-cta { margin-left: auto; display: flex; align-items: center; gap: 0.5rem; }
+      .btn {
+        display: inline-flex; align-items: center; gap: 0.45rem;
+        font-weight: 800; font-size: 0.95rem; text-decoration: none;
+        padding: 0.65rem 1.15rem; border-radius: 999px; border: 2px solid transparent;
+        transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+        cursor: pointer; white-space: nowrap;
+      }
+      .btn:active { transform: scale(0.97); }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { background: var(--wa-deep); }
+      .btn-terra { background: var(--terra); color: #fff; }
+      .btn-terra:hover { background: var(--terra-deep); }
+      .btn-ghost { background: transparent; color: var(--ink); border-color: var(--brown); }
+      .btn-ghost:hover { background: var(--cream-2); }
+      .btn svg { width: 18px; height: 18px; flex: 0 0 auto; }
+      .nav-toggle {
+        margin-left: 0.25rem; background: var(--cream-2); border: 1px solid var(--line);
+        width: 42px; height: 42px; border-radius: 12px; display: inline-flex;
+        align-items: center; justify-content: center; cursor: pointer; color: var(--ink);
+      }
+      .mobile-menu {
+        display: none; border-top: 1px solid var(--line);
+        padding: 0.5rem 0 1rem;
+      }
+      .mobile-menu.open { display: block; }
+      .mobile-menu a {
+        display: block; padding: 0.55rem 0.25rem; text-decoration: none;
+        color: var(--ink); font-weight: 700; font-size: 1.02rem;
+      }
+      @media (min-width: 860px) {
+        .nav-links { display: flex; gap: 1.6rem; margin-left: 1.5rem; }
+        .nav-links a { text-decoration: none; color: var(--ink); font-weight: 700; font-size: 0.98rem; }
+        .nav-links a:hover { color: var(--terra); }
+        .nav-toggle { display: none; }
+        .mobile-menu { display: none !important; }
+      }
+      @media (max-width: 560px) {
+        .nav-inner { gap: 0.55rem; }
+        .brand { gap: 0.45rem; flex: 0 1 auto; }
+        .brand-mark { width: 36px; height: 36px; }
+        .brand-name { font-size: 0.98rem; }
+        .brand-sub { font-size: 0.58rem; letter-spacing: 0.12em; }
+        .nav-cta { gap: 0.4rem; }
+        .nav-cta .btn { padding: 0.55rem 0.62rem; }
+        .nav-cta .btn .btn-label { display: none; }
+        .nav-cta .btn svg { width: 20px; height: 20px; }
+        .nav-toggle { width: 38px; height: 38px; margin-left: 0; }
+      }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background:
+          radial-gradient(ellipse 60% 45% at 85% 0%, rgba(217, 164, 65, 0.22), transparent 70%),
+          radial-gradient(ellipse 50% 40% at 5% 100%, rgba(113, 131, 92, 0.18), transparent 70%),
+          var(--cream);
+        border-bottom: 1px solid var(--line);
+        padding: 2.6rem 0 3rem;
+      }
+      .hero-grid { display: grid; gap: 2.2rem; align-items: center; }
+      @media (min-width: 900px) {
+        .hero-grid { grid-template-columns: 1.05fr 0.95fr; }
+        .hero { padding: 3.6rem 0 4.2rem; }
+      }
+      .hero-badge {
+        display: inline-flex; align-items: center; gap: 0.45rem;
+        background: var(--sage-soft); color: var(--sage-deep);
+        font-weight: 800; font-size: 0.82rem; letter-spacing: 0.04em;
+        padding: 0.35rem 0.85rem; border-radius: 999px; margin-bottom: 1rem;
+      }
+      .hero h1 { font-size: clamp(2.3rem, 6.5vw, 3.6rem); line-height: 1.08; margin: 0 0 0.4rem; font-weight: 700; }
+      .hero h1 .accent { color: var(--terra); font-style: italic; }
+      .hero-tag { font-family: "Fraunces", Georgia, serif; font-size: clamp(1.15rem, 3vw, 1.4rem); color: var(--ink-soft); margin: 0 0 1.1rem; font-style: italic; }
+      .hero-meta { display: grid; gap: 0.45rem; margin: 0 0 1.6rem; font-weight: 700; }
+      .hero-meta span { display: inline-flex; align-items: center; gap: 0.55rem; }
+      .hero-meta svg { width: 19px; height: 19px; color: var(--terra); flex: 0 0 auto; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+      .hero-art {
+        background: var(--paper); border: 1px solid var(--line); border-radius: 24px;
+        box-shadow: var(--shadow); padding: 1.1rem;
+      }
+      .hero-art svg { display: block; width: 100%; height: auto; }
+
+      /* ---------- Sections ---------- */
+      section { padding: 3.4rem 0; scroll-margin-top: 84px; }
+      .section-head { max-width: 640px; margin-bottom: 2rem; }
+      .section-head.center { margin-inline: auto; text-align: center; }
+      .kicker {
+        font-size: 0.78rem; font-weight: 800; letter-spacing: 0.18em;
+        text-transform: uppercase; color: var(--terra); margin: 0 0 0.5rem;
+      }
+      .section-head h2 { font-size: clamp(1.8rem, 4.5vw, 2.4rem); margin: 0 0 0.6rem; line-height: 1.15; }
+      .section-head p { color: var(--ink-soft); margin: 0; }
+      .divider { display: flex; align-items: center; gap: 0.7rem; margin-top: 0.9rem; }
+      .divider::before, .divider::after { content: ""; height: 1px; background: var(--line); flex: 1; }
+      .divider svg { width: 20px; height: 20px; color: var(--sage); }
+
+      /* About */
+      .about-grid { display: grid; gap: 1.8rem; align-items: start; }
+      @media (min-width: 860px) { .about-grid { grid-template-columns: 1.2fr 0.8fr; } }
+      .about-copy p { margin: 0 0 1rem; font-size: 1.06rem; }
+      .about-copy p:last-child { margin-bottom: 0; }
+      .about-facts { display: grid; gap: 0.8rem; }
+      .fact {
+        display: flex; gap: 0.85rem; align-items: flex-start;
+        background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+        padding: 0.95rem 1.05rem;
+      }
+      .fact-icon {
+        flex: 0 0 auto; width: 40px; height: 40px; border-radius: 12px;
+        background: var(--sage-soft); color: var(--sage-deep);
+        display: flex; align-items: center; justify-content: center;
+      }
+      .fact-icon svg { width: 21px; height: 21px; }
+      .fact strong { display: block; font-family: "Fraunces", Georgia, serif; font-size: 1.02rem; }
+      .fact span { color: var(--ink-soft); font-size: 0.92rem; }
+
+      /* Menu */
+      .menu-section { background: var(--cream-2); border-block: 1px solid var(--line); }
+      .menu-grid { display: grid; gap: 1.4rem; }
+      @media (min-width: 760px) { .menu-grid { grid-template-columns: 1fr 1fr; } }
+      .menu-cat {
+        background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+        padding: 1.4rem 1.4rem 0.6rem; box-shadow: var(--shadow);
+      }
+      .menu-cat-head { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 0.4rem; }
+      .menu-cat-head .cat-icon {
+        width: 42px; height: 42px; border-radius: 50%; flex: 0 0 auto;
+        background: var(--cream-2); border: 1px solid var(--line);
+        display: flex; align-items: center; justify-content: center; color: var(--terra);
+      }
+      .menu-cat-head .cat-icon svg { width: 23px; height: 23px; }
+      .menu-cat-head h3 { margin: 0; font-size: 1.3rem; }
+      .menu-item { padding: 0.85rem 0; border-bottom: 1px dashed var(--line); }
+      .menu-item:last-child { border-bottom: none; }
+      .menu-item-top { display: flex; align-items: baseline; gap: 0.6rem; }
+      .menu-item-name { font-weight: 800; font-size: 1.03rem; }
+      .menu-item .dots { flex: 1; border-bottom: 2px dotted var(--line); transform: translateY(-4px); }
+      .price { font-family: "Fraunces", Georgia, serif; font-weight: 700; color: var(--terra-deep); font-size: 1.08rem; white-space: nowrap; }
+      .menu-item p { margin: 0.15rem 0 0; color: var(--ink-soft); font-size: 0.94rem; }
+      .tag-chip {
+        display: inline-block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.06em;
+        text-transform: uppercase; background: var(--sage-soft); color: var(--sage-deep);
+        border-radius: 999px; padding: 0.12rem 0.55rem; margin-left: 0.45rem; vertical-align: 2px;
+      }
+      .menu-note { text-align: center; color: var(--ink-soft); margin-top: 1.6rem; font-size: 0.95rem; }
+
+      /* Gallery */
+      .gallery-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+      @media (min-width: 760px) { .gallery-grid { grid-template-columns: repeat(4, 1fr); } }
+      .tile {
+        background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+        overflow: hidden; box-shadow: var(--shadow);
+      }
+      .tile-art { aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; padding: 12%; }
+      .tile-art svg { width: 100%; height: 100%; }
+      .tile figcaption {
+        padding: 0.65rem 0.9rem 0.8rem; font-family: "Fraunces", Georgia, serif;
+        font-weight: 600; font-size: 0.98rem; border-top: 1px solid var(--line);
+        display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;
+      }
+      .tile figcaption small { font-family: "Nunito", sans-serif; color: var(--ink-soft); font-weight: 700; font-size: 0.75rem; text-align: right; }
+      figure.tile { margin: 0; }
+      .bg-sage { background: linear-gradient(160deg, #eef2e0, #dde6c8); }
+      .bg-terra { background: linear-gradient(160deg, #fbe9d9, #f5d3b3); }
+      .bg-cream { background: linear-gradient(160deg, #fdf6e3, #f3e5c3); }
+      .bg-rose { background: linear-gradient(160deg, #fbeae2, #f6d5c4); }
+      @media (prefers-color-scheme: dark) {
+        .bg-sage { background: linear-gradient(160deg, #39412a, #2c331f); }
+        .bg-terra { background: linear-gradient(160deg, #4a2f1c, #3a2415); }
+        .bg-cream { background: linear-gradient(160deg, #453520, #332613); }
+        .bg-rose { background: linear-gradient(160deg, #472c20, #37221a); }
+      }
+
+      /* Testimonials */
+      .testi-section { background: var(--cream-2); border-block: 1px solid var(--line); }
+      .testi-grid { display: grid; gap: 1.2rem; }
+      @media (min-width: 820px) { .testi-grid { grid-template-columns: repeat(3, 1fr); } }
+      .testi {
+        background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+        padding: 1.5rem; box-shadow: var(--shadow); margin: 0;
+        display: flex; flex-direction: column; gap: 0.9rem;
+      }
+      .stars { color: var(--gold); display: flex; gap: 2px; }
+      .stars svg { width: 17px; height: 17px; }
+      .testi blockquote { margin: 0; font-family: "Fraunces", Georgia, serif; font-size: 1.08rem; line-height: 1.5; font-style: italic; }
+      .testi figcaption { display: flex; align-items: center; gap: 0.7rem; margin-top: auto; }
+      .avatar {
+        width: 42px; height: 42px; border-radius: 50%; flex: 0 0 auto;
+        display: flex; align-items: center; justify-content: center;
+        font-family: "Fraunces", Georgia, serif; font-weight: 700; color: #fff; font-size: 1.05rem;
+      }
+      .avatar.a1 { background: var(--terra); }
+      .avatar.a2 { background: var(--sage); }
+      .avatar.a3 { background: var(--gold); color: #3d2a1a; }
+      .testi figcaption strong { display: block; line-height: 1.25; }
+      .testi figcaption span { color: var(--ink-soft); font-size: 0.85rem; }
+
+      /* Visit */
+      .visit-grid { display: grid; gap: 1.6rem; }
+      @media (min-width: 860px) { .visit-grid { grid-template-columns: 0.9fr 1.1fr; align-items: stretch; } }
+      .visit-card {
+        background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+        padding: 1.6rem; box-shadow: var(--shadow);
+      }
+      .visit-row { display: flex; gap: 0.85rem; padding: 0.8rem 0; border-bottom: 1px dashed var(--line); align-items: flex-start; }
+      .visit-row:last-of-type { border-bottom: none; }
+      .visit-row svg { width: 21px; height: 21px; color: var(--terra); flex: 0 0 auto; margin-top: 3px; }
+      .visit-row strong { display: block; font-family: "Fraunces", Georgia, serif; font-size: 1.02rem; }
+      .visit-row p { margin: 0.1rem 0 0; color: var(--ink-soft); }
+      .visit-row a { font-weight: 800; }
+      .visit-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1.2rem; }
+      .map-card {
+        border: 1px solid var(--line); border-radius: 20px; overflow: hidden;
+        box-shadow: var(--shadow); background: var(--paper); display: flex; flex-direction: column;
+      }
+      .map-card svg { display: block; width: 100%; height: auto; flex: 1; }
+      .map-caption {
+        padding: 0.8rem 1.1rem; border-top: 1px solid var(--line);
+        display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;
+      }
+      .map-caption strong { font-family: "Fraunces", Georgia, serif; }
+      .map-caption a { font-weight: 800; text-decoration: none; }
+      .map-caption a:hover { text-decoration: underline; }
+
+      /* Footer */
+      footer {
+        background: var(--brown); color: #f3e7cf;
+        padding: 2.4rem 0 2rem; margin-top: 0;
+      }
+      @media (prefers-color-scheme: dark) { footer { background: #1a110a; } }
+      .footer-grid { display: flex; flex-wrap: wrap; gap: 1.4rem; justify-content: space-between; align-items: flex-start; }
+      .footer-brand { font-family: "Fraunces", Georgia, serif; font-size: 1.3rem; font-weight: 700; margin: 0 0 0.3rem; }
+      footer p { margin: 0; color: #d8c6a2; font-size: 0.95rem; }
+      .footer-links { display: flex; gap: 1.3rem; flex-wrap: wrap; }
+      .footer-links a { color: #f3e7cf; text-decoration: none; font-weight: 700; font-size: 0.95rem; }
+      .footer-links a:hover { color: var(--gold); }
+      .footer-badge {
+        margin-top: 1.8rem; padding-top: 1.2rem; border-top: 1px solid rgba(243, 231, 207, 0.2);
+        text-align: center; font-weight: 700; font-size: 0.95rem; color: #f3e7cf;
+      }
+
+      /* Reveal animation — content is always visible by default; the
+         animation class is added as each block scrolls into view and
+         simply plays a gentle rise. Nothing can ever be left hidden. */
+      @keyframes rise {
+        from { opacity: 0.1; transform: translateY(16px); }
+        to { opacity: 1; transform: none; }
+      }
+      .reveal.in { animation: rise 0.6s ease both; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .reveal.in { animation: none; }
+        .btn { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ================= NAV ================= -->
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#top" aria-label="Cottage cafe by La Polo — home">
+          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="24" cy="24" r="22" fill="#71835c"/>
+            <path d="M10 24 L24 12 L38 24" fill="none" stroke="#faf3e3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14 24 v10 h20 v-10" fill="#faf3e3"/>
+            <path d="M21 34 v-6 a3 3 0 0 1 6 0 v6" fill="#bc5f36"/>
+            <path d="M31 16 q2-3 5-2" fill="none" stroke="#faf3e3" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">Cottage cafe</span>
+            <span class="brand-sub">by La Polo</span>
+          </span>
+        </a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="#about">About</a>
+          <a href="#menu">Menu</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#visit">Visit Us</a>
+        </nav>
+        <div class="nav-cta">
+          <a class="btn btn-wa" href="https://wa.me/919811814300" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.2L2 22l4.9-1.6A10 10 0 1 0 12.04 2Zm5.8 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+            <span class="btn-label">Order on WhatsApp</span>
+          </a>
+          <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <nav class="mobile-menu wrap" id="mobileMenu" aria-label="Mobile">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#visit">Visit Us</a>
+      </nav>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <div class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="hero-badge">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.9-9.7-9.2C.6 8.4 2.6 4.5 6.2 4c2-.3 4 .7 5.8 2.4C13.8 4.7 15.8 3.7 17.8 4c3.6.5 5.6 4.4 3.9 7.8C19.5 16.1 12 21 12 21Z" transform="scale(0.92) translate(1,0)"/></svg>
+            Cottage Emporium · Janpath
+          </span>
+          <h1>Cottage cafe <span class="accent">by La Polo</span></h1>
+          <p class="hero-tag">A cozy cottage corner in the heart of Connaught Place.</p>
+          <p class="hero-meta">
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.7-5.3-6.7-10.2A6.7 6.7 0 0 1 12 4a6.7 6.7 0 0 1 6.7 6.8C18.7 15.7 12 21 12 21Z"/><circle cx="12" cy="10.6" r="2.4"/></svg>
+              Inside Cottage Emporium, Janpath, CP, New Delhi
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
+              Open daily 9 AM – 10 PM
+            </span>
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-terra" href="#menu">View Menu</a>
+            <a class="btn btn-wa" href="https://wa.me/919811814300" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.2L2 22l4.9-1.6A10 10 0 1 0 12.04 2Zm5.8 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+              Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 460 340" role="img" aria-label="Illustration of a cozy cottage cafe">
+            <!-- sky -->
+            <rect x="0" y="0" width="460" height="340" rx="14" fill="#f7ecd2"/>
+            <circle cx="392" cy="52" r="26" fill="#eec25e"/>
+            <circle cx="392" cy="52" r="36" fill="#eec25e" opacity="0.25"/>
+            <!-- distant trees -->
+            <circle cx="42" cy="120" r="30" fill="#a9ba8d"/>
+            <circle cx="70" cy="104" r="22" fill="#8ba173"/>
+            <circle cx="420" cy="128" r="28" fill="#a9ba8d"/>
+            <!-- cottage -->
+            <rect x="105" y="150" width="250" height="130" rx="6" fill="#fff6e0"/>
+            <path d="M88 152 L230 84 L372 152 Z" fill="#bc5f36"/>
+            <path d="M88 152 L230 84 L372 152" fill="none" stroke="#9c4a26" stroke-width="5" stroke-linejoin="round"/>
+            <rect x="318" y="98" width="18" height="34" rx="3" fill="#8a5a3b"/>
+            <path d="M312 98 h30" stroke="#6e4527" stroke-width="5" stroke-linecap="round"/>
+            <!-- door -->
+            <rect x="212" y="206" width="38" height="74" rx="16" fill="#71835c"/>
+            <circle cx="242" cy="246" r="3" fill="#f7ecd2"/>
+            <!-- windows -->
+            <rect x="128" y="182" width="52" height="52" rx="6" fill="#bcd3dd" stroke="#8a5a3b" stroke-width="4"/>
+            <path d="M154 182 v52 M128 208 h52" stroke="#8a5a3b" stroke-width="3"/>
+            <rect x="282" y="182" width="52" height="52" rx="6" fill="#bcd3dd" stroke="#8a5a3b" stroke-width="4"/>
+            <path d="M308 182 v52 M282 208 h52" stroke="#8a5a3b" stroke-width="3"/>
+            <!-- flower boxes -->
+            <rect x="124" y="238" width="60" height="12" rx="5" fill="#9c4a26"/>
+            <circle cx="136" cy="236" r="6" fill="#e2855f"/><circle cx="154" cy="233" r="6" fill="#eec25e"/><circle cx="172" cy="236" r="6" fill="#e2855f"/>
+            <rect x="278" y="238" width="60" height="12" rx="5" fill="#9c4a26"/>
+            <circle cx="290" cy="236" r="6" fill="#eec25e"/><circle cx="308" cy="233" r="6" fill="#e2855f"/><circle cx="326" cy="236" r="6" fill="#eec25e"/>
+            <!-- awning -->
+            <path d="M118 168 h224 l-10 20 H128 Z" fill="#bc5f36"/>
+            <path d="M152 168 h22 l-3 20 h-16 Z M196 168 h22 l-1.5 20 h-19 Z M240 168 h22 l1 20 h-21.5 Z M284 168 h22 l3.5 20 h-22 Z" fill="#fff6e0"/>
+            <!-- sign -->
+            <rect x="176" y="118" width="108" height="26" rx="13" fill="#4a3220"/>
+            <text x="230" y="136" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="14" fill="#f7ecd2" font-style="italic">Cottage cafe</text>
+            <!-- ground -->
+            <rect x="0" y="280" width="460" height="60" fill="#dcc79c"/>
+            <path d="M0 280 h460" stroke="#c9ae7c" stroke-width="3"/>
+            <!-- path stones -->
+            <ellipse cx="205" cy="302" rx="20" ry="6" fill="#c9ae7c"/>
+            <ellipse cx="238" cy="318" rx="24" ry="7" fill="#c9ae7c"/>
+            <ellipse cx="196" cy="330" rx="16" ry="5" fill="#c9ae7c"/>
+            <!-- chalkboard -->
+            <g transform="rotate(-4 84 258)">
+              <rect x="60" y="222" width="48" height="58" rx="4" fill="#4a3220"/>
+              <rect x="66" y="228" width="36" height="38" rx="2" fill="#5d4630"/>
+              <path d="M72 240 q6-5 12 0 q6 5 12 0 M72 252 h24 M78 262 h12" stroke="#f7ecd2" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+              <path d="M66 280 l-5 14 M102 280 l5 14" stroke="#4a3220" stroke-width="4" stroke-linecap="round"/>
+            </g>
+            <!-- potted plants -->
+            <g>
+              <path d="M356 280 l4-16 h30 l4 16 Z" fill="#bc5f36"/>
+              <path d="M375 264 q-14-16-6-30 M375 264 q0-20 12-26 M375 264 q14-12 24-8" stroke="#71835c" stroke-width="5" fill="none" stroke-linecap="round"/>
+            </g>
+            <g>
+              <path d="M66 282 l3-13 h24 l3 13 Z" fill="#9c4a26"/>
+              <path d="M80 269 q-10-12-4-24 M80 269 q2-16 12-20" stroke="#71835c" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+            </g>
+            <!-- coffee cup on a stump table -->
+            <g>
+              <rect x="392" y="262" width="34" height="20" rx="4" fill="#8a5a3b"/>
+              <path d="M398 244 h22 v10 a6 6 0 0 1-6 6 h-10 a6 6 0 0 1-6-6 Z" fill="#fff6e0" stroke="#bc5f36" stroke-width="2.5"/>
+              <path d="M420 247 q8 2 0 9" fill="none" stroke="#bc5f36" stroke-width="2.5"/>
+              <path d="M404 238 q3-4 0-8 M412 238 q3-4 0-8" stroke="#bc5f36" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <!-- ================= ABOUT ================= -->
+      <section id="about">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="kicker">Our Story</p>
+            <h2>A little cottage of calm, tucked inside a Delhi icon</h2>
+          </div>
+          <div class="about-grid">
+            <div class="about-copy reveal">
+              <p>Nestled inside the iconic Cottage Emporium on Janpath, Cottage cafe by La Polo is a cozy cottage-style escape from the bustle of Connaught Place — think warm wood, leafy corners, and the smell of something freshly baked.</p>
+              <p>We serve comfort food made with care: layered opera cakes, golden waffles, hearty toasts and pastas, and a hot chocolate regulars swear by. Come browse the Emporium's handcrafted treasures, then settle in with us for a slow, delicious pause.</p>
+            </div>
+            <div class="about-facts reveal">
+              <div class="fact">
+                <span class="fact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h13v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4Z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17M7 6c0-1 .8-1 .8-2M11 6c0-1 .8-1 .8-2"/></svg></span>
+                <div><strong>Baked fresh, every day</strong><span>Cakes, waffles and breads from our oven to your table.</span></div>
+              </div>
+              <div class="fact">
+                <span class="fact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.6-9.3-9C.9 8.6 2.8 5 6.1 4.5c2-.3 4 .7 5.9 2.3 1.9-1.6 3.9-2.6 5.9-2.3C21.2 5 23.1 8.6 21.3 12 19 16.4 12 21 12 21Z"/></svg></span>
+                <div><strong>Cottagecore comfort</strong><span>Colonial charm, garden corners and unhurried afternoons.</span></div>
+              </div>
+              <div class="fact">
+                <span class="fact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.7-5.3-6.7-10.2A6.7 6.7 0 0 1 12 4a6.7 6.7 0 0 1 6.7 6.8C18.7 15.7 12 21 12 21Z"/><circle cx="12" cy="10.6" r="2.4"/></svg></span>
+                <div><strong>Right at Janpath, CP</strong><span>Inside Cottage Emporium — minutes from Rajiv Chowk metro.</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= MENU ================= -->
+      <section id="menu" class="menu-section">
+        <div class="wrap">
+          <div class="section-head center reveal">
+            <p class="kicker">The Menu</p>
+            <h2>Comfort food, cottage style</h2>
+            <p>Freshly baked treats, hearty mains and drinks worth slowing down for.</p>
+            <div class="divider" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3c1.8 2.6 1.8 5.4 0 8-1.8-2.6-1.8-5.4 0-8Zm-6.4 3.4c3 .6 5 2.3 6 5-3-.6-5-2.3-6-5Zm12.8 0c-1 2.7-3 4.4-6 5 1-2.7 3-4.4 6-5ZM12 13.5c1 3.5 1 6 0 7.5-1-1.5-1-4 0-7.5Z"/></svg>
+            </div>
+          </div>
+
+          <div class="menu-grid">
+            <!-- Desserts & Bakes -->
+            <article class="menu-cat reveal">
+              <div class="menu-cat-head">
+                <span class="cat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16M5 21v-6.5A2.5 2.5 0 0 1 7.5 12h9A2.5 2.5 0 0 1 19 14.5V21M5 17.5h14M12 12V9.5"/><circle cx="12" cy="7.5" r="1.8"/></svg></span>
+                <h3>Desserts &amp; Bakes</h3>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-top"><span class="menu-item-name">Opera Cake<span class="tag-chip">Bestseller</span></span><span class="dots"></span><span class="price">₹320</span></div>
+                <p>Seven delicate layers of almond sponge, coffee buttercream and dark chocolate ganache.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-top"><span class="menu-item-name">Blueberry Waffles</span><span class="dots"></span><span class="price">₹340</span></div>
+                <p>Golden, crisp waffles topped with blueberry compote, whipped cream and a dusting of icing sugar.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-top"><span class="menu-item-name">Banoffee Pie</span><span class="dots"></span><span class="price">₹300</span></div>
+                <p>Buttery biscuit base, caramel toffee, fresh bananas and softly whipped cream.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-top"><span class="menu-item-name">Classic Carrot Cake</span><span class="dots"></span><span class="price">₹280</span></div>
+                <p>Spiced, moist carrot sponge with walnuts and a tangy cream-cheese frosting.</p>
+              </div>
+            </article>
+
+            <!-- Mains -->
+            <article class="menu-cat reveal">
+              <div class="menu-cat-head">
+                <span class="cat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17h16M12 6a8 8 0 0 1 8 8H4a8 8 0 0 1 8-8ZM12 6V4.5M10 3h4"/></svg></span>
+                <h3>Mains</h3>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-top"><span class="menu-item-name">Mushroom Toast<span class="tag-chip">Must Try</span></span><span class="dots"></span><span class="price">₹260</span></div>
+                <p>Sourdough piled with garlic-butter mushrooms, herbs and a sprinkle of parmesan.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-top"><span class="menu-item-name">Cottage Garden Pizza</span><span class="dots"></span><span class="price">₹420</span></div>
+                <p>Hand-stretched base, rich tomato sauce, garden vegetables, mozzarella and fresh basil.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-top"><span class="menu-item-name">Veg Quesadillas</span><span class="dots"></span><span class="price">₹360</span></div>
+                <p>Griddled tortillas stuffed with peppers, corn, beans and melted cheese, served with salsa.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-top"><span class="menu-item-name">Penne Pink Sauce Pasta</span><span class="dots"></span><span class="price">₹380</span></div>
+                <p>Penne folded through a creamy tomato-rosé sauce with exotic veggies and garlic crumbs.</p>
+              </div>
+            </article>
+
+            <!-- Breads & Sides -->
+            <article class="menu-cat reveal">
+              <div class="menu-cat-head">
+                <span class="cat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10a7 5.5 0 0 1 14 0c1.2.7 2 1.9 2 3.3 0 1.9-1.6 3.2-3.5 3.2H6.5C4.6 16.5 3 15.2 3 13.3 3 11.9 3.8 10.7 5 10ZM8 20.5h8"/></svg></span>
+                <h3>Breads &amp; Sides</h3>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-top"><span class="menu-item-name">Garlic Bread</span><span class="dots"></span><span class="price">₹220</span></div>
+                <p>Golden, buttery and loaded with roasted garlic and parsley — perfect with pasta.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-top"><span class="menu-item-name">Cheesy Garlic Bread</span><span class="dots"></span><span class="price">₹260</span></div>
+                <p>Our classic garlic bread under a bubbling blanket of mozzarella and oregano.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-top"><span class="menu-item-name">Peri Peri Fries</span><span class="dots"></span><span class="price">₹230</span></div>
+                <p>Crisp fries dusted with fiery peri peri spice, served with a cool herb dip.</p>
+              </div>
+            </article>
+
+            <!-- Beverages -->
+            <article class="menu-cat reveal">
+              <div class="menu-cat-head">
+                <span class="cat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h13v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4Z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17M7 6c0-1 .8-1 .8-2M11 6c0-1 .8-1 .8-2"/></svg></span>
+                <h3>Beverages</h3>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-top"><span class="menu-item-name">Belgian Hot Chocolate<span class="tag-chip">Signature</span></span><span class="dots"></span><span class="price">₹250</span></div>
+                <p>Thick, velvety and deeply chocolatey, crowned with marshmallows and cocoa dust.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-top"><span class="menu-item-name">Classic Cappuccino</span><span class="dots"></span><span class="price">₹220</span></div>
+                <p>Double-shot espresso under steamed-milk foam, finished with hand-poured latte art.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-top"><span class="menu-item-name">Cold Coffee</span><span class="dots"></span><span class="price">₹240</span></div>
+                <p>Blended thick with vanilla ice cream and a chocolate drizzle down the glass.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-top"><span class="menu-item-name">Masala Chai</span><span class="dots"></span><span class="price">₹150</span></div>
+                <p>Slow-brewed with ginger, cardamom and lemongrass — Delhi winter in a cup.</p>
+              </div>
+            </article>
+          </div>
+
+          <p class="menu-note reveal">Prices inclusive of taxes. Craving something? <a href="https://wa.me/919811814300" target="_blank" rel="noopener"><strong>Order ahead on WhatsApp</strong></a> and we'll keep it warm.</p>
+        </div>
+      </section>
+
+      <!-- ================= GALLERY ================= -->
+      <section id="gallery">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="kicker">Gallery</p>
+            <h2>Little glimpses of the cottage</h2>
+            <p>Hand-drawn moments from our kitchen and corners — the real thing smells even better.</p>
+          </div>
+          <div class="gallery-grid">
+            <figure class="tile reveal">
+              <div class="tile-art bg-terra">
+                <svg viewBox="0 0 120 120" aria-label="Illustration of an opera cake slice">
+                  <ellipse cx="60" cy="98" rx="42" ry="7" fill="#fff6e0"/>
+                  <path d="M28 92 L28 46 L88 66 L88 92 Z" fill="#5d3a22"/>
+                  <path d="M28 56 L88 74 M28 66 L88 82" stroke="#d9a441" stroke-width="4"/>
+                  <path d="M28 46 L88 66 L88 60 L28 40 Z" fill="#7a4a2a"/>
+                  <path d="M28 40 L88 60 L60 28 Z" fill="#8a5a3b"/>
+                  <circle cx="58" cy="26" r="7" fill="#bc3b2e"/>
+                  <path d="M58 20 q4-6 9-6" stroke="#55663f" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+                  <circle cx="40" cy="86" r="2.4" fill="#d9a441"/><circle cx="56" cy="90" r="2.4" fill="#d9a441"/><circle cx="72" cy="88" r="2.4" fill="#d9a441"/>
+                </svg>
+              </div>
+              <figcaption>Opera Cake <small>seven layers</small></figcaption>
+            </figure>
+
+            <figure class="tile reveal">
+              <div class="tile-art bg-cream">
+                <svg viewBox="0 0 120 120" aria-label="Illustration of blueberry waffles">
+                  <ellipse cx="60" cy="100" rx="44" ry="7" fill="#ffffff" opacity="0.65"/>
+                  <g transform="rotate(-6 60 62)">
+                    <rect x="26" y="30" width="68" height="62" rx="12" fill="#d9903f"/>
+                    <path d="M43 32 v58 M60 30 v62 M77 32 v58 M28 47 h64 M27 62 h66 M28 77 h64" stroke="#b06f27" stroke-width="4"/>
+                  </g>
+                  <rect x="50" y="20" width="20" height="13" rx="3" fill="#f3d98b" transform="rotate(-6 60 26)"/>
+                  <circle cx="42" cy="44" r="7" fill="#4a4a7a"/><circle cx="70" cy="36" r="7" fill="#55558c"/><circle cx="82" cy="58" r="7" fill="#4a4a7a"/><circle cx="52" cy="66" r="7" fill="#55558c"/>
+                  <circle cx="40" cy="41" r="2" fill="#8f8fc0"/><circle cx="68" cy="33" r="2" fill="#8f8fc0"/>
+                  <path d="M88 26 q10 8 2 18" stroke="#8a5a2a" stroke-width="4" fill="none" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <figcaption>Blueberry Waffles <small>crisp &amp; golden</small></figcaption>
+            </figure>
+
+            <figure class="tile reveal">
+              <div class="tile-art bg-sage">
+                <svg viewBox="0 0 120 120" aria-label="Illustration of mushroom toast">
+                  <ellipse cx="60" cy="100" rx="42" ry="7" fill="#ffffff" opacity="0.55"/>
+                  <path d="M26 58 q0-14 14-14 h40 q14 0 14 14 v22 q0 10-10 10 H36 q-10 0-10-10 Z" fill="#c98d4e"/>
+                  <path d="M32 60 q0-9 9-9 h38 q9 0 9 9 v18 q0 6-6 6 H38 q-6 0-6-6 Z" fill="#e9bd7f"/>
+                  <g fill="#8a5a3b"><path d="M38 62 a10 7 0 0 1 20 0 Z"/><rect x="45" y="62" width="6" height="6" rx="2" fill="#d9c39a"/></g>
+                  <g fill="#7a4a2a"><path d="M62 56 a11 8 0 0 1 22 0 Z"/><rect x="70" y="56" width="6" height="7" rx="2" fill="#d9c39a"/></g>
+                  <g fill="#9c6a3d"><path d="M48 76 a9 6 0 0 1 18 0 Z"/><rect x="54" y="76" width="6" height="5" rx="2" fill="#d9c39a"/></g>
+                  <path d="M36 50 q4-4 8 0 M70 44 q4-4 8 0 M58 68 q4-4 8 0" stroke="#55663f" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <figcaption>Mushroom Toast <small>garlic butter</small></figcaption>
+            </figure>
+
+            <figure class="tile reveal">
+              <div class="tile-art bg-rose">
+                <svg viewBox="0 0 120 120" aria-label="Illustration of a pizza slice">
+                  <path d="M60 106 L24 34 q36-16 72 0 Z" fill="#f2c14e"/>
+                  <path d="M24 34 q36-16 72 0 q2 10-6 12 q-30-11-60 0 q-8-2-6-12Z" fill="#c9762e"/>
+                  <path d="M52 62 q-3 12 3 18 M72 50 q4 10-1 16" stroke="#f2c14e" stroke-width="5" fill="none" stroke-linecap="round"/>
+                  <circle cx="48" cy="44" r="8" fill="#bc3b2e"/><circle cx="72" cy="40" r="8" fill="#bc3b2e"/><circle cx="60" cy="58" r="8" fill="#bc3b2e"/>
+                  <circle cx="46" cy="42" r="2.2" fill="#8f2a20"/><circle cx="74" cy="38" r="2.2" fill="#8f2a20"/>
+                  <path d="M58 30 q6-6 12-2 q-4 6-12 2ZM38 56 q6-4 11 0 q-5 5-11 0Z" fill="#55663f"/>
+                </svg>
+              </div>
+              <figcaption>Cottage Pizza <small>fresh basil</small></figcaption>
+            </figure>
+
+            <figure class="tile reveal">
+              <div class="tile-art bg-terra">
+                <svg viewBox="0 0 120 120" aria-label="Illustration of a hot chocolate mug">
+                  <path d="M38 40 q4-8 0-14 M60 38 q4-8 0-14 M82 40 q4-8 0-14" stroke="#bc5f36" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+                  <path d="M30 48 h62 v34 a16 16 0 0 1-16 16 H46 a16 16 0 0 1-16-16 Z" fill="#bc5f36"/>
+                  <path d="M92 56 q14 3 10 14 q-3 9-13 8" fill="none" stroke="#bc5f36" stroke-width="6"/>
+                  <ellipse cx="61" cy="48" rx="31" ry="5" fill="#5d3a22"/>
+                  <rect x="48" y="40" width="13" height="9" rx="3" fill="#fff6e0"/>
+                  <rect x="66" y="38" width="13" height="9" rx="3" fill="#fff6e0"/>
+                  <path d="M44 70 q17-8 34 0" stroke="#fff6e0" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.7"/>
+                  <ellipse cx="61" cy="104" rx="36" ry="5" fill="#ffffff" opacity="0.5"/>
+                </svg>
+              </div>
+              <figcaption>Hot Chocolate <small>Belgian style</small></figcaption>
+            </figure>
+
+            <figure class="tile reveal">
+              <div class="tile-art bg-cream">
+                <svg viewBox="0 0 120 120" aria-label="Illustration of the cafe interior">
+                  <rect x="16" y="14" width="88" height="66" rx="6" fill="#bcd3dd"/>
+                  <path d="M60 14 v66 M16 47 h88" stroke="#8a5a3b" stroke-width="3.4"/>
+                  <rect x="12" y="10" width="96" height="74" rx="8" fill="none" stroke="#8a5a3b" stroke-width="4"/>
+                  <circle cx="36" cy="30" r="7" fill="#eec25e"/>
+                  <path d="M90 62 q-8-12-2-20 M90 62 q8-10 16-8" stroke="#71835c" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+                  <path d="M60 84 v14 M38 98 h44" stroke="#4a3220" stroke-width="4" stroke-linecap="round"/>
+                  <ellipse cx="60" cy="84" rx="26" ry="5" fill="#9c4a26"/>
+                  <path d="M50 74 h14 v6 a4 4 0 0 1-4 4 h-6 a4 4 0 0 1-4-4 Z" fill="#fff6e0" stroke="#bc5f36" stroke-width="2"/>
+                  <path d="M86 96 v10 M30 96 v10" stroke="#4a3220" stroke-width="3.4" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <figcaption>The Cafe Corner <small>window seat</small></figcaption>
+            </figure>
+
+            <figure class="tile reveal">
+              <div class="tile-art bg-sage">
+                <svg viewBox="0 0 120 120" aria-label="Illustration of the garden corner">
+                  <path d="M14 96 h92" stroke="#8a5a3b" stroke-width="4" stroke-linecap="round"/>
+                  <path d="M24 96 v-34 M44 96 v-34 M64 96 v-34 M84 96 v-34 M24 76 h60" stroke="#a9743f" stroke-width="4" stroke-linecap="round"/>
+                  <g>
+                    <path d="M38 96 l3-14 h26 l3 14 Z" fill="#bc5f36"/>
+                    <path d="M54 82 q-16-8-16-24 M54 82 q0-18 10-26 M54 82 q14-10 24-6 M54 82 q-6-16 2-26" stroke="#55663f" stroke-width="4" fill="none" stroke-linecap="round"/>
+                    <circle cx="40" cy="56" r="5" fill="#e2855f"/><circle cx="66" cy="50" r="5" fill="#eec25e"/>
+                  </g>
+                  <g>
+                    <path d="M84 100 l2-10 h18 l2 10 Z" fill="#9c4a26"/>
+                    <path d="M95 90 q-8-8-6-18 M95 90 q6-10 14-10" stroke="#71835c" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+                  </g>
+                  <circle cx="98" cy="26" r="9" fill="#eec25e"/>
+                  <path d="M20 34 q6-8 14-4 M26 44 q5-6 11-3" stroke="#a9ba8d" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <figcaption>Garden Corner <small>leafy nook</small></figcaption>
+            </figure>
+
+            <figure class="tile reveal">
+              <div class="tile-art bg-rose">
+                <svg viewBox="0 0 120 120" aria-label="Illustration of latte art, top view">
+                  <circle cx="60" cy="60" r="44" fill="#fff6e0"/>
+                  <circle cx="60" cy="60" r="37" fill="#8a5a3b"/>
+                  <circle cx="60" cy="60" r="37" fill="none" stroke="#6e4527" stroke-width="2"/>
+                  <path d="M60 82 C40 68 38 50 50 44 c5-2.4 10 0 10 5 0-5 5-7.4 10-5 12 6 10 24-10 38Z" fill="#f7ecd2"/>
+                  <path d="M46 84 q14 6 28 0" stroke="#f7ecd2" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+                  <path d="M104 52 q10 8 0 16" fill="none" stroke="#fff6e0" stroke-width="6"/>
+                  <ellipse cx="30" cy="102" rx="16" ry="4" fill="#d9a441" opacity="0.55"/>
+                </svg>
+              </div>
+              <figcaption>Latte Art <small>poured with love</small></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TESTIMONIALS ================= -->
+      <section id="testimonials" class="testi-section">
+        <div class="wrap">
+          <div class="section-head center reveal">
+            <p class="kicker">Kind Words</p>
+            <h2>What our guests say</h2>
+          </div>
+          <div class="testi-grid">
+            <figure class="testi reveal">
+              <div class="stars" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9Z"/></svg>
+              </div>
+              <blockquote>"The opera cake alone is worth the trip to Janpath. It genuinely feels like a little cottage tucked away from all the CP chaos — my favourite slow afternoon spot."</blockquote>
+              <figcaption>
+                <span class="avatar a1" aria-hidden="true">A</span>
+                <div><strong>Ananya Sharma</strong><span>Weekend regular</span></div>
+              </figcaption>
+            </figure>
+            <figure class="testi reveal">
+              <div class="stars" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9Z"/></svg>
+              </div>
+              <blockquote>"Brought my parents here after shopping at the Emporium. The mushroom toast and pink sauce pasta were superb — warm place, warmer people."</blockquote>
+              <figcaption>
+                <span class="avatar a2" aria-hidden="true">R</span>
+                <div><strong>Rohan Mehta</strong><span>Foodie from Saket</span></div>
+              </figcaption>
+            </figure>
+            <figure class="testi reveal">
+              <div class="stars" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9Z"/></svg>
+              </div>
+              <blockquote>"Their Belgian hot chocolate on a Delhi winter evening is pure comfort. Cozy corners, lovely bakes, and the blueberry waffles are a must-order."</blockquote>
+              <figcaption>
+                <span class="avatar a3" aria-hidden="true">M</span>
+                <div><strong>Meera Kapoor</strong><span>Dessert lover</span></div>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= VISIT US ================= -->
+      <section id="visit">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="kicker">Visit Us</p>
+            <h2>Find your way to the cottage</h2>
+          </div>
+          <div class="visit-grid">
+            <div class="visit-card reveal">
+              <div class="visit-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.7-5.3-6.7-10.2A6.7 6.7 0 0 1 12 4a6.7 6.7 0 0 1 6.7 6.8C18.7 15.7 12 21 12 21Z"/><circle cx="12" cy="10.6" r="2.4"/></svg>
+                <div>
+                  <strong>Address</strong>
+                  <p>Cottage Emporium, next to Cottage Industries, Janpath, Connaught Place, New Delhi</p>
+                </div>
+              </div>
+              <div class="visit-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
+                <div>
+                  <strong>Opening Hours</strong>
+                  <p>Open daily: 9:00 AM – 10:00 PM</p>
+                </div>
+              </div>
+              <div class="visit-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+                <div>
+                  <strong>Call Us</strong>
+                  <p><a href="tel:+919811814300">+91 98118 14300</a></p>
+                </div>
+              </div>
+              <div class="visit-actions">
+                <a class="btn btn-wa" href="https://wa.me/919811814300" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.2L2 22l4.9-1.6A10 10 0 1 0 12.04 2Zm5.8 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+                  WhatsApp Us
+                </a>
+                <a class="btn btn-ghost" href="tel:+919811814300">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+                  Call the Cafe
+                </a>
+              </div>
+            </div>
+
+            <div class="map-card reveal">
+              <svg viewBox="0 0 520 360" role="img" aria-label="Stylised map showing the cafe at Janpath, Connaught Place">
+                <rect width="520" height="360" fill="#efe6cf"/>
+                <!-- park -->
+                <circle cx="446" cy="66" r="52" fill="#cdd9b4"/>
+                <circle cx="428" cy="52" r="16" fill="#b7c99a"/><circle cx="466" cy="84" r="13" fill="#b7c99a"/>
+                <text x="446" y="70" text-anchor="middle" font-size="11" fill="#55663f" font-weight="700">Central Park</text>
+                <!-- blocks -->
+                <g fill="#e6d7b4">
+                  <rect x="24" y="26" width="86" height="58" rx="6"/><rect x="128" y="26" width="70" height="58" rx="6"/>
+                  <rect x="24" y="196" width="86" height="66" rx="6"/><rect x="330" y="212" width="80" height="58" rx="6"/>
+                  <rect x="428" y="212" width="68" height="58" rx="6"/><rect x="330" y="288" width="166" height="48" rx="6"/>
+                  <rect x="24" y="288" width="150" height="48" rx="6"/>
+                </g>
+                <!-- roads -->
+                <g stroke="#fffaf0" stroke-width="17" stroke-linecap="round">
+                  <path d="M0 108 H520"/>
+                  <path d="M0 178 H360"/>
+                  <path d="M212 0 V360"/>
+                  <path d="M306 130 V360"/>
+                </g>
+                <g stroke="#d9c491" stroke-width="2" stroke-dasharray="9 8">
+                  <path d="M0 108 H520"/><path d="M212 0 V360"/><path d="M306 130 V360"/>
+                </g>
+                <!-- road labels -->
+                <text x="70" y="100" font-size="12.5" fill="#8a6f45" font-weight="700">Janpath</text>
+                <text x="330" y="100" font-size="12.5" fill="#8a6f45" font-weight="700">Connaught Place</text>
+                <text x="222" y="330" font-size="11.5" fill="#8a6f45" font-weight="700" transform="rotate(-90 222 330)"></text>
+                <text x="24" y="170" font-size="11.5" fill="#8a6f45" font-weight="700">Tolstoy Marg</text>
+                <text x="392" y="204" font-size="11.5" fill="#8a6f45" font-weight="700">Inner Circle</text>
+                <!-- metro -->
+                <g>
+                  <rect x="238" y="238" width="42" height="20" rx="5" fill="#4a6b8a"/>
+                  <text x="259" y="252" text-anchor="middle" font-size="11" fill="#ffffff" font-weight="800">METRO</text>
+                  <text x="259" y="272" text-anchor="middle" font-size="10.5" fill="#8a6f45" font-weight="700">Rajiv Chowk</text>
+                </g>
+                <!-- cafe building -->
+                <g>
+                  <rect x="118" y="122" width="76" height="42" rx="5" fill="#f7ecd2" stroke="#bc5f36" stroke-width="2.5"/>
+                  <path d="M112 124 L156 104 L200 124 Z" fill="#bc5f36"/>
+                  <text x="156" y="140" text-anchor="middle" font-size="10.5" fill="#4a3220" font-weight="800">Cottage</text>
+                  <text x="156" y="154" text-anchor="middle" font-size="10.5" fill="#4a3220" font-weight="800">Emporium</text>
+                </g>
+                <!-- pin -->
+                <g>
+                  <circle cx="156" cy="86" r="15" fill="#bc5f36" opacity="0.22"/>
+                  <path d="M156 96 c-8-9-11-13.6-11-19 a11 11 0 0 1 22 0 c0 5.4-3 10-11 19Z" fill="#bc5f36"/>
+                  <circle cx="156" cy="76.5" r="4.6" fill="#fffaf0"/>
+                </g>
+                <text x="156" y="52" text-anchor="middle" font-size="12.5" fill="#9c4a26" font-weight="800">Cottage cafe by La Polo</text>
+              </svg>
+              <div class="map-caption">
+                <strong>Janpath · Connaught Place</strong>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Cottage+cafe+by+La+Polo+Cottage+Emporium+Janpath+Connaught+Place+New+Delhi" target="_blank" rel="noopener">Open in Google Maps →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <p class="footer-brand">Cottage cafe by La Polo</p>
+            <p>Inside Cottage Emporium, Janpath, Connaught Place, New Delhi<br />Open daily 9 AM – 10 PM · +91 98118 14300</p>
+          </div>
+          <nav class="footer-links" aria-label="Footer">
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#visit">Visit Us</a>
+            <a href="https://wa.me/919811814300" target="_blank" rel="noopener">WhatsApp</a>
+          </nav>
+        </div>
+        <p class="footer-badge">Demo website crafted by Tushar Sharma • @1mxtushar</p>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        // Mobile menu toggle
+        var toggle = document.getElementById('navToggle');
+        var menu = document.getElementById('mobileMenu');
+        if (toggle && menu) {
+          toggle.addEventListener('click', function () {
+            var open = menu.classList.toggle('open');
+            toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+            toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+          });
+          menu.addEventListener('click', function (e) {
+            if (e.target.tagName === 'A') {
+              menu.classList.remove('open');
+              toggle.setAttribute('aria-expanded', 'false');
+              toggle.setAttribute('aria-label', 'Open menu');
+            }
+          });
+        }
+        // Reveal on scroll: content is visible by default; this only
+        // plays a gentle rise animation as each block enters view.
+        var items = document.querySelectorAll('.reveal');
+        var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if ('IntersectionObserver' in window && !reduceMotion) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('in');
+                io.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.08 });
+          items.forEach(function (el) { io.observe(el); });
+        }
+      })();
+    </script>
+  </body>
+</html>

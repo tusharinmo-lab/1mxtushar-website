@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GlossGarage — Premium Car Detailing Studio | Noida</title>
+<meta name="description" content="GlossGarage, Noida — ceramic coating, PPF, interior detailing & doorstep car spa. Book your car's glow-up.">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sl:#0f1419;--sl2:#1a222b;--lime:#c8ff2e;--limed:#9fd400;--ink:#eef3f6;--mut:#93a3b0}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--sl);color:var(--ink);overflow-x:hidden}
+h1,h2,h3{font-family:'Orbitron',sans-serif}
+nav{position:sticky;top:0;z-index:50;background:rgba(15,20,25,.95);backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:13px 6%;border-bottom:2px solid var(--lime)}
+.brand{font-size:1.35rem;font-weight:800}
+.brand span{color:var(--lime)}
+.links{display:flex;gap:24px;align-items:center}
+.links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem}
+.btn{background:var(--lime);color:#0f1419!important;padding:12px 28px;border-radius:12px;font-weight:800;text-decoration:none;display:inline-block;border:none;cursor:pointer;font-family:'Inter',sans-serif;box-shadow:0 0 24px rgba(200,255,46,.45);transition:transform .2s;text-transform:uppercase;font-size:.9rem;letter-spacing:.5px}
+.btn:hover{transform:translateY(-2px)}
+.hero{background:radial-gradient(900px 450px at 70% 0%,rgba(200,255,46,.12),transparent 60%),linear-gradient(180deg,#141b23 0%,var(--sl) 100%);padding:100px 6% 80px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;bottom:-120px;left:50%;transform:translateX(-50%);width:700px;height:240px;background:radial-gradient(ellipse,rgba(200,255,46,.25),transparent 70%);filter:blur(20px)}
+.hero-inner{max-width:1140px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1fr;gap:44px;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(2.2rem,5.4vw,4rem);line-height:1.1;margin-bottom:16px;text-transform:uppercase}
+.hero h1 .lm{color:var(--lime);text-shadow:0 0 30px rgba(200,255,46,.6)}
+.hero p{color:var(--mut);font-size:1.06rem;margin-bottom:28px;max-width:520px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.btn-ghost{border:2px solid var(--lime);color:var(--lime)!important;padding:12px 28px;border-radius:12px;font-weight:800;text-decoration:none;text-transform:uppercase;font-size:.9rem}
+.car-card{background:linear-gradient(160deg,var(--sl2),#0c1015);border:1px solid rgba(200,255,46,.35);border-radius:24px;padding:36px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.car-card .big{font-size:4.5rem;text-align:center;margin-bottom:10px;filter:drop-shadow(0 0 20px rgba(200,255,46,.4))}
+.car-card h3{text-align:center;margin-bottom:18px;color:var(--lime)}
+.spec{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.12);font-size:.92rem}
+.spec b{color:var(--lime)}
+.stats{display:flex;gap:36px;margin-top:34px;flex-wrap:wrap}
+.stats div b{font-size:1.7rem;color:var(--lime);font-family:'Orbitron',sans-serif;display:block}
+.stats div small{color:var(--mut)}
+section{padding:72px 6%}
+.wrap{max-width:1140px;margin:0 auto}
+.sec-title{font-size:clamp(1.7rem,3.4vw,2.5rem);text-transform:uppercase;margin-bottom:8px}
+.sec-title .lm{color:var(--lime)}
+.sec-sub{color:var(--mut);margin-bottom:38px;max-width:620px}
+.pkgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.pkg{background:var(--sl2);border-radius:22px;padding:36px 30px;border:1px solid rgba(255,255,255,.1);position:relative;transition:transform .25s}
+.pkg:hover{transform:translateY(-8px);border-color:var(--lime)}
+.pkg.hot{border:2px solid var(--lime);box-shadow:0 0 30px rgba(200,255,46,.25)}
+.pkg .tag{position:absolute;top:-14px;left:24px;background:var(--lime);color:#0f1419;font-weight:800;font-size:.72rem;padding:5px 16px;border-radius:8px;text-transform:uppercase}
+.pkg h3{margin-bottom:6px;font-size:1.2rem}
+.pkg .amt{font-size:2.1rem;font-weight:800;color:var(--lime);font-family:'Orbitron',sans-serif;margin:10px 0}
+.pkg ul{list-style:none;color:var(--mut);font-size:.92rem;margin:14px 0}
+.pkg li{padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.1)}
+.pkg li::before{content:"✓ ";color:var(--lime);font-weight:800}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.scard{background:var(--sl2);border-radius:20px;padding:28px;border:1px solid rgba(255,255,255,.08)}
+.scard .ic{font-size:2.2rem;margin-bottom:10px}
+.scard h3{font-size:1rem;margin-bottom:6px}
+.scard p{color:var(--mut);font-size:.88rem}
+.doorstep{background:linear-gradient(135deg,#1a222b,#0f1419);border:2px solid rgba(200,255,46,.4);border-radius:32px;padding:52px 7%;margin:0 4%;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.doorstep h2{margin-bottom:10px}
+.doorstep h2 .lm{color:var(--lime)}
+.doorstep p{color:var(--mut);margin-bottom:14px}
+.doorstep ol{color:var(--ink);margin-left:20px;font-weight:600}
+.doorstep li{padding:8px 0}
+.testis{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.tcard{background:var(--sl2);border-radius:20px;padding:28px;border-left:5px solid var(--lime)}
+.tcard .stars{color:var(--lime);margin-bottom:10px}
+.tcard p{color:var(--mut);font-style:italic}
+.tcard .who{margin-top:12px;font-weight:700}
+.tcard .who small{display:block;color:var(--mut);font-weight:500}
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:34px}
+.form{background:var(--sl2);border-radius:24px;padding:36px;border:1px solid rgba(200,255,46,.3)}
+.form h3{margin-bottom:16px;color:var(--lime)}
+.form input,.form select{width:100%;padding:13px 16px;background:#0c1015;border:2px solid #2a3540;border-radius:12px;margin-bottom:14px;font-family:inherit;font-weight:600;color:var(--ink)}
+.form input:focus,.form select:focus{outline:none;border-color:var(--lime)}
+.cinfo{background:#0c1015;border-radius:24px;padding:36px;border:1px solid rgba(255,255,255,.1)}
+.cinfo h3{color:var(--lime);margin-bottom:14px}
+.cinfo p{margin-bottom:10px;color:var(--mut);font-weight:600}
+.cinfo a{color:var(--lime);font-weight:800;text-decoration:none}
+.cbtns{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
+footer{background:#0a0d11;color:var(--mut);text-align:center;padding:32px 6%;font-size:.9rem;border-top:2px solid rgba(200,255,46,.3)}
+footer .badge{margin-top:10px;color:var(--lime);font-size:.85rem}
+@media(max-width:880px){.hero-inner{grid-template-columns:1fr}.links a:not(.btn){display:none}.doorstep{grid-template-columns:1fr}.book-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="brand">GLOSS<span>GARAGE</span> ⚡</div>
+  <div class="links">
+    <a href="#packages">Packages</a><a href="#services">Services</a><a href="#doorstep">Doorstep</a><a href="#book">Book</a>
+    <a class="btn" href="#book">Book Detailing</a>
+  </div>
+</nav>
+
+<header class="hero"><div class="hero-inner">
+  <div>
+    <h1>Your car deserves<br><span class="lm">showroom shine.</span> 🚗✨</h1>
+    <p>Noida's premium detailing studio — ceramic coating, PPF, paint correction &amp; deep interior spa. Studio or doorstep, your call.</p>
+    <div class="cta-row">
+      <a class="btn" href="#book">⚡ Book Your Slot</a>
+      <a class="btn-ghost" href="tel:+919873344556">📞 +91 98733 44556</a>
+    </div>
+    <div class="stats">
+      <div><b>2,400+</b><small>cars detailed</small></div>
+      <div><b>9H</b><small>ceramic coating</small></div>
+      <div><b>4.9★</b><small>Google rating</small></div>
+    </div>
+  </div>
+  <div class="car-card">
+    <div class="big">🚗</div>
+    <h3>CERAMIC COATING</h3>
+    <div class="spec"><span>Hardness</span><b>9H</b></div>
+    <div class="spec"><span>Durability</span><b>3–5 years</b></div>
+    <div class="spec"><span>Hydrophobic</span><b>110° beading</b></div>
+    <div class="spec"><span>Warranty</span><b>Written, 3 yrs</b></div>
+    <div class="spec"><span>Starting at</span><b>₹14,999</b></div>
+  </div>
+</div></header>
+
+<section id="packages"><div class="wrap">
+  <h2 class="sec-title">Detailing <span class="lm">packages</span></h2>
+  <p class="sec-sub">Priced for hatchbacks — +₹1,500 for sedans, +₹3,000 for SUVs.</p>
+  <div class="pkgs">
+    <div class="pkg"><h3>Express Shine</h3><div class="amt">₹1,499</div><ul><li>Foam wash + wax</li><li>Interior vacuum</li><li>Dashboard &amp; trim dressing</li><li>Tyre shine</li></ul><a class="btn" href="#book" style="width:100%;text-align:center">Choose Express</a></div>
+    <div class="pkg hot"><div class="tag">Most booked</div><h3>Deep Spa</h3><div class="amt">₹4,999</div><ul><li>Everything in Express</li><li>3-step paint decontamination</li><li>Seat &amp; roof deep extraction</li><li>Engine bay dressing</li><li>Headlight restoration</li></ul><a class="btn" href="#book" style="width:100%;text-align:center">Choose Deep Spa</a></div>
+    <div class="pkg"><h3>Ceramic Pro</h3><div class="amt">₹14,999</div><ul><li>Everything in Deep Spa</li><li>2-stage paint correction</li><li>9H ceramic coating (3-yr warranty)</li><li>Alloy + glass coating</li><li>Free maintenance wash ×2</li></ul><a class="btn" href="#book" style="width:100%;text-align:center">Choose Ceramic</a></div>
+  </div>
+</div></section>
+
+<section id="services" style="padding-top:0"><div class="wrap">
+  <h2 class="sec-title">À la carte <span class="lm">services</span></h2>
+  <div class="svc" style="margin-top:30px">
+    <div class="scard"><div class="ic">🛡️</div><h3>Paint Protection Film</h3><p>Self-healing TPU PPF, full body or panels. From ₹45,000.</p></div>
+    <div class="scard"><div class="ic">💺</div><h3>Interior Detailing</h3><p>Leather conditioning, stain removal, ozone odour treatment. ₹2,999.</p></div>
+    <div class="scard"><div class="ic">🔦</div><h3>Headlight Restoration</h3><p>Yellowed headlights made crystal clear. ₹999/pair.</p></div>
+    <div class="scard"><div class="ic">🫧</div><h3>Underbody Coating</h3><p>Anti-rust 3M treatment for monsoon-proofing. ₹3,499.</p></div>
+  </div>
+</div></section>
+
+<section id="doorstep" style="padding-top:0"><div class="wrap">
+  <div class="doorstep">
+    <div>
+      <h2>🚐 <span class="lm">Doorstep</span> detailing</h2>
+      <p>Our fully-equipped van comes to your home or office anywhere in Noida &amp; Greater Noida. Same studio quality, zero travel.</p>
+      <ol>
+        <li>Book a doorstep slot online</li>
+        <li>We arrive with water + power (self-sufficient van)</li>
+        <li>You watch Netflix while we detail 😎</li>
+      </ol>
+      <p style="margin-top:14px;color:var(--lime);font-weight:700">Doorstep charge: just ₹299 extra</p>
+    </div>
+    <form class="form" id="book" onsubmit="event.preventDefault();alert('Slot booked! Our team will call to confirm your detailing appointment.');">
+      <h3>⚡ Book your slot</h3>
+      <input type="text" placeholder="Your name" required>
+      <input type="tel" placeholder="Phone number" required>
+      <input type="text" placeholder="Car model (e.g. Creta 2022)" required>
+      <select required><option value="">Select package</option><option>Express Shine — ₹1,499</option><option>Deep Spa — ₹4,999</option><option>Ceramic Pro — ₹14,999</option><option>PPF — custom quote</option></select>
+      <select required><option value="">Studio or doorstep?</option><option>Studio visit</option><option>Doorstep (+₹299)</option></select>
+      <input type="date" required>
+      <button class="btn" type="submit" style="width:100%">Confirm Booking ⚡</button>
+    </form>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2 class="sec-title">Garage <span class="lm">reviews</span> 💬</h2>
+  <div class="testis" style="margin-top:30px">
+    <div class="tcard"><div class="stars">★★★★★</div><p>"Ceramic coating on my Thar — water just slides off, and it looks wetter than the day I bought it. Worth every rupee."</p><div class="who">Manav Chopra<small>Mahindra Thar · Noida</small></div></div>
+    <div class="tcard"><div class="stars">★★★★★</div><p>"Doorstep Deep Spa while I worked from home. The interior looks brand new — they even removed a 2-year-old coffee stain."</p><div class="who">Shweta Agarwal<small>Hyundai Creta · Greater Noida</small></div></div>
+    <div class="tcard"><div class="stars">★★★★★</div><p>"Got PPF done after comparing 4 studios. Best price, cleanest installation, zero bubbles. These guys are pros."</p><div class="who">Rahul Tanwar<small>BMW 3 Series · Delhi</small></div></div>
+  </div>
+  <div class="cinfo" style="margin-top:36px">
+    <h3>📍 Studio address</h3>
+    <p>Plot 12, Near Sector 63 Metro Station,<br>Noida — 201301 · 🕘 Mon–Sun: 10 AM – 8 PM</p>
+    <p>📞 <a href="tel:+919873344556">+91 98733 44556</a> · ✉️ <a href="mailto:hello@glossgarage.in">hello@glossgarage.in</a></p>
+    <div class="cbtns">
+      <a class="btn" href="tel:+919873344556">📞 Call Now</a>
+      <a class="btn" style="background:linear-gradient(135deg,#25D366,#128C7E);color:#fff!important;box-shadow:none" href="https://wa.me/917060398511?text=Hi%20GlossGarage%2C%20I%20want%20to%20book%20car%20detailing.">💬 WhatsApp Us</a>
+    </div>
+  </div>
+</div></section>
+
+<footer>
+  <p>© 2026 GlossGarage · Car Detailing Studio · Noida</p>
+  <p class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</p>
+</footer>
+<script>document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'})}}));</script>
+</body>
+</html>

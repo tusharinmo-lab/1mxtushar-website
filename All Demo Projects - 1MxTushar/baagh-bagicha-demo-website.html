@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Baagh Bagicha — a family-run farm cafe, plant nursery and restaurant in Sector 135, Noida. Home-cooked food, pet-friendly lawns, plants delivered across Delhi-NCR." />
+<link rel="icon" href="data:," />
+<title>Baagh Bagicha — Farm Cafe, Nursery &amp; Restaurant · Sector 135, Noida</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Caveat:wght@600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --cream:#FAF4E6;
+    --cream-2:#F3EAD3;
+    --paper:#FFFDF6;
+    --ink:#2E2A1E;
+    --ink-soft:#5C5540;
+    --forest:#2F4A2C;
+    --forest-deep:#22381F;
+    --moss:#5C7A4E;
+    --sage:#A9BC96;
+    --sage-soft:#E4EBD6;
+    --clay:#B85C2B;
+    --clay-deep:#9C4A20;
+    --marigold:#E3A72F;
+    --line:#DDD2B8;
+    --card-shadow:0 10px 30px rgba(62,52,20,.10);
+    --wa:#1FA855;
+    --wa-deep:#178A44;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --cream:#171D13;
+      --cream-2:#1E2718;
+      --paper:#232D1D;
+      --ink:#F0EAD6;
+      --ink-soft:#C6BFA6;
+      --forest:#9DBE8C;
+      --forest-deep:#C4DCAE;
+      --moss:#A9BC96;
+      --sage:#5C7A4E;
+      --sage-soft:#2C3A26;
+      --clay:#E08A52;
+      --clay-deep:#EDA06B;
+      --marigold:#E9B94A;
+      --line:#3A4630;
+      --card-shadow:0 10px 30px rgba(0,0,0,.35);
+      --wa:#2BBE62;
+      --wa-deep:#3ED374;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.12;margin:0;color:var(--forest-deep)}
+  p{margin:0}
+  a{color:var(--clay-deep)}
+  img,svg{display:block;max-width:100%}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:color-mix(in srgb, var(--cream) 88%, transparent);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--forest-deep);min-height:44px}
+  .brand-mark{width:40px;height:40px;flex:none;border-radius:50%;background:var(--forest);display:grid;place-items:center}
+  @media (prefers-color-scheme: dark){.brand-mark{background:var(--sage-soft)}}
+  .brand-name{font-family:"DM Serif Display",Georgia,serif;font-size:1.3rem;line-height:1}
+  .brand-sub{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);font-weight:700}
+  nav.mainnav{margin-left:auto;display:flex;gap:4px;align-items:center}
+  nav.mainnav a{
+    color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem;
+    padding:10px 12px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;
+  }
+  nav.mainnav a:hover{background:var(--sage-soft)}
+  .topbar .call-chip{
+    margin-left:8px;background:var(--forest);color:#FBF6E7;text-decoration:none;font-weight:700;
+    padding:10px 18px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;gap:8px;font-size:.95rem;
+  }
+  .topbar .call-chip:hover{background:var(--forest-deep)}
+  @media (prefers-color-scheme: dark){.topbar .call-chip{color:#1B2415}}
+  @media (max-width:760px){ nav.mainnav a:not(.keep){display:none} .brand-sub{display:none} }
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--cream-2),var(--cream))}
+  .hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding:52px 0 60px}
+  @media (max-width:880px){.hero-in{grid-template-columns:1fr;padding:36px 0 44px}}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .tag{
+    font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    border:1.5px solid var(--moss);color:var(--forest);border-radius:999px;padding:6px 13px;background:var(--paper);
+  }
+  .hero h1{font-size:clamp(2.9rem,7vw,4.6rem);letter-spacing:.01em}
+  .hero h1 em{font-style:italic;color:var(--clay)}
+  .hero .lede{font-size:1.16rem;color:var(--ink-soft);margin-top:18px;max-width:34rem}
+  .hero .lede strong{color:var(--ink)}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;
+    padding:14px 24px;border-radius:999px;min-height:52px;font-size:1rem;border:2px solid transparent;
+  }
+  .btn-call{background:var(--clay);color:#FFF7EA}
+  .btn-call:hover{background:var(--clay-deep)}
+  .btn-wa{background:var(--wa);color:#fff}
+  .btn-wa:hover{background:var(--wa-deep)}
+  @media (prefers-color-scheme: dark){.btn-wa{color:#0E2413}}
+  .hero-facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:.95rem;color:var(--ink-soft)}
+  .hero-facts span{display:inline-flex;align-items:center;gap:7px}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--moss);flex:none}
+  .status-pill{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--forest)}
+  .status-dot{width:9px;height:9px;border-radius:50%;background:var(--wa);flex:none}
+  .status-dot.closed{background:var(--clay)}
+  .hero-art{
+    border-radius:26px;overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--card-shadow);background:#DCE8C8;
+  }
+  .hero-note{font-family:"Caveat",cursive;font-size:1.45rem;color:var(--clay-deep);margin-top:16px;transform:rotate(-1.2deg)}
+
+  /* ---------- sections ---------- */
+  section{padding:64px 0}
+  .sec-head{max-width:44rem;margin-bottom:34px}
+  .sec-head h2{font-size:clamp(1.9rem,4.4vw,2.7rem)}
+  .sec-head h2 em{font-style:italic;color:var(--clay)}
+  .sec-head p{color:var(--ink-soft);margin-top:12px;font-size:1.05rem}
+  .kicker{
+    display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:700;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--clay-deep);margin-bottom:12px;
+  }
+  .kicker::before{content:"";width:26px;height:2px;background:var(--clay);border-radius:2px}
+
+  /* story strip */
+  .story{background:var(--forest);color:#F2EDD9}
+  @media (prefers-color-scheme: dark){.story{background:var(--cream-2);color:var(--ink)}}
+  .story h2{color:#FBF6E7}
+  @media (prefers-color-scheme: dark){.story h2{color:var(--forest-deep)}}
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  @media (max-width:820px){.story-grid{grid-template-columns:1fr}}
+  .story p{opacity:.92}
+  .story p + p{margin-top:14px}
+  .story .sig{font-family:"Caveat",cursive;font-size:1.6rem;margin-top:20px;color:var(--marigold)}
+  .story-facts{display:grid;gap:14px}
+  .story-fact{
+    display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.07);
+    border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:16px 18px;
+  }
+  @media (prefers-color-scheme: dark){.story-fact{background:var(--paper);border-color:var(--line)}}
+  .story-fact .ic{flex:none;width:42px;height:42px;border-radius:12px;background:var(--marigold);display:grid;place-items:center}
+  .story-fact b{display:block;font-size:1rem}
+  .story-fact span{font-size:.92rem;opacity:.85}
+
+  /* food cards */
+  .dish-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  @media (max-width:980px){.dish-grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:520px){.dish-grid{grid-template-columns:1fr}}
+  .dish{
+    background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;
+    box-shadow:var(--card-shadow);display:flex;flex-direction:column;
+  }
+  .dish-art{height:130px;display:grid;place-items:center}
+  .dish-body{padding:18px 20px 20px}
+  .dish-body h3{font-size:1.28rem;margin-bottom:6px}
+  .dish-body p{font-size:.95rem;color:var(--ink-soft)}
+  .dish-flag{
+    display:inline-block;margin-top:12px;font-size:.74rem;font-weight:700;letter-spacing:.08em;
+    text-transform:uppercase;color:var(--forest);background:var(--sage-soft);border-radius:999px;padding:4px 10px;
+  }
+  .menu-note{
+    margin-top:22px;display:flex;gap:14px;align-items:flex-start;background:var(--sage-soft);
+    border-radius:16px;padding:18px 20px;color:var(--ink);
+  }
+  .menu-note p{font-size:.98rem}
+  .menu-note .ic{flex:none;margin-top:2px}
+
+  /* experiences */
+  .exp-section{background:var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .exp-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+  .exp{
+    grid-column:span 2;background:var(--paper);border:1px solid var(--line);border-radius:20px;
+    padding:24px 22px;box-shadow:var(--card-shadow);
+  }
+  .exp.wide{grid-column:span 3}
+  @media (max-width:880px){.exp,.exp.wide{grid-column:span 3}}
+  @media (max-width:560px){.exp,.exp.wide{grid-column:span 6}}
+  .exp .ic{
+    width:48px;height:48px;border-radius:14px;background:var(--sage-soft);display:grid;place-items:center;margin-bottom:14px;
+  }
+  .exp h3{font-size:1.3rem;margin-bottom:7px}
+  .exp p{font-size:.96rem;color:var(--ink-soft)}
+
+  /* gallery */
+  .gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media (max-width:880px){.gal-grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:540px){.gal-grid{grid-template-columns:1fr}}
+  .gal{
+    border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--paper);box-shadow:var(--card-shadow);
+  }
+  .gal-art{height:190px}
+  .gal figcaption{padding:13px 18px;font-weight:600;font-size:.97rem;display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .gal figcaption span{font-weight:400;color:var(--ink-soft);font-size:.86rem;text-align:right}
+
+  /* trust band */
+  .trust{
+    display:flex;flex-wrap:wrap;gap:16px;align-items:stretch;
+  }
+  .trust-card{
+    flex:1 1 220px;background:var(--paper);border:1px dashed var(--moss);border-radius:18px;
+    padding:20px 22px;display:flex;gap:14px;align-items:flex-start;
+  }
+  .trust-card .ic{flex:none;width:44px;height:44px;border-radius:50%;background:var(--sage-soft);display:grid;place-items:center}
+  .trust-card b{display:block;font-size:1.02rem;color:var(--forest-deep)}
+  .trust-card p{font-size:.92rem;color:var(--ink-soft)}
+
+  /* visit */
+  .visit-section{background:var(--cream-2);border-top:1px solid var(--line)}
+  .visit-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:stretch}
+  @media (max-width:860px){.visit-grid{grid-template-columns:1fr}}
+  .visit-card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--card-shadow)}
+  .visit-card h3{font-size:1.5rem;margin-bottom:16px}
+  .contact-row{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+  .contact-row:last-of-type{border-bottom:none}
+  .contact-row .ic{flex:none;width:40px;height:40px;border-radius:12px;background:var(--sage-soft);display:grid;place-items:center}
+  .contact-row b{display:block;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+  .contact-row a,.contact-row span.val{font-size:1.06rem;font-weight:600;color:var(--ink);text-decoration:none;word-break:break-word}
+  .contact-row a:hover{text-decoration:underline}
+  .visit-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+  .hours-table{width:100%;border-collapse:collapse;font-size:1rem}
+  .hours-table td{padding:11px 4px;border-bottom:1px solid var(--line)}
+  .hours-table tr:last-child td{border-bottom:none}
+  .hours-table td:last-child{text-align:right;font-weight:600}
+  .hours-table tr.today td{color:var(--clay-deep);font-weight:700}
+  .closed-chip{
+    font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+    background:var(--clay);color:#FFF3E4;border-radius:999px;padding:3px 9px;margin-left:8px;vertical-align:middle;
+  }
+  .plus-code{font-size:.9rem;color:var(--ink-soft)}
+
+  /* footer */
+  footer{background:var(--forest-deep);color:#EDE7D2;padding:44px 0 34px}
+  @media (prefers-color-scheme: dark){footer{background:#10160D}}
+  footer .foot-grid{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between;align-items:flex-start}
+  footer .fbrand{font-family:"DM Serif Display",Georgia,serif;font-size:1.5rem;color:#FBF6E7}
+  footer p{font-size:.93rem;opacity:.85;max-width:26rem;margin-top:6px}
+  footer .flinks{display:flex;flex-direction:column;gap:6px}
+  footer .flinks a{color:#EDE7D2;text-decoration:none;padding:6px 0;min-height:36px;display:inline-flex;align-items:center}
+  footer .flinks a:hover{text-decoration:underline}
+  .badge{
+    margin-top:30px;border-top:1px solid rgba(255,255,255,.18);padding-top:20px;
+    text-align:center;font-size:.95rem;font-weight:600;letter-spacing:.02em;color:#FBF6E7;
+  }
+</style>
+</head>
+<body>
+
+<!-- ======================= TOP BAR ======================= -->
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" aria-label="Baagh Bagicha — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 21c0-5 0-9 0-13" stroke="#E3A72F" stroke-width="2" stroke-linecap="round"/><path d="M12 8C12 4.5 9.5 2.5 5.5 2.5c0 4 2 6 6.5 5.5Z" fill="#A9BC96"/><path d="M12 11c0-3.5 2.3-5.4 6-5.4 0 3.8-1.8 5.6-6 5.4Z" fill="#7A9B76"/></svg>
+      </span>
+      <span>
+        <span class="brand-name">Baagh Bagicha</span><br />
+        <span class="brand-sub">Farm Cafe · Nursery · Noida</span>
+      </span>
+    </a>
+    <nav class="mainnav" aria-label="Sections">
+      <a href="#food">Food</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit Us</a>
+      <a class="call-chip keep" href="tel:+919211544996" aria-label="Call Baagh Bagicha">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
+        Call
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ======================= HERO ======================= -->
+<div class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <div class="hero-tags">
+        <span class="tag">Farm Cafe</span>
+        <span class="tag">Plant Nursery</span>
+        <span class="tag">Restaurant</span>
+      </div>
+      <h1>A little farm<br />in the middle<br />of <em>Noida.</em></h1>
+      <p class="lede">Baagh Bagicha is a <strong>family-run farm cafe and plant nursery</strong> in Sector 135 — where lunch is home-cooked, the lawn is full of green, and your dog is as welcome as you are.</p>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:+919211544996">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
+          Call +91 92115 44996
+        </a>
+        <a class="btn btn-wa" href="https://wa.me/919211544996" target="_blank" rel="noopener">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+          WhatsApp Us
+        </a>
+      </div>
+      <div class="hero-facts">
+        <span class="status-pill"><span class="status-dot" id="statusDot"></span><span id="statusText">Tue–Sun · 8 AM – 8 PM</span></span>
+        <span><span class="dot"></span>Sector 135, Noida</span>
+        <span><span class="dot"></span>Pet-friendly lawn</span>
+        <span><span class="dot"></span>Closed on Mondays</span>
+      </div>
+      <p class="hero-note">“Ghar jaisa khana, baagh jaisi shaanti.”</p>
+    </div>
+
+    <div>
+      <div class="hero-art" role="img" aria-label="Illustration of the Baagh Bagicha farm — cafe hut, trees, nursery pots and a Labrador on the lawn">
+        <svg viewBox="0 0 520 400" width="100%" style="height:auto" aria-hidden="true">
+          <rect width="520" height="400" fill="#DCE8C8"/>
+          <circle cx="440" cy="62" r="34" fill="#E3A72F"/>
+          <circle cx="440" cy="62" r="46" fill="#E3A72F" opacity=".25"/>
+          <ellipse cx="110" cy="58" rx="52" ry="16" fill="#FFFFFF" opacity=".65"/>
+          <ellipse cx="150" cy="50" rx="34" ry="13" fill="#FFFFFF" opacity=".65"/>
+          <!-- distant trees -->
+          <g>
+            <rect x="36" y="150" width="10" height="52" fill="#7A5C3E"/>
+            <circle cx="41" cy="128" r="40" fill="#7A9B76"/>
+            <circle cx="70" cy="142" r="28" fill="#5C7A4E"/>
+            <rect x="466" y="140" width="10" height="60" fill="#7A5C3E"/>
+            <circle cx="471" cy="116" r="38" fill="#5C7A4E"/>
+            <circle cx="442" cy="130" r="24" fill="#7A9B76"/>
+          </g>
+          <!-- cafe hut -->
+          <g>
+            <rect x="176" y="196" width="168" height="104" rx="6" fill="#F6EBD2"/>
+            <rect x="176" y="196" width="168" height="104" rx="6" fill="none" stroke="#D9C9A3" stroke-width="2"/>
+            <path d="M158 200 L260 138 L362 200 Z" fill="#B85C2B"/>
+            <path d="M158 200 L260 138 L362 200" fill="none" stroke="#9C4A20" stroke-width="5" stroke-linejoin="round"/>
+            <rect x="240" y="240" width="40" height="60" rx="4" fill="#7A5C3E"/>
+            <circle cx="272" cy="272" r="3" fill="#E3A72F"/>
+            <rect x="196" y="222" width="30" height="30" rx="4" fill="#A9BC96" stroke="#7A5C3E" stroke-width="3"/>
+            <rect x="294" y="222" width="30" height="30" rx="4" fill="#A9BC96" stroke="#7A5C3E" stroke-width="3"/>
+            <!-- string lights -->
+            <path d="M186 210 Q260 244 334 210" fill="none" stroke="#8A6D3B" stroke-width="2"/>
+            <circle cx="216" cy="224" r="4" fill="#E3A72F"/><circle cx="246" cy="230" r="4" fill="#F2C14E"/>
+            <circle cx="276" cy="230" r="4" fill="#E3A72F"/><circle cx="304" cy="224" r="4" fill="#F2C14E"/>
+          </g>
+          <!-- lawn -->
+          <path d="M0 300 Q130 282 260 296 T520 292 V400 H0 Z" fill="#8FAE72"/>
+          <path d="M0 330 Q160 314 320 326 T520 322 V400 H0 Z" fill="#74955A"/>
+          <!-- path -->
+          <path d="M238 400 L252 300 L272 300 L292 400 Z" fill="#E8D9B0"/>
+          <!-- nursery pots -->
+          <g>
+            <path d="M66 318 h44 l-6 34 H72 Z" fill="#B85C2B"/>
+            <path d="M60 312 h56 v10 H60 Z" fill="#9C4A20"/>
+            <path d="M88 312 C88 292 76 284 62 284 c0 16 8 26 26 28Zm0 0 c0-20 12-28 26-28 0 16-8 26-26 28Z" fill="#5C7A4E"/>
+            <path d="M392 322 h44 l-6 34 h-32 Z" fill="#C97A45"/>
+            <path d="M386 316 h56 v10 h-56 Z" fill="#B85C2B"/>
+            <path d="M414 316 c0-20-12-28-26-28 0 16 8 26 26 28Zm0 0 c0-20 12-28 26-28 0 16-8 26-26 28Z" fill="#7A9B76"/>
+          </g>
+          <!-- dog (Hina) -->
+          <g>
+            <ellipse cx="128" cy="352" rx="34" ry="16" fill="#D9A45B"/>
+            <circle cx="158" cy="338" r="14" fill="#D9A45B"/>
+            <path d="M166 330 q10 2 8 12 q-8 2-12-4 Z" fill="#B9823E"/>
+            <circle cx="162" cy="336" r="2.4" fill="#3A2C17"/>
+            <path d="M96 344 q-16-4-18-16" stroke="#D9A45B" stroke-width="7" fill="none" stroke-linecap="round"/>
+            <rect x="112" y="362" width="8" height="14" rx="4" fill="#C08F45"/>
+            <rect x="140" y="362" width="8" height="14" rx="4" fill="#C08F45"/>
+          </g>
+          <!-- birds -->
+          <path d="M120 92 q7-7 14 0 q7-7 14 0" stroke="#5C5540" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+          <path d="M330 74 q6-6 12 0 q6-6 12 0" stroke="#5C5540" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ======================= STORY ======================= -->
+<section class="story" id="story">
+  <div class="wrap">
+    <div class="story-grid">
+      <div>
+        <span class="kicker" style="color:var(--marigold)">Our Story</span>
+        <h2>It began as a lockdown hobby.<br />It grew into a farm for everyone.</h2>
+        <p style="margin-top:16px">Baagh Bagicha is a family-run farm in Sector 135, Noida, run by <strong>Sanchaita Mazumdar</strong>. What started as a lockdown hobby slowly turned into a green corner of the city — part cafe, part plant nursery, part family kitchen.</p>
+        <p>The food is cooked the way it is at home — because it quite literally is: <strong>Sanchaita's mother cooks for visitors</strong>, serving the kind of slow, honest meals you don't find on a city menu.</p>
+        <p class="sig">— The Baagh Bagicha family</p>
+      </div>
+      <div class="story-facts">
+        <div class="story-fact">
+          <span class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 20c8 0 16-6 16-16-10 0-16 6-16 14" stroke="#2F4A2C" stroke-width="2" stroke-linejoin="round"/><path d="M4 20c2-6 6-10 11-13" stroke="#2F4A2C" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <div><b>A unit of Floral Alley</b><span>Baagh Bagicha is described on its Instagram as a unit of Floral Alley, the landscaping practice — so the green here is planted by people who do it for a living.</span></div>
+        </div>
+        <div class="story-fact">
+          <span class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7.5-4.6-9.5-9C1 8.5 3 5 6.5 5c2 0 3.5 1 4.5 2.5C12 6 13.5 5 15.5 5 19 5 21 8.5 20.5 12c-1 4.4-8.5 9-8.5 9Z" stroke="#2F4A2C" stroke-width="2" stroke-linejoin="round"/></svg></span>
+          <div><b>One farm, one family</b><span>A single, independent location in Sector 135 — not a chain. The people who plant, cook and serve here are the family itself.</span></div>
+        </div>
+        <div class="story-fact">
+          <span class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="#2F4A2C" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="#2F4A2C" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.3" fill="#2F4A2C"/></svg></span>
+          <div><b>@baaghbagicha on Instagram</b><span>Followed by around 11,000 people — the farm shares its plants, plates and everyday green moments there.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= FOOD ======================= -->
+<section id="food">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">From the family kitchen</span>
+      <h2>Home-cooked, <em>veg &amp; non-veg</em></h2>
+      <p>No restaurant shortcuts — just slow cooking, a wood-fired chulha, and recipes from the family's own kitchen. These are the plates visitors come back for.</p>
+    </div>
+
+    <div class="dish-grid">
+      <article class="dish">
+        <div class="dish-art" style="background:#F3DFC2" aria-hidden="true">
+          <svg width="92" height="72" viewBox="0 0 92 72"><ellipse cx="46" cy="56" rx="38" ry="10" fill="#D9C9A3"/><path d="M14 52 q32 14 64 0 l-5-16 H19 Z" fill="#8A5A33"/><path d="M22 40 q10-10 20-4 M40 34 q12-8 22 0 M58 38 q8-6 14 0" stroke="#6E4423" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M30 22 q4-6 0-11 M46 24 q4-6 0-11 M62 22 q4-6 0-11" stroke="#B9A77F" stroke-width="3" stroke-linecap="round" fill="none"/></svg>
+        </div>
+        <div class="dish-body">
+          <h3>Slow-Cooked Mutton</h3>
+          <p>The signature non-veg plate — mutton cooked low and slow, the way it has always been done at home, until it falls off the bone.</p>
+          <span class="dish-flag">Non-veg · Signature</span>
+        </div>
+      </article>
+
+      <article class="dish">
+        <div class="dish-art" style="background:#F6E7C8" aria-hidden="true">
+          <svg width="92" height="72" viewBox="0 0 92 72"><circle cx="38" cy="40" r="22" fill="#EBCB8B"/><circle cx="38" cy="40" r="22" fill="none" stroke="#D9A94F" stroke-width="2"/><circle cx="31" cy="34" r="3" fill="#D9A94F"/><circle cx="45" cy="44" r="2.6" fill="#D9A94F"/><circle cx="42" cy="30" r="2" fill="#D9A94F"/><path d="M64 52 q10-16 20-18 q-2 14-12 20 q-6 3-8-2Z" fill="#B85C2B"/><path d="M70 46 q6 2 10-2" stroke="#8F4419" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="dish-body">
+          <h3>Chulhe ki Roti</h3>
+          <p>Rotis puffed directly on the wood-fired chulha — smoky, soft, and served straight off the flame to your plate.</p>
+          <span class="dish-flag">Wood-fired · Fresh</span>
+        </div>
+      </article>
+
+      <article class="dish">
+        <div class="dish-art" style="background:#E9E4C8" aria-hidden="true">
+          <svg width="92" height="72" viewBox="0 0 92 72"><ellipse cx="46" cy="58" rx="36" ry="8" fill="#CFC7A0"/><circle cx="34" cy="42" r="14" fill="#F0DCA8"/><circle cx="52" cy="38" r="15" fill="#EAD194"/><path d="M60 50 q16 2 20-8 q-12-4-20 2 Z" fill="#5C4A2A"/><circle cx="68" cy="44" r="2" fill="#3E3018"/><circle cx="73" cy="47" r="2" fill="#3E3018"/><circle cx="64" cy="48" r="2" fill="#3E3018"/></svg>
+        </div>
+        <div class="dish-body">
+          <h3>Puri with Kala Chana</h3>
+          <p>A comforting classic — fluffy puris with kala chana, the kind of plate that tastes like a Sunday morning at home.</p>
+          <span class="dish-flag">Veg · Classic</span>
+        </div>
+      </article>
+
+      <article class="dish">
+        <div class="dish-art" style="background:#DDEBD2" aria-hidden="true">
+          <svg width="92" height="72" viewBox="0 0 92 72"><path d="M32 18 h28 l-3 38 a6 6 0 0 1-6 5 h-10 a6 6 0 0 1-6-5 Z" fill="#F7F3DF"/><path d="M33 30 h26" stroke="#C9D6AE" stroke-width="3"/><path d="M58 12 l10-6" stroke="#B85C2B" stroke-width="4" stroke-linecap="round"/><circle cx="42" cy="42" r="2.4" fill="#A9BC96"/><circle cx="50" cy="48" r="2.4" fill="#A9BC96"/><circle cx="46" cy="36" r="2" fill="#A9BC96"/><path d="M20 60 q6-8 14-6" stroke="#5C7A4E" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+        </div>
+        <div class="dish-body">
+          <h3>Chaas</h3>
+          <p>Cool, spiced buttermilk to wash it all down — the farm lunch's oldest and most loyal companion.</p>
+          <span class="dish-flag">Veg · Cooler</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="menu-note">
+      <span class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.2" stroke="#2F4A2C" stroke-width="2"/><path d="M12 10.6V16" stroke="#2F4A2C" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.3" fill="#2F4A2C"/></svg></span>
+      <p><strong>The menu changes with the day and the season</strong>, just like a home kitchen. Call or WhatsApp ahead to hear what's cooking today and to book your table under the trees.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= EXPERIENCES ======================= -->
+<section class="exp-section" id="experiences">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Nursery &amp; farm experiences</span>
+      <h2>More than a meal — <em>a day on the farm</em></h2>
+      <p>Come for lunch, stay for the green. Baagh Bagicha is a working nursery and an open lawn, with something for plant lovers, pet parents and anyone planning a celebration outdoors.</p>
+    </div>
+
+    <div class="exp-grid">
+      <article class="exp wide">
+        <span class="ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="7.5" cy="8" r="2.2" fill="#2F4A2C"/><circle cx="12" cy="5.8" r="2.3" fill="#2F4A2C"/><circle cx="16.5" cy="8" r="2.2" fill="#2F4A2C"/><path d="M12 11c3 0 5.4 2.3 5.4 4.9 0 1.9-1.4 3.1-3.2 3.1-1 0-1.5-.4-2.2-.4s-1.2.4-2.2.4c-1.8 0-3.2-1.2-3.2-3.1C6.6 13.3 9 11 12 11Z" fill="#2F4A2C"/></svg></span>
+        <h3>Pet-Friendly Lawn</h3>
+        <p>Dogs are welcome on the lawn — bring yours along for the outing. You'll likely be greeted by <strong>Hina</strong>, the farm's resident Labrador, who considers the whole baagh her own.</p>
+      </article>
+
+      <article class="exp wide">
+        <span class="ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 20.5s-7-4.3-8.9-8.4C1.8 9.2 3.6 5.9 6.7 5.9c1.9 0 3.3.9 4.1 2.3l1.2 1.9 1.2-1.9c.8-1.4 2.2-2.3 4.1-2.3 3.1 0 4.9 3.3 3.6 6.2-1.9 4.1-8.9 8.4-8.9 8.4Z" stroke="#2F4A2C" stroke-width="1.9" stroke-linejoin="round"/></svg></span>
+        <h3>Pet-Therapy Sessions</h3>
+        <p>The farm hosts pet-therapy sessions — unhurried time with friendly animals in open green space. Call ahead to ask about upcoming sessions.</p>
+      </article>
+
+      <article class="exp">
+        <span class="ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 21v-8" stroke="#2F4A2C" stroke-width="2" stroke-linecap="round"/><path d="M12 13c0-3.4-2.3-5.2-6-5.2 0 3.8 2 5.4 6 5.2Zm0-2c0-3.4 2.3-5.2 6-5.2 0 3.8-2 5.4-6 5.2Z" fill="#5C7A4E"/><path d="M5 21h14" stroke="#2F4A2C" stroke-width="2" stroke-linecap="round"/></svg></span>
+        <h3>Farming Classes</h3>
+        <p>Learn by getting your hands muddy — farming classes at the farm for anyone who wants to grow their own green, from first pot to first harvest.</p>
+      </article>
+
+      <article class="exp">
+        <span class="ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M8 13h8l-1.2 7a2 2 0 0 1-2 .6h-1.6a2 2 0 0 1-2-.6L8 13Z" fill="#B85C2B"/><path d="M6.5 10.5h11V13h-11z" fill="#9C4A20"/><path d="M12 10.5c0-3-1.8-4.6-4.8-4.6 0 3 1.6 4.5 4.8 4.6Zm0 0c0-3 1.8-4.6 4.8-4.6 0 3-1.6 4.5-4.8 4.6Z" fill="#5C7A4E"/></svg></span>
+        <h3>Plants &amp; Bulbs, Delivered</h3>
+        <p>Take the green home — plants and bulbs from the nursery are for sale, with delivery across Delhi-NCR. Message on WhatsApp to ask what's in stock.</p>
+      </article>
+
+      <article class="exp">
+        <span class="ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 20V10m16 10V10M4 10c1.8 0 1.8 2 3.6 2S9.4 10 11.2 10 13 12 14.8 12 16.6 10 18.4 10 20 12 20 10L18.5 4h-13L4 10Z" stroke="#2F4A2C" stroke-width="1.9" stroke-linejoin="round"/><path d="M9 20v-4a3 3 0 0 1 6 0v4" stroke="#2F4A2C" stroke-width="1.9"/></svg></span>
+        <h3>Private Events on the Farm</h3>
+        <p>The farm space is available to rent for private events — corporate gatherings, Diwali parties, anniversaries and celebrations that deserve open sky instead of four walls.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= GALLERY ======================= -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Around the baagh</span>
+      <h2>A walk through <em>the farm</em></h2>
+      <p>Illustrated glimpses of the corners visitors love — the real thing is greener. Come see it in person, Tuesday to Sunday.</p>
+    </div>
+
+    <div class="gal-grid">
+      <figure class="gal" style="margin:0">
+        <div class="gal-art" role="img" aria-label="Illustration of the open lawn with trees" style="background:#CBDFB2">
+          <svg viewBox="0 0 360 190" width="100%" height="190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="360" height="190" fill="#CBDFB2"/><circle cx="312" cy="34" r="20" fill="#E3A72F"/><rect x="52" y="78" width="9" height="46" fill="#7A5C3E"/><circle cx="56" cy="60" r="30" fill="#5C7A4E"/><circle cx="82" cy="70" r="20" fill="#7A9B76"/><rect x="286" y="86" width="8" height="38" fill="#7A5C3E"/><circle cx="290" cy="70" r="24" fill="#7A9B76"/><path d="M0 128 Q90 116 180 124 T360 122 V190 H0Z" fill="#8FAE72"/><path d="M0 152 Q120 142 240 148 T360 146 V190 H0Z" fill="#74955A"/></svg>
+        </div>
+        <figcaption>The Lawn <span>open green, all day</span></figcaption>
+      </figure>
+
+      <figure class="gal" style="margin:0">
+        <div class="gal-art" role="img" aria-label="Illustration of nursery rows with potted plants" style="background:#E7EFD8">
+          <svg viewBox="0 0 360 190" width="100%" height="190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="360" height="190" fill="#E7EFD8"/><path d="M0 150 H360 V190 H0Z" fill="#C9B489"/><g><path d="M40 108 h34 l-5 30 H45Z" fill="#B85C2B"/><path d="M52 108 c0-16-9-22-20-22 0 13 6 20 20 22Zm0 0c0-16 9-22 20-22 0 13-6 20-20 22Z" fill="#5C7A4E"/></g><g><path d="M120 118 h34 l-5 30 h-24Z" fill="#C97A45"/><path d="M132 118c0-16-9-22-20-22 0 13 6 20 20 22Zm0 0c0-16 9-22 20-22 0 13-6 20-20 22Z" fill="#7A9B76"/></g><g><path d="M205 108 h34 l-5 30 h-24Z" fill="#B85C2B"/><path d="M217 108c0-16-9-22-20-22 0 13 6 20 20 22Zm0 0c0-16 9-22 20-22 0 13-6 20-20 22Z" fill="#5C7A4E"/></g><g><path d="M282 118 h34 l-5 30 h-24Z" fill="#9C4A20"/><path d="M294 118c0-16-9-22-20-22 0 13 6 20 20 22Zm0 0c0-16 9-22 20-22 0 13-6 20-20 22Z" fill="#7A9B76"/></g></svg>
+        </div>
+        <figcaption>Nursery Rows <span>plants &amp; bulbs for sale</span></figcaption>
+      </figure>
+
+      <figure class="gal" style="margin:0">
+        <div class="gal-art" role="img" aria-label="Illustration of the wood-fired chulha with flames" style="background:#F6E3C2">
+          <svg viewBox="0 0 360 190" width="100%" height="190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="360" height="190" fill="#F6E3C2"/><path d="M0 158 H360 V190 H0Z" fill="#D9B98A"/><path d="M118 158 v-44 a62 40 0 0 1 124 0 v44 Z" fill="#A9713F"/><ellipse cx="180" cy="118" rx="40" ry="14" fill="#5C3D1E"/><path d="M180 108 c-12-14 8-20 0-34 16 8 22 22 12 34Zm-22 2c-8-9 4-13-1-24 11 6 15 15 8 24Z" fill="#E07B2A"/><path d="M180 112c-6-8 4-11 1-20 9 5 12 13 5 20Z" fill="#E3A72F"/><rect x="128" y="160" width="104" height="6" rx="3" fill="#7A5C3E"/></svg>
+        </div>
+        <figcaption>The Chulha Corner <span>where the rotis puff up</span></figcaption>
+      </figure>
+
+      <figure class="gal" style="margin:0">
+        <div class="gal-art" role="img" aria-label="Illustration of Hina the Labrador sitting on the grass" style="background:#DCE8C8">
+          <svg viewBox="0 0 360 190" width="100%" height="190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="360" height="190" fill="#DCE8C8"/><path d="M0 140 Q120 130 240 138 T360 136 V190 H0Z" fill="#8FAE72"/><g><ellipse cx="180" cy="128" rx="46" ry="26" fill="#D9A45B"/><circle cx="222" cy="106" r="21" fill="#D9A45B"/><path d="M236 94 q14 4 10 18 q-11 2-16-7Z" fill="#B9823E"/><circle cx="226" cy="102" r="3.4" fill="#3A2C17"/><ellipse cx="238" cy="112" rx="5" ry="3.6" fill="#3A2C17"/><path d="M136 120 q-22-6-24-24" stroke="#D9A45B" stroke-width="10" fill="none" stroke-linecap="round"/><rect x="152" y="146" width="11" height="20" rx="5" fill="#C08F45"/><rect x="196" y="146" width="11" height="20" rx="5" fill="#C08F45"/><path d="M168 88 q4-10 12-12 M196 90 q6-8 14-8" stroke="#74955A" stroke-width="3" fill="none" stroke-linecap="round"/></g></svg>
+        </div>
+        <figcaption>Meet Hina <span>the resident Labrador</span></figcaption>
+      </figure>
+
+      <figure class="gal" style="margin:0">
+        <div class="gal-art" role="img" aria-label="Illustration of a table set under a tree with string lights" style="background:#EFE6CC">
+          <svg viewBox="0 0 360 190" width="100%" height="190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="360" height="190" fill="#EFE6CC"/><path d="M20 20 Q180 66 340 16" stroke="#8A6D3B" stroke-width="2.4" fill="none"/><circle cx="90" cy="38" r="6" fill="#E3A72F"/><circle cx="150" cy="48" r="6" fill="#F2C14E"/><circle cx="212" cy="46" r="6" fill="#E3A72F"/><circle cx="272" cy="34" r="6" fill="#F2C14E"/><path d="M0 156 H360 V190 H0Z" fill="#B7C496"/><rect x="118" y="118" width="124" height="10" rx="4" fill="#7A5C3E"/><rect x="130" y="128" width="8" height="28" fill="#7A5C3E"/><rect x="222" y="128" width="8" height="28" fill="#7A5C3E"/><ellipse cx="152" cy="112" rx="14" ry="5" fill="#F7F3DF"/><ellipse cx="182" cy="110" rx="16" ry="6" fill="#F7F3DF"/><ellipse cx="210" cy="112" rx="13" ry="5" fill="#F7F3DF"/><path d="M96 156 v-22 h20 v22 M244 156 v-22 h20 v22" stroke="#7A5C3E" stroke-width="5" fill="none"/></svg>
+        </div>
+        <figcaption>Under the Trees <span>lunch, the slow way</span></figcaption>
+      </figure>
+
+      <figure class="gal" style="margin:0">
+        <div class="gal-art" role="img" aria-label="Illustration of an evening celebration setup on the farm lawn" style="background:#31452C">
+          <svg viewBox="0 0 360 190" width="100%" height="190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="360" height="190" fill="#31452C"/><circle cx="52" cy="36" r="14" fill="#F2E8C4"/><circle cx="58" cy="32" r="12" fill="#31452C"/><path d="M10 66 Q180 108 350 60" stroke="#E3A72F" stroke-width="2.2" fill="none"/><circle cx="70" cy="80" r="5" fill="#E3A72F"/><circle cx="130" cy="90" r="5" fill="#F2C14E"/><circle cx="192" cy="90" r="5" fill="#E3A72F"/><circle cx="252" cy="82" r="5" fill="#F2C14E"/><circle cx="308" cy="70" r="5" fill="#E3A72F"/><path d="M0 150 Q120 140 240 146 T360 144 V190 H0Z" fill="#22381F"/><path d="M56 150 l10-34 10 34 M160 152 l10-38 10 38 M268 150 l10-34 10 34" stroke="#A9BC96" stroke-width="4" fill="none" stroke-linejoin="round"/><circle cx="66" cy="112" r="4" fill="#F2C14E"/><circle cx="170" cy="110" r="4" fill="#F2C14E"/><circle cx="278" cy="112" r="4" fill="#F2C14E"/></svg>
+        </div>
+        <figcaption>Evenings at the Farm <span>private events &amp; parties</span></figcaption>
+      </figure>
+    </div>
+
+    <!-- trust band (no invented reviews — just verifiable facts) -->
+    <div class="trust" style="margin-top:34px">
+      <div class="trust-card">
+        <span class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.1 4.6 5 .6-3.7 3.4 1 4.9L12 14l-4.4 2.5 1-4.9L4.9 8.2l5-.6L12 3Z" stroke="#2F4A2C" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+        <div><b>Family-run &amp; independent</b><p>Run by Sanchaita Mazumdar and her family — a single farm in Sector 135, not a franchise.</p></div>
+      </div>
+      <div class="trust-card">
+        <span class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="#2F4A2C" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="#2F4A2C" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="#2F4A2C"/></svg></span>
+        <div><b>~11K followers on Instagram</b><p>Find the farm at <strong>@baaghbagicha</strong> — daily green updates, straight from the family.</p></div>
+      </div>
+      <div class="trust-card">
+        <span class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 20c8 0 16-6 16-16-10 0-16 6-16 14" stroke="#2F4A2C" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 20c2-6 6-10 11-13" stroke="#2F4A2C" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        <div><b>A unit of Floral Alley</b><p>Backed by a landscaping practice — the nursery and lawns are cared for by professionals.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= VISIT ======================= -->
+<section class="visit-section" id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Visit us</span>
+      <h2>Find your way <em>to the farm</em></h2>
+      <p>We're in Sector 135, Noida — come for a meal, a plant, or just an hour of green. Call or WhatsApp before you set out, especially for events and classes.</p>
+    </div>
+
+    <div class="visit-grid">
+      <div class="visit-card">
+        <h3>Get in touch</h3>
+        <div class="contact-row">
+          <span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 21s-6.5-5.3-6.5-10.3A6.5 6.5 0 0 1 12 4.5a6.5 6.5 0 0 1 6.5 6.2C18.5 15.7 12 21 12 21Z" stroke="#2F4A2C" stroke-width="1.9"/><circle cx="12" cy="10.6" r="2.4" stroke="#2F4A2C" stroke-width="1.9"/></svg></span>
+          <div>
+            <b>Address</b>
+            <span class="val">Baagh Bagicha, Farms, Sector 135, Noida, Uttar Pradesh 201304</span><br />
+            <span class="plus-code">Plus code: FCQ3+W4F Noida</span>
+          </div>
+        </div>
+        <div class="contact-row">
+          <span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#2F4A2C"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg></span>
+          <div>
+            <b>Phone</b>
+            <a href="tel:+919211544996">+91 92115 44996</a>
+          </div>
+        </div>
+        <div class="contact-row">
+          <span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="5.5" width="18" height="13" rx="2.5" stroke="#2F4A2C" stroke-width="1.9"/><path d="M4 7.5l8 6 8-6" stroke="#2F4A2C" stroke-width="1.9" stroke-linejoin="round"/></svg></span>
+          <div>
+            <b>Email</b>
+            <a href="mailto:baaghbagicha@gmail.com">baaghbagicha@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-row">
+          <span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="#2F4A2C" stroke-width="1.9"/><circle cx="12" cy="12" r="4" stroke="#2F4A2C" stroke-width="1.9"/><circle cx="17.2" cy="6.8" r="1.2" fill="#2F4A2C"/></svg></span>
+          <div>
+            <b>Instagram</b>
+            <span class="val">@baaghbagicha</span>
+          </div>
+        </div>
+        <div class="visit-ctas">
+          <a class="btn btn-call" href="tel:+919211544996">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
+            Call the Farm
+          </a>
+          <a class="btn btn-wa" href="https://wa.me/919211544996" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+            WhatsApp Us
+          </a>
+        </div>
+      </div>
+
+      <div class="visit-card">
+        <h3>Opening hours</h3>
+        <table class="hours-table" aria-label="Opening hours">
+          <tbody id="hoursBody">
+            <tr data-day="1"><td>Monday</td><td>Closed<span class="closed-chip">Closed</span></td></tr>
+            <tr data-day="2"><td>Tuesday</td><td>8:00 AM – 8:00 PM</td></tr>
+            <tr data-day="3"><td>Wednesday</td><td>8:00 AM – 8:00 PM</td></tr>
+            <tr data-day="4"><td>Thursday</td><td>8:00 AM – 8:00 PM</td></tr>
+            <tr data-day="5"><td>Friday</td><td>8:00 AM – 8:00 PM</td></tr>
+            <tr data-day="6"><td>Saturday</td><td>8:00 AM – 8:00 PM</td></tr>
+            <tr data-day="0"><td>Sunday</td><td>8:00 AM – 8:00 PM</td></tr>
+          </tbody>
+        </table>
+        <p style="margin-top:18px;color:var(--ink-soft);font-size:.95rem">Planning a private event, a farming class or a plant delivery? Call <a href="tel:+919211544996" style="font-weight:700">+91 92115 44996</a> and the family will help you plan it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="fbrand">Baagh Bagicha</div>
+        <p>Farm cafe · plant nursery · restaurant<br />Farms, Sector 135, Noida, Uttar Pradesh 201304<br />Open Tuesday–Sunday, 8 AM – 8 PM · Closed Mondays</p>
+      </div>
+      <div class="flinks">
+        <a href="tel:+919211544996">Call: +91 92115 44996</a>
+        <a href="https://wa.me/919211544996" target="_blank" rel="noopener">WhatsApp the farm</a>
+        <a href="mailto:baaghbagicha@gmail.com">baaghbagicha@gmail.com</a>
+      </div>
+    </div>
+    <div class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</div>
+  </div>
+</footer>
+
+<script>
+  // Live open/closed status, computed in the farm's timezone (Asia/Kolkata).
+  (function () {
+    try {
+      var now = new Date(new Date().toLocaleString("en-US", { timeZone: "Asia/Kolkata" }));
+      var day = now.getDay(); // 0 Sun ... 1 Mon
+      var mins = now.getHours() * 60 + now.getMinutes();
+      var open = day !== 1 && mins >= 480 && mins < 1200; // Tue–Sun, 8:00–20:00
+      var dot = document.getElementById("statusDot");
+      var txt = document.getElementById("statusText");
+      if (open) {
+        txt.textContent = "Open now · today till 8:00 PM";
+      } else {
+        dot.classList.add("closed");
+        txt.textContent = day === 1 ? "Closed today (Monday) · back tomorrow 8 AM" : "Closed now · open 8 AM – 8 PM, Tue–Sun";
+      }
+      var rows = document.querySelectorAll("#hoursBody tr");
+      rows.forEach(function (r) {
+        if (parseInt(r.getAttribute("data-day"), 10) === day) r.classList.add("today");
+      });
+    } catch (e) { /* keep the static hours text */ }
+  })();
+</script>
+</body>
+</html>

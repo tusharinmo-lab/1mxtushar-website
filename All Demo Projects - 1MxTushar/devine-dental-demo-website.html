@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Devine Dental — Multi-Speciality Family Dental Clinic in Indirapuram, Ghaziabad. Open all days, 9 AM–9 PM." />
+    <link rel="icon" href="data:," />
+    <title>Devine Dental — Multi-Speciality Family Dental Clinic, Indirapuram</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --navy: #0b2a4a;
+        --navy-deep: #071d34;
+        --blue: #14507e;
+        --blue-soft: #e8f1f8;
+        --gold: #c9a24b;
+        --gold-soft: #f6ecd4;
+        --ink: #1c2b3a;
+        --muted: #5a6b7c;
+        --bg: #ffffff;
+        --bg-alt: #f4f8fb;
+        --card: #ffffff;
+        --line: #dbe6ef;
+        --wa: #1faa55;
+        --wa-dark: #178a44;
+        --shadow: 0 10px 30px rgba(11, 42, 74, 0.10);
+        --radius: 14px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --navy: #0e2c4c;
+          --navy-deep: #081a2e;
+          --blue: #7db4dd;
+          --blue-soft: #12283f;
+          --gold: #d9b45f;
+          --gold-soft: #2c2413;
+          --ink: #e8eef4;
+          --muted: #a3b4c4;
+          --bg: #0a1622;
+          --bg-alt: #0d1c2d;
+          --card: #102335;
+          --line: #22394f;
+          --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+        color: var(--ink);
+        background: var(--bg);
+        line-height: 1.6;
+        font-size: 17px;
+      }
+      h1, h2, h3 { font-family: "Playfair Display", Georgia, serif; line-height: 1.2; margin: 0; color: var(--navy); }
+      @media (prefers-color-scheme: dark) { h1, h2, h3 { color: var(--ink); } }
+      p { margin: 0; }
+      a { color: var(--blue); }
+      img, svg { display: block; }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Header ---------- */
+      header {
+        position: sticky; top: 0; z-index: 50;
+        background: var(--bg);
+        border-bottom: 1px solid var(--line);
+      }
+      .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 12px; padding-bottom: 12px; }
+      .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+      .brand-mark {
+        width: 44px; height: 44px; flex: none; border-radius: 12px;
+        background: var(--navy); display: grid; place-items: center;
+      }
+      .brand-name { font-family: "Playfair Display", Georgia, serif; font-weight: 700; font-size: 1.3rem; color: var(--navy); line-height: 1.1; }
+      @media (prefers-color-scheme: dark) { .brand-name { color: var(--ink); } }
+      .brand-sub { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+      nav.main-nav { display: flex; gap: 4px; align-items: center; }
+      nav.main-nav a {
+        text-decoration: none; color: var(--ink); font-weight: 600; font-size: 0.95rem;
+        padding: 10px 12px; border-radius: 8px; min-height: 44px; display: inline-flex; align-items: center;
+      }
+      nav.main-nav a:hover { background: var(--blue-soft); }
+      .nav-call {
+        background: var(--navy); color: #fff !important; margin-left: 8px;
+      }
+      .nav-call:hover { background: var(--blue); }
+      @media (prefers-color-scheme: dark) { .nav-call { background: var(--gold); color: #231a04 !important; } }
+      @media (max-width: 760px) {
+        nav.main-nav a:not(.nav-call) { display: none; }
+      }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background: linear-gradient(160deg, var(--navy-deep) 0%, var(--navy) 55%, #103c63 100%);
+        color: #eaf2f9;
+        position: relative; overflow: hidden;
+      }
+      .hero::after {
+        content: ""; position: absolute; right: -120px; top: -120px;
+        width: 420px; height: 420px; border-radius: 50%;
+        border: 60px solid rgba(201, 162, 75, 0.14); pointer-events: none;
+      }
+      .hero-inner { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 40px; padding: 64px 20px 56px; align-items: center; position: relative; z-index: 1; }
+      .hero h1 { color: #ffffff; font-size: clamp(2.4rem, 5.5vw, 3.6rem); font-weight: 700; }
+      .hero h1 .gold { color: var(--gold); }
+      .hero .tagline { margin-top: 14px; font-size: 1.15rem; color: #c9dcee; max-width: 34em; }
+      .hero-badges { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+      .badge {
+        display: inline-flex; align-items: center; gap: 8px;
+        background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.22);
+        color: #fff; border-radius: 999px; padding: 7px 14px; font-size: 0.9rem; font-weight: 600;
+      }
+      .badge .star { color: var(--gold); }
+      .badge.solid { background: var(--gold); border-color: var(--gold); color: #231a04; }
+      .badge.solid .star { color: #231a04; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+      .btn {
+        display: inline-flex; align-items: center; gap: 10px;
+        text-decoration: none; font-weight: 700; font-size: 1.02rem;
+        padding: 13px 24px; border-radius: 10px; min-height: 52px;
+        transition: transform 0.15s ease, background 0.15s ease;
+      }
+      .btn:active { transform: scale(0.98); }
+      .btn-call { background: var(--gold); color: #231a04; }
+      .btn-call:hover { background: #d9b45f; }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { background: var(--wa-dark); }
+      .btn-outline { border: 1.5px solid var(--blue); color: var(--blue); background: transparent; }
+      .btn-outline:hover { background: var(--blue-soft); }
+      .hero-note { margin-top: 16px; font-size: 0.95rem; color: #a9c3da; }
+      .hero-note strong { color: #fff; }
+      .hero-art { display: grid; place-items: center; }
+      .hero-art .art-frame {
+        background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.16);
+        border-radius: 20px; padding: 28px; width: 100%; max-width: 340px;
+      }
+      .open-pill { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; font-size: 0.92rem; font-weight: 600; color: #bfe3c8; }
+      .open-dot { width: 9px; height: 9px; border-radius: 50%; background: #3ddc74; box-shadow: 0 0 0 4px rgba(61,220,116,0.18); }
+      .open-pill.closed { color: #f0c9c9; }
+      .open-pill.closed .open-dot { background: #e0655f; box-shadow: 0 0 0 4px rgba(224,101,95,0.18); }
+      @media (max-width: 860px) {
+        .hero-inner { grid-template-columns: 1fr; padding-top: 44px; }
+        .hero-art { display: none; }
+      }
+
+      /* ---------- Sections ---------- */
+      section { padding: 68px 0; }
+      section.alt { background: var(--bg-alt); }
+      .sec-head { max-width: 640px; margin-bottom: 36px; }
+      .sec-head h2 { font-size: clamp(1.7rem, 3.5vw, 2.3rem); font-weight: 700; }
+      .sec-head p { margin-top: 10px; color: var(--muted); }
+      .gold-rule { width: 56px; height: 3px; background: var(--gold); border-radius: 2px; margin-bottom: 16px; }
+
+      /* Doctors */
+      .doctors { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      .doctor-card {
+        background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 28px 24px; box-shadow: var(--shadow);
+      }
+      .avatar {
+        width: 72px; height: 72px; border-radius: 50%;
+        background: var(--navy); color: #fff; display: grid; place-items: center;
+        font-family: "Playfair Display", Georgia, serif; font-size: 1.5rem; font-weight: 700;
+        border: 3px solid var(--gold); margin-bottom: 16px;
+      }
+      .doctor-card h3 { font-size: 1.25rem; }
+      .doctor-card .role { color: var(--blue); font-weight: 700; font-size: 0.92rem; margin-top: 4px; }
+      .doctor-card p.desc { color: var(--muted); margin-top: 10px; font-size: 0.97rem; }
+      .tag-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+      .tag { background: var(--gold-soft); color: #7a5c14; font-size: 0.8rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
+      @media (prefers-color-scheme: dark) { .tag { color: var(--gold); } }
+      @media (max-width: 860px) { .doctors { grid-template-columns: 1fr; } }
+
+      /* Services */
+      .services { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+      .service-card {
+        background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 24px 20px;
+      }
+      .service-icon {
+        width: 52px; height: 52px; border-radius: 12px; background: var(--blue-soft);
+        display: grid; place-items: center; margin-bottom: 14px;
+      }
+      .service-card h3 { font-family: "Source Sans 3", sans-serif; font-size: 1.08rem; font-weight: 700; color: var(--ink); }
+      .service-card p { color: var(--muted); font-size: 0.92rem; margin-top: 6px; }
+
+      /* Gallery */
+      .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+      .gallery figure {
+        margin: 0; border-radius: var(--radius); overflow: hidden;
+        border: 1px solid var(--line); background: var(--card);
+      }
+      .gallery .scene { aspect-ratio: 4 / 3; display: grid; place-items: center; }
+      .gallery figcaption { padding: 12px 16px; font-weight: 600; font-size: 0.95rem; }
+      .gallery figcaption span { display: block; font-weight: 400; color: var(--muted); font-size: 0.86rem; }
+      .scene-a { background: linear-gradient(150deg, #0b2a4a, #14507e); }
+      .scene-b { background: linear-gradient(150deg, #f6ecd4, #eed9a4); }
+      .scene-c { background: linear-gradient(150deg, #e8f1f8, #cfe2f1); }
+      .scene-d { background: linear-gradient(150deg, #103c63, #0b2a4a); }
+      @media (max-width: 960px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 520px) { .gallery { grid-template-columns: 1fr; } }
+
+      /* Testimonials */
+      .rating-banner {
+        display: flex; flex-wrap: wrap; align-items: center; gap: 18px;
+        background: var(--navy); color: #fff; border-radius: var(--radius);
+        padding: 24px 28px; margin-bottom: 24px;
+      }
+      .rating-banner .score { font-family: "Playfair Display", Georgia, serif; font-size: 2.6rem; font-weight: 700; line-height: 1; }
+      .rating-banner .stars { color: var(--gold); font-size: 1.25rem; letter-spacing: 3px; }
+      .rating-banner p { color: #c9dcee; font-size: 0.98rem; }
+      .rating-banner p strong { color: #fff; }
+      .testimonials { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      .quote-card {
+        background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 26px 24px; box-shadow: var(--shadow);
+      }
+      .quote-card .q-stars { color: var(--gold); letter-spacing: 2px; margin-bottom: 12px; }
+      .quote-card blockquote { margin: 0; font-size: 1.02rem; }
+      .quote-card .who { margin-top: 16px; font-weight: 700; font-size: 0.92rem; }
+      .quote-card .who span { display: block; font-weight: 400; color: var(--muted); font-size: 0.85rem; }
+      @media (max-width: 860px) { .testimonials { grid-template-columns: 1fr; } }
+
+      /* Visit */
+      .visit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+      .visit-card {
+        background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 28px; box-shadow: var(--shadow);
+      }
+      .visit-card h3 { font-size: 1.3rem; margin-bottom: 14px; }
+      .contact-row { display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+      .contact-row:last-of-type { border-bottom: none; }
+      .contact-row .ic { flex: none; width: 40px; height: 40px; border-radius: 10px; background: var(--blue-soft); display: grid; place-items: center; }
+      .contact-row .lbl { font-size: 0.82rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+      .contact-row a { font-weight: 600; text-decoration: none; }
+      .contact-row a:hover { text-decoration: underline; }
+      .visit-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+      table.hours { width: 100%; border-collapse: collapse; font-size: 0.98rem; }
+      table.hours td { padding: 9px 4px; border-bottom: 1px solid var(--line); }
+      table.hours tr:last-child td { border-bottom: none; }
+      table.hours td:last-child { text-align: right; font-weight: 600; white-space: nowrap; }
+      table.hours tr.today td { color: var(--blue); font-weight: 700; }
+      .fee-note { margin-top: 16px; background: var(--gold-soft); border-radius: 10px; padding: 12px 16px; font-size: 0.95rem; }
+      .fee-note strong { color: #7a5c14; }
+      @media (prefers-color-scheme: dark) { .fee-note strong { color: var(--gold); } }
+      @media (max-width: 860px) { .visit-grid { grid-template-columns: 1fr; } }
+
+      /* Footer */
+      footer { background: var(--navy-deep); color: #b9cee2; padding: 44px 0 110px; }
+      footer .foot-grid { display: flex; flex-wrap: wrap; gap: 28px; justify-content: space-between; }
+      footer h3 { color: #fff; font-size: 1.15rem; margin-bottom: 8px; }
+      footer a { color: #dbe9f5; text-decoration: none; }
+      footer a:hover { text-decoration: underline; }
+      .credit {
+        margin-top: 32px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.14);
+        font-size: 0.92rem; color: #8fb0cc; text-align: center;
+      }
+
+      /* Sticky mobile action bar */
+      .sticky-bar {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+        display: none; gap: 10px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+        background: var(--bg); border-top: 1px solid var(--line);
+      }
+      .sticky-bar a { flex: 1; justify-content: center; min-height: 50px; padding: 10px; }
+      @media (max-width: 760px) { .sticky-bar { display: flex; } }
+      @media (min-width: 761px) { footer { padding-bottom: 44px; } }
+    </style>
+  </head>
+  <body>
+
+    <header>
+      <div class="wrap header-inner">
+        <a class="brand" href="#top" aria-label="Devine Dental — home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 3.2c-1.5-1.5-3.4-2-5-1.4C4.9 2.6 3.8 4.7 4.3 7c.4 1.9 1.2 3.2 1.7 5 .4 1.6.7 4.4 1.1 6.2.2 1 .6 2.8 1.7 2.8 1.4 0 1.3-2.2 3.2-2.2s1.8 2.2 3.2 2.2c1.1 0 1.5-1.8 1.7-2.8.4-1.8.7-4.6 1.1-6.2.5-1.8 1.3-3.1 1.7-5 .5-2.3-.6-4.4-2.7-5.2-1.6-.6-3.5-.1-5 1.4Z" fill="#c9a24b"/></svg>
+          </span>
+          <span>
+            <span class="brand-name">Devine Dental</span><br />
+            <span class="brand-sub">Multi-Speciality Family Clinic</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Main">
+          <a href="#doctors">Doctors</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#visit">Visit Us</a>
+          <a class="nav-call" href="tel:+917042653107">Call Now</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+
+      <!-- ============ HERO ============ -->
+      <div class="hero">
+        <div class="wrap hero-inner">
+          <div>
+            <h1>Devine <span class="gold">Dental</span></h1>
+            <p class="tagline">Multi-Speciality Family Dental Clinic in Indirapuram, Ghaziabad — gentle, complete dental care for every member of your family, all under one roof.</p>
+            <div class="hero-badges">
+              <span class="badge solid"><span class="star" aria-hidden="true">★</span> Rated 5.0 on Practo · 273 reviews</span>
+              <span class="badge">Open all 7 days · 9 AM – 9 PM</span>
+              <span class="badge">Consultation ₹400–₹500</span>
+            </div>
+            <div class="hero-ctas">
+              <a class="btn btn-call" href="tel:+917042653107">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="currentColor"/></svg>
+                Call +91 70426 53107
+              </a>
+              <a class="btn btn-wa" href="https://wa.me/917042653107" target="_blank" rel="noopener">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+                WhatsApp Us
+              </a>
+            </div>
+            <p class="hero-note"><strong>UgF-15, Lotus Plaza, Vaibhav Khand, Indirapuram</strong> (opposite Vaibhav Park)</p>
+            <p class="open-pill" id="openStatus"><span class="open-dot" aria-hidden="true"></span><span id="openStatusText">Open today · 9:00 AM – 9:00 PM</span></p>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="art-frame">
+              <svg viewBox="0 0 300 260" width="100%" role="img" aria-label="">
+                <circle cx="150" cy="118" r="96" fill="rgba(201,162,75,0.12)"/>
+                <circle cx="150" cy="118" r="74" fill="rgba(255,255,255,0.06)"/>
+                <path d="M150 62c-13-13-30-17-44-12-18 7-28 25-23 44 3 16 10 27 14 43 4 14 6 38 10 54 2 9 5 24 15 24 12 0 11-19 28-19s16 19 28 19c10 0 13-15 15-24 4-16 6-40 10-54 4-16 11-27 14-43 5-19-5-37-23-44-14-5-31-1-44 12Z" fill="#ffffff"/>
+                <path d="M108 108c10 8 24 12 42 12s32-4 42-12" stroke="#c9a24b" stroke-width="7" stroke-linecap="round" fill="none"/>
+                <path d="M96 84l6 6M204 84l-6 6M150 44v10" stroke="#c9a24b" stroke-width="5" stroke-linecap="round"/>
+              </svg>
+              <p style="text-align:center; color:#c9dcee; font-size:0.9rem; margin-top:6px;">Healthy smiles, every day of the week</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============ DOCTORS ============ -->
+      <section id="doctors">
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="gold-rule"></div>
+            <h2>Meet the Doctors</h2>
+            <p>Devine Dental is a multi-speciality family clinic — experienced doctors for adults and children alike, in the heart of Indirapuram.</p>
+          </div>
+          <div class="doctors">
+            <article class="doctor-card">
+              <div class="avatar" aria-hidden="true">RG</div>
+              <h3>Dr. Rajat Gupta</h3>
+              <p class="role">Devine Dental, Indirapuram</p>
+              <p class="desc">Part of the Devine Dental team providing complete family dental care — from everyday check-ups and restorations to advanced surgical and cosmetic treatments.</p>
+            </article>
+            <article class="doctor-card">
+              <div class="avatar" aria-hidden="true">PG</div>
+              <h3>Dr. Preetika Goyal</h3>
+              <p class="role">Child Dental Specialist</p>
+              <p class="desc">A gold medalist with 12 years of experience, Dr. Goyal specialises in children's dentistry — making young patients feel safe, comfortable and happy at the dentist.</p>
+              <div class="tag-list">
+                <span class="tag">Gold Medalist</span>
+                <span class="tag">12 Years Experience</span>
+                <span class="tag">Kids' Dentistry</span>
+              </div>
+            </article>
+            <article class="doctor-card">
+              <div class="avatar" aria-hidden="true">SV</div>
+              <h3>Dr. Shebin Varghese</h3>
+              <p class="role">Devine Dental, Indirapuram</p>
+              <p class="desc">Part of the Devine Dental team providing complete family dental care — from everyday check-ups and restorations to advanced surgical and cosmetic treatments.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SERVICES ============ -->
+      <section id="services" class="alt">
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="gold-rule"></div>
+            <h2>Our Services</h2>
+            <p>A full range of dental treatments for the whole family. Consultation is just ₹400–₹500 — call or WhatsApp to book your visit.</p>
+          </div>
+          <div class="services">
+            <article class="service-card">
+              <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#14507e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M5.6 5.6l2.2 2.2M3 12h3M18.4 5.6l-2.2 2.2M21 12h-3"/><path d="M12 21c-4 0-6.5-2.8-6.5-6 0-2.3 1.6-4 3.7-4 1 0 1.9.4 2.8.4s1.8-.4 2.8-.4c2.1 0 3.7 1.7 3.7 4 0 3.2-2.5 6-6.5 6Z"/></svg></div>
+              <h3>Teeth Bleaching</h3>
+              <p>Professional whitening for a visibly brighter, fresher smile.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#14507e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15c2.7-2.4 5.3-3.6 8-3.6s5.3 1.2 8 3.6"/><path d="M6 15v3M12 14.5V18M18 15v3"/><path d="M5 8.5A8.5 3.4 0 0 1 19 8.5"/></svg></div>
+              <h3>Space Maintainers</h3>
+              <p>Guides growing smiles by holding space for children's permanent teeth.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#14507e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9c2.5 5.5 5 8.5 8 8.5S17.5 14.5 20 9"/><path d="M7 9v3M12 10v4M17 9v3"/></svg></div>
+              <h3>Smile Design</h3>
+              <p>A personalised plan to shape a smile that suits your face.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#14507e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20c-3.9 0-6-2.7-6-5.8C6 11.7 7.5 10 9.4 10c.9 0 1.7.4 2.6.4s1.7-.4 2.6-.4c1.9 0 3.4 1.7 3.4 4.2C18 17.3 15.9 20 12 20Z"/><path d="M9 6.5 12 4l3 2.5"/></svg></div>
+              <h3>Dental Restoration</h3>
+              <p>Repairs damaged or decayed teeth back to strength and shape.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#14507e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c-3.6 0-5.5 2.4-5.5 5.3 0 1.9.8 3 1.3 4.7.4 1.4.6 3.7 1 5.2.2.8.5 2.3 1.4 2.3 1.2 0 .9-4.9 1.8-4.9s.6 4.9 1.8 4.9c.9 0 1.2-1.5 1.4-2.3.4-1.5.6-3.8 1-5.2.5-1.7 1.3-2.8 1.3-4.7 0-2.9-1.9-5.3-5.5-5.3Z"/><path d="M12 8v5"/></svg></div>
+              <h3>Pulpectomy</h3>
+              <p>Root canal treatment for children that saves the natural tooth.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#14507e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M12 16.5c-2 0-3-1.4-3-3 0-1.2.8-2 1.8-2 .5 0 .8.2 1.2.2s.7-.2 1.2-.2c1 0 1.8.8 1.8 2 0 1.6-1 3-3 3Z"/></svg></div>
+              <h3>Dental X-Ray</h3>
+              <p>Clear digital imaging for accurate diagnosis and treatment planning.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#14507e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4 4 15a2.4 2.4 0 0 0 4 2.6L12 12"/><path d="M13 3.5 20 7l-8.5 13.5"/></svg></div>
+              <h3>Surgical Extraction</h3>
+              <p>Safe, careful removal of impacted or badly damaged teeth.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#14507e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5c2.8 1.2 5.6 1.8 8.5 1.8s5.7-.6 8.5-1.8"/><rect x="6" y="9" width="3.4" height="4.6" rx="1"/><rect x="10.3" y="9.8" width="3.4" height="4.6" rx="1"/><rect x="14.6" y="9" width="3.4" height="4.6" rx="1"/></svg></div>
+              <h3>Invisible / Clear Braces</h3>
+              <p>Discreet aligners that straighten teeth without metal wires.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#14507e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M11 7.5v3.5l2.5 2M15.8 15.8 21 21"/></svg></div>
+              <h3>Endo Surgery</h3>
+              <p>Advanced root-end surgery to save teeth other treatments can't.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#14507e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 9 9.5M9 9.5 12 4l2.5 4M9 9.5h6.5M14.5 8 20 20M12 14h5"/></svg></div>
+              <h3>Reconstruction</h3>
+              <p>Full-mouth rebuilding of worn, missing or damaged teeth.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ GALLERY ============ -->
+      <section id="gallery">
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="gold-rule"></div>
+            <h2>Inside Devine Dental</h2>
+            <p>A calm, modern clinic space designed around your comfort — for check-ups, kids' visits and everything in between.</p>
+          </div>
+          <div class="gallery">
+            <figure>
+              <div class="scene scene-a" aria-hidden="true">
+                <svg viewBox="0 0 200 150" width="78%">
+                  <rect x="30" y="58" width="140" height="52" rx="10" fill="rgba(255,255,255,0.14)"/>
+                  <rect x="42" y="70" width="52" height="28" rx="6" fill="#ffffff"/>
+                  <rect x="104" y="70" width="54" height="8" rx="4" fill="#c9a24b"/>
+                  <rect x="104" y="84" width="40" height="8" rx="4" fill="rgba(255,255,255,0.55)"/>
+                  <circle cx="152" cy="46" r="10" fill="#c9a24b"/>
+                  <path d="M152 30v6M152 56v6M136 46h6M162 46h6" stroke="#c9a24b" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <figcaption>Modern Treatment Rooms<span>Clean, well-equipped operatories</span></figcaption>
+            </figure>
+            <figure>
+              <div class="scene scene-b" aria-hidden="true">
+                <svg viewBox="0 0 200 150" width="78%">
+                  <path d="M100 34c-9-9-21-12-31-8-13 5-20 17-16 31 2 11 7 19 10 30 3 10 4 27 7 38 1 6 3 17 10 17 8 0 8-13 20-13s12 13 20 13c7 0 9-11 10-17 3-11 4-28 7-38 3-11 8-19 10-30 4-14-3-26-16-31-10-4-22-1-31 8Z" fill="#ffffff"/>
+                  <path d="M72 76c7 6 16 9 28 9s21-3 28-9" stroke="#c9a24b" stroke-width="5" stroke-linecap="round" fill="none"/>
+                  <circle cx="52" cy="30" r="4" fill="#14507e"/><circle cx="150" cy="24" r="5" fill="#14507e"/><circle cx="168" cy="52" r="3.5" fill="#c9a24b"/>
+                </svg>
+              </div>
+              <figcaption>Gentle Care for Kids<span>Friendly visits with our child specialist</span></figcaption>
+            </figure>
+            <figure>
+              <div class="scene scene-c" aria-hidden="true">
+                <svg viewBox="0 0 200 150" width="78%">
+                  <path d="M28 96c22 20 46 30 72 30s50-10 72-30" stroke="#14507e" stroke-width="7" stroke-linecap="round" fill="none"/>
+                  <path d="M52 84v14M78 96v14M100 100v14M122 96v14M148 84v14" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+                  <path d="M52 84v14M78 96v14M100 100v14M122 96v14M148 84v14" stroke="#c9a24b" stroke-width="2.5" stroke-linecap="round"/>
+                  <path d="M66 34l4 9 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1Z" fill="#c9a24b"/>
+                  <path d="M132 26l3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1Z" fill="#14507e"/>
+                </svg>
+              </div>
+              <figcaption>Smile Design Studio<span>Plans crafted around your smile</span></figcaption>
+            </figure>
+            <figure>
+              <div class="scene scene-d" aria-hidden="true">
+                <svg viewBox="0 0 200 150" width="78%">
+                  <rect x="38" y="34" width="124" height="84" rx="10" fill="rgba(255,255,255,0.10)" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+                  <path d="M100 52c-6-6-14-8-20-5-8 3-12 11-10 20 1 7 4 12 6 19 2 6 3 16 4 23 .6 3.6 1.8 10 6 10 5 0 5-8 14-8s9 8 14 8c4.2 0 5.4-6.4 6-10 1-7 2-17 4-23 2-7 5-12 6-19 2-9-2-17-10-20-6-3-14-1-20 5Z" fill="#ffffff"/>
+                  <path d="M84 82h32" stroke="#c9a24b" stroke-width="4" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <figcaption>Digital Dental X-Ray<span>Precise imaging, accurate diagnosis</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TESTIMONIALS ============ -->
+      <section id="testimonials" class="alt">
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="gold-rule"></div>
+            <h2>What Patients Say</h2>
+          </div>
+          <div class="rating-banner">
+            <div>
+              <div class="score">5.0</div>
+              <div class="stars" aria-hidden="true">★★★★★</div>
+            </div>
+            <p><strong>Rated 5.0 on Practo</strong> — based on 273 patient reviews. Families across Indirapuram and Ghaziabad trust Devine Dental for honest advice and gentle treatment.</p>
+          </div>
+          <div class="testimonials">
+            <article class="quote-card">
+              <div class="q-stars" aria-hidden="true">★★★★★</div>
+              <blockquote>"The doctors explained everything patiently before starting treatment. The clinic is clean, and my whole family now comes here for check-ups."</blockquote>
+              <p class="who">Priya <span>Family patient</span></p>
+            </article>
+            <article class="quote-card">
+              <div class="q-stars" aria-hidden="true">★★★★★</div>
+              <blockquote>"My child used to be scared of dentists, but the kids' treatment here was so gentle that she now looks forward to her visits."</blockquote>
+              <p class="who">Rahul <span>Parent of a young patient</span></p>
+            </article>
+            <article class="quote-card">
+              <div class="q-stars" aria-hidden="true">★★★★★</div>
+              <blockquote>"Easy to book on WhatsApp, no long waiting, and the treatment was completely painless. Very happy with the results."</blockquote>
+              <p class="who">Patient <span>Indirapuram</span></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ VISIT US ============ -->
+      <section id="visit">
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="gold-rule"></div>
+            <h2>Visit Us</h2>
+            <p>We're easy to reach in Vaibhav Khand, Indirapuram — open every day of the week, morning to night.</p>
+          </div>
+          <div class="visit-grid">
+            <div class="visit-card">
+              <h3>Clinic Details</h3>
+              <div class="contact-row">
+                <span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14507e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+                <div>
+                  <div class="lbl">Address</div>
+                  <p>UgF-15, Lotus Plaza, Vaibhav Khand,<br />Indirapuram, Ghaziabad 201010<br /><span style="color:var(--muted)">(opposite Vaibhav Park)</span></p>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="#14507e"/></svg></span>
+                <div>
+                  <div class="lbl">Phone</div>
+                  <a href="tel:+917042653107">+91 70426 53107</a><br />
+                  <a href="tel:+919690578232">+91 96905 78232</a>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14507e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span>
+                <div>
+                  <div class="lbl">Email</div>
+                  <a href="mailto:devinedental22@gmail.com">devinedental22@gmail.com</a>
+                </div>
+              </div>
+              <div class="visit-actions">
+                <a class="btn btn-call" href="tel:+917042653107">Call the Clinic</a>
+                <a class="btn btn-wa" href="https://wa.me/917042653107" target="_blank" rel="noopener">WhatsApp</a>
+                <a class="btn btn-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Devine%20Dental%2C%20UgF-15%2C%20Lotus%20Plaza%2C%20Vaibhav%20Khand%2C%20Indirapuram%2C%20Ghaziabad%20201010" target="_blank" rel="noopener">Get Directions</a>
+              </div>
+            </div>
+            <div class="visit-card">
+              <h3>Opening Hours</h3>
+              <table class="hours" id="hoursTable">
+                <tbody>
+                  <tr data-day="1"><td>Monday</td><td>9:00 AM – 9:00 PM</td></tr>
+                  <tr data-day="2"><td>Tuesday</td><td>9:00 AM – 9:00 PM</td></tr>
+                  <tr data-day="3"><td>Wednesday</td><td>9:00 AM – 9:00 PM</td></tr>
+                  <tr data-day="4"><td>Thursday</td><td>9:00 AM – 9:00 PM</td></tr>
+                  <tr data-day="5"><td>Friday</td><td>9:00 AM – 9:00 PM</td></tr>
+                  <tr data-day="6"><td>Saturday</td><td>9:00 AM – 9:00 PM</td></tr>
+                  <tr data-day="0"><td>Sunday</td><td>9:00 AM – 9:00 PM</td></tr>
+                </tbody>
+              </table>
+              <div class="fee-note">Consultation fee: <strong>₹400–₹500</strong>. Book ahead on call / WhatsApp.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <h3>Devine Dental</h3>
+            <p>Multi-Speciality Family Dental Clinic<br />UgF-15, Lotus Plaza, Vaibhav Khand,<br />Indirapuram, Ghaziabad 201010</p>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <p>
+              <a href="tel:+917042653107">+91 70426 53107</a><br />
+              <a href="tel:+919690578232">+91 96905 78232</a><br />
+              <a href="mailto:devinedental22@gmail.com">devinedental22@gmail.com</a>
+            </p>
+          </div>
+          <div>
+            <h3>Hours</h3>
+            <p>Monday – Sunday<br />9:00 AM – 9:00 PM</p>
+          </div>
+        </div>
+        <p class="credit">Demo website crafted by Tushar Sharma • @1mxtushar</p>
+      </div>
+    </footer>
+
+    <div class="sticky-bar">
+      <a class="btn btn-call" href="tel:+917042653107">Call Now</a>
+      <a class="btn btn-wa" href="https://wa.me/917042653107" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+
+    <script>
+      (function () {
+        var now = new Date();
+        var day = now.getDay();
+        var rows = document.querySelectorAll("#hoursTable tr[data-day]");
+        rows.forEach(function (row) {
+          if (parseInt(row.getAttribute("data-day"), 10) === day) {
+            row.classList.add("today");
+            var first = row.querySelector("td");
+            if (first) first.textContent = first.textContent + " · Today";
+          }
+        });
+        var hour = now.getHours();
+        var open = hour >= 9 && hour < 21;
+        var pill = document.getElementById("openStatus");
+        var text = document.getElementById("openStatusText");
+        if (pill && text) {
+          if (open) {
+            text.textContent = "Open now · Closes 9:00 PM today";
+          } else {
+            pill.classList.add("closed");
+            text.textContent = "Currently closed · Opens 9:00 AM";
+          }
+        }
+      })();
+    </script>
+  </body>
+</html>

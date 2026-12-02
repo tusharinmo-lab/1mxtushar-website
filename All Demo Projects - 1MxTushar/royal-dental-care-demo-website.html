@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Royal Dental Care — Yamuna Vihar, Delhi</title>
+    <meta name="description" content="Royal Dental Care, Yamuna Vihar, Delhi. Comfortable, ethical, patient-centered dental care by Dr. M. Hasnain (BDS, MIDA)." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --teal-950: #062e2b;
+        --teal-900: #0a3d39;
+        --teal-800: #0e4a45;
+        --teal-700: #12605a;
+        --teal-600: #1a7a72;
+        --teal-soft: #d9ebe6;
+        --cream: #faf5ec;
+        --cream-2: #f3ead8;
+        --paper: #fffdf8;
+        --gold: #c39a3b;
+        --gold-soft: #e7cf9a;
+        --ink: #1c2b29;
+        --ink-soft: #4c5d59;
+        --line: #e2d9c6;
+        --wa: #1faa55;
+        --radius: 18px;
+        --shadow: 0 18px 40px -18px rgba(6, 46, 43, .28);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --cream: #0a2422;
+          --cream-2: #0e2f2c;
+          --paper: #0d2b28;
+          --ink: #f0e9da;
+          --ink-soft: #b9c6c0;
+          --line: #1e443f;
+          --teal-soft: #143a36;
+          --shadow: 0 18px 40px -18px rgba(0, 0, 0, .55);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Jost", system-ui, sans-serif;
+        background: var(--cream);
+        color: var(--ink);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3, .serif { font-family: "Cormorant Garamond", Georgia, serif; }
+      a { color: inherit; }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Top bar ---------- */
+      .topbar {
+        position: sticky; top: 0; z-index: 50;
+        background: color-mix(in srgb, var(--teal-950) 96%, transparent);
+        backdrop-filter: blur(8px);
+        color: #f5efe0;
+      }
+      .topbar-in {
+        display: flex; align-items: center; justify-content: space-between;
+        gap: 12px; padding: 12px 20px; max-width: 1120px; margin: 0 auto;
+      }
+      .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; }
+      .brand-mark {
+        width: 40px; height: 40px; flex: none; border-radius: 50%;
+        border: 1.5px solid var(--gold);
+        display: grid; place-items: center;
+        background: var(--teal-900);
+      }
+      .brand-name { font-family: "Cormorant Garamond", serif; font-size: 1.3rem; font-weight: 700; letter-spacing: .02em; line-height: 1.05; }
+      .brand-sub { font-size: .68rem; letter-spacing: .22em; text-transform: uppercase; color: var(--gold-soft); }
+      .top-actions { display: flex; gap: 8px; align-items: center; }
+      .btn {
+        display: inline-flex; align-items: center; gap: 8px;
+        min-height: 44px; padding: 10px 20px; border-radius: 999px;
+        font-family: "Jost", sans-serif; font-size: .95rem; font-weight: 500;
+        text-decoration: none; border: 1px solid transparent;
+        transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+      }
+      .btn:active { transform: scale(.97); }
+      .btn-gold { background: var(--gold); color: #231a05; }
+      .btn-gold:hover { background: #d2ab4d; }
+      .btn-outline { border-color: rgba(245, 239, 224, .45); color: #f5efe0; }
+      .btn-outline:hover { border-color: var(--gold-soft); }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { background: #178f47; }
+      .btn-teal { background: var(--teal-800); color: #f5efe0; }
+      .btn-teal:hover { background: var(--teal-700); }
+      .btn .ic { width: 18px; height: 18px; flex: none; }
+      .top-call span { display: inline; }
+      @media (max-width: 560px) {
+        .top-call span { display: none; }
+        .top-call { padding: 10px 14px; }
+        .brand-name { font-size: 1.05rem; white-space: nowrap; }
+        .brand-sub { display: none; }
+        .brand-mark { width: 34px; height: 34px; }
+        .topbar-in { padding: 10px 14px; }
+        .top-actions .btn-gold { white-space: nowrap; padding: 10px 16px; font-size: .9rem; }
+      }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background:
+          radial-gradient(900px 480px at 85% -10%, rgba(195, 154, 59, .22), transparent 60%),
+          radial-gradient(700px 500px at -10% 110%, rgba(26, 122, 114, .5), transparent 60%),
+          linear-gradient(160deg, var(--teal-950), var(--teal-900) 55%, var(--teal-800));
+        color: #f5efe0;
+        overflow: hidden;
+        position: relative;
+      }
+      .hero-in {
+        display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px;
+        align-items: center; padding: 64px 20px 72px;
+      }
+      .hero-kicker {
+        display: inline-flex; align-items: center; gap: 10px;
+        font-size: .78rem; letter-spacing: .24em; text-transform: uppercase;
+        color: var(--gold-soft); margin: 0 0 18px;
+      }
+      .hero-kicker::before { content: ""; width: 34px; height: 1px; background: var(--gold); }
+      .hero h1 {
+        margin: 0 0 14px; font-size: clamp(2.9rem, 6.5vw, 4.6rem);
+        font-weight: 700; line-height: 1.02; letter-spacing: .01em;
+      }
+      .hero h1 em { font-style: italic; color: var(--gold-soft); }
+      .hero-lede { font-size: clamp(1.05rem, 2.2vw, 1.25rem); font-weight: 300; color: #e9e2cf; max-width: 34rem; margin: 0 0 10px; }
+      .hero-doc { margin: 0 0 28px; font-size: 1rem; color: #cfd8cf; }
+      .hero-doc strong { color: #fff; font-weight: 600; }
+      .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
+      .hero-facts { display: flex; flex-wrap: wrap; gap: 10px 26px; margin: 0; padding: 20px 0 0; border-top: 1px solid rgba(245, 239, 224, .18); list-style: none; }
+      .hero-facts li { font-size: .92rem; color: #d9dfd2; display: flex; align-items: center; gap: 8px; }
+      .hero-facts .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); flex: none; }
+      .hero-art { position: relative; display: grid; place-items: center; }
+      .hero-art .frame {
+        width: min(100%, 380px); aspect-ratio: 4 / 5;
+        border: 1px solid rgba(231, 207, 154, .45); border-radius: 190px 190px 22px 22px;
+        background: linear-gradient(180deg, rgba(255, 253, 248, .08), rgba(255, 253, 248, .02));
+        display: grid; place-items: center; padding: 28px;
+      }
+      .anniv {
+        position: absolute; bottom: 6px; right: 2px;
+        background: var(--gold); color: #231a05;
+        border-radius: 14px; padding: 10px 16px; box-shadow: var(--shadow);
+        font-size: .85rem; line-height: 1.35; max-width: 210px;
+      }
+      .anniv strong { display: block; font-family: "Cormorant Garamond", serif; font-size: 1.15rem; }
+      @media (max-width: 820px) {
+        .hero-in { grid-template-columns: 1fr; padding: 44px 20px 56px; gap: 30px; }
+        .hero-art .frame { aspect-ratio: 5 / 4; border-radius: 22px; width: min(100%, 420px); }
+        .anniv { right: 8px; bottom: -8px; }
+      }
+
+      /* ---------- Sections ---------- */
+      section { padding: 72px 0; }
+      .sec-head { max-width: 640px; margin-bottom: 40px; }
+      .sec-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+      .sec-tag {
+        font-size: .75rem; letter-spacing: .26em; text-transform: uppercase;
+        color: var(--teal-600); font-weight: 600; margin: 0 0 10px;
+        display: flex; align-items: center; gap: 10px;
+      }
+      .sec-head.center .sec-tag { justify-content: center; }
+      .sec-tag::after { content: ""; width: 30px; height: 1px; background: var(--gold); }
+      .sec-head.center .sec-tag::before { content: ""; width: 30px; height: 1px; background: var(--gold); }
+      h2 { font-size: clamp(2rem, 4.4vw, 2.9rem); font-weight: 700; line-height: 1.1; margin: 0 0 12px; color: var(--teal-950); }
+      @media (prefers-color-scheme: dark) { h2 { color: #f0e9da; } }
+      .sec-head p { margin: 0; color: var(--ink-soft); font-size: 1.05rem; }
+
+      /* Services */
+      .svc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+      @media (max-width: 700px) { .svc-grid { grid-template-columns: 1fr; } }
+      .svc {
+        background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 30px 28px; box-shadow: 0 6px 22px -14px rgba(6, 46, 43, .25);
+      }
+      .svc-ic {
+        width: 54px; height: 54px; border-radius: 14px; margin-bottom: 18px;
+        background: var(--teal-soft); display: grid; place-items: center;
+      }
+      .svc h3 { font-size: 1.55rem; margin: 0 0 8px; color: var(--teal-900); font-weight: 700; }
+      @media (prefers-color-scheme: dark) { .svc h3 { color: #e9e2cf; } }
+      .svc p { margin: 0; color: var(--ink-soft); }
+      .svc .num {
+        float: right; font-family: "Cormorant Garamond", serif; font-size: 1.6rem;
+        color: var(--gold); font-weight: 600;
+      }
+
+      /* About doctor */
+      .about-band { background: var(--cream-2); }
+      .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 44px; align-items: center; }
+      @media (max-width: 820px) { .about-grid { grid-template-columns: 1fr; gap: 28px; } }
+      .portrait {
+        border-radius: var(--radius); background: linear-gradient(165deg, var(--teal-900), var(--teal-700));
+        aspect-ratio: 4 / 4.4; display: grid; place-items: center; position: relative; overflow: hidden;
+      }
+      .portrait::after {
+        content: ""; position: absolute; inset: 14px; border: 1px solid rgba(231, 207, 154, .5);
+        border-radius: 10px; pointer-events: none;
+      }
+      .portrait .mono { text-align: center; color: #f5efe0; }
+      .portrait .mono .initials { font-family: "Cormorant Garamond", serif; font-size: 5.2rem; font-weight: 700; line-height: 1; color: var(--gold-soft); }
+      .portrait .mono .role { letter-spacing: .3em; text-transform: uppercase; font-size: .72rem; margin-top: 10px; color: #d9dfd2; }
+      .about-copy p { color: var(--ink-soft); font-size: 1.05rem; margin: 0 0 16px; }
+      .cred-list { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 12px; }
+      .cred-list li {
+        display: flex; gap: 12px; align-items: flex-start;
+        background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px;
+      }
+      .cred-list .tick { color: var(--gold); font-weight: 700; flex: none; margin-top: 1px; }
+      .cred-list strong { display: block; font-weight: 600; }
+      .cred-list span { color: var(--ink-soft); font-size: .94rem; }
+
+      /* Gallery */
+      .gal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+      @media (max-width: 820px) { .gal-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 480px) { .gal-grid { grid-template-columns: 1fr; } }
+      .gal {
+        border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line);
+        background: var(--paper);
+      }
+      .gal svg { display: block; width: 100%; height: auto; }
+      .gal figcaption { padding: 12px 16px 14px; font-size: .92rem; color: var(--ink-soft); display: flex; justify-content: space-between; gap: 8px; }
+      .gal figcaption strong { color: var(--ink); font-weight: 600; }
+
+      /* Testimonials */
+      .testi-band { background: linear-gradient(160deg, var(--teal-950), var(--teal-900)); color: #f5efe0; }
+      .testi-band h2 { color: #f5efe0; }
+      .testi-band .sec-tag { color: var(--gold-soft); }
+      .testi-band .sec-head p { color: #cfd8cf; }
+      .testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      @media (max-width: 820px) { .testi-grid { grid-template-columns: 1fr; } }
+      .quote {
+        margin: 0; background: rgba(255, 253, 248, .05); border: 1px solid rgba(231, 207, 154, .3);
+        border-radius: var(--radius); padding: 28px 26px; display: flex; flex-direction: column; gap: 16px;
+      }
+      .quote .mark { font-family: "Cormorant Garamond", serif; font-size: 3rem; line-height: .6; color: var(--gold); }
+      .quote p { margin: 0; font-size: 1.08rem; font-weight: 300; color: #efe9d8; flex: 1; }
+      .quote figcaption { font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-soft); }
+
+      /* Visit */
+      .visit-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 24px; align-items: stretch; }
+      @media (max-width: 820px) { .visit-grid { grid-template-columns: 1fr; } }
+      .visit-card {
+        background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 32px 30px; box-shadow: 0 6px 22px -14px rgba(6, 46, 43, .25);
+      }
+      .visit-card h3 { font-size: 1.7rem; margin: 0 0 18px; color: var(--teal-900); }
+      @media (prefers-color-scheme: dark) { .visit-card h3 { color: #e9e2cf; } }
+      .row { display: flex; gap: 14px; padding: 12px 0; border-top: 1px dashed var(--line); }
+      .row:first-of-type { border-top: none; padding-top: 0; }
+      .row .ic { width: 22px; height: 22px; flex: none; margin-top: 3px; color: var(--teal-600); }
+      .row strong { display: block; font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft); font-weight: 600; margin-bottom: 2px; }
+      .row a { color: var(--teal-700); font-weight: 500; text-decoration: none; }
+      .row a:hover { text-decoration: underline; }
+      @media (prefers-color-scheme: dark) { .row a { color: var(--gold-soft); } }
+      .hours-table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+      .hours-table td { padding: 9px 0; border-top: 1px dashed var(--line); }
+      .hours-table tr:first-child td { border-top: none; }
+      .hours-table td:last-child { text-align: right; font-weight: 500; }
+      .hours-note { font-size: .85rem; color: var(--ink-soft); margin: 12px 0 0; font-style: italic; }
+      .visit-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+      .map-art {
+        border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line);
+        min-height: 220px; position: relative; background: var(--teal-soft);
+      }
+      .map-art svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+      .map-pin-label {
+        position: absolute; left: 50%; top: 44%; transform: translate(-50%, -130%);
+        background: var(--teal-950); color: #f5efe0; padding: 6px 14px; border-radius: 999px;
+        font-size: .85rem; white-space: nowrap; box-shadow: var(--shadow);
+      }
+
+      /* Footer */
+      footer { background: var(--teal-950); color: #cfd8cf; padding: 44px 0 34px; }
+      .foot-grid { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: flex-start; }
+      .foot-grid .brand-name { color: #f5efe0; }
+      footer p { margin: 6px 0 0; font-size: .92rem; max-width: 34rem; }
+      .foot-links { display: flex; flex-direction: column; gap: 6px; font-size: .95rem; }
+      .foot-links a { text-decoration: none; color: #e9e2cf; min-height: 32px; display: inline-flex; align-items: center; }
+      .foot-links a:hover { color: var(--gold-soft); }
+      .badge {
+        margin-top: 30px; padding-top: 20px; border-top: 1px solid rgba(245, 239, 224, .16);
+        text-align: center; font-size: .9rem; color: var(--gold-soft); letter-spacing: .04em;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        * { transition: none !important; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ======= Top bar ======= -->
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="brand" href="#top" aria-label="Royal Dental Care — home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.2c-1.5-1.5-3.4-2-5-1.3C4.9 2.8 4 5 4.4 7.3c.3 1.9 1.2 3.4 1.8 5.2.5 1.6.8 3.4 1.1 5.1.2 1.2.5 3.1 1.7 3.1 1.5 0 1.3-2.6 3-2.6s1.5 2.6 3 2.6c1.2 0 1.5-1.9 1.7-3.1.3-1.7.6-3.5 1.1-5.1.6-1.8 1.5-3.3 1.8-5.2.4-2.3-.5-4.5-2.6-5.4-1.6-.7-3.5-.2-5 1.3Z" fill="#e7cf9a"/></svg>
+          </span>
+          <span>
+            <span class="brand-name">Royal Dental Care</span><br />
+            <span class="brand-sub">Yamuna Vihar · Delhi</span>
+          </span>
+        </a>
+        <div class="top-actions">
+          <a class="btn btn-outline top-call" href="tel:+918587808308">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
+            <span>+91 85878 08308</span>
+          </a>
+          <a class="btn btn-gold" href="#visit">Book a Visit</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ======= Hero ======= -->
+    <div class="hero" id="top">
+      <div class="wrap hero-in">
+        <div>
+          <p class="hero-kicker">Dental Clinic · Yamuna Vihar</p>
+          <h1>A calmer kind of <em>dentistry</em>, in your neighbourhood.</h1>
+          <p class="hero-lede">Comfortable, ethical, patient-centered dental care — honest advice, gentle treatment, and time to answer every question you bring in.</p>
+          <p class="hero-doc">Led by <strong>Dr. M. Hasnain</strong> — BDS, MIDA</p>
+          <div class="hero-cta">
+            <a class="btn btn-gold" href="tel:+918587808308">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
+              Call the Clinic
+            </a>
+            <a class="btn btn-wa" href="https://wa.me/918587808308" target="_blank" rel="noopener">
+              <svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88Zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41Z"/></svg>
+              WhatsApp Us
+            </a>
+          </div>
+          <ul class="hero-facts">
+            <li><span class="dot"></span> C-12 Main Road, Yamuna Vihar</li>
+            <li><span class="dot"></span> Opposite MCD School</li>
+            <li><span class="dot"></span> Open since August 2024</li>
+          </ul>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="frame">
+            <svg viewBox="0 0 300 340" width="100%" role="img" aria-label="">
+              <defs>
+                <linearGradient id="toothGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#fffdf8"/>
+                  <stop offset="1" stop-color="#e7cf9a"/>
+                </linearGradient>
+              </defs>
+              <circle cx="150" cy="150" r="118" fill="none" stroke="#c39a3b" stroke-width="1" stroke-dasharray="3 7" opacity=".7"/>
+              <circle cx="150" cy="150" r="96" fill="none" stroke="#e7cf9a" stroke-width=".6" opacity=".5"/>
+              <path d="M150 62c-16-15-36-19-52-12C77 59 68 82 72 105c3 20 13 35 19 54 5 16 8 35 11 52 2 13 5 32 18 32 16 0 14-27 30-27s14 27 30 27c13 0 16-19 18-32 3-17 6-36 11-52 6-19 16-34 19-54 4-23-5-46-26-55-16-7-36-3-52 12Z" fill="url(#toothGrad)"/>
+              <path d="M104 84c-8 6-13 16-12 27" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+              <path d="M228 44l3.5 8.5L240 56l-8.5 3.5L228 68l-3.5-8.5L216 56l8.5-3.5L228 44Z" fill="#e7cf9a"/>
+              <path d="M66 210l2.4 5.8 5.8 2.4-5.8 2.4L66 226.4l-2.4-5.8-5.8-2.4 5.8-2.4L66 210Z" fill="#e7cf9a" opacity=".8"/>
+              <path d="M238 190l2 4.8 4.8 2-4.8 2-2 4.8-2-4.8-4.8-2 4.8-2 2-4.8Z" fill="#e7cf9a" opacity=".65"/>
+              <text x="150" y="312" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="21" letter-spacing="4" fill="#e7cf9a">EST · 2024</text>
+            </svg>
+          </div>
+          <div class="anniv"><strong>2nd Anniversary</strong> Two years of smiles in Yamuna Vihar — celebrated August 2026.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======= Services ======= -->
+    <section id="services">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="sec-tag">Our Services</p>
+          <h2>Complete care for your everyday smile</h2>
+          <p>Focused, honest dentistry — treatment is explained before it begins, and nothing is recommended that you don't need.</p>
+        </div>
+        <div class="svc-grid">
+          <article class="svc">
+            <span class="num">01</span>
+            <div class="svc-ic">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0e4a45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2c-1.5-1.5-3.4-2-5-1.3C4.9 2.8 4 5 4.4 7.3c.3 1.9 1.2 3.4 1.8 5.2.5 1.6.8 3.4 1.1 5.1.2 1.2.5 3.1 1.7 3.1 1.5 0 1.3-2.6 3-2.6s1.5 2.6 3 2.6c1.2 0 1.5-1.9 1.7-3.1.3-1.7.6-3.5 1.1-5.1.6-1.8 1.5-3.3 1.8-5.2.4-2.3-.5-4.5-2.6-5.4-1.6-.7-3.5-.2-5 1.3Z"/><circle cx="12" cy="10" r="2.2"/></svg>
+            </div>
+            <h3>General Dentistry</h3>
+            <p>Thorough check-ups, fillings and day-to-day dental care for the whole family — diagnosed carefully, treated gently, and explained in plain words.</p>
+          </article>
+          <article class="svc">
+            <span class="num">02</span>
+            <div class="svc-ic">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0e4a45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2c-1.5-1.5-3.4-2-5-1.3C4.9 2.8 4 5 4.4 7.3c.3 1.9 1.2 3.4 1.8 5.2.5 1.6.8 3.4 1.1 5.1.2 1.2.5 3.1 1.7 3.1 1.5 0 1.3-2.6 3-2.6s1.5 2.6 3 2.6c1.2 0 1.5-1.9 1.7-3.1.3-1.7.6-3.5 1.1-5.1.6-1.8 1.5-3.3 1.8-5.2.4-2.3-.5-4.5-2.6-5.4-1.6-.7-3.5-.2-5 1.3Z"/><path d="M18.5 2.5l.6 1.6 1.6.6-1.6.6-.6 1.6-.6-1.6-1.6-.6 1.6-.6.6-1.6Z" fill="#c39a3b" stroke="none"/></svg>
+            </div>
+            <h3>Teeth Cleaning &amp; Whitening</h3>
+            <p>Professional cleaning that lifts away plaque and surface stains, plus whitening options to bring back your teeth's natural brightness — safely and evenly.</p>
+          </article>
+          <article class="svc">
+            <span class="num">03</span>
+            <div class="svc-ic">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0e4a45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5.2L12 2 4 5.2V12c0 6.4 8 10 8 10Z"/><path d="m9 11.5 2.2 2.2L15.5 9.4"/></svg>
+            </div>
+            <h3>Preventive &amp; Oral-Hygiene Care</h3>
+            <p>Regular reviews and hygiene care that catch small problems early — because preventing a cavity is always kinder than treating one.</p>
+          </article>
+          <article class="svc">
+            <span class="num">04</span>
+            <div class="svc-ic">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0e4a45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></svg>
+            </div>
+            <h3>Patient Education</h3>
+            <p>Simple, practical guidance on brushing, flossing and daily habits — so the care you get at the clinic continues at home, every day.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= About the doctor ======= -->
+    <section class="about-band" id="doctor">
+      <div class="wrap about-grid">
+        <div class="portrait" aria-hidden="true">
+          <div class="mono">
+            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="margin-bottom:14px"><path d="M12 3.2c-1.5-1.5-3.4-2-5-1.3C4.9 2.8 4 5 4.4 7.3c.3 1.9 1.2 3.4 1.8 5.2.5 1.6.8 3.4 1.1 5.1.2 1.2.5 3.1 1.7 3.1 1.5 0 1.3-2.6 3-2.6s1.5 2.6 3 2.6c1.2 0 1.5-1.9 1.7-3.1.3-1.7.6-3.5 1.1-5.1.6-1.8 1.5-3.3 1.8-5.2.4-2.3-.5-4.5-2.6-5.4-1.6-.7-3.5-.2-5 1.3Z" fill="#e7cf9a"/></svg>
+            <div class="initials">MH</div>
+            <div class="role">Dental Surgeon</div>
+          </div>
+        </div>
+        <div class="about-copy">
+          <div class="sec-head" style="margin-bottom:20px">
+            <p class="sec-tag">Meet Your Dentist</p>
+            <h2>Dr. M. Hasnain</h2>
+          </div>
+          <p>At Royal Dental Care, every patient is seen personally by Dr. M. Hasnain. His approach is simple: listen first, explain clearly, and treat only what truly needs treating.</p>
+          <p>The clinic was founded in Yamuna Vihar in August 2024 on a promise of comfortable, ethical, patient-centered care — and that promise still shapes every appointment, from a routine cleaning to a complete course of treatment.</p>
+          <ul class="cred-list">
+            <li><span class="tick" aria-hidden="true">◆</span><div><strong>BDS</strong><span>Bachelor of Dental Surgery — qualified dental surgeon.</span></div></li>
+            <li><span class="tick" aria-hidden="true">◆</span><div><strong>MIDA</strong><span>Member, Indian Dental Association.</span></div></li>
+            <li><span class="tick" aria-hidden="true">◆</span><div><strong>Patient-first practice</strong><span>Clear explanations, honest recommendations, no rushed appointments.</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Gallery (SVG art only) ======= -->
+    <section id="gallery">
+      <div class="wrap">
+        <div class="sec-head center">
+          <p class="sec-tag">Inside the Clinic</p>
+          <h2>A space designed to put you at ease</h2>
+          <p>Calm colours, unhurried appointments, and a clean, welcoming treatment room.</p>
+        </div>
+        <div class="gal-grid">
+          <figure class="gal" style="margin:0">
+            <svg viewBox="0 0 400 260" role="img" aria-label="Illustration of a calm dental treatment room">
+              <rect width="400" height="260" fill="#d9ebe6"/>
+              <rect x="0" y="196" width="400" height="64" fill="#0e4a45"/>
+              <rect x="36" y="36" width="120" height="88" rx="6" fill="#fffdf8"/>
+              <rect x="48" y="48" width="96" height="64" rx="3" fill="#bcd9d2"/>
+              <circle cx="96" cy="72" r="14" fill="#e7cf9a"/>
+              <path d="M48 112 84 84l26 20 16-12 18 20v0H48Z" fill="#1a7a72"/>
+              <path d="M196 150c26-6 74-6 100 4l10 34c1 5-3 9-8 9H214c-5 0-9-4-8-9l-10-38Z" fill="#fffdf8"/>
+              <path d="M206 158c24-5 66-5 90 3" stroke="#c39a3b" stroke-width="4" fill="none" stroke-linecap="round"/>
+              <rect x="216" y="196" width="10" height="26" rx="4" fill="#0a3d39"/>
+              <rect x="282" y="196" width="10" height="26" rx="4" fill="#0a3d39"/>
+              <path d="M322 60a26 26 0 1 1-26 26" fill="none" stroke="#c39a3b" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="322" cy="96" r="7" fill="#c39a3b"/>
+              <rect x="330" y="120" width="34" height="76" rx="6" fill="#12605a"/>
+              <rect x="338" y="130" width="18" height="26" rx="3" fill="#e7cf9a"/>
+            </svg>
+            <figcaption><strong>Treatment Room</strong><span>Calm &amp; unhurried</span></figcaption>
+          </figure>
+          <figure class="gal" style="margin:0">
+            <svg viewBox="0 0 400 260" role="img" aria-label="Illustration of a bright, healthy smile">
+              <rect width="400" height="260" fill="#0a3d39"/>
+              <circle cx="200" cy="118" r="86" fill="#faf5ec"/>
+              <circle cx="168" cy="102" r="8" fill="#0a3d39"/>
+              <circle cx="232" cy="102" r="8" fill="#0a3d39"/>
+              <path d="M146 138c14 22 32 32 54 32s40-10 54-32c-18 6-36 9-54 9s-36-3-54-9Z" fill="#fffdf8" stroke="#0a3d39" stroke-width="3"/>
+              <path d="M146 138c14 22 32 32 54 32s40-10 54-32" fill="none" stroke="#0a3d39" stroke-width="3" stroke-linecap="round"/>
+              <path d="M318 40l3 7.5L328.5 50 321 53l-3 7.5L315 53l-7.5-3L315 47.5 318 40Z" fill="#e7cf9a"/>
+              <path d="M74 196l2.4 5.8 5.8 2.4-5.8 2.4L74 212.4l-2.4-5.8-5.8-2.4 5.8-2.4L74 196Z" fill="#e7cf9a"/>
+              <path d="M322 190l2 4.8 4.8 2-4.8 2-2 4.8-2-4.8-4.8-2 4.8-2 2-4.8Z" fill="#e7cf9a" opacity=".7"/>
+              <circle cx="200" cy="118" r="104" fill="none" stroke="#c39a3b" stroke-width="1.2" stroke-dasharray="3 7" opacity=".8"/>
+            </svg>
+            <figcaption><strong>Healthy Smiles</strong><span>Our favourite result</span></figcaption>
+          </figure>
+          <figure class="gal" style="margin:0">
+            <svg viewBox="0 0 400 260" role="img" aria-label="Illustration of daily oral hygiene essentials">
+              <rect width="400" height="260" fill="#f3ead8"/>
+              <rect x="0" y="212" width="400" height="48" fill="#e7cf9a" opacity=".55"/>
+              <g transform="rotate(-14 130 140)">
+                <rect x="122" y="52" width="16" height="120" rx="8" fill="#12605a"/>
+                <rect x="114" y="30" width="32" height="30" rx="7" fill="#fffdf8" stroke="#0e4a45" stroke-width="2.5"/>
+                <path d="M120 38v14M128 38v14M136 38v14" stroke="#1a7a72" stroke-width="2.4" stroke-linecap="round"/>
+              </g>
+              <g transform="rotate(10 268 150)">
+                <rect x="252" y="96" width="34" height="104" rx="9" fill="#fffdf8" stroke="#0e4a45" stroke-width="2.5"/>
+                <rect x="252" y="96" width="34" height="26" rx="9" fill="#c39a3b"/>
+                <path d="M261 140h16M261 154h16M261 168h10" stroke="#bcd9d2" stroke-width="4" stroke-linecap="round"/>
+              </g>
+              <path d="M316 74c-5-5-12-7-18-4-8 3-11 12-10 19 1 6 5 11 7 17 2 5 3 11 4 16 .7 4 1.8 10 6 10 5 0 4.6-9 10-9s5 9 10 9c4.2 0 5.3-6 6-10 1-5 2-11 4-16 2-6 6-11 7-17 1-7-2-16-10-19-6-3-13-1-18 4Z" fill="#fffdf8" stroke="#0e4a45" stroke-width="2.5"/>
+              <path d="M64 84l2.2 5.4 5.4 2.2-5.4 2.2L64 99.2l-2.2-5.4-5.4-2.2 5.4-2.2L64 84Z" fill="#c39a3b"/>
+            </svg>
+            <figcaption><strong>Daily Care</strong><span>Guidance that goes home with you</span></figcaption>
+          </figure>
+          <figure class="gal" style="margin:0">
+            <svg viewBox="0 0 400 260" role="img" aria-label="Illustration of the clinic reception and waiting area">
+              <rect width="400" height="260" fill="#d9ebe6"/>
+              <rect x="0" y="200" width="400" height="60" fill="#0e4a45"/>
+              <rect x="52" y="118" width="180" height="82" rx="8" fill="#fffdf8"/>
+              <rect x="52" y="118" width="180" height="20" rx="8" fill="#c39a3b"/>
+              <circle cx="84" cy="166" r="13" fill="#12605a"/>
+              <rect x="106" y="156" width="86" height="8" rx="4" fill="#bcd9d2"/>
+              <rect x="106" y="172" width="60" height="8" rx="4" fill="#bcd9d2"/>
+              <path d="M286 200v-44c0-8 6-14 14-14h44c8 0 14 6 14 14v44" fill="#12605a"/>
+              <rect x="282" y="196" width="80" height="10" rx="5" fill="#0a3d39"/>
+              <path d="M322 142c0-16 4-26 14-36M322 142c-2-14-8-24-18-30M322 142c8-10 18-14 28-13" stroke="#1a7a72" stroke-width="5" fill="none" stroke-linecap="round"/>
+              <rect x="308" y="140" width="28" height="20" rx="4" fill="#c39a3b"/>
+              <rect x="36" y="36" width="150" height="52" rx="8" fill="#0a3d39"/>
+              <text x="111" y="68" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="21" fill="#e7cf9a">Royal Dental Care</text>
+            </svg>
+            <figcaption><strong>Reception</strong><span>A warm welcome</span></figcaption>
+          </figure>
+          <figure class="gal" style="margin:0">
+            <svg viewBox="0 0 400 260" role="img" aria-label="Illustration representing gentle, careful treatment">
+              <rect width="400" height="260" fill="#0e4a45"/>
+              <path d="M200 44c-13-13-31-17-45-11-18 8-26 27-23 47 3 17 11 30 17 47 4 14 7 30 9 45 2 11 4 27 16 27 13 0 12-23 26-23s13 23 26 23c12 0 14-16 16-27 2-15 5-31 9-45 6-17 14-30 17-47 3-20-5-39-23-47-14-6-32-2-45 11Z" fill="#fffdf8"/>
+              <path d="M162 76c-7 5-11 14-10 23" fill="none" stroke="#d9ebe6" stroke-width="6" stroke-linecap="round"/>
+              <path d="M88 216c36-14 74-20 112-20s76 6 112 20" fill="none" stroke="#c39a3b" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+              <path d="M52 58l2.6 6.4 6.4 2.6-6.4 2.6L52 76l-2.6-6.4L43 67l6.4-2.6L52 58Z" fill="#e7cf9a"/>
+              <path d="M340 150l2 4.8 4.8 2-4.8 2-2 4.8-2-4.8-4.8-2 4.8-2 2-4.8Z" fill="#e7cf9a" opacity=".75"/>
+              <circle cx="200" cy="122" r="112" fill="none" stroke="#e7cf9a" stroke-width=".8" opacity=".45"/>
+            </svg>
+            <figcaption><strong>Gentle Treatment</strong><span>Comfort comes first</span></figcaption>
+          </figure>
+          <figure class="gal" style="margin:0">
+            <svg viewBox="0 0 400 260" role="img" aria-label="Illustration celebrating two years of the clinic, 2024 to 2026">
+              <rect width="400" height="260" fill="#faf5ec"/>
+              <circle cx="200" cy="118" r="76" fill="#0a3d39"/>
+              <circle cx="200" cy="118" r="76" fill="none" stroke="#c39a3b" stroke-width="2"/>
+              <text x="200" y="112" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="58" font-weight="700" fill="#e7cf9a">2</text>
+              <text x="200" y="142" text-anchor="middle" font-family="Jost, sans-serif" font-size="12" letter-spacing="3" fill="#f5efe0">YEARS OF CARE</text>
+              <text x="200" y="228" text-anchor="middle" font-family="Jost, sans-serif" font-size="13" letter-spacing="2" fill="#4c5d59">AUG 2024 — AUG 2026</text>
+              <path d="M52 52l14 22M348 52l-14 22M60 190l18 8M340 190l-18 8" stroke="#c39a3b" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="52" cy="46" r="4" fill="#c39a3b"/><circle cx="348" cy="46" r="4" fill="#c39a3b"/>
+              <circle cx="56" cy="204" r="4" fill="#c39a3b"/><circle cx="344" cy="204" r="4" fill="#c39a3b"/>
+            </svg>
+            <figcaption><strong>Since 2024</strong><span>Two years in Yamuna Vihar</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Testimonials ======= -->
+    <section class="testi-band" id="stories">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="sec-tag">Patient Words</p>
+          <h2>What patients say about their visits</h2>
+          <p>Short notes shared by people who have visited the clinic.</p>
+        </div>
+        <div class="testi-grid">
+          <figure class="quote">
+            <span class="mark" aria-hidden="true">&ldquo;</span>
+            <p>The doctor explained everything before starting and never rushed. It was the most comfortable dental visit I've had.</p>
+            <figcaption>— A patient</figcaption>
+          </figure>
+          <figure class="quote">
+            <span class="mark" aria-hidden="true">&ldquo;</span>
+            <p>Cleaning was gentle and my teeth feel noticeably brighter. Honest advice, no unnecessary treatment suggested.</p>
+            <figcaption>— Google review</figcaption>
+          </figure>
+          <figure class="quote">
+            <span class="mark" aria-hidden="true">&ldquo;</span>
+            <p>A calm, clean clinic right here in Yamuna Vihar. Booking on WhatsApp was easy and I was seen on time.</p>
+            <figcaption>— A patient</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Visit us ======= -->
+    <section id="visit">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="sec-tag">Visit Us</p>
+          <h2>Find us in Yamuna Vihar</h2>
+          <p>Walk in, call ahead, or message us on WhatsApp — whichever is easiest for you.</p>
+        </div>
+        <div class="visit-grid">
+          <div class="visit-card">
+            <h3>Clinic details</h3>
+            <div class="row">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <strong>Address</strong>
+                Royal Dental Care, C-12/205, Opposite MCD School,<br />
+                C-12 Main Road, Yamuna Vihar, Delhi — 110053
+              </div>
+            </div>
+            <div class="row">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
+              <div>
+                <strong>Call us</strong>
+                <a href="tel:+918587808308">+91 85878 08308</a> (main)<br />
+                <a href="tel:+919899295907">+91 98992 95907</a>
+              </div>
+            </div>
+            <div class="row">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              <div style="flex:1">
+                <strong>Opening hours</strong>
+                <table class="hours-table">
+                  <tr><td>Monday – Saturday</td><td>10:00 AM – 8:00 PM</td></tr>
+                  <tr><td>Sunday</td><td>10:00 AM – 2:00 PM</td></tr>
+                </table>
+                <p class="hours-note">(Timings indicative — please call to confirm before visiting.)</p>
+              </div>
+            </div>
+            <div class="visit-actions">
+              <a class="btn btn-teal" href="tel:+918587808308">
+                <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
+                Call +91 85878 08308
+              </a>
+              <a class="btn btn-wa" href="https://wa.me/918587808308" target="_blank" rel="noopener">
+                <svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88Zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41Z"/></svg>
+                Book on WhatsApp
+              </a>
+            </div>
+          </div>
+          <div class="map-art" role="img" aria-label="Stylised map showing the clinic on C-12 Main Road, Yamuna Vihar, opposite MCD School">
+            <svg viewBox="0 0 600 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="600" height="460" fill="#d9ebe6"/>
+              <path d="M0 120 C150 100 260 150 600 110 L600 170 C300 200 140 170 0 190 Z" fill="#cfe3dc"/>
+              <path d="M120 0 C140 140 110 300 150 460 L205 460 C175 300 185 150 175 0 Z" fill="#cfe3dc"/>
+              <path d="M-20 268 L620 238" stroke="#fffdf8" stroke-width="34"/>
+              <path d="M-20 268 L620 238" stroke="#c39a3b" stroke-width="2" stroke-dasharray="14 12"/>
+              <path d="M330 -10 L368 470" stroke="#fffdf8" stroke-width="22"/>
+              <path d="M330 -10 L368 470" stroke="#b9c6c0" stroke-width="1.6" stroke-dasharray="10 10"/>
+              <rect x="60" y="60" width="90" height="52" rx="6" fill="#bcd9d2"/>
+              <rect x="420" y="60" width="110" height="60" rx="6" fill="#bcd9d2"/>
+              <rect x="70" y="330" width="120" height="66" rx="6" fill="#bcd9d2"/>
+              <rect x="440" y="330" width="96" height="58" rx="6" fill="#bcd9d2"/>
+              <rect x="392" y="150" width="128" height="54" rx="6" fill="#e7cf9a"/>
+              <text x="456" y="174" text-anchor="middle" font-family="Jost, sans-serif" font-size="14" font-weight="600" fill="#5c4512">MCD SCHOOL</text>
+              <text x="456" y="193" text-anchor="middle" font-family="Jost, sans-serif" font-size="11" fill="#5c4512">(landmark)</text>
+              <text x="150" y="252" font-family="Jost, sans-serif" font-size="14" letter-spacing="2" fill="#4c5d59">C-12 MAIN ROAD</text>
+              <text x="352" y="430" font-family="Jost, sans-serif" font-size="12" letter-spacing="2" fill="#4c5d59" transform="rotate(84 352 430)">YAMUNA VIHAR</text>
+              <g transform="translate(300 218)">
+                <path d="M0 34C0 34-24 8-24-8a24 24 0 1 1 48 0C24 8 0 34 0 34Z" fill="#0a3d39"/>
+                <circle cy="-8" r="10.5" fill="#e7cf9a"/>
+                <path d="M0-15.4c-1-1-2.3-1.35-3.4-.9-1.4.6-2 2-1.75 3.7.2 1.3.8 2.3 1.2 3.5.35 1.1.55 2.3.75 3.5.13.8.33 2.1 1.15 2.1 1 0 .9-1.75 2.05-1.75s1.05 1.75 2.05 1.75c.82 0 1.02-1.3 1.15-2.1.2-1.2.4-2.4.75-3.5.4-1.2 1-2.2 1.2-3.5.25-1.7-.35-3.1-1.75-3.7-1.1-.45-2.4-.1-3.4.9Z" fill="#0a3d39" transform="translate(0 -1) scale(.92)"/>
+              </g>
+            </svg>
+            <span class="map-pin-label">Royal Dental Care · C-12/205</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Footer ======= -->
+    <footer>
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <span class="brand-name serif" style="font-size:1.4rem">Royal Dental Care</span>
+            <p>Comfortable, ethical, patient-centered dental care in Yamuna Vihar, Delhi — by Dr. M. Hasnain, BDS, MIDA.</p>
+          </div>
+          <nav class="foot-links" aria-label="Footer">
+            <a href="#services">Services</a>
+            <a href="#doctor">About the Doctor</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#visit">Visit Us</a>
+          </nav>
+          <div class="foot-links">
+            <a href="tel:+918587808308">+91 85878 08308</a>
+            <a href="tel:+919899295907">+91 98992 95907</a>
+            <a href="https://wa.me/918587808308" target="_blank" rel="noopener">WhatsApp the clinic</a>
+          </div>
+        </div>
+        <p class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</p>
+      </div>
+    </footer>
+
+  </body>
+</html>

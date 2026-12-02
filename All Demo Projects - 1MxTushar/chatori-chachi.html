@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chatori Chachi — Delhi Food Blogger | Recipes, Street Food Guides & Collabs</title>
+<meta name="description" content="Chatori Chachi — Delhi's favourite food blogger. 200+ recipes, street food city guides, and brand collabs. Swad jo dil jeet le!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Nunito:wght@300..800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1a0f0a;--bg2:#241410;--red:#e63946;--yellow:#ffb703;--orange:#fb8500;--cream:#fff8ec;--mut:#c9a98f;--card:#2a1a12}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--cream);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Baloo 2',cursive;letter-spacing:-.01em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:60;background:rgba(26,15,10,.92);backdrop-filter:blur(12px);border-bottom:2px solid #3a2114}
+.nav-in{display:flex;justify-content:space-between;align-items:center;padding:13px 0}
+.logo{font-family:'Baloo 2',cursive;font-size:1.5rem;font-weight:800}
+.logo .c1{color:var(--red)}.logo .c2{color:var(--yellow)}
+.links{display:flex;gap:24px;align-items:center}
+.links a{color:var(--mut);text-decoration:none;font-weight:700;font-size:.93rem}
+.links a:hover{color:var(--yellow)}
+.btn{display:inline-block;padding:13px 30px;border-radius:50px;text-decoration:none;font-weight:800;font-size:.95rem;transition:.2s;border:none;cursor:pointer;font-family:'Baloo 2',cursive}
+.btn-spicy{background:linear-gradient(90deg,var(--red),var(--orange));color:#fff;box-shadow:0 10px 26px rgba(230,57,70,.4)}
+.btn-spicy:hover{transform:translateY(-2px) rotate(-1deg)}
+.btn-yel{background:var(--yellow);color:#3a2200}
+.btn-yel:hover{transform:translateY(-2px)}
+.hamb{display:none;background:none;border:none;color:var(--yellow);font-size:1.7rem;cursor:pointer}
+.hero{background:radial-gradient(800px 400px at 80% 20%,rgba(251,133,0,.22),transparent 60%),radial-gradient(700px 380px at 10% 90%,rgba(230,57,70,.2),transparent 60%),var(--bg);padding:80px 0 60px;text-align:center;position:relative}
+.hero .steam{font-size:3rem;animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.hero h1{font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.05;margin:10px 0}
+.hero h1 .r{color:var(--red)}.hero h1 .y{color:var(--yellow)}
+.hero p{color:var(--mut);max-width:58ch;margin:0 auto 28px;font-size:1.1rem}
+.hero-ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.ticker{background:linear-gradient(90deg,var(--red),var(--orange));color:#fff;overflow:hidden;white-space:nowrap;padding:10px 0;font-weight:800;font-family:'Baloo 2',cursive}
+.ticker span{display:inline-block;padding:0 26px;animation:tick 22s linear infinite}
+@keyframes tick{to{transform:translateX(-50%)}}
+.recipes{padding:70px 0}
+.sec-t{text-align:center;margin-bottom:38px}
+.sec-t h2{font-size:clamp(1.9rem,3.6vw,2.7rem)}
+.sec-t h2 .y{color:var(--yellow)}
+.sec-t p{color:var(--mut)}
+.r-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.r-card{background:var(--card);border-radius:20px;overflow:hidden;border:1px solid #3d2417;transition:.25s}
+.r-card:hover{transform:translateY(-6px) rotate(.4deg);border-color:var(--orange)}
+.r-img{height:180px;display:flex;align-items:center;justify-content:center;font-size:4.2rem}
+.ri1{background:linear-gradient(135deg,#7a2d12,#e63946)}
+.ri2{background:linear-gradient(135deg,#8a5a00,#ffb703)}
+.ri3{background:linear-gradient(135deg,#5a2d0a,#fb8500)}
+.r-body{padding:22px}
+.r-body .tag{display:inline-block;background:rgba(255,183,3,.15);color:var(--yellow);font-size:.75rem;font-weight:800;padding:4px 14px;border-radius:30px;margin-bottom:10px}
+.r-body h3{font-size:1.25rem;margin-bottom:6px}
+.r-body p{color:var(--mut);font-size:.92rem}
+.r-meta{display:flex;gap:16px;margin-top:14px;font-size:.82rem;color:var(--mut);font-weight:700}
+.guides{background:var(--bg2);padding:70px 0;border-top:1px solid #3a2114;border-bottom:1px solid #3a2114}
+.g-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:32px}
+.g-card{background:var(--card);border-radius:18px;padding:30px;display:flex;gap:22px;align-items:center;border:1px solid #3d2417;transition:.2s}
+.g-card:hover{border-color:var(--yellow)}
+.g-card .e{font-size:3.2rem;flex-shrink:0}
+.g-card h3{font-size:1.3rem;color:var(--yellow)}
+.g-card p{color:var(--mut);font-size:.93rem;margin-top:6px}
+.g-card .n{font-family:'Baloo 2',cursive;color:var(--red);font-weight:800}
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center;padding:74px 0}
+.about-art{background:linear-gradient(140deg,var(--red),var(--orange) 60%,var(--yellow));border-radius:50%;width:320px;height:320px;margin:0 auto;display:flex;align-items:center;justify-content:center;font-size:8rem;box-shadow:0 24px 70px rgba(230,57,70,.35);animation:float 4s ease-in-out infinite}
+.about h2{font-size:clamp(1.9rem,3.4vw,2.6rem);margin-bottom:14px}
+.about h2 .y{color:var(--yellow)}
+.about p{color:var(--mut);margin-bottom:14px}
+.fact{display:flex;gap:14px;margin-top:18px;flex-wrap:wrap}
+.fact div{background:var(--card);border:1px solid #3d2417;border-radius:14px;padding:12px 22px;text-align:center}
+.fact b{font-family:'Baloo 2',cursive;font-size:1.4rem;color:var(--yellow);display:block}
+.fact span{font-size:.78rem;color:var(--mut)}
+.reviews{padding:20px 0 70px}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:32px}
+.rev{background:var(--card);border-radius:18px;padding:28px;border-bottom:5px solid var(--orange)}
+.rev .st{color:var(--yellow);margin-bottom:10px}
+.rev p{font-style:italic;margin-bottom:16px}
+.rev b{color:var(--yellow)}.rev small{color:var(--mut);display:block}
+.collab-sec{background:linear-gradient(120deg,#3a1508,#241410);border:1px solid #4a2a12;border-radius:24px;padding:48px;margin:0 0 70px;display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.collab-sec h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:12px}
+.collab-sec h2 .y{color:var(--yellow)}
+.collab-sec p{color:var(--mut);margin-bottom:16px}
+.collab-sec ul{list-style:none;color:var(--mut)}
+.collab-sec li{margin:8px 0}.collab-sec li:before{content:"🌶️ "}
+.cform{display:grid;gap:12px}
+.cform input,.cform select,.cform textarea{padding:13px 16px;border-radius:14px;border:1px solid #4a2a12;background:#1a0f0a;color:#fff;font-family:inherit}
+.contact{padding:10px 0 70px;text-align:center}
+.contact h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin-bottom:10px}
+.contact h2 .y{color:var(--yellow)}
+.contact p{color:var(--mut);margin-bottom:26px}
+.cbtns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-wa{background:#1faa53;color:#fff}
+footer{background:#100905;border-top:2px solid #3a2114;color:#8a6a52;padding:34px 0;text-align:center;font-size:.88rem}
+footer .badge{display:inline-block;margin-top:12px;border:1px solid #4a2a12;color:#e8c89a;padding:8px 20px;border-radius:30px;font-size:.8rem}
+@media(max-width:900px){.r-grid,.rev-grid{grid-template-columns:1fr}.g-grid,.about,.collab-sec{grid-template-columns:1fr}.about-art{width:240px;height:240px;font-size:6rem}.links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;padding:20px;gap:16px;border-bottom:2px solid #3a2114}.links.open{display:flex}.hamb{display:block}}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav-in">
+<div class="logo"><span class="c1">Chatori</span> <span class="c2">Chachi</span> 😋</div>
+<button class="hamb" id="hamb" aria-label="Menu">☰</button>
+<div class="links" id="links">
+<a href="#recipes">Recipes</a><a href="#guides">City Guides</a><a href="#about">About</a><a href="#collab">Collabs</a><a href="#recipes" class="btn btn-spicy" style="padding:10px 22px">Today's Recipe</a>
+</div></div></nav>
+
+<header class="hero"><div class="wrap">
+<div class="steam">🍲</div>
+<h1><span class="r">Swad</span> aisa jo<br><span class="y">dil jeet le!</span></h1>
+<p>Delhi's favourite food blogger — 200+ tried-and-tested recipes, brutally honest street-food guides, and zero "aesthetic but tasteless" food. Chachi ke haath ka swad, ab aapke kitchen mein.</p>
+<div class="hero-ctas"><a href="#recipes" class="btn btn-spicy">🍛 Explore Recipes</a><a href="#guides" class="btn btn-yel">📍 Delhi Food Guides</a></div>
+</div></header>
+<div class="ticker"><span>🔥 NEW: Dilli 6 Chaat Crawl Guide is LIVE &nbsp;•&nbsp; 🪔 Diwali Special: 21 mithai recipes &nbsp;•&nbsp; 📺 New video every Sunday 11 AM &nbsp;•&nbsp; 🏆 1M+ foodie family &nbsp;•&nbsp; 🔥 NEW: Dilli 6 Chaat Crawl Guide is LIVE &nbsp;•&nbsp; 🪔 Diwali Special: 21 mithai recipes &nbsp;•&nbsp; 📺 New video every Sunday 11 AM &nbsp;•&nbsp; 🏆 1M+ foodie family &nbsp;•&nbsp;</span></div>
+
+<section class="recipes" id="recipes"><div class="wrap">
+<div class="sec-t"><h2>Chachi's <span class="y">hit recipes</span></h2><p>Tested 3 times minimum. Fail-proof, with desi measurements (katori, chutki — no grams drama).</p></div>
+<div class="r-grid">
+<div class="r-card reveal"><div class="r-img ri1">🍛</div><div class="r-body"><span class="tag">MOST LOVED</span><h3>Dilli-Style Chole Bhature</h3><p>Overnight chole, no onion-garlic version included. Bhature that puff like balloons.</p><div class="r-meta"><span>⏱ 45 min</span><span>🌶️ Medium</span><span>👥 Serves 4</span></div></div></div>
+<div class="r-card reveal"><div class="r-img ri2">🥘</div><div class="r-body"><span class="tag">FESTIVE</span><h3>Kesar Shahi Paneer</h3><p>Restaurant-style gravy, halwai-secret kasuri methi trick. Diwali showstopper.</p><div class="r-meta"><span>⏱ 35 min</span><span>🌶️ Mild</span><span>👥 Serves 4</span></div></div></div>
+<div class="r-card reveal"><div class="r-img ri3">🫓</div><div class="r-body"><span class="tag">STREET STYLE</span><h3>Amritsari Kulcha at Home</h3><p>Tandoor-wala taste on a tawa. With imli chutney that you'll lick off the plate.</p><div class="r-meta"><span>⏱ 50 min</span><span>🌶️ Spicy</span><span>👥 Serves 3</span></div></div></div>
+</div></div></section>
+
+<section class="guides" id="guides"><div class="wrap">
+<div class="sec-t"><h2>Delhi <span class="y">food guides</span></h2><p>Chachi personally eats at every spot before it makes the list. No paid placements, ever.</p></div>
+<div class="g-grid">
+<div class="g-card reveal"><div class="e">🛺</div><div><div class="n">12 STOPS</div><h3>Dilli 6 Chaat Crawl</h3><p>Paranthe Wali Gali to the legendary dahi bhalla wala — the perfect 4-hour route with metro hacks.</p></div></div>
+<div class="g-card reveal"><div class="e">🌙</div><div><div class="n">9 STOPS</div><h3>Old Delhi Night Food Walk</h3><p>Jama Masjid's Karim's, Aslam's butter chicken &amp; the 2 AM chai point. Friday nights only.</p></div></div>
+<div class="g-card reveal"><div class="e">🥟</div><div><div class="n">15 STOPS</div><h3>Momos Map: East Delhi</h3><p>From ₹40 street steam momos to tandoori gravy momos — ranked with full honesty.</p></div></div>
+<div class="g-card reveal"><div class="e">🪔</div><div><div class="n">21 RECIPES</div><h3>Diwali Mithai Special</h3><p>Kaju katli to motichoor ladoo — halwai-style, with shelf-life tips for gifting.</p></div></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="about reveal" id="about">
+<div class="about-art">👩‍🍳</div>
+<div><h2>Namaste! Main hoon <span class="y">Chachi</span> 🙏</h2>
+<p><b style="color:#fff">Sunita "Chachi" Agarwal</b>, 52, Laxmi Nagar, Delhi. I started filming recipes on my son's phone in 2020 — today 1M+ of you cook with me every week!</p>
+<p>My promise: every recipe is cooked in my real kitchen, tasted by my very honest family, and written so simply that even hostel students can nail it.</p>
+<div class="fact"><div><b>1M+</b><span>foodie family</span></div><div><b>200+</b><span>recipes</span></div><div><b>40+</b><span>city guides</span></div></div></div>
+</div></div></section>
+
+<section class="reviews"><div class="wrap">
+<div class="sec-t"><h2>Foodie family <span class="y">bol rahe hain</span></h2></div>
+<div class="rev-grid">
+<div class="rev reveal"><div class="st">★★★★★</div><p>"Made the chole bhature for my in-laws — my saas asked for the recipe! Chachi, aapne meri izzat bacha li."</p><b>Neha Gupta</b><small>Ghaziabad · Home cook</small></div>
+<div class="rev reveal"><div class="st">★★★★★</div><p>"Did the Dilli 6 chaat crawl with her guide last month. Every single stop was a hit. The metro hack saved us so much time."</p><b>Farhan Qureshi</b><small>Delhi · Food tourist</small></div>
+<div class="rev reveal"><div class="st">★★★★★</div><p>"We collaborated for our masala brand launch. She insisted on cooking with it for a week first. Sales doubled in a month."</p><b>Meera Krishnan</b><small>Marketing Head, spice brand · Chennai</small></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="collab-sec reveal" id="collab">
+<div><h2>Brand <span class="y">collabs</span> 🤝</h2><p>Chachi only promotes what she actually cooks with. Recipe integrations, product launches, restaurant features &amp; festive campaigns.</p>
+<ul><li>📹 Dedicated recipe video: from ₹90,000</li><li>📸 Instagram Reel + story: from ₹45,000</li><li>🍽️ Restaurant / cloud-kitchen feature: from ₹35,000</li><li>📋 7-day product trial before any shoot — non-negotiable</li></ul></div>
+<form class="cform" id="cform"><input type="text" placeholder="Your name / brand" required><input type="email" placeholder="Work email" required><select required><option value="">Collab type</option><option>Recipe video</option><option>Reel + story</option><option>Restaurant feature</option><option>Festive campaign</option></select><textarea rows="3" placeholder="Product details & timeline"></textarea><button class="btn btn-spicy" type="submit">Send to Chachi →</button></form>
+</div></div></section>
+
+<section class="contact"><div class="wrap">
+<h2>Chai peete-peete <span class="y">baat karte hain</span> ☕</h2>
+<p>Laxmi Nagar, Delhi · Replies within 2 days (shoot days excepted!)</p>
+<div class="cbtns"><a class="btn btn-spicy" href="tel:+919876543213">📞 +91 98765 43213</a><a class="btn btn-wa" href="https://wa.me/917060398511">💬 WhatsApp</a></div>
+</div></section>
+
+<footer><div class="wrap">© 2026 Chatori Chachi · Laxmi Nagar, Delhi · Khaana yahin, pyaar wahin ❤️<br><span class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</span></div></footer>
+
+<script>
+document.getElementById('hamb').addEventListener('click',function(){document.getElementById('links').classList.toggle('open')});
+document.getElementById('cform').addEventListener('submit',function(e){e.preventDefault();this.innerHTML='<div style="text-align:center;padding:24px"><div style="font-size:2.4rem">🍛</div><h3 style="margin:10px 0">Dhanyavaad!</h3><p style="color:var(--mut)">Chachi will reply within 2 days.</p></div>'});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>

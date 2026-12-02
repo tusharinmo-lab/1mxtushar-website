@@ -1,0 +1,973 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Turkish Tea Point — Authentic Turkish Tea House in Delhi</title>
+    <meta name="description" content="Turkish Tea Point, Delhi — tulip glasses of çay, saffron tea, kahwa, Turkish coffee, baklava and kunafa, served the Ottoman way." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <script>document.documentElement.className += " js";</script>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f4e8d3;
+        --bg-soft: #efe0c6;
+        --surface: #fbf3e2;
+        --surface-2: #f7ecd6;
+        --ink: #3a1c12;
+        --ink-soft: #6d4a38;
+        --crimson: #8c1d2f;
+        --crimson-deep: #5f1120;
+        --crimson-bright: #a92438;
+        --gold: #b8862f;
+        --gold-bright: #d9a441;
+        --gold-pale: #e8cf9a;
+        --wood: #4a2a17;
+        --wood-deep: #2c170b;
+        --line: rgba(140, 29, 47, 0.22);
+        --card-shadow: 0 18px 40px -18px rgba(74, 42, 23, 0.45);
+        --hero-ink: #f7ead0;
+        --wa: #1faa55;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          color-scheme: dark;
+          --bg: #180c07;
+          --bg-soft: #1f0f08;
+          --surface: #2a150b;
+          --surface-2: #241108;
+          --ink: #f2e4c8;
+          --ink-soft: #c9a97f;
+          --crimson: #c03a4d;
+          --crimson-deep: #7c1626;
+          --crimson-bright: #d4505f;
+          --gold: #d4a437;
+          --gold-bright: #eec25e;
+          --gold-pale: #e8cf9a;
+          --wood: #3a1f0e;
+          --wood-deep: #170b04;
+          --line: rgba(212, 164, 55, 0.28);
+          --card-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.8);
+          --hero-ink: #f7ead0;
+          --wa: #25c05e;
+        }
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      html, body { overflow-x: hidden; max-width: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Jost", system-ui, sans-serif;
+        font-weight: 300;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      img, svg { max-width: 100%; }
+      h1, h2, h3 { font-family: "Marcellus", serif; font-weight: 400; margin: 0; }
+      a { color: inherit; }
+
+      /* ---------- Ottoman lattice texture ---------- */
+      .lattice {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cpath d='M28 5 L34.5 21.5 L51 28 L34.5 34.5 L28 51 L21.5 34.5 L5 28 L21.5 21.5 Z' fill='none' stroke='%23c9a227' stroke-opacity='0.16'/%3E%3Ccircle cx='28' cy='28' r='2.6' fill='%23c9a227' fill-opacity='0.14'/%3E%3C/svg%3E");
+      }
+
+      /* ---------- Top bar ---------- */
+      .topbar {
+        position: sticky; top: 0; z-index: 50;
+        background: color-mix(in srgb, var(--wood-deep) 92%, transparent);
+        backdrop-filter: blur(8px);
+        border-bottom: 1px solid rgba(217, 164, 65, 0.35);
+      }
+      .topbar-inner {
+        max-width: 1140px; margin: 0 auto; padding: 12px 20px;
+        display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      }
+      .brand {
+        font-family: "Marcellus", serif; color: var(--gold-pale);
+        font-size: 1.05rem; letter-spacing: 0.14em; text-transform: uppercase;
+        display: flex; align-items: center; gap: 10px; text-decoration: none; white-space: nowrap;
+      }
+      .brand .crescent { color: var(--gold-bright); font-size: 1.2rem; line-height: 1; }
+      .navlinks { display: flex; gap: 26px; }
+      .navlinks a {
+        color: #e9d9b8; text-decoration: none; font-size: 0.85rem;
+        letter-spacing: 0.18em; text-transform: uppercase; font-weight: 400;
+      }
+      .navlinks a:hover { color: var(--gold-bright); }
+      @media (max-width: 640px) { .navlinks { display: none; } }
+
+      /* ---------- Pattern divider ---------- */
+      .divider {
+        display: flex; align-items: center; justify-content: center; gap: 14px;
+        padding: 6px 20px; color: var(--gold);
+      }
+      .divider::before, .divider::after {
+        content: ""; height: 1px; flex: 1; max-width: 220px;
+        background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      }
+      .divider .star { font-size: 0.95rem; letter-spacing: 0.5em; text-indent: 0.5em; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        position: relative;
+        background:
+          radial-gradient(ellipse 90% 60% at 50% -10%, rgba(217, 164, 65, 0.22), transparent 60%),
+          linear-gradient(168deg, #7c1626 0%, #5f1120 46%, #3d0a14 100%);
+        color: var(--hero-ink);
+        overflow: hidden;
+      }
+      .hero::after {
+        content: ""; position: absolute; inset: auto 0 0 0; height: 14px;
+        background: repeating-linear-gradient(90deg, var(--gold) 0 26px, transparent 26px 34px, var(--gold-bright) 34px 40px, transparent 40px 48px);
+        opacity: 0.55;
+      }
+      .hero-inner {
+        max-width: 1140px; margin: 0 auto; padding: 64px 20px 84px;
+        display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px; align-items: center;
+        position: relative; z-index: 1;
+      }
+      @media (max-width: 860px) {
+        .hero-inner { grid-template-columns: 1fr; text-align: center; padding-top: 48px; }
+        .hero-art { order: -1; }
+        .hero-ctas { justify-content: center; }
+        .hero-meta { justify-content: center; }
+      }
+      .hero-kicker {
+        font-family: "Cormorant Garamond", serif; font-style: italic;
+        font-size: 1.25rem; color: var(--gold-pale); letter-spacing: 0.04em; margin: 0 0 10px;
+      }
+      .hero h1 {
+        font-size: clamp(2.9rem, 7.5vw, 5.2rem); line-height: 1.02; color: #fdf3da;
+        text-shadow: 0 3px 24px rgba(0,0,0,0.35);
+      }
+      .hero h1 .goldword { color: var(--gold-bright); }
+      .hero-tag {
+        margin: 20px 0 8px; font-size: clamp(1.05rem, 2.4vw, 1.3rem);
+        font-weight: 300; color: #efdcae; max-width: 34em;
+      }
+      .hero-sub { color: #d9c08d; font-size: 0.98rem; max-width: 32em; margin: 0 0 30px; }
+      @media (max-width: 860px) { .hero-tag, .hero-sub { margin-left: auto; margin-right: auto; } }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; }
+      .btn {
+        display: inline-flex; align-items: center; gap: 9px;
+        padding: 13px 26px; border-radius: 999px; text-decoration: none;
+        font-weight: 500; letter-spacing: 0.06em; font-size: 0.95rem;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+      .btn:hover { transform: translateY(-2px); }
+      .btn-gold { background: linear-gradient(180deg, var(--gold-bright), var(--gold)); color: #2c170b; box-shadow: 0 10px 26px -10px rgba(217,164,65,0.8); }
+      .btn-ghost { border: 1px solid rgba(232, 207, 154, 0.6); color: var(--gold-pale); }
+      .btn-ghost:hover { border-color: var(--gold-bright); color: #fff; }
+      .hero-meta {
+        margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px 26px;
+        font-size: 0.88rem; letter-spacing: 0.08em; text-transform: uppercase; color: #cdb27c;
+      }
+      .hero-meta span::before { content: "✦ "; color: var(--gold-bright); }
+
+      .hero-art { display: flex; justify-content: center; }
+      .glass-frame {
+        position: relative; width: min(340px, 78vw);
+        padding: 26px 10px 8px;
+      }
+      .glass-frame::before {
+        content: ""; position: absolute; inset: 0;
+        border: 1px solid rgba(217, 164, 65, 0.55); border-radius: 170px 170px 14px 14px;
+        background: radial-gradient(ellipse 80% 55% at 50% 88%, rgba(217,164,65,0.28), transparent 65%);
+      }
+      .glass-frame::after {
+        content: ""; position: absolute; inset: 9px;
+        border: 1px dashed rgba(232, 207, 154, 0.35); border-radius: 160px 160px 10px 10px; pointer-events: none;
+      }
+      .steam path {
+        stroke: #f3e3bb; stroke-width: 5; fill: none; stroke-linecap: round; opacity: 0;
+        animation: rise 3.6s ease-in-out infinite;
+      }
+      .steam path:nth-child(2) { animation-delay: 1.2s; }
+      .steam path:nth-child(3) { animation-delay: 2.3s; }
+      @keyframes rise {
+        0% { opacity: 0; transform: translateY(10px); }
+        35% { opacity: 0.75; }
+        100% { opacity: 0; transform: translateY(-16px); }
+      }
+
+      /* ---------- Sections ---------- */
+      section { padding: 76px 20px; }
+      .wrap { max-width: 1140px; margin: 0 auto; }
+      .sec-head { text-align: center; margin-bottom: 44px; }
+      .sec-head .over {
+        font-family: "Cormorant Garamond", serif; font-style: italic;
+        color: var(--crimson); font-size: 1.2rem; margin: 0 0 4px;
+      }
+      @media (prefers-color-scheme: dark) { .sec-head .over { color: var(--gold-bright); } }
+      .sec-head h2 { font-size: clamp(2rem, 4.6vw, 2.9rem); color: var(--ink); }
+      .sec-head p { color: var(--ink-soft); max-width: 36em; margin: 10px auto 0; }
+
+      .reveal { opacity: 1; }
+      .js .reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.55s ease, transform 0.55s ease; }
+      .js .reveal.in { opacity: 1; transform: none; }
+
+      /* ---------- Menu ---------- */
+      .menu-band { background: var(--bg-soft); }
+      .menu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+      @media (max-width: 820px) { .menu-grid { grid-template-columns: 1fr; } }
+      .menu-card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
+        padding: 28px 28px 20px; box-shadow: var(--card-shadow); position: relative;
+      }
+      .menu-card::before {
+        content: ""; position: absolute; inset: 7px; border: 1px solid var(--line);
+        border-radius: 3px; pointer-events: none; opacity: 0.6;
+      }
+      .menu-card h3 {
+        font-size: 1.35rem; color: var(--crimson); display: flex; align-items: center; gap: 12px;
+        margin-bottom: 6px;
+      }
+      @media (prefers-color-scheme: dark) { .menu-card h3 { color: var(--gold-bright); } }
+      .menu-card h3 .ic { color: var(--gold); display: inline-flex; }
+      .menu-card .cat-note {
+        font-family: "Cormorant Garamond", serif; font-style: italic;
+        color: var(--ink-soft); font-size: 1.02rem; margin: 0 0 16px;
+      }
+      .mi { padding: 9px 0; border-bottom: 1px dotted transparent; }
+      .mi:last-child { padding-bottom: 4px; }
+      .mi-top { display: flex; align-items: baseline; gap: 10px; }
+      .mi-name { font-weight: 500; font-size: 1.02rem; letter-spacing: 0.01em; }
+      .mi-dots { flex: 1; border-bottom: 2px dotted color-mix(in srgb, var(--gold) 55%, transparent); transform: translateY(-4px); }
+      .mi-price { font-family: "Marcellus", serif; color: var(--crimson); font-size: 1.05rem; white-space: nowrap; }
+      @media (prefers-color-scheme: dark) { .mi-price { color: var(--gold-bright); } }
+      .mi-desc { color: var(--ink-soft); font-size: 0.9rem; margin: 2px 0 0; max-width: 30em; }
+      .tag {
+        font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600;
+        color: #fff; background: var(--crimson); border-radius: 3px; padding: 2px 7px; vertical-align: 2px;
+      }
+      .tag.gold { background: var(--gold); color: #2c170b; }
+      .menu-foot {
+        text-align: center; margin-top: 34px; color: var(--ink-soft);
+        font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 1.15rem;
+      }
+
+      /* ---------- Gallery ---------- */
+      .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      @media (max-width: 860px) { .gallery-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 520px) { .gallery-grid { grid-template-columns: 1fr; } }
+      .tile {
+        border-radius: 6px; overflow: hidden; border: 1px solid var(--line);
+        box-shadow: var(--card-shadow); background: var(--wood-deep);
+      }
+      .tile svg { display: block; width: 100%; height: auto; }
+      .tile figcaption {
+        padding: 12px 16px 14px; background: var(--surface);
+        font-family: "Cormorant Garamond", serif; font-size: 1.08rem; font-style: italic; color: var(--ink-soft);
+        display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      }
+      .tile figcaption .n { font-family: "Marcellus", serif; font-style: normal; color: var(--gold); font-size: 0.95rem; }
+      .lamp-glow { animation: sway 5s ease-in-out infinite; transform-origin: top center; }
+      .lamp-glow.b { animation-delay: 1.4s; }
+      .lamp-glow.c { animation-delay: 2.6s; }
+      @keyframes sway { 0%, 100% { transform: rotate(1.6deg); } 50% { transform: rotate(-1.6deg); } }
+      .twinkle { animation: tw 2.8s ease-in-out infinite; }
+      .twinkle.d { animation-delay: 1.3s; }
+      @keyframes tw { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+
+      /* ---------- Testimonials ---------- */
+      .voices-band {
+        background: linear-gradient(170deg, var(--wood-deep), var(--wood));
+        color: #f0dfba;
+      }
+      .voices-band .sec-head h2 { color: #fdf3da; }
+      .voices-band .sec-head .over { color: var(--gold-bright); }
+      .voices-band .sec-head p { color: #cdb27c; }
+      .quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+      @media (max-width: 860px) { .quotes { grid-template-columns: 1fr; } }
+      .quote {
+        background: rgba(247, 234, 208, 0.05);
+        border: 1px solid rgba(217, 164, 65, 0.35); border-radius: 6px;
+        padding: 26px 24px 20px; position: relative;
+      }
+      .quote::before {
+        content: "“"; position: absolute; top: 2px; left: 16px;
+        font-family: "Cormorant Garamond", serif; font-size: 3.4rem; color: var(--gold); opacity: 0.7; line-height: 1;
+      }
+      .quote p {
+        font-family: "Cormorant Garamond", serif; font-size: 1.22rem; font-style: italic;
+        line-height: 1.5; margin: 18px 0 16px; color: #f5e9cd;
+      }
+      .quote .who { display: flex; align-items: center; gap: 12px; }
+      .avatar {
+        width: 42px; height: 42px; border-radius: 50%; flex: none;
+        background: radial-gradient(circle at 32% 30%, var(--gold-bright), var(--crimson-deep));
+        border: 1px solid var(--gold); display: grid; place-items: center;
+        font-family: "Marcellus", serif; color: #fdf3da; font-size: 1rem;
+      }
+      .who .name { font-weight: 500; letter-spacing: 0.03em; color: #fdf3da; font-size: 0.98rem; }
+      .who .meta { font-size: 0.82rem; color: #cdb27c; }
+      .stars { color: var(--gold-bright); letter-spacing: 0.18em; font-size: 0.85rem; }
+
+      /* ---------- Visit ---------- */
+      .visit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: stretch; }
+      @media (max-width: 820px) { .visit-grid { grid-template-columns: 1fr; } }
+      .visit-card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
+        padding: 30px; box-shadow: var(--card-shadow);
+      }
+      .visit-card h3 { font-size: 1.3rem; color: var(--crimson); margin-bottom: 14px; }
+      @media (prefers-color-scheme: dark) { .visit-card h3 { color: var(--gold-bright); } }
+      .vrow { display: flex; gap: 14px; padding: 10px 0; border-bottom: 1px dashed var(--line); }
+      .vrow:last-of-type { border-bottom: none; }
+      .vrow .k {
+        flex: none; width: 86px; font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase;
+        color: var(--gold); font-weight: 600; padding-top: 3px;
+      }
+      .vrow .v { font-weight: 400; }
+      .vrow .v small { color: var(--ink-soft); display: block; font-weight: 300; }
+      .call-big {
+        display: flex; align-items: center; justify-content: center; gap: 12px;
+        background: linear-gradient(180deg, var(--crimson-bright), var(--crimson-deep));
+        color: #fdf3da; text-decoration: none; border-radius: 6px;
+        padding: 20px; font-family: "Marcellus", serif; font-size: 1.45rem; letter-spacing: 0.04em;
+        box-shadow: 0 14px 30px -12px rgba(95, 17, 32, 0.65);
+        transition: transform 0.2s ease;
+      }
+      .call-big:hover { transform: translateY(-2px); }
+      .wa-big {
+        display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 14px;
+        background: var(--wa); color: #fff; text-decoration: none; border-radius: 6px;
+        padding: 16px; font-weight: 500; font-size: 1.08rem; letter-spacing: 0.03em;
+        box-shadow: 0 14px 30px -14px rgba(31, 170, 85, 0.7);
+        transition: transform 0.2s ease;
+      }
+      .wa-big:hover { transform: translateY(-2px); }
+      .visit-note { color: var(--ink-soft); font-size: 0.92rem; margin-top: 16px; text-align: center; }
+
+      /* ---------- Footer ---------- */
+      footer {
+        background: var(--wood-deep); color: #d9c08d; text-align: center;
+        padding: 44px 20px 38px; border-top: 3px double rgba(217, 164, 65, 0.5);
+      }
+      footer .fname { font-family: "Marcellus", serif; color: #fdf3da; font-size: 1.3rem; letter-spacing: 0.1em; }
+      footer .flinks { margin: 14px 0 6px; display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; }
+      footer .flinks a { color: #d9c08d; text-decoration: none; font-size: 0.85rem; letter-spacing: 0.14em; text-transform: uppercase; }
+      footer .flinks a:hover { color: var(--gold-bright); }
+      .badge {
+        display: inline-block; margin-top: 18px; padding: 9px 18px;
+        border: 1px solid rgba(217, 164, 65, 0.55); border-radius: 999px;
+        color: var(--gold-pale); font-size: 0.88rem; letter-spacing: 0.04em;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .steam path, .lamp-glow, .twinkle { animation: none; opacity: 0.5; }
+        .js .reveal { opacity: 1; transform: none; transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ===================== TOP BAR ===================== -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#top"><span class="crescent">☾</span> Turkish Tea Point</a>
+        <nav class="navlinks" aria-label="Sections">
+          <a href="#menu">Menu</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#voices">Reviews</a>
+          <a href="#visit">Visit Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero lattice" id="top" style="padding:0;">
+      <div class="hero-inner">
+        <div>
+          <p class="hero-kicker">— Hoş geldiniz, welcome in —</p>
+          <h1>Turkish <span class="goldword">Tea</span> Point</h1>
+          <p class="hero-tag">Delhi's little corner of Istanbul — çay poured the slow way, in tulip glasses, the way it has been done for five hundred years.</p>
+          <p class="hero-sub">Freshly brewed Turkish tea, golden saffron kahwa, coffee cooked on hot sand, and baklava that shatters just right. Come for one glass. Stay for three.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-gold" href="#menu">See the Menu</a>
+            <a class="btn btn-ghost" href="https://wa.me/919310679518" target="_blank" rel="noopener">WhatsApp Us</a>
+          </div>
+          <div class="hero-meta">
+            <span>Open Daily 11 AM – 11 PM</span>
+            <span>Delhi</span>
+            <span>Dine-in &amp; Takeaway</span>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="glass-frame">
+            <!-- Tulip-shaped çay bardağı -->
+            <svg viewBox="0 0 300 372" role="img" aria-label="A tulip-shaped glass of Turkish tea">
+              <defs>
+                <linearGradient id="tea" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#e08a2e"/>
+                  <stop offset="0.55" stop-color="#b85c14"/>
+                  <stop offset="1" stop-color="#7e3608"/>
+                </linearGradient>
+                <linearGradient id="glassSheen" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#ffffff" stop-opacity="0.34"/>
+                  <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.05"/>
+                  <stop offset="1" stop-color="#ffffff" stop-opacity="0.22"/>
+                </linearGradient>
+                <radialGradient id="saucerGold" cx="0.5" cy="0.5" r="0.5">
+                  <stop offset="0" stop-color="#eec25e"/>
+                  <stop offset="0.7" stop-color="#c39a35"/>
+                  <stop offset="1" stop-color="#8a6414"/>
+                </radialGradient>
+              </defs>
+
+              <!-- steam -->
+              <g class="steam">
+                <path d="M118 108 C108 84 128 74 118 46"/>
+                <path d="M150 100 C140 74 162 64 150 34"/>
+                <path d="M182 108 C172 84 192 74 182 46"/>
+              </g>
+
+              <!-- saucer -->
+              <ellipse cx="150" cy="322" rx="98" ry="17" fill="url(#saucerGold)"/>
+              <ellipse cx="150" cy="318" rx="72" ry="11" fill="#5f1120" opacity="0.28"/>
+              <ellipse cx="150" cy="316" rx="46" ry="7" fill="#3d0a14" opacity="0.35"/>
+
+              <!-- glass body : tulip silhouette -->
+              <path d="M102 136 C96 172 112 192 124 214 C131 227 130 244 127 262 C124 280 124 292 130 300 Q150 310 170 300 C176 292 176 280 173 262 C170 244 169 227 176 214 C188 192 204 172 198 136 Z"
+                    fill="url(#glassSheen)" stroke="#e8cf9a" stroke-width="2.5"/>
+              <!-- tea inside -->
+              <path d="M108 160 C103 190 117 207 127 227 C133 239 132 253 130 267 C127 283 129 293 134 298 Q150 306 166 298 C171 293 173 283 170 267 C168 253 167 239 173 227 C183 207 197 190 192 160 Q150 171 108 160 Z"
+                    fill="url(#tea)"/>
+              <ellipse cx="150" cy="160" rx="42" ry="6.5" fill="#f0a848"/>
+              <ellipse cx="150" cy="159" rx="42" ry="6" fill="#d97c22"/>
+              <!-- rim -->
+              <ellipse cx="150" cy="136" rx="48" ry="8" fill="none" stroke="#eec25e" stroke-width="3"/>
+              <!-- gold waist bands -->
+              <path d="M130 228 Q150 238 170 228" fill="none" stroke="#eec25e" stroke-width="2.4" opacity="0.9"/>
+              <path d="M132 240 Q150 249 168 240" fill="none" stroke="#eec25e" stroke-width="1.4" opacity="0.7"/>
+              <!-- sheen highlight -->
+              <path d="M115 164 C110 190 118 206 125 224" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+
+              <!-- sugar cubes -->
+              <g transform="rotate(-8 224 330)">
+                <rect x="208" y="316" width="26" height="26" rx="4" fill="#fdf6e3" stroke="#d9c08d"/>
+              </g>
+              <g transform="rotate(10 246 322)">
+                <rect x="234" y="308" width="24" height="24" rx="4" fill="#f7ecd2" stroke="#d9c08d"/>
+              </g>
+              <!-- tea spoon -->
+              <g transform="rotate(24 74 322)">
+                <rect x="70" y="282" width="5" height="42" rx="2.5" fill="#c9ccd4"/>
+                <ellipse cx="72.5" cy="332" rx="9" ry="12" fill="#dfe2e8" stroke="#aab0ba"/>
+              </g>
+              <!-- crescent charm -->
+              <path d="M252 66 a17 17 0 1 0 12 29 a13.5 13.5 0 1 1 -12 -29 Z" fill="#eec25e"/>
+              <path d="M262 52 l2.2 4.6 5 .7 -3.6 3.5 .9 5 -4.5 -2.4 -4.5 2.4 .9 -5 -3.6 -3.5 5 -.7 Z" fill="#eec25e"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MENU ===================== -->
+    <section class="menu-band lattice" id="menu">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="over">from the çaydanlık, all day</p>
+          <h2>The Menu</h2>
+          <p>Tea is brewed fresh in the double teapot and never hurried. Prices include the first refill of a smile — the çay refills are on the house for dine-in guests.</p>
+        </div>
+
+        <div class="divider" aria-hidden="true"><span class="star">✦ ✦ ✦</span></div>
+
+        <div class="menu-grid" style="margin-top:36px;">
+          <!-- Teas -->
+          <article class="menu-card reveal">
+            <h3><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3 C5.4 8 7 10.4 8 13.4 C8.8 16 9.2 18.4 9.3 20.4 Q9.4 21.6 12 21.6 Q14.6 21.6 14.7 20.4 C14.8 18.4 15.2 16 16 13.4 C17 10.4 18.6 8 18 3 Z"/><path d="M5.6 3.4 Q12 5 18.4 3.4"/></svg></span> Teas &amp; Infusions</h3>
+            <p class="cat-note">poured arm-high into tulip glasses</p>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Turkish Tea (Çay) <span class="tag">House Classic</span></span><span class="mi-dots"></span><span class="mi-price">₹99</span></div>
+              <p class="mi-desc">Black Sea Rize leaves, brewed strong in the çaydanlık, served with sugar cubes.</p>
+            </div>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Saffron Tea <span class="tag gold">Signature</span></span><span class="mi-dots"></span><span class="mi-price">₹199</span></div>
+              <p class="mi-desc">Real saffron strands steeped with rose petals and a whisper of cardamom.</p>
+            </div>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Kashmiri Kahwa</span><span class="mi-dots"></span><span class="mi-price">₹179</span></div>
+              <p class="mi-desc">Green tea with saffron, slivered almonds, cinnamon and dried rose — golden in the glass.</p>
+            </div>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Apple Tea (Elma Çayı)</span><span class="mi-dots"></span><span class="mi-price">₹149</span></div>
+              <p class="mi-desc">The Grand Bazaar favourite — sweet, tangy dried-apple infusion, kids love it too.</p>
+            </div>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Fresh Mint Tea</span><span class="mi-dots"></span><span class="mi-price">₹129</span></div>
+              <p class="mi-desc">Hand-torn mint leaves with green tea and a touch of honey.</p>
+            </div>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Masala Chai</span><span class="mi-dots"></span><span class="mi-price">₹79</span></div>
+              <p class="mi-desc">For the homesick — Assam leaves boiled with ginger, elaichi and full-cream milk.</p>
+            </div>
+          </article>
+
+          <!-- Coffee -->
+          <article class="menu-card reveal">
+            <h3><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9 h12 v6 a5 5 0 0 1 -5 5 h-2 a5 5 0 0 1 -5 -5 Z"/><path d="M16 10.5 h1.2 a2.8 2.8 0 0 1 0 5.6 H16"/><path d="M7.5 3.5 c0 1 -1 1.2 -1 2.2 M11.5 3.5 c0 1 -1 1.2 -1 2.2"/></svg></span> Turkish Coffee</h3>
+            <p class="cat-note">cooked slowly in a copper cezve</p>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Turkish Coffee <span class="tag">Must Try</span></span><span class="mi-dots"></span><span class="mi-price">₹149</span></div>
+              <p class="mi-desc">Finely ground Arabica, thick foam on top, served with a glass of water as tradition demands.</p>
+            </div>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Coffee &amp; Lokum Set</span><span class="mi-dots"></span><span class="mi-price">₹199</span></div>
+              <p class="mi-desc">Turkish coffee with two pieces of rose Turkish delight on the side.</p>
+            </div>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Dibek Coffee</span><span class="mi-dots"></span><span class="mi-price">₹169</span></div>
+              <p class="mi-desc">Stone-ground, softer and creamier, with mastic and cardamom notes.</p>
+            </div>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Menengiç Coffee</span><span class="mi-dots"></span><span class="mi-price">₹159</span></div>
+              <p class="mi-desc">Caffeine-free wild pistachio coffee from Gaziantep — nutty, warm, unusual.</p>
+            </div>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Iced Turkish Coffee</span><span class="mi-dots"></span><span class="mi-price">₹179</span></div>
+              <p class="mi-desc">Chilled cezve coffee over ice with a splash of milk — a Delhi-summer rescue.</p>
+            </div>
+          </article>
+
+          <!-- Sweets -->
+          <article class="menu-card reveal">
+            <h3><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3 L21 12 L12 21 L3 12 Z"/><path d="M12 7.5 L16.5 12 L12 16.5 L7.5 12 Z"/></svg></span> Baklava &amp; Sweets</h3>
+            <p class="cat-note">forty layers, no shortcuts</p>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Pistachio Baklava (4 pc) <span class="tag gold">Bestseller</span></span><span class="mi-dots"></span><span class="mi-price">₹249</span></div>
+              <p class="mi-desc">Paper-thin filo, Antep pistachio, light syrup — crisp first, melting after.</p>
+            </div>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Walnut Baklava (4 pc)</span><span class="mi-dots"></span><span class="mi-price">₹199</span></div>
+              <p class="mi-desc">The classic — crushed walnut, cinnamon dust, golden top.</p>
+            </div>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Kunafa</span><span class="mi-dots"></span><span class="mi-price">₹299</span></div>
+              <p class="mi-desc">Shredded kadaif over stretchy cheese, soaked in syrup, crowned with pistachio. Made to order.</p>
+            </div>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Turkish Delight Box (250 g)</span><span class="mi-dots"></span><span class="mi-price">₹349</span></div>
+              <p class="mi-desc">Rose, pomegranate and hazelnut lokum — take a box home for the family.</p>
+            </div>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Sütlaç (Baked Rice Pudding)</span><span class="mi-dots"></span><span class="mi-price">₹149</span></div>
+              <p class="mi-desc">Served chilled in a clay bowl with a caramelised top and crushed hazelnut.</p>
+            </div>
+          </article>
+
+          <!-- Snacks -->
+          <article class="menu-card reveal">
+            <h3><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.4"/><path d="M12 3.5 v3 M12 17.5 v3 M3.5 12 h3 M17.5 12 h3"/></svg></span> Snacks &amp; Small Plates</h3>
+            <p class="cat-note">for the long conversations</p>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Simit with Labneh &amp; Olives</span><span class="mi-dots"></span><span class="mi-price">₹149</span></div>
+              <p class="mi-desc">Sesame-crusted bread ring, whipped labneh, marinated olives, cherry tomatoes.</p>
+            </div>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Spinach &amp; Feta Börek</span><span class="mi-dots"></span><span class="mi-price">₹169</span></div>
+              <p class="mi-desc">Flaky hand-rolled pastry, baked fresh through the day.</p>
+            </div>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Cheese Pide</span><span class="mi-dots"></span><span class="mi-price">₹249</span></div>
+              <p class="mi-desc">Boat-shaped flatbread with bubbling kaşar cheese and a butter-brushed crust.</p>
+            </div>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Hummus &amp; Warm Pita</span><span class="mi-dots"></span><span class="mi-price">₹199</span></div>
+              <p class="mi-desc">Silky hummus, olive oil pool, smoked paprika, pita straight off the tawa.</p>
+            </div>
+            <div class="mi">
+              <div class="mi-top"><span class="mi-name">Falafel Wrap</span><span class="mi-dots"></span><span class="mi-price">₹179</span></div>
+              <p class="mi-desc">Crisp falafel, tahini, pickles and salad rolled in soft lavash.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="menu-foot">"Tea is not a drink here, it is a pause." — ask our çaycı for today's special brew.</p>
+      </div>
+    </section>
+
+    <!-- ===================== GALLERY ===================== -->
+    <section id="gallery">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="over">step inside</p>
+          <h2>A Corner of Istanbul</h2>
+          <p>Low brass lamps, carved wood, the smell of saffron and strong tea — little pieces of the old city, drawn the way our guests remember them.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <!-- 1 : Hanging lamps -->
+          <figure class="tile reveal" style="margin:0;">
+            <svg viewBox="0 0 400 300" role="img" aria-label="Hanging Ottoman lamps">
+              <rect width="400" height="300" fill="#2c170b"/>
+              <rect width="400" height="300" fill="url(#lampBg)"/>
+              <defs>
+                <radialGradient id="lampBg" cx="0.5" cy="0.1" r="1">
+                  <stop offset="0" stop-color="#5f1120"/><stop offset="1" stop-color="#2c170b"/>
+                </radialGradient>
+                <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+                  <stop offset="0" stop-color="#eec25e" stop-opacity="0.55"/><stop offset="1" stop-color="#eec25e" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <g class="lamp-glow">
+                <line x1="90" y1="0" x2="90" y2="66" stroke="#c9a227" stroke-width="2"/>
+                <circle cx="90" cy="140" r="62" fill="url(#glow)"/>
+                <path d="M90 62 l10 12 h-20 Z" fill="#c9a227"/>
+                <path d="M66 96 Q90 74 114 96 L108 148 Q90 162 72 148 Z" fill="#a92438" stroke="#eec25e" stroke-width="2"/>
+                <path d="M78 100 L84 142 M102 100 L96 142 M66 118 H114" stroke="#eec25e" stroke-width="1.4" fill="none" opacity="0.8"/>
+                <circle cx="90" cy="120" r="9" fill="#ffd977"/>
+                <path d="M82 156 q8 10 16 0" stroke="#c9a227" stroke-width="2.4" fill="none"/>
+              </g>
+              <g class="lamp-glow b">
+                <line x1="200" y1="0" x2="200" y2="40" stroke="#c9a227" stroke-width="2"/>
+                <circle cx="200" cy="106" r="52" fill="url(#glow)"/>
+                <path d="M200 36 l9 11 h-18 Z" fill="#c9a227"/>
+                <path d="M178 66 Q200 46 222 66 L217 112 Q200 124 183 112 Z" fill="#7c4a12" stroke="#eec25e" stroke-width="2"/>
+                <path d="M189 70 L194 108 M211 70 L206 108 M178 90 H222" stroke="#eec25e" stroke-width="1.3" fill="none" opacity="0.8"/>
+                <circle cx="200" cy="88" r="8" fill="#ffd977"/>
+                <path d="M193 120 q7 9 14 0" stroke="#c9a227" stroke-width="2.2" fill="none"/>
+              </g>
+              <g class="lamp-glow c">
+                <line x1="310" y1="0" x2="310" y2="66" stroke="#c9a227" stroke-width="2"/>
+                <circle cx="310" cy="140" r="62" fill="url(#glow)"/>
+                <path d="M310 62 l10 12 h-20 Z" fill="#c9a227"/>
+                <path d="M286 96 Q310 74 334 96 L328 148 Q310 162 292 148 Z" fill="#5f1120" stroke="#eec25e" stroke-width="2"/>
+                <path d="M298 100 L304 142 M322 100 L316 142 M286 118 H334" stroke="#eec25e" stroke-width="1.4" fill="none" opacity="0.8"/>
+                <circle cx="310" cy="120" r="9" fill="#ffd977"/>
+                <path d="M302 156 q8 10 16 0" stroke="#c9a227" stroke-width="2.4" fill="none"/>
+              </g>
+              <path d="M0 262 Q100 246 200 262 T400 262 V300 H0 Z" fill="#1c0d05"/>
+              <g fill="#eec25e">
+                <path d="M52 226 c-6 10 -6 16 0 26 M66 220 c-7 12 -7 20 0 32" stroke="#e8cf9a" stroke-width="2.4" fill="none" opacity="0.65"/>
+                <path d="M330 224 c-6 10 -6 16 0 26 M344 218 c-7 12 -7 20 0 32" stroke="#e8cf9a" stroke-width="2.4" fill="none" opacity="0.65"/>
+              </g>
+            </svg>
+            <figcaption><span>Brass lamps, low light</span><span class="n">01</span></figcaption>
+          </figure>
+
+          <!-- 2 : Crescent over rooftops -->
+          <figure class="tile reveal" style="margin:0;">
+            <svg viewBox="0 0 400 300" role="img" aria-label="Crescent moon over Istanbul rooftops">
+              <defs>
+                <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#3d0a14"/><stop offset="0.7" stop-color="#7c1626"/><stop offset="1" stop-color="#a92438"/>
+                </linearGradient>
+              </defs>
+              <rect width="400" height="300" fill="url(#sky)"/>
+              <g fill="#eec25e">
+                <circle class="twinkle" cx="52" cy="48" r="2.2"/><circle class="twinkle d" cx="120" cy="30" r="1.6"/>
+                <circle class="twinkle d" cx="330" cy="40" r="2"/><circle class="twinkle" cx="368" cy="86" r="1.5"/>
+                <circle class="twinkle" cx="286" cy="22" r="1.4"/><circle class="twinkle d" cx="196" cy="52" r="1.5"/>
+                <circle class="twinkle" cx="30" cy="110" r="1.4"/>
+              </g>
+              <path d="M96 44 a40 40 0 1 0 28 68 a32 32 0 1 1 -28 -68 Z" fill="#f3d98b"/>
+              <path d="M150 58 l3.4 7 7.6 1 -5.5 5.3 1.3 7.5 -6.8 -3.6 -6.8 3.6 1.3 -7.5 -5.5 -5.3 7.6 -1 Z" fill="#f3d98b"/>
+              <!-- skyline -->
+              <path d="M0 300 V238 H44 V214 H66 V238 H110 L130 196 L150 238 H196 V206 h8 v-18 h6 v18 h8 v32 h44 V224 h30 v-26 l16 -20 16 20 v26 h28 v14 h48 V300 Z" fill="#230a06"/>
+              <!-- dome + minaret -->
+              <path d="M238 224 a34 30 0 0 1 68 0 Z" fill="#230a06"/>
+              <rect x="268" y="168" width="8" height="30" fill="#230a06"/>
+              <path d="M272 150 l5 18 h-10 Z" fill="#230a06"/>
+              <rect x="330" y="150" width="9" height="88" fill="#230a06"/>
+              <path d="M334.5 128 l6 22 h-12 Z" fill="#230a06"/>
+              <rect x="326" y="178" width="17" height="5" fill="#230a06"/>
+              <!-- lit windows -->
+              <g fill="#ffd977">
+                <rect x="56" y="224" width="7" height="10" rx="3"/><rect x="122" y="216" width="7" height="10" rx="3"/>
+                <rect x="206" y="222" width="7" height="10" rx="3"/><rect x="266" y="238" width="7" height="10" rx="3"/>
+                <rect x="352" y="238" width="7" height="10" rx="3"/><rect x="86" y="248" width="7" height="10" rx="3"/>
+                <rect x="300" y="252" width="7" height="10" rx="3"/>
+              </g>
+              <path d="M0 300 Q120 288 220 296 T400 294 V300 H0 Z" fill="#170b04"/>
+            </svg>
+            <figcaption><span>The old-city skyline</span><span class="n">02</span></figcaption>
+          </figure>
+
+          <!-- 3 : Çaydanlık -->
+          <figure class="tile reveal" style="margin:0;">
+            <svg viewBox="0 0 400 300" role="img" aria-label="A stacked çaydanlık teapot">
+              <rect width="400" height="300" fill="#3a1408"/>
+              <rect width="400" height="300" fill="url(#potBg)"/>
+              <defs>
+                <radialGradient id="potBg" cx="0.5" cy="0.9" r="1.1">
+                  <stop offset="0" stop-color="#8c1d2f"/><stop offset="1" stop-color="#2c170b"/>
+                </radialGradient>
+                <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#8a5a1e"/><stop offset="0.35" stop-color="#e0aa4e"/>
+                  <stop offset="0.55" stop-color="#f4cd7d"/><stop offset="1" stop-color="#7c4a12"/>
+                </linearGradient>
+              </defs>
+              <!-- steam -->
+              <g stroke="#f3e3bb" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.7">
+                <path d="M168 58 c-8 -12 6 -16 0 -30"/>
+                <path d="M196 52 c-8 -12 6 -16 0 -30"/>
+                <path d="M224 58 c-8 -12 6 -16 0 -30"/>
+              </g>
+              <!-- top pot -->
+              <path d="M188 74 h24 l4 10 h-32 Z" fill="#5f1120"/>
+              <circle cx="200" cy="70" r="6" fill="#eec25e"/>
+              <path d="M156 88 Q200 74 244 88 C258 116 250 148 226 160 H174 C150 148 142 116 156 88 Z" fill="url(#copper)"/>
+              <path d="M150 106 Q132 112 128 130 Q146 128 154 118 Z" fill="url(#copper)"/>
+              <path d="M250 104 Q268 96 276 106 Q262 118 250 116 Z" fill="#5f1120"/>
+              <path d="M164 108 q36 12 72 0" stroke="#7c4a12" stroke-width="2" fill="none" opacity="0.6"/>
+              <!-- bottom pot -->
+              <path d="M146 176 Q200 160 254 176 C272 214 260 250 230 262 H170 C140 250 128 214 146 176 Z" fill="url(#copper)"/>
+              <path d="M138 196 Q116 204 112 224 Q132 224 142 210 Z" fill="url(#copper)"/>
+              <path d="M156 196 q44 14 88 0" stroke="#7c4a12" stroke-width="2" fill="none" opacity="0.55"/>
+              <ellipse cx="200" cy="266" rx="104" ry="10" fill="#170b04" opacity="0.55"/>
+              <!-- glass in front -->
+              <g transform="translate(268 196) scale(0.52)">
+                <path d="M102 136 C96 172 112 192 124 214 C131 227 130 244 127 262 C124 280 124 292 130 300 Q150 310 170 300 C176 292 176 280 173 262 C170 244 169 227 176 214 C188 192 204 172 198 136 Z" fill="#ffffff" fill-opacity="0.12" stroke="#e8cf9a" stroke-width="4"/>
+                <path d="M108 168 C103 196 117 212 127 231 C133 243 132 256 130 269 C127 284 129 293 134 298 Q150 306 166 298 C171 293 173 284 170 269 C168 256 167 243 173 231 C183 212 197 196 192 168 Q150 179 108 168 Z" fill="#c06a16"/>
+                <ellipse cx="150" cy="136" rx="48" ry="8" fill="none" stroke="#eec25e" stroke-width="5"/>
+              </g>
+            </svg>
+            <figcaption><span>The double teapot, always on</span><span class="n">03</span></figcaption>
+          </figure>
+
+          <!-- 4 : Two glasses -->
+          <figure class="tile reveal" style="margin:0;">
+            <svg viewBox="0 0 400 300" role="img" aria-label="Two tulip glasses of tea with steam">
+              <rect width="400" height="300" fill="#4a0e1a"/>
+              <rect width="400" height="300" fill="url(#twoBg)"/>
+              <defs>
+                <radialGradient id="twoBg" cx="0.5" cy="0.2" r="1.1">
+                  <stop offset="0" stop-color="#a92438"/><stop offset="1" stop-color="#3d0a14"/>
+                </radialGradient>
+                <linearGradient id="tea2" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#e08a2e"/><stop offset="1" stop-color="#7e3608"/>
+                </linearGradient>
+              </defs>
+              <path d="M0 252 h400 v48 H0 Z" fill="#2c170b"/>
+              <path d="M0 252 h400" stroke="#c9a227" stroke-width="3"/>
+              <g transform="translate(38 26) scale(0.62)">
+                <g stroke="#f3e3bb" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.65">
+                  <path d="M118 108 C108 84 128 74 118 46"/><path d="M182 108 C172 84 192 74 182 46"/>
+                </g>
+                <ellipse cx="150" cy="320" rx="98" ry="17" fill="#c39a35"/>
+                <path d="M102 136 C96 172 112 192 124 214 C131 227 130 244 127 262 C124 280 124 292 130 300 Q150 310 170 300 C176 292 176 280 173 262 C170 244 169 227 176 214 C188 192 204 172 198 136 Z" fill="#ffffff" fill-opacity="0.1" stroke="#e8cf9a" stroke-width="4"/>
+                <path d="M108 160 C103 190 117 207 127 227 C133 239 132 253 130 267 C127 283 129 293 134 298 Q150 306 166 298 C171 293 173 283 170 267 C168 253 167 239 173 227 C183 207 197 190 192 160 Q150 171 108 160 Z" fill="url(#tea2)"/>
+                <ellipse cx="150" cy="136" rx="48" ry="8" fill="none" stroke="#eec25e" stroke-width="5"/>
+                <path d="M130 228 Q150 238 170 228" fill="none" stroke="#eec25e" stroke-width="3.4"/>
+              </g>
+              <g transform="translate(196 26) scale(0.62)">
+                <g stroke="#f3e3bb" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.65">
+                  <path d="M118 108 C108 84 128 74 118 46"/><path d="M182 108 C172 84 192 74 182 46"/>
+                </g>
+                <ellipse cx="150" cy="320" rx="98" ry="17" fill="#c39a35"/>
+                <path d="M102 136 C96 172 112 192 124 214 C131 227 130 244 127 262 C124 280 124 292 130 300 Q150 310 170 300 C176 292 176 280 173 262 C170 244 169 227 176 214 C188 192 204 172 198 136 Z" fill="#ffffff" fill-opacity="0.1" stroke="#e8cf9a" stroke-width="4"/>
+                <path d="M108 160 C103 190 117 207 127 227 C133 239 132 253 130 267 C127 283 129 293 134 298 Q150 306 166 298 C171 293 173 283 170 267 C168 253 167 239 173 227 C183 207 197 190 192 160 Q150 171 108 160 Z" fill="url(#tea2)"/>
+                <ellipse cx="150" cy="136" rx="48" ry="8" fill="none" stroke="#eec25e" stroke-width="5"/>
+                <path d="M130 228 Q150 238 170 228" fill="none" stroke="#eec25e" stroke-width="3.4"/>
+              </g>
+              <path d="M186 74 a15 15 0 1 0 10 25 a12 12 0 1 1 -10 -25 Z" fill="#eec25e"/>
+            </svg>
+            <figcaption><span>One for you, one for dost</span><span class="n">04</span></figcaption>
+          </figure>
+
+          <!-- 5 : Baklava plate -->
+          <figure class="tile reveal" style="margin:0;">
+            <svg viewBox="0 0 400 300" role="img" aria-label="A brass plate of diamond-cut baklava">
+              <rect width="400" height="300" fill="#2c170b"/>
+              <rect width="400" height="300" fill="url(#bakBg)"/>
+              <defs>
+                <radialGradient id="bakBg" cx="0.5" cy="0.4" r="1">
+                  <stop offset="0" stop-color="#6b3410"/><stop offset="1" stop-color="#241108"/>
+                </radialGradient>
+                <linearGradient id="filo" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#e8a83e"/><stop offset="1" stop-color="#b06f16"/>
+                </linearGradient>
+              </defs>
+              <ellipse cx="200" cy="168" rx="148" ry="86" fill="#c39a35"/>
+              <ellipse cx="200" cy="162" rx="148" ry="86" fill="#e5bc62"/>
+              <ellipse cx="200" cy="160" rx="126" ry="70" fill="#8c1d2f"/>
+              <g>
+                <g transform="translate(200 118)"><path d="M0 -26 L34 0 L0 26 L-34 0 Z" fill="url(#filo)" stroke="#7c4a12" stroke-width="1.6"/><circle r="6" fill="#5d7d1e"/><circle r="2.6" fill="#8fae4a"/></g>
+                <g transform="translate(146 146)"><path d="M0 -26 L34 0 L0 26 L-34 0 Z" fill="url(#filo)" stroke="#7c4a12" stroke-width="1.6"/><circle r="6" fill="#5d7d1e"/><circle r="2.6" fill="#8fae4a"/></g>
+                <g transform="translate(254 146)"><path d="M0 -26 L34 0 L0 26 L-34 0 Z" fill="url(#filo)" stroke="#7c4a12" stroke-width="1.6"/><circle r="6" fill="#5d7d1e"/><circle r="2.6" fill="#8fae4a"/></g>
+                <g transform="translate(200 176)"><path d="M0 -26 L34 0 L0 26 L-34 0 Z" fill="url(#filo)" stroke="#7c4a12" stroke-width="1.6"/><circle r="6" fill="#5d7d1e"/><circle r="2.6" fill="#8fae4a"/></g>
+                <g transform="translate(146 204) scale(0.8)"><path d="M0 -26 L34 0 L0 26 L-34 0 Z" fill="url(#filo)" stroke="#7c4a12" stroke-width="1.6"/><circle r="6" fill="#5d7d1e"/></g>
+                <g transform="translate(254 204) scale(0.8)"><path d="M0 -26 L34 0 L0 26 L-34 0 Z" fill="url(#filo)" stroke="#7c4a12" stroke-width="1.6"/><circle r="6" fill="#5d7d1e"/></g>
+              </g>
+              <g fill="#8fae4a" opacity="0.85">
+                <circle cx="120" cy="96" r="2.4"/><circle cx="282" cy="92" r="2.4"/><circle cx="200" cy="238" r="2.4"/><circle cx="98" cy="176" r="2"/><circle cx="306" cy="180" r="2"/>
+              </g>
+            </svg>
+            <figcaption><span>Baklava, cut in diamonds</span><span class="n">05</span></figcaption>
+          </figure>
+
+          <!-- 6 : Ottoman arch -->
+          <figure class="tile reveal" style="margin:0;">
+            <svg viewBox="0 0 400 300" role="img" aria-label="An Ottoman arch window with geometric lattice">
+              <rect width="400" height="300" fill="#170b04"/>
+              <defs>
+                <linearGradient id="archSky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#7c1626"/><stop offset="1" stop-color="#e08a2e"/>
+                </linearGradient>
+              </defs>
+              <rect x="96" y="26" width="208" height="274" fill="#3a1f0e"/>
+              <path d="M116 300 V148 a84 108 0 0 1 168 0 V300 Z" fill="url(#archSky)"/>
+              <path d="M116 300 V148 a84 108 0 0 1 168 0 V300" fill="none" stroke="#eec25e" stroke-width="4"/>
+              <!-- lattice -->
+              <g stroke="#3d0a14" stroke-width="3" opacity="0.55">
+                <path d="M116 190 H284 M116 236 H284 M158 84 V300 M200 46 V300 M242 84 V300"/>
+                <path d="M116 236 L284 120 M116 120 L284 236 M158 300 L284 176 M116 176 L242 300"/>
+              </g>
+              <!-- view through arch -->
+              <path d="M116 268 a30 24 0 0 1 60 0 Z" fill="#2c170b"/>
+              <rect x="238" y="206" width="8" height="62" fill="#2c170b"/>
+              <path d="M242 190 l5 16 h-10 Z" fill="#2c170b"/>
+              <circle cx="146" cy="96" r="13" fill="#f3d98b"/>
+              <path d="M146 82 a13 13 0 1 0 8 24 a10.4 10.4 0 1 1 -8 -24 Z" fill="#e08a2e"/>
+              <rect x="96" y="26" width="208" height="274" fill="none" stroke="#c9a227" stroke-width="2" opacity="0.6"/>
+              <!-- hanging lamp in arch -->
+              <line x1="200" y1="40" x2="200" y2="96" stroke="#eec25e" stroke-width="2"/>
+              <path d="M186 118 Q200 102 214 118 L210 142 Q200 150 190 142 Z" fill="#a92438" stroke="#eec25e" stroke-width="1.8"/>
+              <circle cx="200" cy="124" r="6" fill="#ffd977"/>
+            </svg>
+            <figcaption><span>The arch by the window seat</span><span class="n">06</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section class="voices-band lattice" id="voices" style="padding-top:70px;">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="over">word on the street</p>
+          <h2>Delhi Keeps Coming Back</h2>
+          <p>Students, aunties, office teams, first dates — the tulip glasses have seen them all.</p>
+        </div>
+
+        <div class="quotes">
+          <article class="quote reveal">
+            <p>I have had kahwa in Srinagar and this one honestly stands right next to it. The saffron is real, you can taste it. Now my whole office orders the saffron tea for evening breaks.</p>
+            <div class="who">
+              <div class="avatar">AV</div>
+              <div>
+                <div class="name">Ananya Verma</div>
+                <div class="meta">Connaught Place · <span class="stars">★★★★★</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="quote reveal">
+            <p>The Turkish coffee is the real deal — thick, strong, cooked in the copper pot right in front of you. And the pistachio baklava? I took two boxes home and they finished the same night.</p>
+            <div class="who">
+              <div class="avatar">RM</div>
+              <div>
+                <div class="name">Rohit Malhotra</div>
+                <div class="meta">Karol Bagh · <span class="stars">★★★★★</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="quote reveal">
+            <p>Such a peaceful place — low lamps, soft music, and the staff keeps refilling your çay without you even asking. It has become my adda with friends every Sunday evening.</p>
+            <div class="who">
+              <div class="avatar">SS</div>
+              <div>
+                <div class="name">Sana Sheikh</div>
+                <div class="meta">Hauz Khas · <span class="stars">★★★★★</span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== VISIT ===================== -->
+    <section id="visit">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="over">find us, call us</p>
+          <h2>Visit Us</h2>
+          <p>Walk in for a glass, or book the corner table for your group on WhatsApp — we will keep the çaydanlık warm.</p>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-card reveal">
+            <h3>Tea House Details</h3>
+            <div class="vrow">
+              <span class="k">Address</span>
+              <span class="v">Turkish Tea Point, Delhi, DL, IN<small>Look for the crimson door with the gold crescent.</small></span>
+            </div>
+            <div class="vrow">
+              <span class="k">Hours</span>
+              <span class="v">Monday – Sunday · 11:00 AM – 11:00 PM<small>Kitchen closes 10:30 PM · Tea served till close</small></span>
+            </div>
+            <div class="vrow">
+              <span class="k">Good For</span>
+              <span class="v">Evening adda, family outings, quiet work hours<small>Group table for 8 on request</small></span>
+            </div>
+            <div class="vrow">
+              <span class="k">Takeaway</span>
+              <span class="v">Baklava &amp; Turkish delight boxes packed to go<small>Call ahead and skip the wait</small></span>
+            </div>
+          </div>
+
+          <div class="visit-card reveal" style="display:flex; flex-direction:column; justify-content:center;">
+            <h3 style="text-align:center;">Call or Chat — We Reply Fast</h3>
+            <a class="call-big" href="tel:+919310679518" aria-label="Call Turkish Tea Point">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8 c1.4 2.8 3.8 5.1 6.6 6.6 l2.2 -2.2 c.3 -.3.7 -.4 1 -.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1 V20 c0 .6 -.4 1 -1 1 C10.6 21 3 13.4 3 4 c0 -.6.4 -1 1 -1 h3.5 c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7 -.2 1 l-2.3 2.2 Z"/></svg>
+              +91 93106 79518
+            </a>
+            <a class="wa-big" href="https://wa.me/919310679518" target="_blank" rel="noopener" aria-label="Chat with Turkish Tea Point on WhatsApp">
+              <svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 a10 10 0 0 0 -8.6 15.1 L2 22 l5.1 -1.3 A10 10 0 1 0 12 2 Z m0 18.2 c-1.6 0-3.1 -.4-4.4 -1.2 l-.3 -.2 -3 .8 .8 -2.9 -.2 -.3 A8.2 8.2 0 1 1 12 20.2 Z m4.6 -6.1 c-.3 -.1 -1.5 -.7 -1.7 -.8 -.2 -.1 -.5 -.1 -.6.1 l-.8 1 c-.1.2 -.3.2 -.6.1 a6.7 6.7 0 0 1 -3.3 -2.9 c-.3 -.4 0 -.5.2 -.8 l.5 -.6 c.1 -.2.1 -.4 0 -.5 l-.8 -1.9 c-.2 -.5 -.4 -.4 -.6 -.4 h-.5 c-.2 0 -.5.1 -.7.3 -.2.3 -.9.9 -.9 2.2 s.9 2.5 1.1 2.7 c.1.2 1.9 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6 -.1 1.5 -.6 1.8 -1.2.2 -.6.2 -1.1.1 -1.2 -.1 -.1 -.2 -.2 -.5 -.3 Z"/></svg>
+              Chat on WhatsApp
+            </a>
+            <p class="visit-note">Table bookings, bulk baklava orders and birthday addas — one message is all it takes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"><span class="star">✦ ✦ ✦</span></div>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+      <div class="fname">☾ TURKISH TEA POINT</div>
+      <p style="margin:8px 0 0; font-family:'Cormorant Garamond',serif; font-style:italic; font-size:1.1rem;">Afiyet olsun — may it do you good.</p>
+      <nav class="flinks" aria-label="Footer">
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#voices">Reviews</a>
+        <a href="#visit">Visit Us</a>
+        <a href="tel:+919310679518">Call</a>
+      </nav>
+      <div>
+        <span class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</span>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var els = document.querySelectorAll(".reveal");
+        function showAll() { els.forEach(function (e) { e.classList.add("in"); }); }
+        if (!("IntersectionObserver" in window)) { showAll(); return; }
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+          });
+        }, { threshold: 0.05, rootMargin: "0px 0px -30px 0px" });
+        els.forEach(function (e) { io.observe(e); });
+        /* Safety net: never leave content hidden. */
+        window.addEventListener("load", function () { setTimeout(showAll, 1600); });
+        setTimeout(showAll, 3500);
+      })();
+    </script>
+  </body>
+</html>

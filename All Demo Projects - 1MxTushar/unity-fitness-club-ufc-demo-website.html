@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Unity Fitness Club UFC — Gym in Noida</title>
+    <meta name="description" content="Unity Fitness Club UFC — strength, cardio, functional training and personal coaching in Dharam Vihar, Noida. Open Mon–Sat, 5:00 AM – 10:00 PM." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f4f2ee;
+        --surface: #ffffff;
+        --surface-2: #eceae4;
+        --ink: #17181a;
+        --ink-soft: #4c4f55;
+        --line: #dcd8d0;
+        --accent: #d92b1f;
+        --accent-dark: #b01f14;
+        --accent-ink: #ffffff;
+        --dark-band: #141518;
+        --dark-band-ink: #f2f1ec;
+        --dark-band-soft: #b9bcc2;
+        --wa: #1fae55;
+        --wa-dark: #178a43;
+        --shadow: 0 10px 30px rgba(23, 24, 26, 0.10);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #101113;
+          --surface: #1a1b1e;
+          --surface-2: #222328;
+          --ink: #f2f1ec;
+          --ink-soft: #b9bcc2;
+          --line: #2e3036;
+          --accent: #f0402f;
+          --accent-dark: #d92b1f;
+          --dark-band: #0a0a0b;
+          --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      html, body { overflow-x: hidden; overflow-x: clip; max-width: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 17px;
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+      }
+      img, svg { max-width: 100%; }
+      a { color: inherit; }
+      .wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+
+      /* ---------- Top bar ---------- */
+      .topbar {
+        position: sticky; top: 0; z-index: 50;
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .topbar-inner {
+        display: flex; align-items: center; justify-content: space-between;
+        gap: 1rem; padding: 0.7rem 0;
+      }
+      .brand { display: flex; align-items: center; gap: 0.65rem; text-decoration: none; }
+      .brand-mark {
+        width: 42px; height: 42px; flex: none;
+        background: var(--accent); color: #fff;
+        display: grid; place-items: center;
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700;
+        font-size: 1.05rem; letter-spacing: 0.04em;
+        clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%);
+      }
+      .brand-text { line-height: 1.05; }
+      .brand-text strong {
+        display: block; font-family: "Barlow Condensed", sans-serif;
+        font-size: 1.25rem; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase;
+      }
+      .brand-text span { font-size: 0.78rem; color: var(--ink-soft); letter-spacing: 0.08em; text-transform: uppercase; }
+      .top-actions { display: flex; gap: 0.55rem; flex: none; }
+      .btn {
+        display: inline-flex; align-items: center; gap: 0.5rem;
+        font-weight: 600; font-size: 0.98rem; text-decoration: none;
+        padding: 0.65rem 1.15rem; border: 2px solid transparent;
+        clip-path: polygon(0 0, 100% 0, 100% calc(100% - 9px), calc(100% - 9px) 100%, 0 100%);
+        transition: background 0.15s ease, transform 0.15s ease;
+      }
+      .btn:active { transform: translateY(1px); }
+      .btn svg { width: 18px; height: 18px; flex: none; }
+      .btn-call { background: var(--ink); color: var(--bg); }
+      .btn-call:hover { background: var(--accent); color: #fff; }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { background: var(--wa-dark); }
+      .btn-accent { background: var(--accent); color: #fff; }
+      .btn-accent:hover { background: var(--accent-dark); }
+      .btn-ghost { border-color: var(--line); color: var(--ink); background: transparent; }
+      .btn-ghost:hover { border-color: var(--ink); }
+      .btn .btn-label-short { display: none; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background: var(--dark-band); color: var(--dark-band-ink);
+        position: relative; overflow: hidden;
+      }
+      .hero::after {
+        content: "UFC";
+        position: absolute; right: -0.12em; bottom: -0.32em;
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700;
+        font-size: clamp(11rem, 34vw, 26rem); line-height: 1;
+        color: transparent; -webkit-text-stroke: 2px rgba(255, 255, 255, 0.07);
+        pointer-events: none; user-select: none;
+      }
+      .hero-inner { position: relative; z-index: 1; padding: clamp(3rem, 8vw, 5.5rem) 0 clamp(2.6rem, 6vw, 4rem); }
+      .hero-tag {
+        display: inline-flex; align-items: center; gap: 0.5rem;
+        font-size: 0.82rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+        color: var(--dark-band-ink); border: 1px solid rgba(255,255,255,0.28);
+        padding: 0.35rem 0.8rem; margin-bottom: 1.4rem;
+      }
+      .hero-tag .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+      .hero h1 {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700;
+        font-size: clamp(3rem, 9.5vw, 6.2rem); line-height: 0.95;
+        text-transform: uppercase; letter-spacing: 0.01em; margin: 0 0 1.1rem;
+        max-width: 12ch;
+      }
+      .hero h1 .hl { color: var(--accent); }
+      .hero p.lede {
+        font-size: clamp(1.05rem, 2.4vw, 1.3rem); color: var(--dark-band-soft);
+        max-width: 56ch; margin: 0 0 2rem;
+      }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-bottom: 2.6rem; }
+      .hero .btn-ghost { border-color: rgba(255,255,255,0.35); color: var(--dark-band-ink); }
+      .hero .btn-ghost:hover { border-color: #fff; }
+      .hero-stats {
+        display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+        background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.14);
+        max-width: 720px;
+      }
+      .hero-stat { background: var(--dark-band); padding: 1rem 1.1rem; }
+      .hero-stat strong {
+        display: block; font-family: "Barlow Condensed", sans-serif;
+        font-size: 1.7rem; font-weight: 700; line-height: 1.05;
+      }
+      .hero-stat span { font-size: 0.85rem; color: var(--dark-band-soft); }
+
+      /* ---------- Sections ---------- */
+      section { padding: clamp(3rem, 7vw, 4.8rem) 0; }
+      .sec-head { max-width: 640px; margin-bottom: 2.2rem; }
+      .sec-head h2 {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700;
+        font-size: clamp(2.1rem, 5.5vw, 3.1rem); line-height: 1;
+        text-transform: uppercase; margin: 0 0 0.6rem;
+      }
+      .sec-head h2 .hl { color: var(--accent); }
+      .sec-head p { color: var(--ink-soft); margin: 0; font-size: 1.05rem; }
+
+      /* Programs */
+      .programs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+      .program {
+        background: var(--surface); border: 1px solid var(--line);
+        padding: 1.6rem 1.5rem 1.5rem; box-shadow: var(--shadow);
+        border-top: 4px solid var(--accent);
+      }
+      .program .icon {
+        width: 52px; height: 52px; display: grid; place-items: center;
+        background: var(--surface-2); color: var(--accent); margin-bottom: 1rem;
+      }
+      .program .icon svg { width: 30px; height: 30px; }
+      .program h3 {
+        font-family: "Barlow Condensed", sans-serif; font-size: 1.45rem; font-weight: 700;
+        text-transform: uppercase; letter-spacing: 0.02em; margin: 0 0 0.45rem;
+      }
+      .program p { color: var(--ink-soft); margin: 0; font-size: 0.98rem; }
+
+      /* Why strip */
+      .why { background: var(--surface-2); }
+      .why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.6rem; }
+      .why-item strong {
+        display: block; font-family: "Barlow Condensed", sans-serif;
+        font-size: 1.3rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.3rem;
+      }
+      .why-item p { color: var(--ink-soft); margin: 0; font-size: 0.97rem; }
+      .why-item .num {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700;
+        color: var(--accent); font-size: 1rem; letter-spacing: 0.1em; display: block; margin-bottom: 0.35rem;
+      }
+
+      /* Gallery */
+      .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+      .tile {
+        position: relative; aspect-ratio: 4 / 3; overflow: hidden;
+        background: var(--dark-band); border: 1px solid var(--line);
+      }
+      .tile svg.art { position: absolute; inset: 0; width: 100%; height: 100%; }
+      .tile figcaption {
+        position: absolute; left: 0; right: 0; bottom: 0; z-index: 2;
+        padding: 1.6rem 1rem 0.8rem;
+        background: linear-gradient(to top, rgba(8,8,10,0.88), rgba(8,8,10,0));
+        color: #fff; font-family: "Barlow Condensed", sans-serif;
+        font-size: 1.15rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
+      }
+
+      /* Testimonials */
+      .testis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+      .testi {
+        background: var(--surface); border: 1px solid var(--line);
+        padding: 1.7rem 1.6rem; box-shadow: var(--shadow); margin: 0;
+        display: flex; flex-direction: column; gap: 1rem;
+      }
+      .testi .stars { color: var(--accent); letter-spacing: 0.2em; font-size: 1rem; }
+      .testi blockquote { margin: 0; font-size: 1.05rem; }
+      .testi figcaption { margin-top: auto; color: var(--ink-soft); font-size: 0.92rem; }
+      .testi figcaption strong { color: var(--ink); display: block; font-size: 1rem; }
+
+      /* Visit */
+      .visit { background: var(--dark-band); color: var(--dark-band-ink); }
+      .visit .sec-head p { color: var(--dark-band-soft); }
+      .visit-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 2.4rem; align-items: start; }
+      .visit-block h3 {
+        font-family: "Barlow Condensed", sans-serif; font-size: 1.35rem; font-weight: 700;
+        text-transform: uppercase; letter-spacing: 0.03em; margin: 0 0 0.7rem; color: #fff;
+      }
+      .visit-block p { color: var(--dark-band-soft); margin: 0 0 1rem; }
+      .visit-block address { font-style: normal; font-size: 1.12rem; line-height: 1.5; color: var(--dark-band-ink); margin-bottom: 1.2rem; }
+      .phone-big {
+        display: inline-block; font-family: "Barlow Condensed", sans-serif;
+        font-size: 2rem; font-weight: 700; letter-spacing: 0.03em;
+        color: #fff; text-decoration: none; margin-bottom: 1.3rem;
+      }
+      .phone-big:hover { color: var(--accent); }
+      .visit-ctas { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+      .hours-table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+      .hours-table th, .hours-table td {
+        text-align: left; padding: 0.62rem 0.4rem;
+        border-bottom: 1px solid rgba(255,255,255,0.14);
+      }
+      .hours-table th { font-weight: 600; color: var(--dark-band-ink); }
+      .hours-table td { color: var(--dark-band-soft); text-align: right; font-variant-numeric: tabular-nums; }
+      .hours-table tr.today th, .hours-table tr.today td { color: var(--accent); font-weight: 700; }
+      .hours-note { font-size: 0.9rem; color: var(--dark-band-soft); margin-top: 0.9rem; }
+
+      /* Footer */
+      footer { border-top: 1px solid var(--line); padding: 1.8rem 0 2.2rem; }
+      .footer-inner { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; }
+      .footer-inner p { margin: 0; color: var(--ink-soft); font-size: 0.95rem; }
+      .badge {
+        font-weight: 600; font-size: 0.92rem; color: var(--ink);
+        border: 1px solid var(--line); padding: 0.5rem 0.9rem; background: var(--surface);
+      }
+
+      @media (max-width: 900px) {
+        .programs, .gallery, .testis { grid-template-columns: repeat(2, 1fr); }
+        .why-grid { grid-template-columns: repeat(2, 1fr); }
+        .visit-grid { grid-template-columns: 1fr; gap: 2rem; }
+      }
+      @media (max-width: 560px) {
+        body { font-size: 16px; }
+        .programs, .gallery, .testis { grid-template-columns: 1fr; }
+        .hero-stats { grid-template-columns: 1fr 1fr; }
+        .hero-stat:last-child { grid-column: 1 / -1; }
+        .btn .btn-label-full { display: none; }
+        .btn .btn-label-short { display: inline; }
+        .topbar-inner { flex-wrap: wrap; row-gap: 0.5rem; }
+        .top-actions { flex: 1 1 auto; }
+        .top-actions .btn { padding: 0.55rem 0.8rem; font-size: 0.92rem; flex: 1; justify-content: center; }
+        .brand-mark { width: 36px; height: 36px; font-size: 0.95rem; }
+        .brand-text strong { font-size: 1.08rem; }
+        .brand-text span { display: none; }
+        .phone-big { font-size: 1.7rem; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .btn { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <a class="brand" href="#top" aria-label="Unity Fitness Club UFC — home">
+          <span class="brand-mark">UFC</span>
+          <span class="brand-text">
+            <strong>Unity Fitness Club</strong>
+            <span>Dharam Vihar · Noida</span>
+          </span>
+        </a>
+        <div class="top-actions">
+          <a class="btn btn-call" href="tel:+919716075886">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span class="btn-label-full">+91 97160 75886</span>
+            <span class="btn-label-short">Call</span>
+          </a>
+          <a class="btn btn-wa" href="https://wa.me/919716075886" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <div class="hero">
+        <div class="wrap hero-inner">
+          <span class="hero-tag"><span class="dot"></span> Now enrolling · Dharam Vihar, Noida</span>
+          <h1>Stronger <span class="hl">together,</span> every single rep.</h1>
+          <p class="lede">Unity Fitness Club UFC is your neighbourhood strength and fitness floor in Noida — proper equipment, coaches who actually coach, and a community that shows up for each other. Drop in for a tour of the floor.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-accent" href="https://wa.me/919716075886" target="_blank" rel="noopener">Ask about joining</a>
+            <a class="btn btn-ghost" href="#programs">Explore programs</a>
+            <a class="btn btn-ghost" href="#visit">Visit us</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><strong>5 AM – 10 PM</strong><span>Open Monday to Saturday</span></div>
+            <div class="hero-stat"><strong>6+</strong><span>Training programs under one roof</span></div>
+            <div class="hero-stat"><strong>1-on-1</strong><span>Personal coaching available</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Programs -->
+      <section id="programs">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Train your <span class="hl">way</span></h2>
+            <p>Whatever your goal — building muscle, losing fat, getting athletic, or just moving better — there is a program on the floor for you.</p>
+          </div>
+          <div class="programs">
+            <article class="program">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/></svg></div>
+              <h3>Strength Training</h3>
+              <p>Free weights, racks and plate-loaded machines with progressive programs for beginners through advanced lifters.</p>
+            </article>
+            <article class="program">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.57 12 20l-7.5-7.43A5 5 0 1 1 12 6.01a5 5 0 1 1 7.5 6.56z"/></svg></div>
+              <h3>Cardio &amp; Conditioning</h3>
+              <p>Treadmills, cycles and cross-trainers plus conditioning circuits that build stamina and support fat loss.</p>
+            </article>
+            <article class="program">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></div>
+              <h3>Functional Training</h3>
+              <p>Kettlebells, battle ropes, boxes and mobility work — training that carries over to real life and sport.</p>
+            </article>
+            <article class="program">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></div>
+              <h3>Personal Training</h3>
+              <p>A dedicated coach, a plan built around your body and schedule, and honest tracking of every milestone.</p>
+            </article>
+            <article class="program">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+              <h3>Group Sessions</h3>
+              <p>High-energy group workouts where the batch pushes each other — ideal if you train better with company.</p>
+            </article>
+            <article class="program">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20a8 8 0 1 1 8-8"/><path d="M12 12l5-5"/><circle cx="12" cy="12" r="1.5"/></svg></div>
+              <h3>Weight Management</h3>
+              <p>Structured training paired with practical nutrition guidance to lose, gain or maintain weight sustainably.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why UFC -->
+      <section class="why">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Why members <span class="hl">stay</span></h2>
+          </div>
+          <div class="why-grid">
+            <div class="why-item">
+              <span class="num">01</span>
+              <strong>Coaches on the floor</strong>
+              <p>Form checks and program tweaks are part of the membership, not an upsell.</p>
+            </div>
+            <div class="why-item">
+              <span class="num">02</span>
+              <strong>Long, practical hours</strong>
+              <p>5:00 AM to 10:00 PM, Monday to Saturday — before office or after, the floor is open.</p>
+            </div>
+            <div class="why-item">
+              <span class="num">03</span>
+              <strong>Right in the neighbourhood</strong>
+              <p>Located at Dharam Vihar Chowk, Noida — close enough that skipping a day feels harder than going.</p>
+            </div>
+            <div class="why-item">
+              <span class="num">04</span>
+              <strong>Plans for every budget</strong>
+              <p>Flexible membership options are available at the gym — call or WhatsApp us for current plans.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section id="gallery">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Inside the <span class="hl">club</span></h2>
+            <p>A look at the training floor — drop by in person to see it for real.</p>
+          </div>
+          <div class="gallery">
+            <figure class="tile" style="margin:0">
+              <svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="400" height="300" fill="#1b1c20"/>
+                <rect y="230" width="400" height="70" fill="#26272c"/>
+                <g stroke="#f0402f" stroke-width="10" stroke-linecap="round"><line x1="60" y1="180" x2="340" y2="180"/></g>
+                <g fill="#3a3b42"><rect x="70" y="120" width="16" height="120" rx="4"/><rect x="102" y="135" width="12" height="90" rx="4"/><rect x="286" y="135" width="12" height="90" rx="4"/><rect x="314" y="120" width="16" height="120" rx="4"/></g>
+                <g fill="#54555e"><rect x="52" y="105" width="10" height="150" rx="4"/><rect x="338" y="105" width="10" height="150" rx="4"/></g>
+                <rect x="150" y="196" width="100" height="14" rx="4" fill="#3a3b42"/>
+                <rect x="160" y="210" width="10" height="34" fill="#3a3b42"/><rect x="230" y="210" width="10" height="34" fill="#3a3b42"/>
+              </svg>
+              <figcaption>Free Weights Zone</figcaption>
+            </figure>
+            <figure class="tile" style="margin:0">
+              <svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="400" height="300" fill="#201a17"/>
+                <rect y="230" width="400" height="70" fill="#2c241f"/>
+                <g fill="none" stroke="#f0402f" stroke-width="9" stroke-linecap="round"><path d="M40 90 q30 60 0 120"/><path d="M95 90 q30 60 0 120"/></g>
+                <g fill="none" stroke="#e8e4dc" stroke-width="9" stroke-linecap="round"><path d="M305 90 q-30 60 0 120"/><path d="M360 90 q-30 60 0 120"/></g>
+                <circle cx="200" cy="95" r="26" fill="#3a3b42"/>
+                <path d="M200 121 v55 M200 140 l-38 22 M200 140 l38 22 M200 176 l-30 55 M200 176 l30 55" stroke="#3a3b42" stroke-width="11" stroke-linecap="round" fill="none"/>
+                <rect x="150" y="60" width="100" height="10" rx="5" fill="#f0402f"/>
+              </svg>
+              <figcaption>Battle Ropes &amp; Functional</figcaption>
+            </figure>
+            <figure class="tile" style="margin:0">
+              <svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="400" height="300" fill="#171d21"/>
+                <rect y="230" width="400" height="70" fill="#212a2f"/>
+                <g><rect x="60" y="200" width="280" height="16" rx="8" fill="#3a3b42"/><rect x="88" y="120" width="12" height="86" fill="#54555e"/><rect x="300" y="120" width="12" height="86" fill="#54555e"/><rect x="70" y="104" width="260" height="18" rx="9" fill="#f0402f"/><circle cx="200" cy="86" r="15" fill="#e8e4dc"/></g>
+                <g fill="#3a3b42"><rect x="118" y="150" width="164" height="10" rx="5"/></g>
+                <path d="M140 150 q60 -28 120 0" stroke="#54555e" stroke-width="8" fill="none"/>
+              </svg>
+              <figcaption>Cardio Deck</figcaption>
+            </figure>
+            <figure class="tile" style="margin:0">
+              <svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="400" height="300" fill="#1c1a22"/>
+                <rect y="230" width="400" height="70" fill="#282631"/>
+                <g fill="#f0402f"><path d="M110 240 v-70 a14 14 0 0 1 28 0 v70 z"/><circle cx="124" cy="150" r="16"/></g>
+                <g fill="#e8e4dc"><path d="M182 240 v-70 a14 14 0 0 1 28 0 v70 z"/><circle cx="196" cy="150" r="16"/></g>
+                <g fill="#54555e"><path d="M254 240 v-70 a14 14 0 0 1 28 0 v70 z"/><circle cx="268" cy="150" r="16"/></g>
+                <text x="200" y="90" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="34" font-weight="700" fill="#3f3d4a" letter-spacing="4">KETTLEBELLS</text>
+              </svg>
+              <figcaption>Kettlebell Corner</figcaption>
+            </figure>
+            <figure class="tile" style="margin:0">
+              <svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="400" height="300" fill="#191d1a"/>
+                <rect y="230" width="400" height="70" fill="#242824"/>
+                <rect x="70" y="60" width="260" height="180" rx="8" fill="none" stroke="#54555e" stroke-width="10"/>
+                <line x1="200" y1="60" x2="200" y2="240" stroke="#54555e" stroke-width="6"/>
+                <line x1="70" y1="150" x2="330" y2="150" stroke="#54555e" stroke-width="6"/>
+                <circle cx="135" cy="105" r="17" fill="#f0402f"/>
+                <circle cx="265" cy="195" r="17" fill="#e8e4dc"/>
+                <path d="M90 220 l60 -35 M250 85 l60 35" stroke="#3a3b42" stroke-width="9" stroke-linecap="round"/>
+              </svg>
+              <figcaption>Strength &amp; Machines</figcaption>
+            </figure>
+            <figure class="tile" style="margin:0">
+              <svg class="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="400" height="300" fill="#211815"/>
+                <rect y="230" width="400" height="70" fill="#2e2320"/>
+                <g stroke-linecap="round" fill="none">
+                  <path d="M70 240 v-90" stroke="#54555e" stroke-width="10"/>
+                  <path d="M330 240 v-90" stroke="#54555e" stroke-width="10"/>
+                  <path d="M70 150 h260" stroke="#f0402f" stroke-width="10"/>
+                  <path d="M130 150 v45 M200 150 v60 M270 150 v45" stroke="#e8e4dc" stroke-width="7"/>
+                </g>
+                <circle cx="130" cy="205" r="11" fill="#e8e4dc"/><circle cx="200" cy="220" r="11" fill="#e8e4dc"/><circle cx="270" cy="205" r="11" fill="#e8e4dc"/>
+                <text x="200" y="95" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="34" font-weight="700" fill="#453731" letter-spacing="4">GROUP SESSIONS</text>
+              </svg>
+              <figcaption>Group Training Rig</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section id="testimonials" style="padding-top:0">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Members <span class="hl">talk</span></h2>
+            <p>Sample member stories — the kind of experience the floor at UFC is built around.</p>
+          </div>
+          <div class="testis">
+            <figure class="testi">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>"Joined for weight loss and stayed for the people. The trainers check in on my progress every week, and my stamina is on another level now."</blockquote>
+              <figcaption><strong>Rohit S.</strong>Member · Weight Management</figcaption>
+            </figure>
+            <figure class="testi">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>"The 5 AM batch is the best part of my day. Equipment is well maintained, the floor never feels overcrowded, and the coaches correct your form without making it awkward."</blockquote>
+              <figcaption><strong>Priya K.</strong>Member · Strength Training</figcaption>
+            </figure>
+            <figure class="testi">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>"I took personal training for a wedding deadline. Proper plan, proper diet guidance, zero gimmicks. Best decision — I actually look forward to workouts now."</blockquote>
+              <figcaption><strong>Aman D.</strong>Member · Personal Training</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visit -->
+      <section class="visit" id="visit">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Visit <span class="hl">us</span></h2>
+            <p>Drop in for a tour of the floor, or reach out — we reply fast on WhatsApp.</p>
+          </div>
+          <div class="visit-grid">
+            <div class="visit-block">
+              <h3>Find us</h3>
+              <address>
+                Unity Fitness Club UFC<br />
+                Dharam Vihar, F-155, Chowk,<br />
+                near Raj Builder, Noida
+              </address>
+              <h3>Call the club</h3>
+              <a class="phone-big" href="tel:+919716075886">+91 97160 75886</a>
+              <div class="visit-ctas">
+                <a class="btn btn-wa" href="https://wa.me/919716075886" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                  Chat on WhatsApp
+                </a>
+                <a class="btn btn-accent" href="tel:+919716075886">Call now</a>
+                <a class="btn btn-ghost" style="border-color:rgba(255,255,255,0.35);color:#f2f1ec" href="https://www.google.com/maps/search/?api=1&amp;query=Unity+Fitness+Club+UFC+Dharam+Vihar+F-155+Chowk+Noida" target="_blank" rel="noopener">Get directions</a>
+              </div>
+            </div>
+            <div class="visit-block">
+              <h3>Opening hours</h3>
+              <table class="hours-table">
+                <tbody id="hours-body">
+                  <tr data-day="1"><th scope="row">Monday</th><td>5:00 AM – 10:00 PM</td></tr>
+                  <tr data-day="2"><th scope="row">Tuesday</th><td>5:00 AM – 10:00 PM</td></tr>
+                  <tr data-day="3"><th scope="row">Wednesday</th><td>5:00 AM – 10:00 PM</td></tr>
+                  <tr data-day="4"><th scope="row">Thursday</th><td>5:00 AM – 10:00 PM</td></tr>
+                  <tr data-day="5"><th scope="row">Friday</th><td>5:00 AM – 10:00 PM</td></tr>
+                  <tr data-day="6"><th scope="row">Saturday</th><td>5:00 AM – 10:00 PM</td></tr>
+                  <tr data-day="0"><th scope="row">Sunday</th><td>Hours not listed</td></tr>
+                </tbody>
+              </table>
+              <p class="hours-note">Sunday timings aren't listed — message us on WhatsApp to confirm before you visit.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap footer-inner">
+        <p>Unity Fitness Club UFC · Dharam Vihar, F-155, Chowk, near Raj Builder, Noida · <a href="tel:+919716075886">+91 97160 75886</a></p>
+        <span class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</span>
+      </div>
+    </footer>
+
+    <script>
+      // Highlight today's row in the hours table.
+      (function () {
+        var today = new Date().getDay();
+        var row = document.querySelector('#hours-body tr[data-day="' + today + '"]');
+        if (row) {
+          row.classList.add('today');
+          var th = row.querySelector('th');
+          if (th) th.textContent += ' · Today';
+        }
+      })();
+    </script>
+  </body>
+</html>

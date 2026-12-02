@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>The Sun-Moon Cafe &amp; Restaurant — B1/35, Noida</title>
+    <meta name="description" content="The Sun-Moon Cafe & Restaurant, B1/35 Noida — coffee, all-day kitchen and bakes from sunrise to moonlight." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f6efe3;
+        --bg-alt: #efe3cf;
+        --surface: #fffaf0;
+        --ink: #2c1c10;
+        --ink-soft: #57432f;
+        --muted: #7d6750;
+        --line: #ddd0ba;
+        --coffee: #6f4423;
+        --terra: #b4501e;
+        --terra-deep: #93390f;
+        --gold: #d99a3d;
+        --cream-on-dark: #f6ead6;
+        --espresso: #241609;
+        --espresso-2: #33200f;
+        --wa: #1faa53;
+        --wa-deep: #157a3b;
+        --shadow: 0 18px 40px -18px rgba(60, 35, 10, .35);
+        --radius: 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #191008;
+          --bg-alt: #21150a;
+          --surface: #261a0e;
+          --ink: #f3e6d0;
+          --ink-soft: #dcc7a8;
+          --muted: #b09a7c;
+          --line: #43321d;
+          --coffee: #d99a5b;
+          --terra: #e07a3e;
+          --terra-deep: #f08a4e;
+          --gold: #e8b45e;
+          --shadow: 0 18px 40px -18px rgba(0, 0, 0, .7);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      html, body { overflow-x: clip; max-width: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Karla", system-ui, sans-serif;
+        font-size: 17px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3, .serif { font-family: "Playfair Display", Georgia, serif; }
+      img, svg { max-width: 100%; }
+      a { color: var(--terra); }
+      .wrap { width: min(1140px, 100% - 2.5rem); margin-inline: auto; }
+
+      /* ---------- Nav ---------- */
+      .nav {
+        position: sticky; top: 0; z-index: 50;
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav-inner { display: flex; align-items: center; gap: 1rem; padding: .65rem 0; }
+      .brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--ink); margin-right: auto; }
+      .brand svg { flex: none; }
+      .brand-name { font-family: "Playfair Display", serif; font-weight: 800; font-size: 1.12rem; line-height: 1.1; }
+      .brand-name small { display: block; font-family: "Karla", sans-serif; font-weight: 600; font-size: .62rem; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
+      .nav-links { display: flex; gap: 1.4rem; align-items: center; }
+      .nav-links a { color: var(--ink-soft); text-decoration: none; font-weight: 600; font-size: .95rem; }
+      .nav-links a:hover { color: var(--terra); }
+      .nav-call {
+        display: inline-flex; align-items: center; gap: .45rem;
+        background: var(--terra); color: #fff !important; padding: .5rem 1rem; border-radius: 999px;
+      }
+      .nav-call:hover { background: var(--terra-deep); }
+      .nav-toggle { display: none; background: none; border: 1px solid var(--line); border-radius: 10px; padding: .45rem .6rem; cursor: pointer; color: var(--ink); }
+      @media (max-width: 760px) {
+        .nav-toggle { display: inline-flex; }
+        .nav-links {
+          display: none; position: absolute; left: 0; right: 0; top: 100%;
+          flex-direction: column; align-items: stretch; gap: 0;
+          background: var(--surface); border-bottom: 1px solid var(--line); padding: .5rem 1.25rem 1rem;
+        }
+        .nav-links.open { display: flex; }
+        .nav-links a { padding: .55rem 0; }
+        .nav-call { justify-content: center; margin-top: .4rem; }
+      }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background:
+          radial-gradient(640px 340px at 85% -60px, color-mix(in srgb, var(--gold) 32%, transparent), transparent 70%),
+          radial-gradient(520px 300px at -80px 110%, color-mix(in srgb, var(--terra) 20%, transparent), transparent 70%),
+          var(--bg);
+        padding: 3.6rem 0 4.2rem;
+        border-bottom: 1px solid var(--line);
+      }
+      .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 3rem; align-items: center; }
+      @media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; gap: 2.2rem; } }
+      .hero-eyebrow {
+        display: inline-flex; align-items: center; gap: .5rem;
+        font-size: .78rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--coffee);
+        border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: .35rem .85rem;
+      }
+      .hero h1 { font-size: clamp(2.6rem, 6vw, 4.3rem); line-height: 1.04; margin: 1.1rem 0 .4rem; font-weight: 800; }
+      .hero h1 .amp { color: var(--terra); font-style: italic; font-weight: 500; }
+      .hero .tagline { font-family: "Playfair Display", serif; font-style: italic; font-size: clamp(1.2rem, 2.6vw, 1.5rem); color: var(--coffee); margin: 0 0 1rem; }
+      .hero p.lede { color: var(--ink-soft); max-width: 34rem; margin: 0 0 1.8rem; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: .8rem; }
+      .btn {
+        display: inline-flex; align-items: center; gap: .55rem;
+        padding: .8rem 1.5rem; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 1rem;
+        border: 1px solid transparent; transition: transform .15s ease, background .15s ease;
+      }
+      .btn:active { transform: scale(.98); }
+      .btn-terra { background: var(--terra); color: #fff; }
+      .btn-terra:hover { background: var(--terra-deep); }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { background: var(--wa-deep); }
+      .btn-ghost { border-color: var(--coffee); color: var(--coffee); background: transparent; }
+      .btn-ghost:hover { background: color-mix(in srgb, var(--coffee) 10%, transparent); }
+      .hero-meta { display: flex; flex-wrap: wrap; gap: 1.4rem; margin-top: 2rem; color: var(--muted); font-size: .93rem; font-weight: 600; }
+      .hero-meta span { display: inline-flex; align-items: center; gap: .45rem; }
+      .status-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--wa); box-shadow: 0 0 0 4px color-mix(in srgb, var(--wa) 22%, transparent); }
+      .status-dot.closed { background: var(--terra); box-shadow: 0 0 0 4px color-mix(in srgb, var(--terra) 22%, transparent); }
+
+      .hero-art { display: flex; justify-content: center; }
+      .hero-emblem { width: min(400px, 86vw); height: auto; filter: drop-shadow(0 24px 28px rgba(60,35,10,.28)); }
+
+      /* ---------- Sections ---------- */
+      section { padding: 4.2rem 0; }
+      .sec-head { max-width: 40rem; margin-bottom: 2.4rem; }
+      .sec-head h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); margin: 0 0 .5rem; line-height: 1.12; }
+      .sec-head p { color: var(--muted); margin: 0; }
+      .sec-tag { font-size: .76rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--terra); display: block; margin-bottom: .6rem; }
+
+      /* ---------- Story strip ---------- */
+      .story { background: var(--espresso); color: var(--cream-on-dark); }
+      @media (prefers-color-scheme: dark) { .story { background: #120b04; } }
+      .story-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.2rem; }
+      @media (max-width: 820px) { .story-grid { grid-template-columns: 1fr; gap: 1.6rem; } }
+      .story h3 { margin: 0 0 .5rem; font-size: 1.35rem; color: var(--gold); display: flex; align-items: center; gap: .6rem; }
+      .story p { margin: 0; color: #d9c6a8; font-size: .98rem; }
+
+      /* ---------- Menu ---------- */
+      .menu-tabs { display: flex; flex-wrap: wrap; gap: .55rem; margin-bottom: 2rem; }
+      .menu-tab {
+        font: inherit; font-weight: 700; font-size: .95rem; cursor: pointer;
+        padding: .55rem 1.15rem; border-radius: 999px;
+        border: 1px solid var(--line); background: var(--surface); color: var(--ink-soft);
+      }
+      .menu-tab[aria-selected="true"] { background: var(--coffee); border-color: var(--coffee); color: #fdf6e9; }
+      .menu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 3.2rem; }
+      @media (max-width: 760px) { .menu-grid { grid-template-columns: 1fr; } }
+      .dish { padding: 1.05rem 0; border-bottom: 1px dashed var(--line); }
+      .dish-top { display: flex; align-items: baseline; gap: .6rem; }
+      .dish h3 { margin: 0; font-size: 1.14rem; font-weight: 700; }
+      .dish .dots { flex: 1; border-bottom: 2px dotted color-mix(in srgb, var(--muted) 55%, transparent); transform: translateY(-4px); }
+      .dish .price { font-family: "Playfair Display", serif; font-weight: 800; color: var(--terra); font-size: 1.12rem; white-space: nowrap; }
+      .dish p { margin: .25rem 0 0; color: var(--muted); font-size: .94rem; max-width: 30rem; }
+      .badge {
+        font-size: .66rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+        padding: .14rem .5rem; border-radius: 999px; white-space: nowrap;
+      }
+      .badge-bestseller { background: color-mix(in srgb, var(--gold) 24%, transparent); color: color-mix(in srgb, var(--gold) 55%, var(--ink)); }
+      .badge-chef { background: color-mix(in srgb, var(--terra) 16%, transparent); color: var(--terra); }
+      .badge-veg { background: color-mix(in srgb, var(--wa) 16%, transparent); color: var(--wa-deep); }
+      @media (prefers-color-scheme: dark) { .badge-veg { color: #6fd598; } }
+      .menu-note { margin-top: 1.8rem; color: var(--muted); font-size: .95rem; }
+      .menu-note a { font-weight: 700; }
+
+      /* ---------- Gallery ---------- */
+      .gallery-sec { background: var(--bg-alt); border-block: 1px solid var(--line); }
+      .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+      @media (max-width: 900px) { .gallery-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 540px) { .gallery-grid { grid-template-columns: 1fr; } }
+      .tile { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+      .tile-art { aspect-ratio: 4 / 3; display: block; width: 100%; height: auto; }
+      .tile figcaption { padding: .9rem 1.1rem 1.05rem; }
+      .tile figcaption strong { font-family: "Playfair Display", serif; font-size: 1.05rem; display: block; }
+      .tile figcaption span { color: var(--muted); font-size: .9rem; }
+
+      /* ---------- Testimonials ---------- */
+      .quotes { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 1.2rem; align-items: stretch; }
+      @media (max-width: 900px) { .quotes { grid-template-columns: 1fr; } }
+      .quote {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 1.7rem; display: flex; flex-direction: column; gap: 1rem; margin: 0;
+      }
+      .quote.featured { background: var(--coffee); color: #fdf3e0; border-color: var(--coffee); }
+      .quote.featured .who small { color: #e5cda6; }
+      .quote.featured .stars { color: var(--gold); }
+      .stars { color: var(--gold); letter-spacing: .18em; font-size: .95rem; }
+      .quote p { margin: 0; font-size: 1.02rem; }
+      .quote.featured p { font-family: "Playfair Display", serif; font-size: 1.28rem; line-height: 1.45; font-style: italic; }
+      .who { margin-top: auto; display: flex; align-items: center; gap: .75rem; }
+      .avatar {
+        width: 42px; height: 42px; border-radius: 50%; flex: none;
+        display: grid; place-items: center; font-weight: 800; font-size: .85rem;
+        background: color-mix(in srgb, var(--terra) 18%, var(--surface)); color: var(--terra);
+        border: 1px solid var(--line);
+      }
+      .quote.featured .avatar { background: rgba(255,255,255,.14); color: #ffe9bd; border-color: rgba(255,255,255,.25); }
+      .who strong { display: block; line-height: 1.25; font-size: .98rem; }
+      .who small { color: var(--muted); font-size: .83rem; }
+
+      /* ---------- Visit ---------- */
+      .visit-sec { background: var(--espresso); color: var(--cream-on-dark); }
+      @media (prefers-color-scheme: dark) { .visit-sec { background: #120b04; } }
+      .visit-sec .sec-tag { color: var(--gold); }
+      .visit-sec .sec-head p { color: #cbb691; }
+      .visit-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 3rem; }
+      @media (max-width: 860px) { .visit-grid { grid-template-columns: 1fr; gap: 2.2rem; } }
+      .visit-sec h2 { color: #fdf3e0; }
+      .visit-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.3rem; }
+      .visit-list li { display: flex; gap: .9rem; align-items: flex-start; }
+      .visit-ico {
+        width: 44px; height: 44px; flex: none; border-radius: 12px;
+        background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .14);
+        display: grid; place-items: center; color: var(--gold);
+      }
+      .visit-list strong { display: block; font-family: "Playfair Display", serif; font-size: 1.08rem; color: #fdf3e0; }
+      .visit-list span, .visit-list a.addr { color: #d9c6a8; text-decoration: none; }
+      .visit-list a.tel { color: #fdf3e0; font-weight: 700; text-decoration: none; font-size: 1.12rem; }
+      .visit-list a:hover { text-decoration: underline; }
+      .hours-card {
+        background: var(--espresso-2); border: 1px solid rgba(255, 255, 255, .12);
+        border-radius: var(--radius); padding: 1.6rem 1.7rem;
+      }
+      @media (prefers-color-scheme: dark) { .hours-card { background: #1d1207; } }
+      .hours-card h3 { margin: 0 0 1rem; color: var(--gold); font-size: 1.25rem; }
+      .hours-row { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem 0; border-bottom: 1px dashed rgba(255, 255, 255, .14); font-size: .97rem; }
+      .hours-row:last-of-type { border-bottom: 0; }
+      .hours-row.today { color: #fdf3e0; font-weight: 700; }
+      .hours-row .open-tag { color: #7fe0a0; font-weight: 700; }
+      .visit-ctas { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
+      .btn-outline-light { border-color: rgba(255,255,255,.4); color: #fdf3e0; background: transparent; }
+      .btn-outline-light:hover { background: rgba(255,255,255,.1); }
+
+      /* ---------- Footer ---------- */
+      footer { padding: 2.6rem 0 2.2rem; }
+      .foot-grid { display: flex; flex-wrap: wrap; gap: 1.6rem; justify-content: space-between; align-items: flex-start; }
+      footer p { color: var(--muted); margin: .4rem 0 0; font-size: .94rem; max-width: 26rem; }
+      .foot-links { display: flex; gap: 1.3rem; flex-wrap: wrap; }
+      .foot-links a { color: var(--ink-soft); text-decoration: none; font-weight: 600; font-size: .95rem; }
+      .foot-links a:hover { color: var(--terra); }
+      .demo-badge {
+        margin-top: 2.2rem; padding-top: 1.4rem; border-top: 1px solid var(--line);
+        display: flex; flex-wrap: wrap; gap: .6rem; justify-content: space-between; align-items: center;
+        color: var(--muted); font-size: .9rem;
+      }
+      .demo-badge strong { color: var(--ink-soft); }
+
+      /* Sections render fully visible at all times — no scroll-gated hiding,
+         so the page is complete in any capture or print view. */
+    </style>
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#top" aria-label="The Sun-Moon Cafe and Restaurant — home">
+          <svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="24" cy="24" r="21" fill="none" stroke="var(--gold)" stroke-width="2"/>
+            <path d="M24 6a18 18 0 0 0 0 36z" fill="var(--gold)"/>
+            <path d="M24 6a18 18 0 0 1 0 36z" fill="var(--coffee)"/>
+            <circle cx="17.5" cy="20" r="2.2" fill="#7a4416"/>
+            <path d="M31.5 16.5l1.1 2.7 2.7 1.1-2.7 1.1-1.1 2.7-1.1-2.7-2.7-1.1 2.7-1.1z" fill="#f2b544"/>
+          </svg>
+          <span class="brand-name">The Sun-Moon<small>Cafe &amp; Restaurant</small></span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <nav class="nav-links" id="navLinks">
+          <a href="#menu">Menu</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#visit">Visit Us</a>
+          <a class="nav-call" href="tel:+918882560715">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+            88825 60715
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ================= HERO ================= -->
+      <section class="hero" style="padding-top:3.6rem">
+        <div class="wrap hero-grid">
+          <div>
+            <span class="hero-eyebrow">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="var(--gold)" aria-hidden="true"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z"/></svg>
+              B1/35 · Noida
+            </span>
+            <h1>The Sun-Moon <span class="amp">Cafe &amp;</span> Restaurant</h1>
+            <p class="tagline">“Brewed at sunrise, served till moonlight.”</p>
+            <p class="lede">A cosy corner in Noida where mornings begin with slow-brewed coffee and fresh bakes, and evenings wind down over hearty plates, masala chai and good conversation. Come for breakfast, stay for dinner — the kettle is always on.</p>
+            <div class="hero-ctas">
+              <a class="btn btn-terra" href="#menu">Explore the Menu</a>
+              <a class="btn btn-wa" href="https://wa.me/918882560715?text=Hi%20Sun-Moon%20Cafe!%20I%27d%20like%20to%20book%20a%20table." target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+                Book on WhatsApp
+              </a>
+              <a class="btn btn-ghost" href="tel:+918882560715">Call the Cafe</a>
+            </div>
+            <div class="hero-meta">
+              <span><span class="status-dot" id="statusDot"></span><span id="statusText">Open today · 9 AM – 11 PM</span></span>
+              <span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="var(--gold)" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
+                Loved by Noida regulars
+              </span>
+              <span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--coffee)" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                B1/35, Noida, UP
+              </span>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <svg class="hero-emblem" viewBox="0 0 420 420">
+              <circle cx="210" cy="210" r="196" fill="var(--surface)" stroke="var(--line)" stroke-width="2"/>
+              <circle cx="210" cy="210" r="168" fill="none" stroke="var(--gold)" stroke-width="2" stroke-dasharray="3 9" stroke-linecap="round"/>
+              <!-- sun half -->
+              <path d="M210 78a132 132 0 0 0 0 264z" fill="#f2b544"/>
+              <!-- moon crescent -->
+              <path d="M210 78A132 132 0 0 1 210 342A170 170 0 0 0 210 78Z" fill="#4a2c14"/>
+              <!-- sun rays -->
+              <g stroke="#d98a26" stroke-width="7" stroke-linecap="round">
+                <path d="M96 128l-16-16"/><path d="M78 210H56"/><path d="M96 292l-16 16"/><path d="M140 92 130 66"/>
+              </g>
+              <!-- sun face -->
+              <circle cx="134" cy="192" r="6" fill="#7a4416"/>
+              <path d="M118 224q12 10 25 0" fill="none" stroke="#7a4416" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="114" cy="212" r="9" fill="#e2792f" opacity=".55"/>
+              <!-- moon face + stars -->
+              <circle cx="272" cy="182" r="5" fill="#f6ead6"/>
+              <path d="M258 214q13 10 27 2" fill="none" stroke="#f6ead6" stroke-width="5" stroke-linecap="round"/>
+              <g fill="#f2b544">
+                <path d="M300 118l3.4 8.6 8.6 3.4-8.6 3.4L300 142l-3.4-8.6-8.6-3.4 8.6-3.4z"/>
+                <path d="M322 262l2.6 6.4 6.4 2.6-6.4 2.6-2.6 6.4-2.6-6.4-6.4-2.6 6.4-2.6z"/>
+                <circle cx="282" cy="306" r="3.4"/>
+              </g>
+              <!-- coffee cup at base -->
+              <g>
+                <path d="M168 316h84l-7 40a10 10 0 0 1-10 8h-50a10 10 0 0 1-10-8z" fill="#b4501e"/>
+                <path d="M252 324h10a14 14 0 0 1 0 28h-13" fill="none" stroke="#b4501e" stroke-width="8"/>
+                <path d="M188 300c0-8 8-8 8-16M214 300c0-8 8-8 8-16" fill="none" stroke="var(--muted)" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+                <ellipse cx="210" cy="372" rx="58" ry="7" fill="var(--line)"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= STORY STRIP ================= -->
+      <section class="story">
+        <div class="wrap">
+          <div class="story-grid">
+            <div class="reveal">
+              <h3>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17M7 5c0-1 .8-1 .8-2M11 5c0-1 .8-1 .8-2"/></svg>
+                Sunrise Brews
+              </h3>
+              <p>Beans ground fresh every morning, milk steamed to order, and a masala chai that tastes like home. Early meeting, first date or solo journal session — we pour it right.</p>
+            </div>
+            <div class="reveal">
+              <h3>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3v7a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2V3M7 3v18M17 3c-1.7 0-3 2.2-3 5 0 2 1 3 3 3v10"/></svg>
+                All-Day Kitchen
+              </h3>
+              <p>From stuffed parathas and club sandwiches to pasta, noodles and North Indian favourites — a full kitchen that runs from breakfast right through to dinner.</p>
+            </div>
+            <div class="reveal">
+              <h3>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4 6.8 6.8 0 0 0 20 13.5z"/></svg>
+                Moonlight Evenings
+              </h3>
+              <p>As the sun dips, the lights warm up. Unhurried dinners, desserts under soft light, and cold coffee on the side — open every day till 11 PM.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= MENU ================= -->
+      <section id="menu">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <span class="sec-tag">Menu &amp; Kitchen</span>
+            <h2>Something for every hour</h2>
+            <p>Slow mornings, working lunches, lazy evenings — pick your hour, we have a plate (and a pour) for it.</p>
+          </div>
+
+          <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+            <button class="menu-tab" role="tab" aria-selected="true" data-tab="brews">Coffee, Chai &amp; Coolers</button>
+            <button class="menu-tab" role="tab" aria-selected="false" data-tab="kitchen">All-Day Kitchen</button>
+            <button class="menu-tab" role="tab" aria-selected="false" data-tab="bakes">Bakes &amp; Desserts</button>
+          </div>
+
+          <div class="menu-grid" id="menuGrid"><!-- rendered by script --></div>
+
+          <p class="menu-note">Prices include taxes. Jain and no-onion-garlic preparations available on request — just ask at the counter or <a href="https://wa.me/918882560715?text=Hi%20Sun-Moon%20Cafe!%20Please%20share%20today%27s%20full%20menu." target="_blank" rel="noopener">message us on WhatsApp</a> for today&rsquo;s specials.</p>
+        </div>
+      </section>
+
+      <!-- ================= GALLERY ================= -->
+      <section id="gallery" class="gallery-sec">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <span class="sec-tag">Gallery</span>
+            <h2>A little look inside</h2>
+            <p>Warm wood, warmer light — and plates worth pausing for.</p>
+          </div>
+          <div class="gallery-grid">
+            <figure class="tile reveal" style="margin:0">
+              <svg class="tile-art" viewBox="0 0 400 300" role="img" aria-label="Illustration of a cappuccino with latte art">
+                <rect width="400" height="300" fill="#efe0c6"/>
+                <circle cx="200" cy="150" r="104" fill="#e3cda4"/>
+                <circle cx="200" cy="150" r="88" fill="#fffaf0"/>
+                <circle cx="200" cy="150" r="72" fill="#8a5a2b"/>
+                <circle cx="200" cy="150" r="60" fill="#a06a33"/>
+                <path d="M200 118c14 10 14 24 0 34-14-10-14-24 0-34z" fill="#f6ead6"/>
+                <path d="M200 108v60M178 132q22 12 44 0M182 152q18 10 36 0" stroke="#f6ead6" stroke-width="5" fill="none" stroke-linecap="round"/>
+                <path d="M272 138a26 26 0 0 1 0 32" fill="none" stroke="#fffaf0" stroke-width="10"/>
+                <g fill="#6f4423"><circle cx="86" cy="66" r="5"/><circle cx="316" cy="238" r="5"/><circle cx="330" cy="70" r="4"/><circle cx="66" cy="230" r="4"/></g>
+              </svg>
+              <figcaption><strong>Signature Cappuccino</strong><span>Double shot, velvet foam, hand-poured art</span></figcaption>
+            </figure>
+
+            <figure class="tile reveal" style="margin:0">
+              <svg class="tile-art" viewBox="0 0 400 300" role="img" aria-label="Illustration of butter croissants on a plate">
+                <rect width="400" height="300" fill="#f3e3cd"/>
+                <ellipse cx="200" cy="212" rx="138" ry="34" fill="#fffaf0"/>
+                <ellipse cx="200" cy="206" rx="138" ry="34" fill="#eadfc8"/>
+                <g>
+                  <path d="M118 196c-14-26 4-52 30-50 6-14 26-20 40-10 12-10 34-6 40 8 18-4 36 10 34 28-1 16-16 26-32 24H148c-13 1-25 0-30 0z" fill="#d99a3d"/>
+                  <path d="M150 150q10 22 4 44M196 138q8 26 2 58M240 148q-8 22-4 44" stroke="#b97a26" stroke-width="6" fill="none" stroke-linecap="round"/>
+                  <path d="M128 178q70 18 144 0" stroke="#b97a26" stroke-width="5" fill="none" stroke-linecap="round" opacity=".6"/>
+                </g>
+                <path d="M96 96c0-8 8-8 8-16M120 100c0-8 8-8 8-16" stroke="#b09a7c" stroke-width="5" fill="none" stroke-linecap="round"/>
+                <circle cx="316" cy="92" r="22" fill="#f2b544"/>
+                <g stroke="#d98a26" stroke-width="5" stroke-linecap="round"><path d="M316 56v-10M344 70l8-8M288 70l-8-8"/></g>
+              </svg>
+              <figcaption><strong>Fresh Morning Bakes</strong><span>Croissants &amp; loaves out of the oven daily</span></figcaption>
+            </figure>
+
+            <figure class="tile reveal" style="margin:0">
+              <svg class="tile-art" viewBox="0 0 400 300" role="img" aria-label="Illustration of the cafe interior with hanging lamps">
+                <rect width="400" height="300" fill="#33200f"/>
+                <rect y="216" width="400" height="84" fill="#241609"/>
+                <g stroke="#f2b544" stroke-width="3"><path d="M92 0v52M200 0v66M308 0v52"/></g>
+                <g>
+                  <path d="M74 52h36l-6 20H80z" fill="#f2b544"/><circle cx="92" cy="84" r="7" fill="#ffd98a"/>
+                  <path d="M182 66h36l-6 20h-24z" fill="#f2b544"/><circle cx="200" cy="98" r="7" fill="#ffd98a"/>
+                  <path d="M290 52h36l-6 20h-24z" fill="#f2b544"/><circle cx="308" cy="84" r="7" fill="#ffd98a"/>
+                </g>
+                <rect x="52" y="196" width="120" height="10" rx="4" fill="#6f4423"/>
+                <rect x="228" y="196" width="120" height="10" rx="4" fill="#6f4423"/>
+                <rect x="66" y="206" width="8" height="42" fill="#4a2c14"/><rect x="150" y="206" width="8" height="42" fill="#4a2c14"/>
+                <rect x="242" y="206" width="8" height="42" fill="#4a2c14"/><rect x="326" y="206" width="8" height="42" fill="#4a2c14"/>
+                <path d="M96 168h20l-3 24H99z" fill="#b4501e"/><path d="M286 168h20l-3 24h-14z" fill="#b4501e"/>
+                <path d="M102 156c0-6 6-6 6-12M292 156c0-6 6-6 6-12" stroke="#d9c6a8" stroke-width="4" fill="none" stroke-linecap="round"/>
+                <path d="M356 30a20 20 0 1 1-14-34 16 16 0 0 0 14 34z" fill="#f6ead6" transform="translate(-6 8)"/>
+              </svg>
+              <figcaption><strong>Evenings at Sun-Moon</strong><span>Soft light, slow dinners, open till 11 PM</span></figcaption>
+            </figure>
+
+            <figure class="tile reveal" style="margin:0">
+              <svg class="tile-art" viewBox="0 0 400 300" role="img" aria-label="Illustration of a plate of pasta">
+                <rect width="400" height="300" fill="#efe0c6"/>
+                <circle cx="200" cy="158" r="106" fill="#fffaf0"/>
+                <circle cx="200" cy="158" r="86" fill="#f3e6cf"/>
+                <g stroke="#e8b45e" stroke-width="9" fill="none" stroke-linecap="round">
+                  <path d="M148 138q26-18 52 0t52 0"/><path d="M142 166q29-18 58 0t58 0"/><path d="M156 194q22-14 44 0t44 0"/>
+                </g>
+                <g fill="#b4501e"><circle cx="168" cy="140" r="9"/><circle cx="228" cy="158" r="9"/><circle cx="186" cy="182" r="9"/><circle cx="240" cy="118" r="7"/></g>
+                <g fill="#4e7a3a"><ellipse cx="204" cy="128" rx="10" ry="5" transform="rotate(-24 204 128)"/><ellipse cx="160" cy="168" rx="10" ry="5" transform="rotate(18 160 168)"/><ellipse cx="238" cy="186" rx="10" ry="5" transform="rotate(-12 238 186)"/></g>
+                <path d="M312 66l10 120M336 60l-2 122" stroke="#8f8f96" stroke-width="6" stroke-linecap="round"/>
+              </svg>
+              <figcaption><strong>All-Day Kitchen</strong><span>Pasta, noodles, sandwiches &amp; North Indian plates</span></figcaption>
+            </figure>
+
+            <figure class="tile reveal" style="margin:0">
+              <svg class="tile-art" viewBox="0 0 400 300" role="img" aria-label="Illustration of a slice of cheesecake with a cherry">
+                <rect width="400" height="300" fill="#f3e3cd"/>
+                <ellipse cx="200" cy="238" rx="130" ry="22" fill="#fffaf0"/>
+                <path d="M118 232l30-104 148 66c6 3 6 12 0 16l-148 30c-14 3-27-1-30-8z" fill="#f7e8c9"/>
+                <path d="M148 128l148 66c6 3 6 12 0 16l-10 4-146-70z" fill="#d99a3d"/>
+                <path d="M118 232c3 7 16 11 30 8l138-28-4 14-134 26c-14 3-27-13-30-20z" fill="#a9713a"/>
+                <circle cx="176" cy="128" r="15" fill="#b4501e"/>
+                <path d="M176 114q4-12 16-14" stroke="#4e7a3a" stroke-width="5" fill="none" stroke-linecap="round"/>
+                <g fill="#b4501e" opacity=".8"><circle cx="120" cy="252" r="4"/><circle cx="292" cy="248" r="4"/><circle cx="252" cy="262" r="3"/></g>
+                <path d="M322 84l2.8 7 7 2.8-7 2.8-2.8 7-2.8-7-7-2.8 7-2.8z" fill="#d98a26"/>
+              </svg>
+              <figcaption><strong>Bakes &amp; Desserts</strong><span>Cheesecake, tiramisu and choco-lava, daily</span></figcaption>
+            </figure>
+
+            <figure class="tile reveal" style="margin:0">
+              <svg class="tile-art" viewBox="0 0 400 300" role="img" aria-label="Illustration of an iced cold coffee with a straw">
+                <rect width="400" height="300" fill="#efe0c6"/>
+                <circle cx="200" cy="146" r="92" fill="#f2b544" opacity=".35"/>
+                <path d="M158 84h84l-8 158a10 10 0 0 1-10 9h-48a10 10 0 0 1-10-9z" fill="#fffaf0" opacity=".55"/>
+                <path d="M161 118h78l-6 124a8 8 0 0 1-8 7h-50a8 8 0 0 1-8-7z" fill="#6f4423"/>
+                <path d="M161 118h78l-2 34H163z" fill="#a06a33"/>
+                <g fill="#e9dcc2"><rect x="176" y="140" width="20" height="20" rx="4" transform="rotate(14 186 150)"/><rect x="206" y="158" width="18" height="18" rx="4" transform="rotate(-10 215 167)"/><rect x="182" y="182" width="17" height="17" rx="4" transform="rotate(24 190 190)"/></g>
+                <path d="M214 88l26-56" stroke="#b4501e" stroke-width="11" stroke-linecap="round"/>
+                <path d="M128 250h144" stroke="#d9c6a8" stroke-width="6" stroke-linecap="round"/>
+                <g fill="#6f4423"><ellipse cx="120" cy="96" rx="10" ry="7" transform="rotate(-24 120 96)"/><ellipse cx="292" cy="210" rx="10" ry="7" transform="rotate(20 292 210)"/></g>
+              </svg>
+              <figcaption><strong>Cold Coffee, Extra Chill</strong><span>Blended thick, poured over ice, never rushed</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TESTIMONIALS ================= -->
+      <section id="reviews">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <span class="sec-tag">Word Around Noida</span>
+            <h2>Regulars say it best</h2>
+            <p>A few kind words from the people who keep our tables warm.</p>
+          </div>
+          <div class="quotes">
+            <figure class="quote featured reveal">
+              <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+              <p>“My mornings genuinely start here. The cappuccino is consistently excellent, the staff remember my order, and the corner seat by the window is the best desk in Noida.”</p>
+              <figcaption class="who">
+                <span class="avatar" aria-hidden="true">AK</span>
+                <span><strong>Ananya Kapoor</strong><small>Freelance designer · Sector 62</small></span>
+              </figcaption>
+            </figure>
+            <figure class="quote reveal">
+              <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+              <p>“Took my parents for dinner — the paneer butter masala and dal tasted like a home kitchen, not a restaurant. Fair prices, generous portions.”</p>
+              <figcaption class="who">
+                <span class="avatar" aria-hidden="true">RS</span>
+                <span><strong>Rohit Srivastava</strong><small>Weekend regular</small></span>
+              </figcaption>
+            </figure>
+            <figure class="quote reveal">
+              <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+              <p>“Cold coffee + blueberry cheesecake after a long shift is my ritual now. Calm place, quick service, and it never feels rushed even near closing.”</p>
+              <figcaption class="who">
+                <span class="avatar" aria-hidden="true">PM</span>
+                <span><strong>Priya Malhotra</strong><small>Nurse · Evening regular</small></span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= VISIT US ================= -->
+      <section id="visit" class="visit-sec">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <span class="sec-tag">Visit Us</span>
+            <h2>Find us in Noida</h2>
+            <p>Drop in for a quick coffee or settle in for the evening — walk-ins are always welcome, and groups can reserve ahead.</p>
+          </div>
+          <div class="visit-grid">
+            <div class="reveal">
+              <ul class="visit-list">
+                <li>
+                  <span class="visit-ico">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                  </span>
+                  <span>
+                    <strong>Our Address</strong>
+                    <a class="addr" href="https://www.google.com/maps/search/?api=1&amp;query=The+Sun-Moon+Cafe+%26+Restaurant+B1%2F35+Noida" target="_blank" rel="noopener">The Sun-Moon Cafe &amp; Restaurant,<br />B1/35, Noida, Uttar Pradesh</a>
+                  </span>
+                </li>
+                <li>
+                  <span class="visit-ico">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+                  </span>
+                  <span>
+                    <strong>Call to Reserve</strong>
+                    <a class="tel" href="tel:+918882560715">+91 88825 60715</a>
+                    <span style="display:block">Tap to call — we usually answer within a ring or two.</span>
+                  </span>
+                </li>
+                <li>
+                  <span class="visit-ico">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+                  </span>
+                  <span>
+                    <strong>Good to Know</strong>
+                    <span>Family seating · Group bookings · Takeaway &amp; parcel counter · Free Wi-Fi for working guests</span>
+                  </span>
+                </li>
+              </ul>
+              <div class="visit-ctas">
+                <a class="btn btn-wa" href="https://wa.me/918882560715?text=Hi%20Sun-Moon%20Cafe!%20I%27d%20like%20to%20book%20a%20table." target="_blank" rel="noopener">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+                  WhatsApp Us
+                </a>
+                <a class="btn btn-outline-light" href="https://www.google.com/maps/search/?api=1&amp;query=The+Sun-Moon+Cafe+%26+Restaurant+B1%2F35+Noida" target="_blank" rel="noopener">Get Directions</a>
+              </div>
+            </div>
+            <div class="hours-card reveal">
+              <h3>Opening Hours</h3>
+              <div id="hoursList"><!-- rendered by script --></div>
+              <p style="margin:1rem 0 0;color:#cbb691;font-size:.93rem">Kitchen last order at 10:30 PM. Breakfast specials served till 12 noon.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="#top" style="margin-right:0">
+              <svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true">
+                <circle cx="24" cy="24" r="21" fill="none" stroke="var(--gold)" stroke-width="2"/>
+                <path d="M24 6a18 18 0 0 0 0 36z" fill="var(--gold)"/>
+                <path d="M24 6a18 18 0 0 1 0 36z" fill="var(--coffee)"/>
+                <circle cx="17.5" cy="20" r="2.2" fill="#7a4416"/>
+                <path d="M31.5 16.5l1.1 2.7 2.7 1.1-2.7 1.1-1.1 2.7-1.1-2.7-2.7-1.1 2.7-1.1z" fill="#f2b544"/>
+              </svg>
+              <span class="brand-name">The Sun-Moon<small>Cafe &amp; Restaurant</small></span>
+            </a>
+            <p>Brewed at sunrise, served till moonlight. B1/35, Noida, Uttar Pradesh.</p>
+          </div>
+          <nav class="foot-links" aria-label="Footer">
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#visit">Visit Us</a>
+            <a href="tel:+918882560715">Call</a>
+            <a href="https://wa.me/918882560715" target="_blank" rel="noopener">WhatsApp</a>
+          </nav>
+        </div>
+        <div class="demo-badge">
+          <span>© <span id="year">2026</span> The Sun-Moon Cafe &amp; Restaurant · B1/35, Noida</span>
+          <span><strong>Demo website crafted by Tushar Sharma • @1mxtushar</strong></span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // ---------- Menu data ----------
+      var MENU = {
+        brews: [
+          { name: "Espresso", price: 99, desc: "A short, bold shot of our house blend — the purest way to start.", badge: null },
+          { name: "Cappuccino", price: 149, desc: "Double shot under a cloud of steamed-milk foam, dusted with cocoa.", badge: "bestseller" },
+          { name: "Cafe Latte", price: 169, desc: "Smooth and mellow, with hand-poured latte art on every cup.", badge: null },
+          { name: "Cold Coffee", price: 179, desc: "Blended thick with vanilla ice cream and a chocolate drizzle.", badge: "bestseller" },
+          { name: "Masala Chai", price: 79, desc: "Slow-brewed with ginger, cardamom and lemongrass — just like home.", badge: "veg" },
+          { name: "Iced Americano", price: 139, desc: "Double espresso over ice, crisp and unsweetened. Add jaggery syrup on request.", badge: null },
+          { name: "Virgin Mint Mojito", price: 149, desc: "Crushed mint, lime and soda — the evening refresher.", badge: "veg" },
+          { name: "Hot Chocolate", price: 189, desc: "Real cocoa whisked into steamed milk, topped with marshmallows.", badge: null }
+        ],
+        kitchen: [
+          { name: "Peri Peri Fries", price: 149, desc: "Crispy fries tossed in peri peri spice, served with cheese dip.", badge: "veg" },
+          { name: "Paneer Tikka Sandwich", price: 199, desc: "Smoky paneer tikka, mint chutney and onions in grilled multigrain bread.", badge: "bestseller" },
+          { name: "White Sauce Pasta", price: 299, desc: "Penne in a creamy alfredo sauce with exotic veggies and garlic bread.", badge: null },
+          { name: "Veg Hakka Noodles", price: 249, desc: "Wok-tossed noodles, crunchy vegetables and our house schezwan kick.", badge: "veg" },
+          { name: "Paneer Butter Masala + Naan", price: 329, desc: "Rich tomato-cashew gravy, kasuri methi, served with two butter naans.", badge: "chef" },
+          { name: "Butter Chicken + Naan", price: 369, desc: "Char-grilled chicken folded into a silky makhani — a Noida favourite.", badge: "bestseller" },
+          { name: "Veg Biryani & Raita", price: 279, desc: "Fragrant basmati layered with seasonal vegetables, served with burhani raita.", badge: null },
+          { name: "Stuffed Aloo Paratha (2 pc)", price: 159, desc: "Griddled parathas with spiced potato, white butter and curd.", badge: "veg" }
+        ],
+        bakes: [
+          { name: "Blueberry Cheesecake", price: 229, desc: "Baked New York style, glossy blueberry compote on a biscuit base.", badge: "bestseller" },
+          { name: "Classic Tiramisu", price: 249, desc: "Espresso-soaked savoiardi, mascarpone clouds, cocoa dust.", badge: "chef" },
+          { name: "Choco Lava Cake", price: 129, desc: "Warm chocolate cake with a molten centre — best with vanilla ice cream.", badge: null },
+          { name: "Butter Croissant", price: 99, desc: "Flaky, golden, baked in-house every morning at sunrise.", badge: "veg" },
+          { name: "Banana Walnut Loaf", price: 119, desc: "Moist tea-time loaf with toasted walnuts. Try it warmed with butter.", badge: null },
+          { name: "Red Velvet Pastry", price: 149, desc: "Crimson layers with cream-cheese frosting, a house signature.", badge: null }
+        ]
+      };
+      var BADGES = { bestseller: ["badge-bestseller", "Bestseller"], chef: ["badge-chef", "Chef's Special"], veg: ["badge-veg", "Pure Veg"] };
+
+      var menuGrid = document.getElementById("menuGrid");
+      function renderMenu(key) {
+        menuGrid.innerHTML = MENU[key].map(function (d) {
+          var badge = d.badge ? '<span class="badge ' + BADGES[d.badge][0] + '">' + BADGES[d.badge][1] + "</span>" : "";
+          return '<article class="dish"><div class="dish-top"><h3>' + d.name + '</h3>' + badge +
+            '<span class="dots" aria-hidden="true"></span><span class="price">₹' + d.price + "</span></div><p>" + d.desc + "</p></article>";
+        }).join("");
+      }
+      renderMenu("brews");
+
+      var tabs = document.querySelectorAll(".menu-tab");
+      tabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          tabs.forEach(function (t) { t.setAttribute("aria-selected", "false"); });
+          tab.setAttribute("aria-selected", "true");
+          renderMenu(tab.getAttribute("data-tab"));
+        });
+      });
+
+      // ---------- Opening hours / open-now ----------
+      var DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+      var OPEN_H = 9, CLOSE_H = 23; // 9 AM - 11 PM, every day
+      var hoursList = document.getElementById("hoursList");
+      var todayIdx = new Date().getDay();
+      var order = [1, 2, 3, 4, 5, 6, 0]; // Monday first
+      hoursList.innerHTML = order.map(function (i) {
+        var isToday = i === todayIdx;
+        return '<div class="hours-row' + (isToday ? " today" : "") + '"><span>' + DAYS[i] +
+          (isToday ? ' <span class="open-tag">· Today</span>' : "") +
+          '</span><span>9:00 AM – 11:00 PM</span></div>';
+      }).join("");
+
+      var now = new Date();
+      var isOpen = now.getHours() >= OPEN_H && now.getHours() < CLOSE_H;
+      var statusText = document.getElementById("statusText");
+      var statusDot = document.getElementById("statusDot");
+      if (isOpen) {
+        statusText.textContent = "Open now · Closes 11:00 PM";
+      } else {
+        statusText.textContent = "Opens 9:00 AM · Hours 9 AM – 11 PM";
+        statusDot.classList.add("closed");
+      }
+
+      // ---------- Mobile nav ----------
+      var navToggle = document.getElementById("navToggle");
+      var navLinks = document.getElementById("navLinks");
+      navToggle.addEventListener("click", function () {
+        var open = navLinks.classList.toggle("open");
+        navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+      navLinks.addEventListener("click", function (e) {
+        if (e.target.tagName === "A") {
+          navLinks.classList.remove("open");
+          navToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

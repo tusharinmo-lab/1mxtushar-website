@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaamJhaam Events — Event Management Company in Delhi | Corporate & Social Events</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ind:#4338ca;--ind-d:#2e2490;--vio:#7c3aed;--bg:#f6f6fb;--ink:#191925}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:#fff;color:var(--ink);line-height:1.65}
+nav{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 2px 14px rgba(67,56,202,.1);display:flex;align-items:center;justify-content:space-between;padding:14px 5%}
+.logo{font-weight:800;font-size:1.35rem;color:var(--ind)}
+.logo span{color:var(--vio)}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a{text-decoration:none;color:var(--ink);font-weight:500;font-size:.93rem}
+nav a:hover{color:var(--ind)}
+.btn{display:inline-block;background:linear-gradient(120deg,var(--ind),var(--vio));color:#fff;padding:13px 30px;border-radius:10px;text-decoration:none;font-weight:700;border:none;cursor:pointer;transition:.25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(67,56,202,.35)}
+.btn-o{background:#fff;color:var(--ind);border:2px solid var(--ind)}
+.hero{text-align:center;padding:90px 5% 70px;background:radial-gradient(circle at 20% 10%,#e6e4ff 0%,transparent 45%),radial-gradient(circle at 85% 20%,#f0e2ff 0%,transparent 40%),var(--bg)}
+.hero .tag{display:inline-block;background:#fff;border:1px solid #d9d6ff;color:var(--ind);padding:7px 20px;border-radius:30px;font-size:.82rem;font-weight:700;letter-spacing:2px;margin-bottom:20px;box-shadow:0 4px 14px rgba(67,56,202,.12)}
+.hero h1{font-size:3.1rem;font-weight:800;line-height:1.15;max-width:800px;margin:0 auto}
+.hero h1 .g{background:linear-gradient(120deg,var(--ind),var(--vio));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#5b5b6e;max-width:620px;margin:20px auto 30px;font-size:1.06rem}
+.hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.trust{display:flex;gap:40px;justify-content:center;margin-top:44px;flex-wrap:wrap}
+.trust div strong{font-size:1.6rem;color:var(--ind)}
+.trust div small{color:#777}
+section{padding:78px 5%}
+h2.sec{font-size:2.1rem;font-weight:800;text-align:center}
+p.sub{text-align:center;color:#777;margin:10px auto 44px;max-width:640px}
+.srvs{background:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;max-width:1120px;margin:0 auto}
+.srv{background:var(--bg);border-radius:16px;padding:32px;transition:.25s;border:2px solid transparent}
+.srv:hover{border-color:#d9d6ff;transform:translateY(-4px)}
+.srv .ic{width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,var(--ind),var(--vio));display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-bottom:16px}
+.srv h3{margin-bottom:8px}.srv p{color:#666;font-size:.94rem}
+.events{background:var(--bg)}
+.tl{max-width:860px;margin:0 auto}
+.ev{display:flex;gap:22px;margin-bottom:30px;background:#fff;border-radius:16px;padding:22px;box-shadow:0 8px 24px rgba(67,56,202,.08);align-items:center;flex-wrap:wrap}
+.ev .thumb{width:120px;height:120px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:2.8rem}
+.ev .info{flex:1;min-width:220px}
+.ev .info .k{color:var(--vio);font-size:.78rem;font-weight:800;letter-spacing:2px}
+.ev .info h3{margin:4px 0}
+.ev .info p{color:#666;font-size:.92rem}
+.ev .num{background:linear-gradient(135deg,var(--ind),var(--vio));color:#fff;border-radius:12px;padding:14px 20px;text-align:center}
+.ev .num strong{font-size:1.3rem;display:block}.ev .num small{font-size:.75rem}
+.quote{background:#fff}
+.qwrap{max-width:680px;margin:0 auto;background:var(--bg);border-radius:20px;padding:40px;box-shadow:0 16px 44px rgba(67,56,202,.1)}
+.steps-bar{display:flex;gap:8px;margin-bottom:30px}
+.steps-bar div{flex:1;height:6px;border-radius:3px;background:#e2e0f5}
+.steps-bar div.on{background:linear-gradient(90deg,var(--ind),var(--vio))}
+.qstep{display:none}.qstep.on{display:block;animation:fade .3s}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
+.qstep h3{margin-bottom:18px;font-size:1.25rem}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.opt{border:2px solid #e2e0f5;background:#fff;border-radius:12px;padding:18px;text-align:center;cursor:pointer;font-weight:600;transition:.2s}
+.opt:hover{border-color:var(--ind)}
+.opt.sel{border-color:var(--ind);background:#efedff;color:var(--ind)}
+.opt .ic{font-size:1.8rem;display:block;margin-bottom:6px}
+.qnav{display:flex;justify-content:space-between;margin-top:26px}
+.qwrap input{width:100%;padding:14px 16px;border:2px solid #e2e0f5;border-radius:10px;font-family:inherit;font-size:1rem;margin-bottom:12px}
+.qwrap input:focus{border-color:var(--ind);outline:none}
+#qdone{text-align:center;padding:20px}
+#qdone .big{font-size:3rem}
+.testis{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;max-width:1100px;margin:0 auto}
+.testi{background:var(--bg);border-radius:16px;padding:28px}
+.testi .stars{color:#f59e0b;letter-spacing:3px}
+.testi p{margin:12px 0;color:#4a4a5c;font-size:.95rem}
+.testi strong{display:block}.testi small{color:#888}
+.contact{background:linear-gradient(135deg,var(--ind-d),var(--ind));color:#e6e4ff;text-align:center}
+.contact h2{color:#fff}
+.cbtns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.cbtns .btn-w{background:#25d366}
+.cbtns .btn-o{background:transparent;color:#fff;border-color:#fff}
+footer{background:#14132b;color:#8b89b8;text-align:center;padding:26px;font-size:.9rem}
+footer .badge{display:inline-block;margin-top:8px;background:rgba(255,255,255,.08);padding:6px 18px;border-radius:20px;font-size:.8rem}
+@media(max-width:768px){nav ul{display:none}.hero h1{font-size:2.2rem}.opts{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">🎪 TaamJhaam <span>Events</span></div>
+<ul><li><a href="#services">Services</a></li><li><a href="#events">Past Events</a></li><li><a href="#quote">Get Quote</a></li><li><a href="#reviews">Clients</a></li><li><a href="#contact">Contact</a></li></ul>
+<a class="btn" href="#quote">Request Quote</a>
+</nav>
+
+<header class="hero">
+<span class="tag">EVENT MANAGEMENT • DELHI NCR • SINCE 2014</span>
+<h1>Events with <span class="g">taam-jhaam</span>, zero tension for you</h1>
+<p>Corporate conferences, product launches, sangeets, birthdays & college fests — planned, produced and managed end-to-end by a 40-person crew.</p>
+<div class="hero-cta">
+<a class="btn" href="#quote">Get Instant Quote →</a>
+<a class="btn btn-o" href="#events">See Past Events</a>
+</div>
+<div class="trust">
+<div><strong>1,200+</strong><br><small>Events delivered</small></div>
+<div><strong>40+</strong><br><small>In-house crew</small></div>
+<div><strong>98%</strong><br><small>On-time delivery</small></div>
+</div>
+</header>
+
+<section id="services" class="srvs">
+<h2 class="sec">What We Produce</h2>
+<p class="sub">From a 50-guest birthday to a 5,000-delegate summit</p>
+<div class="grid">
+<div class="srv"><div class="ic">🏢</div><h3>Corporate Events</h3><p>Conferences, offsites, award nights & dealer meets with stage, AV, LED walls & emcees.</p></div>
+<div class="srv"><div class="ic">🚀</div><h3>Product Launches</h3><p>Reveal moments, media walls, influencer invites & live-streaming setups.</p></div>
+<div class="srv"><div class="ic">💃</div><h3>Social Celebrations</h3><p>Sangeet, anniversaries, milestone birthdays & baby showers with full décor.</p></div>
+<div class="srv"><div class="ic">🎓</div><h3>College Fests</h3><p>Artist management, sound & lights, security and crowd control for 2,000+ crowds.</p></div>
+</div>
+</section>
+
+<section id="events" class="events">
+<h2 class="sec">Recent Events We're Proud Of</h2>
+<p class="sub">Real events, real numbers</p>
+<div class="tl">
+<div class="ev"><div class="thumb" style="background:linear-gradient(135deg,#dcd9ff,#a9a3f5)">🏭</div><div class="info"><div class="k">CORPORATE SUMMIT</div><h3>TechNova Annual Conference 2026</h3><p>3-day summit at The Leela Palace — main stage, 12 breakout rooms, gala dinner.</p></div><div class="num"><strong>1,800</strong><small>DELEGATES</small></div></div>
+<div class="ev"><div class="thumb" style="background:linear-gradient(135deg,#f3d9ff,#c9a3f5)">🎤</div><div class="info"><div class="k">PRODUCT LAUNCH</div><h3>VoltRide EV Launch</h3><p>Bike reveal with pyrotechnics, 40 media houses, live-streamed to 2L viewers.</p></div><div class="num"><strong>600</strong><small>GUESTS</small></div></div>
+<div class="ev"><div class="thumb" style="background:linear-gradient(135deg,#ffe3d9,#f5a98f)">💒</div><div class="info"><div class="k">SANGEET NIGHT</div><h3>Sharma–Iyer Sangeet</h3><p>Bollywood theme night with choreographed family performances & live dhol.</p></div><div class="num"><strong>450</strong><small>GUESTS</small></div></div>
+<div class="ev"><div class="thumb" style="background:linear-gradient(135deg,#d9f0ff,#8fc7f5)">🎓</div><div class="info"><div class="k">COLLEGE FEST</div><h3>Ignis '26 — DTU Fest</h3><p>2-day fest: 3 headliner artists, EDM night, food arena for 8,000 students.</p></div><div class="num"><strong>8,000</strong><small>FOOTFALL</small></div></div>
+</div>
+</section>
+
+<section id="quote" class="quote">
+<h2 class="sec">Get Your Quote in 60 Seconds</h2>
+<p class="sub">Answer 4 quick questions — we'll WhatsApp you a detailed estimate</p>
+<div class="qwrap">
+<div class="steps-bar" id="sbar"><div class="on"></div><div></div><div></div><div></div></div>
+<div class="qstep on" data-s="0"><h3>1. What kind of event?</h3><div class="opts" id="o1">
+<div class="opt" data-v="Corporate Event"><span class="ic">🏢</span>Corporate</div>
+<div class="opt" data-v="Product Launch"><span class="ic">🚀</span>Launch</div>
+<div class="opt" data-v="Social Celebration"><span class="ic">🎉</span>Social</div>
+<div class="opt" data-v="College Fest"><span class="ic">🎓</span>College Fest</div></div>
+<div class="qnav"><span></span><button class="btn" onclick="next(1)">Next →</button></div></div>
+<div class="qstep" data-s="1"><h3>2. Expected guests?</h3><div class="opts" id="o2">
+<div class="opt" data-v="Under 100"><span class="ic">👥</span>Under 100</div>
+<div class="opt" data-v="100–300"><span class="ic">👥👥</span>100–300</div>
+<div class="opt" data-v="300–1000"><span class="ic">👥👥👥</span>300–1,000</div>
+<div class="opt" data-v="1000+"><span class="ic">🏟️</span>1,000+</div></div>
+<div class="qnav"><button class="btn btn-o" onclick="next(-1)">← Back</button><button class="btn" onclick="next(1)">Next →</button></div></div>
+<div class="qstep" data-s="2"><h3>3. What do you need from us?</h3><div class="opts" id="o3">
+<div class="opt" data-v="Full planning + execution"><span class="ic">✅</span>End-to-end</div>
+<div class="opt" data-v="Décor + production only"><span class="ic">🎨</span>Décor only</div>
+<div class="opt" data-v="Sound, lights & AV"><span class="ic">🔊</span>Sound & lights</div>
+<div class="opt" data-v="Artist & entertainment"><span class="ic">🎤</span>Artists</div></div>
+<div class="qnav"><button class="btn btn-o" onclick="next(-1)">← Back</button><button class="btn" onclick="next(1)">Next →</button></div></div>
+<div class="qstep" data-s="3"><h3>4. Where should we send the quote?</h3>
+<input id="qn" placeholder="Your name"><input id="qp" pattern="[0-9+ ]{10,15}" placeholder="WhatsApp number">
+<div class="qnav"><button class="btn btn-o" onclick="next(-1)">← Back</button><button class="btn" onclick="finish()">Get My Quote →</button></div></div>
+<div class="qstep" data-s="4"><div id="qdone"><div class="big">🎉</div><h3>Request received!</h3><p style="color:#666">Our event consultant will WhatsApp your detailed estimate within <b>2 working hours</b>.</p></div></div>
+</div>
+</section>
+
+<section id="reviews">
+<h2 class="sec">Client Words</h2>
+<p class="sub">Trusted by brands and families alike</p>
+<div class="testis">
+<div class="testi"><div class="stars">★★★★★</div><p>"They ran our 3-day dealer meet for 800 people flawlessly. The stage production looked international. Already booked them for next year."</p><strong>Rahul Chawla</strong><small>Marketing Head, VoltRide</small></div>
+<div class="testi"><div class="stars">★★★★★</div><p>"My daughter's sangeet felt like a film set. They handled drunk uncles, late artists and rain — we just danced."</p><strong>Sunita Sharma</strong><small>Sangeet, Chattarpur</small></div>
+<div class="testi"><div class="stars">★★★★★</div><p>"Best fest production DTU has seen in years. Sound, lights, artist management — all on time, all professional."</p><strong>Arjun Bisht</strong><small>Cultural Secretary, DTU</small></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="sec">Let's Create Your Next Big Event</h2>
+<p>Office: 3rd Floor, Eros Corporate Tower, Nehru Place, New Delhi • Mon–Sat, 10 AM – 7 PM</p>
+<div class="cbtns">
+<a class="btn btn-w" href="https://wa.me/917060398511?text=Hi%20TaamJhaam!%20I%20want%20a%20quote%20for%20my%20event." target="_blank">📲 WhatsApp Us</a>
+<a class="btn btn-o" href="tel:+919910101010">📞 +91 99101 01010</a>
+</div>
+</section>
+
+<footer>
+TaamJhaam Events • Delhi NCR • Events with taam-jhaam, zero tension
+<div class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</div>
+</footer>
+
+<script>
+let cur=0;const ans={};
+document.querySelectorAll('.opts').forEach(g=>g.addEventListener('click',e=>{const o=e.target.closest('.opt');if(!o)return;g.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel'));o.classList.add('sel');}));
+function show(i){cur=i;document.querySelectorAll('.qstep').forEach(s=>s.classList.toggle('on',+s.dataset.s===i));document.querySelectorAll('#sbar div').forEach((b,j)=>b.classList.toggle('on',j<=Math.min(i,3)));}
+function next(d){if(d>0){const g=document.querySelector('.qstep.on .opts');if(g&&!g.querySelector('.sel')){g.style.outline='2px solid #e63946';g.style.borderRadius='12px';setTimeout(()=>g.style.outline='none',1200);return;}}show(cur+d);}
+function finish(){const n=document.getElementById('qn').value.trim(),p=document.getElementById('qp').value.trim();
+if(!n||p.replace(/\D/g,'').length<10){alert('Please enter your name and a valid WhatsApp number.');return;}
+ans.type=document.querySelector('#o1 .sel').dataset.v;ans.guests=document.querySelector('#o2 .sel').dataset.v;ans.need=document.querySelector('#o3 .sel').dataset.v;
+show(4);
+window.open('https://wa.me/917060398511?text='+encodeURIComponent('Hi TaamJhaam! Quote request:\nEvent: '+ans.type+'\nGuests: '+ans.guests+'\nNeed: '+ans.need+'\nName: '+n),'_blank');}
+</script>
+</body>
+</html>

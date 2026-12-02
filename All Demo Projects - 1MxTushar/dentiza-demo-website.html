@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Dentiza — Dental Clinic, Sector 39, Gurgaon</title>
+    <meta name="description" content="Dentiza — dental clinic in Sector 39, Gurgaon. Smile makeovers, braces, implants, root canal treatment and more by Dr. Priyanka Luthra. Transforming Smiles." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f2f8f6;
+        --bg-soft: #e7f2ee;
+        --surface: #ffffff;
+        --surface-2: #eef6f3;
+        --ink: #10312c;
+        --ink-soft: #47645d;
+        --line: #d3e4de;
+        --teal: #0c4a42;
+        --teal-deep: #083830;
+        --mint: #8fd8c3;
+        --mint-soft: #d9f0e7;
+        --gold: #c98a2d;
+        --gold-soft: #f7ecd4;
+        --wa: #1faa55;
+        --wa-deep: #178a44;
+        --on-teal: #eafaf3;
+        --shadow: 0 18px 40px -18px rgba(8, 56, 48, 0.28);
+        --radius: 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0a1f1b;
+          --bg-soft: #0d2a24;
+          --surface: #10291f;
+          --surface: #122e27;
+          --surface-2: #173a31;
+          --ink: #e6f4ef;
+          --ink-soft: #a7c6bc;
+          --line: #1f453a;
+          --teal: #0f5a4e;
+          --teal-deep: #07231d;
+          --mint: #7fd3ba;
+          --mint-soft: #173c33;
+          --gold: #e0aa4e;
+          --gold-soft: #3a2f16;
+          --on-teal: #eafaf3;
+          --shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.6);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+      }
+      body {
+        margin: 0;
+        font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3, .display { font-family: "Marcellus", Georgia, serif; font-weight: 400; line-height: 1.15; margin: 0; }
+      p { margin: 0; }
+      a { color: inherit; }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Top bar ---------- */
+      .topbar {
+        position: sticky; top: 0; z-index: 50;
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .topbar-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; }
+      .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+      .brand-mark {
+        width: 38px; height: 38px; border-radius: 12px; flex: none;
+        background: var(--teal); display: grid; place-items: center;
+      }
+      .brand-name { font-family: "Marcellus", serif; font-size: 1.35rem; letter-spacing: 0.04em; }
+      .brand-sub { display: block; font-family: "Manrope", sans-serif; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.22em; color: var(--ink-soft); text-transform: uppercase; margin-top: -2px; }
+      .nav { display: none; gap: 4px; }
+      .nav a { text-decoration: none; font-weight: 600; font-size: 0.92rem; color: var(--ink-soft); padding: 10px 12px; border-radius: 10px; min-height: 40px; display: inline-flex; align-items: center; }
+      .nav a:hover { color: var(--ink); background: var(--surface-2); }
+      .top-call {
+        display: inline-flex; align-items: center; gap: 8px;
+        background: var(--teal); color: var(--on-teal); text-decoration: none;
+        font-weight: 700; font-size: 0.9rem; padding: 10px 16px; border-radius: 999px; min-height: 42px;
+      }
+      .top-call:hover { background: var(--teal-deep); }
+      @media (min-width: 760px) { .nav { display: flex; } }
+
+      /* ---------- Buttons ---------- */
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+        min-height: 50px; padding: 13px 24px; border-radius: 999px;
+        font-weight: 800; font-size: 0.98rem; text-decoration: none; border: 1px solid transparent;
+        transition: transform 0.15s ease, background 0.15s ease;
+      }
+      .btn:active { transform: scale(0.98); }
+      .btn-call { background: var(--teal); color: var(--on-teal); }
+      .btn-call:hover { background: var(--teal-deep); }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { background: var(--wa-deep); }
+      .btn-ghost { background: transparent; border-color: var(--line); color: var(--ink); }
+      .btn-ghost:hover { background: var(--surface-2); }
+      .btn svg { flex: none; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background:
+          radial-gradient(560px 380px at 88% -60px, var(--mint-soft), transparent 65%),
+          linear-gradient(180deg, var(--bg-soft), var(--bg));
+        border-bottom: 1px solid var(--line);
+        overflow: hidden;
+      }
+      .hero-in { display: grid; gap: 36px; padding: 44px 0 52px; align-items: center; }
+      @media (min-width: 900px) { .hero-in { grid-template-columns: 1.05fr 0.95fr; padding: 64px 0 72px; } }
+      .kicker {
+        display: inline-flex; align-items: center; gap: 8px;
+        font-size: 0.78rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase;
+        color: var(--teal); background: var(--surface); border: 1px solid var(--line);
+        padding: 7px 14px; border-radius: 999px;
+      }
+      @media (prefers-color-scheme: dark) { .kicker { color: var(--mint); } }
+      .kicker .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+      .hero h1 { font-size: clamp(2.6rem, 8vw, 4.4rem); letter-spacing: 0.01em; margin-top: 18px; }
+      .hero h1 .accent { color: var(--teal); }
+      @media (prefers-color-scheme: dark) { .hero h1 .accent { color: var(--mint); } }
+      .tagline {
+        margin-top: 10px; font-size: 0.95rem; font-weight: 800; letter-spacing: 0.34em;
+        color: var(--gold); text-transform: uppercase;
+      }
+      .hero-lede { margin-top: 18px; font-size: 1.06rem; color: var(--ink-soft); max-width: 34rem; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+      .hero-ctas .btn { flex: 1 1 200px; }
+      @media (min-width: 520px) { .hero-ctas .btn { flex: 0 1 auto; } }
+      .hero-facts { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 26px; font-size: 0.92rem; font-weight: 600; color: var(--ink-soft); }
+      .hero-facts span { display: inline-flex; align-items: center; gap: 7px; }
+      .hero-facts svg { color: var(--teal); }
+      @media (prefers-color-scheme: dark) { .hero-facts svg { color: var(--mint); } }
+
+      .hero-art {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 26px;
+        box-shadow: var(--shadow); padding: 22px 22px 16px;
+      }
+      .hero-art svg { display: block; width: 100%; height: auto; }
+      .hero-art figcaption { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-top: 12px; font-size: 0.82rem; font-weight: 700; color: var(--ink-soft); }
+      .hero-art figcaption b { color: var(--ink); }
+
+      /* ---------- Sections ---------- */
+      section { padding: 58px 0; }
+      .sec-head { max-width: 40rem; margin-bottom: 30px; }
+      .sec-head h2 { font-size: clamp(1.7rem, 4.5vw, 2.3rem); margin-top: 10px; }
+      .sec-head p { margin-top: 10px; color: var(--ink-soft); }
+      .eyebrow { font-size: 0.76rem; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); }
+
+      /* ---------- Services ---------- */
+      .services { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .svc-grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+      @media (min-width: 620px) { .svc-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (min-width: 960px) { .svc-grid { grid-template-columns: repeat(3, 1fr); } }
+      .svc {
+        border: 1px solid var(--line); border-radius: var(--radius); padding: 22px;
+        background: var(--bg); display: flex; flex-direction: column; gap: 10px;
+      }
+      .svc-icon {
+        width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center;
+        background: var(--mint-soft); color: var(--teal);
+      }
+      @media (prefers-color-scheme: dark) { .svc-icon { color: var(--mint); } }
+      .svc h3 { font-size: 1.18rem; }
+      .svc p { font-size: 0.94rem; color: var(--ink-soft); }
+
+      /* ---------- Doctor / trust band ---------- */
+      .trust-grid { display: grid; gap: 16px; }
+      @media (min-width: 900px) { .trust-grid { grid-template-columns: 1.2fr 0.8fr; } }
+      .doctor-card {
+        background: var(--teal); color: var(--on-teal); border-radius: 26px; padding: 30px;
+        display: flex; gap: 22px; flex-wrap: wrap; align-items: center;
+      }
+      .doctor-avatar {
+        width: 92px; height: 92px; flex: none; border-radius: 50%;
+        background: var(--teal-deep); border: 2px solid var(--mint);
+        display: grid; place-items: center;
+        font-family: "Marcellus", serif; font-size: 1.7rem; color: var(--mint); letter-spacing: 0.05em;
+      }
+      .doctor-card h3 { font-size: 1.5rem; }
+      .doctor-card .role { font-weight: 700; font-size: 0.9rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--mint); margin-top: 4px; }
+      .doctor-card p { margin-top: 10px; color: #cfe9df; max-width: 30rem; font-size: 0.97rem; }
+      .exp-badge {
+        margin-left: auto; text-align: center; background: rgba(255,255,255,0.08);
+        border: 1px solid rgba(143,216,195,0.45); border-radius: 18px; padding: 16px 20px;
+      }
+      .exp-badge .num { font-family: "Marcellus", serif; font-size: 2.2rem; line-height: 1; color: #fff; }
+      .exp-badge .lbl { font-size: 0.74rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mint); margin-top: 6px; }
+      .side-stack { display: grid; gap: 16px; }
+      .mini-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+      .mini-card h3 { font-size: 1.12rem; display: flex; align-items: center; gap: 9px; }
+      .mini-card h3 svg { color: var(--gold); flex: none; }
+      .mini-card p { margin-top: 8px; font-size: 0.94rem; color: var(--ink-soft); }
+      .care-list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 9px; font-size: 0.95rem; }
+      .care-list li { display: flex; gap: 9px; align-items: flex-start; }
+      .care-list svg { flex: none; margin-top: 3px; color: var(--teal); }
+      @media (prefers-color-scheme: dark) { .care-list svg { color: var(--mint); } }
+
+      /* ---------- Gallery ---------- */
+      .gallery { background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .gal-grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+      @media (min-width: 620px) { .gal-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (min-width: 960px) { .gal-grid { grid-template-columns: repeat(4, 1fr); } }
+      .gal-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+      .gal-card .art { aspect-ratio: 4 / 3; display: grid; place-items: center; }
+      .gal-card svg { width: 100%; height: 100%; display: block; }
+      .gal-card figcaption { padding: 14px 16px 16px; }
+      .gal-card figcaption b { display: block; font-size: 0.98rem; }
+      .gal-card figcaption span { font-size: 0.86rem; color: var(--ink-soft); }
+
+      /* ---------- Visit ---------- */
+      .visit-grid { display: grid; gap: 16px; }
+      @media (min-width: 900px) { .visit-grid { grid-template-columns: 1fr 1fr; } }
+      .visit-card { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 26px; }
+      .visit-card h3 { font-size: 1.25rem; margin-bottom: 16px; }
+      .contact-row { display: flex; gap: 13px; padding: 13px 0; border-top: 1px solid var(--line); align-items: flex-start; }
+      .contact-row:first-of-type { border-top: none; padding-top: 0; }
+      .contact-row .ic { width: 40px; height: 40px; flex: none; border-radius: 12px; background: var(--mint-soft); color: var(--teal); display: grid; place-items: center; }
+      @media (prefers-color-scheme: dark) { .contact-row .ic { color: var(--mint); } }
+      .contact-row .lbl { font-size: 0.74rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); }
+      .contact-row .val { font-weight: 700; font-size: 1rem; margin-top: 2px; word-break: break-word; }
+      .contact-row a.val { text-decoration: none; }
+      .contact-row a.val:hover { text-decoration: underline; }
+      .visit-ctas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+      .visit-ctas .btn { flex: 1 1 170px; min-height: 48px; padding: 11px 18px; font-size: 0.93rem; }
+      .hours-table { width: 100%; border-collapse: collapse; font-size: 0.97rem; }
+      .hours-table td { padding: 11px 0; border-top: 1px solid var(--line); }
+      .hours-table tr:first-child td { border-top: none; padding-top: 0; }
+      .hours-table td:last-child { text-align: right; font-weight: 700; white-space: nowrap; }
+      .hours-note {
+        margin-top: 16px; background: var(--gold-soft); border-radius: 12px; padding: 12px 14px;
+        font-size: 0.88rem; font-weight: 600; color: var(--ink); display: flex; gap: 9px; align-items: flex-start;
+      }
+      .hours-note svg { flex: none; margin-top: 2px; color: var(--gold); }
+      .map-link { display: inline-flex; align-items: center; gap: 7px; margin-top: 14px; font-weight: 700; font-size: 0.93rem; color: var(--teal); text-decoration: none; min-height: 40px; }
+      @media (prefers-color-scheme: dark) { .map-link { color: var(--mint); } }
+      .map-link:hover { text-decoration: underline; }
+
+      /* ---------- Footer ---------- */
+      footer { background: var(--teal-deep); color: var(--on-teal); padding: 38px 0 96px; }
+      @media (min-width: 760px) { footer { padding-bottom: 38px; } }
+      .foot-in { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between; }
+      .foot-brand { font-family: "Marcellus", serif; font-size: 1.3rem; letter-spacing: 0.04em; }
+      .foot-brand small { display: block; font-family: "Manrope", sans-serif; font-size: 0.78rem; letter-spacing: 0.1em; color: var(--mint); margin-top: 3px; }
+      .foot-contact { font-size: 0.92rem; color: #cfe9df; }
+      .foot-contact a { color: #fff; font-weight: 700; text-decoration: none; }
+      .foot-contact a:hover { text-decoration: underline; }
+      .demo-badge {
+        margin-top: 26px; padding-top: 20px; border-top: 1px solid rgba(143,216,195,0.25);
+        font-size: 0.88rem; font-weight: 600; color: var(--mint); text-align: center;
+      }
+
+      /* ---------- Mobile action bar ---------- */
+      .mobile-bar {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+        display: flex; gap: 10px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+        background: color-mix(in srgb, var(--surface) 92%, transparent);
+        backdrop-filter: blur(10px); border-top: 1px solid var(--line);
+      }
+      .mobile-bar .btn { flex: 1; min-height: 48px; padding: 10px 12px; font-size: 0.95rem; }
+      @media (min-width: 760px) { .mobile-bar { display: none; } }
+
+      .reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.55s ease, transform 0.55s ease; }
+      .reveal.in { opacity: 1; transform: none; }
+      @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar-in">
+        <a class="brand" href="#top" aria-label="Dentiza — back to top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21c-1.8 0-2.4-1.5-3-3.2C8.3 15.9 7.6 14 6 13.1 3.9 11.9 3 9.9 3 7.6 3 4.9 4.9 3 7.4 3c1.7 0 2.6.8 4.6.8S14.9 3 16.6 3C19.1 3 21 4.9 21 7.6c0 2.3-.9 4.3-3 5.5-1.6.9-2.3 2.8-3 4.7-.6 1.7-1.2 3.2-3 3.2Z" fill="#8fd8c3"/></svg>
+          </span>
+          <span>
+            <span class="brand-name">DENTIZA</span>
+            <span class="brand-sub">Dental Clinic · Gurgaon</span>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Page sections">
+          <a href="#services">Services</a>
+          <a href="#doctor">Your Doctor</a>
+          <a href="#gallery">Inside Dentiza</a>
+          <a href="#visit">Visit Us</a>
+        </nav>
+        <a class="top-call" href="tel:+918447404305">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+          84474 04305
+        </a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ================= HERO ================= -->
+      <div class="hero">
+        <div class="wrap hero-in">
+          <div>
+            <span class="kicker"><span class="dot"></span> Dental Clinic · Sector 39, Gurgaon</span>
+            <h1>A healthier smile,<br /><span class="accent">crafted with care.</span></h1>
+            <p class="tagline">Transforming Smiles</p>
+            <p class="hero-lede">
+              Dentiza is a modern dental clinic in Sector 39, Gurgaon — for everything from
+              routine check-ups and whitening to braces, aligners, implants and complete
+              smile makeovers, all under one roof.
+            </p>
+            <div class="hero-ctas">
+              <a class="btn btn-call" href="tel:+918447404305">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+                Call 84474 04305
+              </a>
+              <a class="btn btn-wa" href="https://wa.me/918447404305" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88Zm8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41Z"/></svg>
+                WhatsApp Us
+              </a>
+            </div>
+            <div class="hero-facts">
+              <span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                18+ years of experience
+              </span>
+              <span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                Dr. Priyanka Luthra
+              </span>
+              <span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                Celebrating 1 year — May 2026
+              </span>
+            </div>
+          </div>
+
+          <figure class="hero-art" style="margin:0">
+            <svg viewBox="0 0 420 300" role="img" aria-label="Illustration of a bright, healthy smile with a sparkling tooth">
+              <rect x="0" y="0" width="420" height="300" rx="14" fill="#e9f6f1"/>
+              <circle cx="352" cy="52" r="34" fill="#f7ecd4"/>
+              <circle cx="60" cy="238" r="46" fill="#d9f0e7"/>
+              <circle cx="382" cy="238" r="20" fill="#d9f0e7"/>
+              <!-- smile arc -->
+              <path d="M96 118c26 62 62 92 114 92s88-30 114-92" fill="none" stroke="#0c4a42" stroke-width="10" stroke-linecap="round"/>
+              <!-- teeth along the arc -->
+              <g fill="#ffffff" stroke="#0c4a42" stroke-width="3">
+                <rect x="128" y="146" width="30" height="42" rx="9" transform="rotate(24 143 167)"/>
+                <rect x="164" y="168" width="30" height="46" rx="9" transform="rotate(10 179 191)"/>
+                <rect x="196" y="176" width="30" height="48" rx="9"/>
+                <rect x="228" y="168" width="30" height="46" rx="9" transform="rotate(-10 243 191)"/>
+                <rect x="262" y="146" width="30" height="42" rx="9" transform="rotate(-24 277 167)"/>
+              </g>
+              <!-- hero tooth -->
+              <path d="M210 34c-7.5 0-10.4-3.4-17-3.4-9.4 0-15.6 6.8-15.6 16 0 7.4 3.2 11.4 6.4 16.6 2.7 4.4 4.4 9.4 5.9 14.4 1.2 4.1 2.4 8.6 6.4 8.6 4.6 0 5-5.6 6-10.4.7-3.2 1.6-6.6 7.9-6.6s7.2 3.4 7.9 6.6c1 4.8 1.4 10.4 6 10.4 4 0 5.2-4.5 6.4-8.6 1.5-5 3.2-10 5.9-14.4 3.2-5.2 6.4-9.2 6.4-16.6 0-9.2-6.2-16-15.6-16-6.6 0-9.5 3.4-17 3.4Z" fill="#ffffff" stroke="#0c4a42" stroke-width="4" stroke-linejoin="round"/>
+              <!-- sparkles -->
+              <g fill="#c98a2d">
+                <path d="M322 108l2.6 6.4 6.4 2.6-6.4 2.6L322 126l-2.6-6.4-6.4-2.6 6.4-2.6z"/>
+                <path d="M84 66l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+                <path d="M348 168l1.7 4.2 4.2 1.7-4.2 1.7-1.7 4.2-1.7-4.2-4.2-1.7 4.2-1.7z"/>
+              </g>
+              <g fill="#0c4a42" opacity="0.55">
+                <circle cx="106" cy="112" r="4"/>
+                <circle cx="330" cy="216" r="4"/>
+                <circle cx="70" cy="160" r="3"/>
+              </g>
+            </svg>
+            <figcaption>
+              <span><b>Dentiza</b> · Sector 39, Gurgaon</span>
+              <span>Smile makeovers · Braces · Implants</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- ================= SERVICES ================= -->
+      <section class="services" id="services">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <span class="eyebrow">What we do</span>
+            <h2>Complete dental care, under one roof</h2>
+            <p>From a child's first check-up to a full smile makeover — tell us what your smile needs, and we'll walk you through the right treatment, step by step.</p>
+          </div>
+          <div class="svc-grid">
+            <article class="svc reveal">
+              <span class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.7 4.6L18 9.2l-4.3 1.6L12 15.4l-1.7-4.6L6 9.2l4.3-1.6z"/><path d="M19 15.5l.8 2.2 2.2.8-2.2.8L19 21.5l-.8-2.2-2.2-.8 2.2-.8z"/><path d="M5 16l.6 1.7L7.3 18.3l-1.7.6L5 20.6l-.6-1.7-1.7-.6 1.7-.6z"/></svg></span>
+              <h3>Smile Makeovers</h3>
+              <p>A personalised plan that combines treatments to redesign your smile — shape, shade and alignment, all considered together.</p>
+            </article>
+            <article class="svc reveal">
+              <span class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9c3 2.6 6 3.9 9 3.9S18 11.6 21 9"/><rect x="4.5" y="7.5" width="4" height="4" rx="1"/><rect x="10" y="9.5" width="4" height="4" rx="1"/><rect x="15.5" y="7.5" width="4" height="4" rx="1"/></svg></span>
+              <h3>Braces &amp; Orthodontics</h3>
+              <p>Traditional braces to straighten teeth and correct bite issues, planned for children, teens and adults alike.</p>
+            </article>
+            <article class="svc reveal">
+              <span class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c-1.8 0-2.4-1.5-3-3.2C8.3 15.9 7.6 14 6 13.1 3.9 11.9 3 9.9 3 7.6 3 4.9 4.9 3 7.4 3c1.7 0 2.6.8 4.6.8S14.9 3 16.6 3C19.1 3 21 4.9 21 7.6c0 2.3-.9 4.3-3 5.5-1.6.9-2.3 2.8-3 4.7-.6 1.7-1.2 3.2-3 3.2Z"/><path d="M12 7v6M9.5 10.5h5"/></svg></span>
+              <h3>Root Canal Treatment</h3>
+              <p>Careful, gentle RCT to relieve tooth pain and save your natural tooth instead of removing it.</p>
+            </article>
+            <article class="svc reveal">
+              <span class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l-1 5H9z"/><path d="M9.5 8 11 21M14.5 8 13 21M10 12h4M10.5 16h3"/></svg></span>
+              <h3>Dental Implants</h3>
+              <p>A strong, natural-looking replacement for missing teeth — so you can eat, speak and smile with confidence again.</p>
+            </article>
+            <article class="svc reveal">
+              <span class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg></span>
+              <h3>Teeth Whitening</h3>
+              <p>Professional whitening to lift stains and brighten your smile safely — noticeably fresher in a single visit.</p>
+            </article>
+            <article class="svc reveal">
+              <span class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10c2.5 1.8 5.2 2.7 8 2.7s5.5-.9 8-2.7l-1.2 6.2a3 3 0 0 1-3.4 2.4l-1.2-.3a3 3 0 0 1-4.4 0l-1.2.3a3 3 0 0 1-3.4-2.4z"/><path d="M4 10c2.5-1.8 5.2-2.7 8-2.7s5.5.9 8 2.7"/></svg></span>
+              <h3>Clear Aligners</h3>
+              <p>Nearly invisible, removable trays that straighten your teeth discreetly — no wires, no food restrictions.</p>
+            </article>
+            <article class="svc reveal">
+              <span class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.4 3.4 5 6.7 5c2 0 3.7 1.1 5.3 3 1.6-1.9 3.3-3 5.3-3 3.3 0 5.3 3.4 4 6.8C19.5 16.4 12 21 12 21Z" transform="scale(0.92) translate(1 1)"/></svg></span>
+              <h3>Cosmetic Dentistry</h3>
+              <p>Veneers, bonding and contouring to fix chips, gaps and uneven edges — small changes that make a big difference.</p>
+            </article>
+            <article class="svc reveal">
+              <span class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5c-1.4 0-1.9-1.2-2.4-2.6-.5-1.5-1-3-2.3-3.7C5.6 13.3 5 11.7 5 10 5 7.8 6.5 6.2 8.5 6.2c1.3 0 2 .6 3.5.6s2.2-.6 3.5-.6c2 0 3.5 1.6 3.5 3.8 0 1.7-.6 3.3-2.3 4.2-1.3.7-1.8 2.2-2.3 3.7-.5 1.4-1 2.6-2.4 2.6Z"/><circle cx="9.6" cy="10.6" r="0.4" fill="currentColor"/><circle cx="14.4" cy="10.6" r="0.4" fill="currentColor"/><path d="M9.8 13.4c.7.6 1.4.9 2.2.9s1.5-.3 2.2-.9"/></svg></span>
+              <h3>Pediatric Dentistry</h3>
+              <p>Friendly, patient dental care for children — first visits, cleanings and habits that keep little smiles healthy.</p>
+            </article>
+            <article class="svc reveal">
+              <span class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.1-7 10-4-1.9-7-5.4-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+              <h3>Preventive Care</h3>
+              <p>Regular check-ups, professional cleaning and early screening — the simplest way to avoid bigger treatments later.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= DOCTOR / TRUST ================= -->
+      <section id="doctor">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <span class="eyebrow">Your doctor</span>
+            <h2>Experience you can smile about</h2>
+          </div>
+          <div class="trust-grid">
+            <div class="doctor-card reveal">
+              <div class="doctor-avatar" aria-hidden="true">PL</div>
+              <div>
+                <h3>Dr. Priyanka Luthra</h3>
+                <p class="role">Dental Surgeon · Dentiza</p>
+                <p>
+                  With over 18 years of experience in dentistry, Dr. Luthra leads every
+                  treatment at Dentiza personally — from your first consultation to the
+                  final review of your new smile.
+                </p>
+              </div>
+              <div class="exp-badge" aria-label="18 plus years of experience">
+                <div class="num">18+</div>
+                <div class="lbl">Years of<br />experience</div>
+              </div>
+            </div>
+            <div class="side-stack">
+              <div class="mini-card reveal">
+                <h3>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 7.7l5.4-.8z"/></svg>
+                  One year of Dentiza
+                </h3>
+                <p>Dentiza celebrates its 1st anniversary in May 2026 — a year of transforming smiles in Sector 39, Gurgaon. Thank you to every patient who trusted us with theirs.</p>
+              </div>
+              <div class="mini-card reveal">
+                <h3>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.4 3.4 5 6.7 5c2 0 3.7 1.1 5.3 3 1.6-1.9 3.3-3 5.3-3 3.3 0 5.3 3.4 4 6.8C19.5 16.4 12 21 12 21Z"/></svg>
+                  Care, the Dentiza way
+                </h3>
+                <ul class="care-list">
+                  <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Every treatment explained clearly before it begins</li>
+                  <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Gentle, unhurried appointments for nervous patients</li>
+                  <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Care for the whole family — kids to grandparents</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= GALLERY ================= -->
+      <section class="gallery" id="gallery">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <span class="eyebrow">Inside Dentiza</span>
+            <h2>A calm space, designed around your smile</h2>
+            <p>A peek at the treatments and the little details that make a visit to Dentiza feel easy.</p>
+          </div>
+          <div class="gal-grid">
+            <figure class="gal-card reveal" style="margin:0">
+              <div class="art">
+                <svg viewBox="0 0 320 240" role="img" aria-label="Illustration of a modern dental treatment room">
+                  <rect width="320" height="240" fill="#e9f6f1"/>
+                  <rect x="0" y="196" width="320" height="44" fill="#d9f0e7"/>
+                  <rect x="34" y="36" width="86" height="64" rx="8" fill="#ffffff" stroke="#0c4a42" stroke-width="3"/>
+                  <path d="M46 84c8-14 18-20 32-20s24 6 32 20" fill="none" stroke="#8fd8c3" stroke-width="5" stroke-linecap="round"/>
+                  <rect x="196" y="30" width="10" height="52" rx="5" fill="#0c4a42"/>
+                  <path d="M201 82l-26 34" stroke="#0c4a42" stroke-width="6" stroke-linecap="round"/>
+                  <circle cx="168" cy="124" r="13" fill="#f7ecd4" stroke="#c98a2d" stroke-width="3"/>
+                  <path d="M70 168c30-12 66-16 104-10l52 8c10 2 16 8 18 16l3 12H84c-12 0-20-6-20-14s2-10 6-12Z" fill="#ffffff" stroke="#0c4a42" stroke-width="3"/>
+                  <path d="M84 194h150" stroke="#0c4a42" stroke-width="4" stroke-linecap="round"/>
+                  <circle cx="272" cy="70" r="16" fill="#8fd8c3" opacity="0.6"/>
+                  <circle cx="292" cy="120" r="9" fill="#8fd8c3" opacity="0.5"/>
+                </svg>
+              </div>
+              <figcaption><b>The treatment room</b><span>Bright, calm and spotlessly clean</span></figcaption>
+            </figure>
+            <figure class="gal-card reveal" style="margin:0">
+              <div class="art">
+                <svg viewBox="0 0 320 240" role="img" aria-label="Illustration of a smile makeover — before and after smile arcs">
+                  <rect width="320" height="240" fill="#fdf6e3"/>
+                  <circle cx="160" cy="106" r="72" fill="#ffffff" stroke="#0c4a42" stroke-width="3"/>
+                  <path d="M112 96c12 26 28 38 48 38s36-12 48-38" fill="none" stroke="#0c4a42" stroke-width="6" stroke-linecap="round"/>
+                  <g fill="#ffffff" stroke="#0c4a42" stroke-width="2.4">
+                    <rect x="128" y="110" width="17" height="24" rx="5" transform="rotate(18 136 122)"/>
+                    <rect x="149" y="121" width="17" height="26" rx="5" transform="rotate(6 157 134)"/>
+                    <rect x="171" y="121" width="17" height="26" rx="5" transform="rotate(-6 179 134)"/>
+                    <rect x="192" y="110" width="17" height="24" rx="5" transform="rotate(-18 200 122)"/>
+                  </g>
+                  <path d="M238 52l2.4 6 6 2.4-6 2.4-2.4 6-2.4-6-6-2.4 6-2.4z" fill="#c98a2d"/>
+                  <path d="M74 150l1.8 4.6 4.6 1.8-4.6 1.8-1.8 4.6-1.8-4.6-4.6-1.8 4.6-1.8z" fill="#c98a2d"/>
+                  <text x="160" y="212" text-anchor="middle" font-family="Manrope, sans-serif" font-weight="800" font-size="15" letter-spacing="3" fill="#0c4a42">SMILE MAKEOVER</text>
+                </svg>
+              </div>
+              <figcaption><b>Smile makeovers</b><span>Designed around your face, not a template</span></figcaption>
+            </figure>
+            <figure class="gal-card reveal" style="margin:0">
+              <div class="art">
+                <svg viewBox="0 0 320 240" role="img" aria-label="Illustration of clear aligner trays">
+                  <rect width="320" height="240" fill="#e9f6f1"/>
+                  <g transform="translate(60 58)">
+                    <path d="M10 22c26-14 56-20 90-20s64 6 90 20l-8 44a14 14 0 0 1-16 11l-14-3a14 14 0 0 1-20-4l-4-6a14 14 0 0 0-24 0l-4 6a14 14 0 0 1-20 4l-14 3A14 14 0 0 1 2 66z" fill="#ffffff" fill-opacity="0.65" stroke="#0c4a42" stroke-width="3"/>
+                    <path d="M22 30c22-10 48-15 78-15" fill="none" stroke="#8fd8c3" stroke-width="5" stroke-linecap="round"/>
+                  </g>
+                  <g transform="translate(96 138) scale(0.82)" opacity="0.75">
+                    <path d="M10 22c26-14 56-20 90-20s64 6 90 20l-8 44a14 14 0 0 1-16 11l-14-3a14 14 0 0 1-20-4l-4-6a14 14 0 0 0-24 0l-4 6a14 14 0 0 1-20 4l-14 3A14 14 0 0 1 2 66z" fill="#ffffff" fill-opacity="0.5" stroke="#0c4a42" stroke-width="3"/>
+                  </g>
+                  <path d="M262 44l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#c98a2d"/>
+                </svg>
+              </div>
+              <figcaption><b>Clear aligners</b><span>Straightening that's easy to live with</span></figcaption>
+            </figure>
+            <figure class="gal-card reveal" style="margin:0">
+              <div class="art">
+                <svg viewBox="0 0 320 240" role="img" aria-label="Illustration of a dental implant">
+                  <rect width="320" height="240" fill="#fdf6e3"/>
+                  <path d="M60 78c60-16 140-16 200 0v18c-60 14-140 14-200 0z" fill="#f3c6c6"/>
+                  <path d="M60 78c60-16 140-16 200 0" fill="none" stroke="#d98a8a" stroke-width="3"/>
+                  <g>
+                    <path d="M138 84h44l-4 20h-36z" fill="#ffffff" stroke="#0c4a42" stroke-width="3"/>
+                    <path d="M146 104h28l-3 14h-22z" fill="#d9f0e7" stroke="#0c4a42" stroke-width="3"/>
+                    <path d="M149 118h22l-2 12h-18zM150 130h20l-2 12h-16zM152 142h16l-2 12h-12zM154 154h12l-3 16h-6z" fill="#8fd8c3" stroke="#0c4a42" stroke-width="2.4"/>
+                  </g>
+                  <path d="M96 92c-4 10-4 22 0 32M224 92c4 10 4 22 0 32" stroke="#d98a8a" stroke-width="3" fill="none" stroke-linecap="round"/>
+                  <text x="160" y="216" text-anchor="middle" font-family="Manrope, sans-serif" font-weight="800" font-size="15" letter-spacing="3" fill="#0c4a42">DENTAL IMPLANTS</text>
+                </svg>
+              </div>
+              <figcaption><b>Dental implants</b><span>A lasting base for a natural-looking tooth</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= VISIT ================= -->
+      <section id="visit">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <span class="eyebrow">Visit us</span>
+            <h2>Find us in Sector 39, Gurgaon</h2>
+            <p>Walk in for a consultation, or reach out first — call or WhatsApp and we'll help you book a time that suits you.</p>
+          </div>
+          <div class="visit-grid">
+            <div class="visit-card reveal">
+              <h3>Contact &amp; address</h3>
+              <div class="contact-row">
+                <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                <div>
+                  <div class="lbl">Clinic address</div>
+                  <div class="val">424, Ground Floor, Sector 39,<br />Gurgaon — 122003</div>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></span>
+                <div>
+                  <div class="lbl">Phone</div>
+                  <a class="val" href="tel:+918447404305">+91 84474 04305</a>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+                <div>
+                  <div class="lbl">Email</div>
+                  <a class="val" href="mailto:dentiza.smiles@gmail.com">dentiza.smiles@gmail.com</a>
+                </div>
+              </div>
+              <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Dentiza+424+Sector+39+Gurgaon+122003" target="_blank" rel="noopener">
+                Get directions
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+              <div class="visit-ctas">
+                <a class="btn btn-call" href="tel:+918447404305">Call the clinic</a>
+                <a class="btn btn-wa" href="https://wa.me/918447404305" target="_blank" rel="noopener">WhatsApp us</a>
+              </div>
+            </div>
+            <div class="visit-card reveal">
+              <h3>Clinic hours</h3>
+              <table class="hours-table">
+                <tr><td>Monday – Friday</td><td>10:00 AM – 8:00 PM</td></tr>
+                <tr><td>Saturday</td><td>10:00 AM – 8:00 PM</td></tr>
+                <tr><td>Sunday</td><td>By appointment</td></tr>
+              </table>
+              <div class="hours-note">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+                <span><strong>Indicative hours only.</strong> Timings can change on holidays and clinic days — please call <a href="tel:+918447404305" style="font-weight:800">84474 04305</a> to confirm before you visit.</span>
+              </div>
+              <div class="hours-note" style="background: var(--mint-soft)">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                <span>Booking ahead is recommended — appointments help us keep your waiting time short.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="foot-in">
+          <div class="foot-brand">
+            DENTIZA
+            <small>TRANSFORMING SMILES · SECTOR 39, GURGAON</small>
+          </div>
+          <div class="foot-contact">
+            424, Ground Floor, Sector 39, Gurgaon 122003<br />
+            <a href="tel:+918447404305">+91 84474 04305</a> · <a href="mailto:dentiza.smiles@gmail.com">dentiza.smiles@gmail.com</a>
+          </div>
+        </div>
+        <p class="demo-badge">Demo website crafted by Tushar Sharma • @1mxtushar</p>
+      </div>
+    </footer>
+
+    <div class="mobile-bar" aria-hidden="false">
+      <a class="btn btn-call" href="tel:+918447404305">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+        Call Now
+      </a>
+      <a class="btn btn-wa" href="https://wa.me/918447404305" target="_blank" rel="noopener">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88Zm8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41Z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+
+    <script>
+      (function () {
+        var els = document.querySelectorAll(".reveal");
+        if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          els.forEach(function (el) { el.classList.add("in"); });
+          return;
+        }
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+          });
+        }, { threshold: 0.12 });
+        els.forEach(function (el) { io.observe(el); });
+      })();
+    </script>
+  </body>
+</html>

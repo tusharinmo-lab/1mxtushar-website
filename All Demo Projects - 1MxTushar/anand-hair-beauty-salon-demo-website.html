@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Anand Hair Beauty Salon — Sector 6, Dwarka, Delhi</title>
+    <meta name="description" content="Anand Hair Beauty Salon, Sector 6 Dwarka, Delhi — haircuts, colour, smoothening, facials, bridal & party makeup. Open daily 10 AM – 8 PM." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #faf6f1;
+        --surface: #ffffff;
+        --surface-2: #f3ece3;
+        --ink: #2b2118;
+        --ink-soft: #6d5d4d;
+        --gold: #b3863c;
+        --gold-soft: #d9b878;
+        --rose: #a4553f;
+        --line: #e4d8c8;
+        --header-bg: rgba(250, 246, 241, 0.92);
+        --hero-bg: #241a12;
+        --hero-ink: #f7efe3;
+        --hero-soft: #cdbb9f;
+        --wa: #1faa55;
+        --shadow: 0 10px 30px rgba(43, 33, 24, 0.08);
+        --radius: 14px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #171210;
+          --surface: #221b17;
+          --surface-2: #2a211c;
+          --ink: #f0e6d8;
+          --ink-soft: #bfae97;
+          --gold: #d9b878;
+          --gold-soft: #b3863c;
+          --rose: #d08a6e;
+          --line: #3a2f27;
+          --header-bg: rgba(23, 18, 16, 0.92);
+          --hero-bg: #100c09;
+          --hero-ink: #f7efe3;
+          --hero-soft: #cdbb9f;
+          --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Jost", system-ui, sans-serif;
+        font-weight: 400;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3 { font-family: "Playfair Display", Georgia, serif; line-height: 1.15; margin: 0; }
+      p { margin: 0; }
+      a { color: inherit; }
+      img, svg { max-width: 100%; }
+
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Header ---------- */
+      header {
+        position: sticky; top: 0; z-index: 50;
+        background: var(--header-bg);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav {
+        display: flex; align-items: center; justify-content: space-between;
+        gap: 16px; padding: 14px 0;
+      }
+      .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+      .brand-mark {
+        width: 42px; height: 42px; flex: 0 0 auto;
+        border: 1.5px solid var(--gold); border-radius: 50%;
+        display: grid; place-items: center;
+        font-family: "Playfair Display", serif; font-weight: 700; font-size: 19px; color: var(--gold);
+      }
+      .brand-text { line-height: 1.2; }
+      .brand-text strong { font-family: "Playfair Display", serif; font-size: 18px; font-weight: 600; display: block; }
+      .brand-text span { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-soft); }
+      .nav-links { display: flex; gap: 26px; align-items: center; }
+      .nav-links a { text-decoration: none; font-size: 15px; letter-spacing: 0.04em; color: var(--ink-soft); }
+      .nav-links a:hover { color: var(--gold); }
+      .nav-call {
+        border: 1.5px solid var(--gold); color: var(--gold) !important;
+        padding: 8px 18px; border-radius: 999px; font-weight: 500;
+      }
+      .nav-call:hover { background: var(--gold); color: #fff !important; }
+      @media (max-width: 720px) {
+        .nav-links a:not(.nav-call) { display: none; }
+      }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background: var(--hero-bg);
+        color: var(--hero-ink);
+        position: relative;
+        overflow: hidden;
+      }
+      .hero-inner {
+        display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 48px;
+        align-items: center; padding: 72px 0 80px;
+      }
+      .hero-eyebrow {
+        display: inline-flex; align-items: center; gap: 10px;
+        font-size: 12.5px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold-soft);
+        margin-bottom: 22px;
+      }
+      .hero-eyebrow::before { content: ""; width: 34px; height: 1px; background: var(--gold-soft); }
+      .hero h1 { font-size: clamp(40px, 6vw, 64px); font-weight: 600; }
+      .hero h1 em { font-style: italic; color: var(--gold-soft); }
+      .hero-sub { margin-top: 20px; font-size: 18px; font-weight: 300; color: var(--hero-soft); max-width: 30em; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
+      .btn {
+        display: inline-flex; align-items: center; gap: 9px;
+        padding: 14px 26px; border-radius: 999px; text-decoration: none;
+        font-size: 16px; font-weight: 500; letter-spacing: 0.02em;
+        transition: transform 0.15s ease, box-shadow 0.15s ease;
+      }
+      .btn:active { transform: scale(0.98); }
+      .btn-gold { background: var(--gold); color: #fff; }
+      .btn-gold:hover { box-shadow: 0 8px 22px rgba(179, 134, 60, 0.4); }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { box-shadow: 0 8px 22px rgba(31, 170, 85, 0.35); }
+      .btn svg { width: 19px; height: 19px; flex: 0 0 auto; }
+      .hero-meta { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 36px; font-size: 15px; color: var(--hero-soft); }
+      .hero-meta span { display: inline-flex; align-items: center; gap: 8px; }
+      .dot { width: 8px; height: 8px; border-radius: 50%; background: #7bc47f; display: inline-block; }
+      .dot.closed { background: #d08a6e; }
+
+      .hero-art {
+        border: 1px solid rgba(217, 184, 120, 0.35);
+        border-radius: 200px 200px 18px 18px;
+        padding: 14px;
+        background: rgba(217, 184, 120, 0.06);
+      }
+      .hero-art svg { display: block; width: 100%; height: auto; border-radius: 190px 190px 10px 10px; }
+      @media (max-width: 860px) {
+        .hero-inner { grid-template-columns: 1fr; padding: 52px 0 60px; gap: 36px; }
+        .hero-art { max-width: 420px; margin: 0 auto; width: 100%; }
+      }
+
+      /* ---------- Sections ---------- */
+      section { padding: 76px 0; }
+      .section-head { text-align: center; max-width: 620px; margin: 0 auto 46px; }
+      .section-head .kicker {
+        font-size: 12.5px; letter-spacing: 0.26em; text-transform: uppercase; color: var(--gold);
+        display: block; margin-bottom: 12px; font-weight: 500;
+      }
+      .section-head h2 { font-size: clamp(30px, 4.4vw, 42px); font-weight: 600; }
+      .section-head p { margin-top: 14px; color: var(--ink-soft); font-size: 17px; font-weight: 300; }
+      .rule { width: 56px; height: 2px; background: var(--gold); margin: 18px auto 0; border-radius: 2px; }
+
+      /* ---------- Services ---------- */
+      .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+      @media (max-width: 900px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 560px) { .services-grid { grid-template-columns: 1fr; } }
+      .service {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 30px 26px; box-shadow: var(--shadow);
+      }
+      .service-icon {
+        width: 54px; height: 54px; border-radius: 50%;
+        background: var(--surface-2); display: grid; place-items: center; margin-bottom: 18px;
+      }
+      .service-icon svg { width: 27px; height: 27px; stroke: var(--gold); fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+      .service h3 { font-size: 22px; font-weight: 600; margin-bottom: 8px; }
+      .service p { color: var(--ink-soft); font-size: 15.5px; font-weight: 300; }
+      .service .tag {
+        display: inline-block; margin-top: 16px; font-size: 12px; letter-spacing: 0.14em;
+        text-transform: uppercase; color: var(--rose); font-weight: 500;
+      }
+
+      /* ---------- Gallery ---------- */
+      .gallery-band { background: var(--surface-2); }
+      .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+      @media (max-width: 900px) { .gallery-grid { grid-template-columns: repeat(2, 1fr); } }
+      .tile { border-radius: var(--radius); overflow: hidden; position: relative; box-shadow: var(--shadow); }
+      .tile svg { display: block; width: 100%; height: auto; }
+      .tile figcaption {
+        position: absolute; left: 0; right: 0; bottom: 0;
+        padding: 26px 16px 12px; color: #fff; font-size: 15px; letter-spacing: 0.05em;
+        background: linear-gradient(to top, rgba(20, 12, 6, 0.72), transparent);
+        font-family: "Playfair Display", serif; font-style: italic;
+      }
+      figure.tile { margin: 0; }
+
+      /* ---------- Testimonials ---------- */
+      .testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+      @media (max-width: 900px) { .testi-grid { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; } }
+      .testi {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 30px 28px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 14px;
+      }
+      .stars { color: var(--gold); font-size: 17px; letter-spacing: 3px; }
+      .testi blockquote { margin: 0; font-size: 16.5px; font-weight: 300; color: var(--ink); }
+      .testi footer { display: flex; align-items: center; gap: 12px; margin-top: auto; }
+      .avatar {
+        width: 42px; height: 42px; border-radius: 50%; flex: 0 0 auto;
+        background: var(--surface-2); border: 1px solid var(--line);
+        display: grid; place-items: center;
+        font-family: "Playfair Display", serif; font-weight: 700; color: var(--gold); font-size: 17px;
+      }
+      .testi footer strong { display: block; font-size: 15.5px; font-weight: 500; line-height: 1.3; }
+      .testi footer span { font-size: 13.5px; color: var(--ink-soft); }
+
+      /* ---------- Visit ---------- */
+      .visit-band { background: var(--hero-bg); color: var(--hero-ink); }
+      .visit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+      @media (max-width: 800px) { .visit-grid { grid-template-columns: 1fr; gap: 34px; } }
+      .visit-band h2 { font-size: clamp(30px, 4.4vw, 42px); font-weight: 600; }
+      .visit-band h2 em { font-style: italic; color: var(--gold-soft); }
+      .visit-band .lead { margin-top: 14px; color: var(--hero-soft); font-weight: 300; font-size: 17px; max-width: 32em; }
+      .visit-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+      .info-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+      .info-list li {
+        display: flex; gap: 16px; padding: 18px 0; border-bottom: 1px solid rgba(217, 184, 120, 0.22);
+      }
+      .info-list li:first-child { padding-top: 4px; }
+      .info-list li:last-child { border-bottom: none; }
+      .info-list .ic {
+        width: 44px; height: 44px; flex: 0 0 auto; border-radius: 50%;
+        border: 1px solid rgba(217, 184, 120, 0.45); display: grid; place-items: center;
+      }
+      .info-list .ic svg { width: 20px; height: 20px; stroke: var(--gold-soft); fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+      .info-list strong { display: block; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-soft); font-weight: 500; margin-bottom: 3px; }
+      .info-list p, .info-list a { font-size: 17px; color: var(--hero-ink); text-decoration: none; }
+      .info-list a:hover { color: var(--gold-soft); }
+
+      /* ---------- Footer ---------- */
+      footer.site {
+        border-top: 1px solid var(--line);
+        padding: 34px 0 40px; text-align: center;
+      }
+      footer.site .fname { font-family: "Playfair Display", serif; font-size: 20px; font-weight: 600; }
+      footer.site .fsub { color: var(--ink-soft); font-size: 14.5px; margin-top: 4px; font-weight: 300; }
+      .badge {
+        display: inline-block; margin-top: 20px; padding: 9px 20px;
+        border: 1px solid var(--gold); border-radius: 999px; color: var(--gold);
+        font-size: 14px; letter-spacing: 0.03em; font-weight: 500;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="#top" aria-label="Anand Hair Beauty Salon — home">
+          <span class="brand-mark">A</span>
+          <span class="brand-text">
+            <strong>Anand Hair Beauty Salon</strong>
+            <span>Sector 6 · Dwarka · Delhi</span>
+          </span>
+        </a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#visit">Visit Us</a>
+          <a class="nav-call" href="tel:+918743031186">Call Now</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ============ HERO ============ -->
+      <div class="hero">
+        <div class="wrap hero-inner">
+          <div>
+            <span class="hero-eyebrow">Hair · Beauty · Bridal</span>
+            <h1>Look beautiful,<br />feel <em>confident.</em></h1>
+            <p class="hero-sub">
+              Anand Hair Beauty Salon in Sector 6, Dwarka is your neighbourhood destination for
+              precision haircuts, rich colour, silky smoothening and flawless makeup — for every
+              day and for your biggest days.
+            </p>
+            <div class="hero-ctas">
+              <a class="btn btn-gold" href="tel:+918743031186">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02l-2.2 2.2Z"/></svg>
+                Call +91 87430 31186
+              </a>
+              <a class="btn btn-wa" href="https://wa.me/918743031186" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.2L2.1 22l4.9-1.5A9.94 9.94 0 1 0 12.04 2Zm0 1.8a8.14 8.14 0 1 1-4.15 15.13l-.3-.18-3.04.93.97-2.96-.2-.31A8.13 8.13 0 0 1 12.04 3.8Zm-3.1 4.03c-.16 0-.42.06-.64.3-.22.25-.83.82-.83 2s.84 2.3.96 2.46c.12.17 1.7 2.83 4.22 3.84 2.1.84 2.53.68 2.99.57.46-.11 1.48-.6 1.69-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28l-1.6-.79c-.21-.1-.37-.16-.53.03-.16.2-.62.76-.76.94-.14.18-.28.2-.52.07-.24-.14-1.02-.38-1.94-1.2-.72-.64-1.2-1.42-1.34-1.66-.14-.24-.01-.37.11-.49.1-.1.25-.28.37-.42.12-.14.16-.25.25-.4.08-.17.04-.31-.02-.43-.07-.11-.62-1.5-.85-2.05-.2-.48-.43-.43-.59-.43Z"/></svg>
+                Book on WhatsApp
+              </a>
+            </div>
+            <div class="hero-meta">
+              <span><span class="dot" id="openDot"></span><span id="openText">Open today · 10:00 AM – 8:00 PM</span></span>
+              <span>Shop No 44, Sector 6, Dwarka</span>
+            </div>
+          </div>
+
+          <div class="hero-art" aria-hidden="true">
+            <svg viewBox="0 0 400 460" role="img" aria-label="Illustration of a woman with flowing styled hair">
+              <defs>
+                <linearGradient id="hairGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#8a5a2b"/>
+                  <stop offset="0.55" stop-color="#5d3a1a"/>
+                  <stop offset="1" stop-color="#33200e"/>
+                </linearGradient>
+                <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#3a2a1a"/>
+                  <stop offset="1" stop-color="#241a12"/>
+                </linearGradient>
+              </defs>
+              <rect width="400" height="460" fill="url(#bgGrad)"/>
+              <circle cx="200" cy="185" r="128" fill="none" stroke="#d9b878" stroke-opacity="0.5" stroke-width="1.5"/>
+              <circle cx="200" cy="185" r="142" fill="none" stroke="#d9b878" stroke-opacity="0.22" stroke-width="1"/>
+              <!-- flowing hair -->
+              <path d="M200 62c-62 0-102 44-102 108 0 40 10 62 6 108-3 34-14 58-26 78 26 10 44-6 56-30 8 22 4 44-8 62 30 4 52-16 60-44 4 30-2 52-14 70 24-2 40-22 44-46 6 22 2 40-8 54 22-6 34-28 34-52 0-14-4-24-4-40 0-20 12-30 12-52 0-14-8-22-8-34 0-10 6-16 6-26 0-14-14-22-24-30-8-6-16-16-24-16Z" fill="url(#hairGrad)"/>
+              <path d="M200 62c62 0 102 44 102 108 0 40-10 62-6 108 3 34 14 58 26 78-26 10-44-6-56-30-8 22-4 44 8 62-30 4-52-16-60-44-4 30 2 52 14 70-24-2-40-22-44-46-6 22-2 40 8 54-22-6-34-28-34-52 0-14 4-24 4-40 0-20-12-30-12-52 0-14 8-22 8-34 0-10-6-16-6-26 0-14 14-22 24-30 8-6 16-16 24-16Z" fill="url(#hairGrad)"/>
+              <!-- face -->
+              <ellipse cx="200" cy="180" rx="56" ry="70" fill="#eec39a"/>
+              <path d="M144 168c0-58 24-92 56-92s56 34 56 92c0-40-10-64-24-76-6 12-20 20-38 22-20 2-36-4-44-14-4 16-6 40-6 68Z" fill="url(#hairGrad)"/>
+              <!-- features -->
+              <path d="M168 186q10-7 20 0" stroke="#5d3a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <path d="M212 186q10-7 20 0" stroke="#5d3a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <path d="M192 226q26 12 40-2-8 16-20 16t-20-14Z" fill="#b3543f"/>
+              <circle cx="158" cy="212" r="9" fill="#e89a76" opacity="0.55"/>
+              <circle cx="242" cy="212" r="9" fill="#e89a76" opacity="0.55"/>
+              <!-- neck & shoulders -->
+              <path d="M186 240h28v26c0 10-28 10-28 0Z" fill="#e5b586"/>
+              <path d="M132 460c4-66 30-96 68-96s64 30 68 96Z" fill="#a4553f"/>
+              <path d="M186 366l14 18 14-18-14 44Z" fill="#d9b878"/>
+              <!-- sparkles -->
+              <g fill="#d9b878">
+                <path d="M84 108l3.5 9 9 3.5-9 3.5L84 133l-3.5-9-9-3.5 9-3.5Z"/>
+                <path d="M322 84l2.8 7.2 7.2 2.8-7.2 2.8L322 104l-2.8-7.2-7.2-2.8 7.2-2.8Z"/>
+                <path d="M330 300l2.4 6 6 2.4-6 2.4-2.4 6-2.4-6-6-2.4 6-2.4Z"/>
+                <circle cx="66" cy="240" r="3"/>
+                <circle cx="340" cy="200" r="3"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============ SERVICES ============ -->
+      <section id="services">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="kicker">What We Do</span>
+            <h2>Services &amp; Treatments</h2>
+            <p>From everyday grooming to complete bridal transformations — done with care, quality products and honest pricing.</p>
+            <div class="rule"></div>
+          </div>
+          <div class="services-grid">
+            <article class="service">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.6"/><circle cx="6" cy="18" r="2.6"/><path d="M8.2 7.8 20 19M8.2 16.2 20 5"/></svg>
+              </div>
+              <h3>Haircut &amp; Styling</h3>
+              <p>Precision cuts for women, men and kids — layers, bobs, U-cuts, fringes and more, finished with a wash and blow-dry styling.</p>
+              <span class="tag">For Everyone</span>
+            </article>
+            <article class="service">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 3c3.5 4.2 6 7.4 6 10.2A6 6 0 0 1 6 13.2C6 10.4 8.5 7.2 12 3Z"/><path d="M9.5 14.5a2.8 2.8 0 0 0 2 3.4"/></svg>
+              </div>
+              <h3>Hair Colour</h3>
+              <p>Global colour, highlights, balayage and grey coverage with ammonia-free options that keep your hair shiny and healthy.</p>
+              <span class="tag">Global · Highlights · Balayage</span>
+            </article>
+            <article class="service">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24"><path d="M4 4c6 1 6 5 12 6M4 10c6 1 6 5 12 6M4 16c6 1 6 5 12 6" transform="translate(0,-2)"/><path d="M19 3v4M17 5h4"/></svg>
+              </div>
+              <h3>Smoothening &amp; Keratin</h3>
+              <p>Rebonding, smoothening and keratin treatments that tame frizz and leave hair silky, straight and easy to manage for months.</p>
+              <span class="tag">Frizz Control</span>
+            </article>
+            <article class="service">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="9" cy="10.5" r="0.6" fill="currentColor"/><circle cx="15" cy="10.5" r="0.6" fill="currentColor"/><path d="M8.5 15.5c1 1.2 2.2 1.8 3.5 1.8s2.5-.6 3.5-1.8"/></svg>
+              </div>
+              <h3>Facial &amp; Clean-Up</h3>
+              <p>Deep-cleansing facials, de-tan and clean-ups for every skin type — walk out with a fresh, even-toned, natural glow.</p>
+              <span class="tag">All Skin Types</span>
+            </article>
+            <article class="service">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.3-9A5.2 5.2 0 0 1 12 6.4 5.2 5.2 0 0 1 21.3 12C19.5 16.4 12 21 12 21Z"/></svg>
+              </div>
+              <h3>Bridal Makeup</h3>
+              <p>Complete bridal packages — HD &amp; airbrush makeup, hairstyling, draping and pre-bridal rituals planned around your big day.</p>
+              <span class="tag">HD · Airbrush</span>
+            </article>
+            <article class="service">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24"><path d="M6 3v7M4 3h4M6 10v11M18 3c2 2.5 2 6 0 8v10M18 3v18" transform="translate(0,0)"/><path d="M14.5 21h7"/></svg>
+              </div>
+              <h3>Party Makeup</h3>
+              <p>Glam looks for parties, engagements, receptions and photoshoots — makeup and hairstyling that lasts all evening.</p>
+              <span class="tag">Events · Shoots</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ GALLERY ============ -->
+      <section id="gallery" class="gallery-band">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="kicker">Inside The Salon</span>
+            <h2>Our World of Beauty</h2>
+            <p>A glimpse of the styles, shades and finishes our clients love.</p>
+            <div class="rule"></div>
+          </div>
+          <div class="gallery-grid">
+            <figure class="tile">
+              <svg viewBox="0 0 300 360" role="img" aria-label="Illustration of long wavy hair">
+                <rect width="300" height="360" fill="#7a4b2a"/>
+                <circle cx="150" cy="140" r="105" fill="#8f5c33"/>
+                <path d="M150 55c-48 0-78 36-78 88 0 30 8 46 5 82-2 26-10 44-20 58 20 8 34-4 44-22 6 16 3 34-6 48 24 3 40-12 46-34 3 22-1 40-10 54 18-1 30-16 34-34 4 16 1 30-6 40 16-4 26-20 26-38 0-10-3-18-3-30 0-15 9-22 9-38 0-10-6-16-6-26 0-10-10-16-18-22-6-5-12-12-17-12Z" fill="#3a2312"/>
+                <path d="M150 55c48 0 78 36 78 88 0 30-8 46-5 82 2 26 10 44 20 58-20 8-34-4-44-22-6 16-3 34 6 48-24 3-40-12-46-34-3 22 1 40 10 54-18-1-30-16-34-34-4 16-1 30 6 40-16-4-26-20-26-38 0-10 3-18 3-30 0-15-9-22-9-38 0-10 6-16 6-26 0-10 10-16 18-22 6-5 12-12 17-12Z" fill="#3a2312"/>
+                <ellipse cx="150" cy="140" rx="42" ry="52" fill="#eec39a"/>
+                <path d="M108 128c0-44 18-68 42-68s42 24 42 68c0-30-7-48-18-56-4 8-14 14-28 16-14 1-26-3-32-10-3 12-6 28-6 50Z" fill="#3a2312"/>
+                <path d="M128 148q7-5 15 0M157 148q7-5 15 0" stroke="#3a2312" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+                <path d="M140 178q16 8 26-1-5 10-13 10t-13-9Z" fill="#b3543f"/>
+              </svg>
+              <figcaption>Signature Waves</figcaption>
+            </figure>
+            <figure class="tile">
+              <svg viewBox="0 0 300 360" role="img" aria-label="Illustration of hair colour shades">
+                <rect width="300" height="360" fill="#2b2118"/>
+                <g>
+                  <path d="M60 40c26 60 26 200 0 280" stroke="#c98a4b" stroke-width="17" fill="none" stroke-linecap="round"/>
+                  <path d="M110 40c26 60 26 200 0 280" stroke="#8a4b2a" stroke-width="17" fill="none" stroke-linecap="round"/>
+                  <path d="M160 40c26 60 26 200 0 280" stroke="#d9b878" stroke-width="17" fill="none" stroke-linecap="round"/>
+                  <path d="M210 40c26 60 26 200 0 280" stroke="#a4553f" stroke-width="17" fill="none" stroke-linecap="round"/>
+                  <path d="M255 40c22 60 22 200 0 280" stroke="#5d3a1a" stroke-width="17" fill="none" stroke-linecap="round"/>
+                </g>
+                <circle cx="150" cy="180" r="52" fill="#faf6f1"/>
+                <text x="150" y="172" text-anchor="middle" font-family="Playfair Display, serif" font-size="19" fill="#2b2118" font-style="italic">Colour</text>
+                <text x="150" y="196" text-anchor="middle" font-family="Jost, sans-serif" font-size="11" letter-spacing="2.5" fill="#b3863c">50+ SHADES</text>
+              </svg>
+              <figcaption>Colour Palette</figcaption>
+            </figure>
+            <figure class="tile">
+              <svg viewBox="0 0 300 360" role="img" aria-label="Illustration of a bride with traditional jewellery">
+                <rect width="300" height="360" fill="#5e2f22"/>
+                <circle cx="150" cy="150" r="108" fill="#71392a"/>
+                <path d="M150 62c-44 0-72 32-72 80 0 26 7 40 5 72-2 24-9 40-18 52 18 7 30-3 40-20 5 15 2 30-6 42 21 3 36-11 42-29 3 20-1 36-9 48 16-1 27-15 30-31 4 15 2 27-5 37 15-4 23-18 23-34 0-9-2-16-2-27 0-13 8-20 8-34 0-9-5-15-5-23 0-9-9-15-16-20-6-4-11-11-15-11Z" fill="#241207"/>
+                <path d="M150 62c44 0 72 32 72 80 0 26-7 40-5 72 2 24 9 40 18 52-18 7-30-3-40-20-5 15-2 30 6 42-21 3-36-11-42-29-3 20 1 36 9 48-16-1-27-15-30-31-4 15-2 27 5 37-15-4-23-18-23-34 0-9 2-16 2-27 0-13-8-20-8-34 0-9 5-15 5-23 0-9 9-15 16-20 6-4 11-11 15-11Z" fill="#241207"/>
+                <ellipse cx="150" cy="146" rx="40" ry="50" fill="#f0c49c"/>
+                <path d="M110 134c0-40 17-62 40-62s40 22 40 62c0-26-6-42-16-50-5 8-13 12-24 13-12 1-22-2-28-9-3 11-5 26-5 46Z" fill="#241207"/>
+                <circle cx="150" cy="86" r="5" fill="#d9b878"/>
+                <path d="M150 91v14" stroke="#d9b878" stroke-width="2"/>
+                <circle cx="150" cy="110" r="4" fill="#d9b878"/>
+                <circle cx="150" cy="118" r="3.4" fill="#a4232c"/>
+                <path d="M128 152q7-5 14 0M158 152q7-5 14 0" stroke="#241207" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+                <circle cx="150" cy="166" r="2.2" fill="#a4232c"/>
+                <path d="M138 186q14 7 24 0-5 9-12 9t-12-9Z" fill="#a4232c"/>
+                <path d="M118 300c3-34 15-50 32-50s29 16 32 50Z" fill="#a4232c"/>
+                <path d="M126 268q24 12 48 0" stroke="#d9b878" stroke-width="3" fill="none"/>
+              </svg>
+              <figcaption>Bridal Elegance</figcaption>
+            </figure>
+            <figure class="tile">
+              <svg viewBox="0 0 300 360" role="img" aria-label="Illustration of salon styling tools">
+                <rect width="300" height="360" fill="#e9dcc8"/>
+                <circle cx="150" cy="170" r="104" fill="#f5eee1"/>
+                <g stroke="#2b2118" stroke-width="4" fill="none" stroke-linecap="round">
+                  <circle cx="112" cy="118" r="13"/>
+                  <circle cx="112" cy="160" r="13"/>
+                  <path d="M123 128 208 232M123 150 208 84"/>
+                </g>
+                <g transform="rotate(24 205 140)">
+                  <rect x="196" y="92" width="18" height="76" rx="8" fill="#a4553f"/>
+                  <rect x="190" y="160" width="30" height="12" rx="4" fill="#2b2118"/>
+                  <path d="M193 176h24l-3 26h-18Z" fill="#b3863c"/>
+                </g>
+                <g fill="#b3863c">
+                  <path d="M70 250l2.6 6.6 6.6 2.6-6.6 2.6L70 268l-2.6-6.6-6.6-2.6 6.6-2.6Z"/>
+                  <path d="M238 268l2.2 5.4 5.4 2.2-5.4 2.2-2.2 5.4-2.2-5.4-5.4-2.2 5.4-2.2Z"/>
+                </g>
+                <text x="150" y="316" text-anchor="middle" font-family="Jost, sans-serif" font-size="12" letter-spacing="3.5" fill="#6d5d4d">TOOLS OF THE TRADE</text>
+              </svg>
+              <figcaption>Stylist's Craft</figcaption>
+            </figure>
+            <figure class="tile">
+              <svg viewBox="0 0 300 360" role="img" aria-label="Illustration of sleek straightened hair">
+                <rect width="300" height="360" fill="#40342a"/>
+                <circle cx="150" cy="145" r="102" fill="#4d3e30"/>
+                <path d="M150 58c-40 0-68 30-68 74l-4 168h24l6-120c1 8 4 14 8 18l-2 102h22l4-96c1 4 4 8 8 10l-1 86h20l-1-86c4-2 7-6 8-10l4 96h22l-2-102c4-4 7-10 8-18l6 120h24l-4-168c0-44-28-74-68-74Z" fill="#17100a"/>
+                <ellipse cx="150" cy="138" rx="38" ry="48" fill="#eec39a"/>
+                <path d="M112 126c0-38 16-58 38-58s38 20 38 58c-2-24-6-40-14-48-4 8-12 12-22 13-11 1-20-2-26-8-4 10-6 24-6 43Z" fill="#17100a"/>
+                <path d="M126 148q7-5 14 0M160 148q7-5 14 0" stroke="#17100a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+                <path d="M140 176q13 7 22-1-4 9-11 9t-11-8Z" fill="#b3543f"/>
+                <path d="M96 120v150M204 120v150" stroke="#d9b878" stroke-width="1.6" opacity="0.5"/>
+              </svg>
+              <figcaption>Silk Smoothening</figcaption>
+            </figure>
+            <figure class="tile">
+              <svg viewBox="0 0 300 360" role="img" aria-label="Illustration of glowing facial care">
+                <rect width="300" height="360" fill="#c99b6d"/>
+                <circle cx="150" cy="165" r="106" fill="#dbb183"/>
+                <ellipse cx="150" cy="168" rx="62" ry="76" fill="#f4cf9f"/>
+                <path d="M92 140c4-46 26-72 58-72s54 26 58 72c-6-20-14-34-26-42-8 10-20 16-36 16-14 0-26-4-36-12-8 8-14 20-18 38Z" fill="#4a2c14"/>
+                <path d="M118 168q10 6 20 0M162 168q10 6 20 0" stroke="#4a2c14" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <circle cx="116" cy="192" r="13" fill="#e2704f" opacity="0.4"/>
+                <circle cx="184" cy="192" r="13" fill="#e2704f" opacity="0.4"/>
+                <path d="M136 214q14 10 28 0" stroke="#a4553f" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <g fill="#faf6f1">
+                  <path d="M82 96l2.6 6.6 6.6 2.6-6.6 2.6L82 114l-2.6-6.6-6.6-2.6 6.6-2.6Z"/>
+                  <path d="M222 84l2.2 5.4 5.4 2.2-5.4 2.2-2.2 5.4-2.2-5.4-5.4-2.2 5.4-2.2Z"/>
+                  <path d="M232 250l2.2 5.4 5.4 2.2-5.4 2.2-2.2 5.4-2.2-5.4-5.4-2.2 5.4-2.2Z"/>
+                </g>
+                <path d="M104 268q46 20 92 0l-8 34H112Z" fill="#7a4b2a"/>
+              </svg>
+              <figcaption>Glow Facials</figcaption>
+            </figure>
+            <figure class="tile">
+              <svg viewBox="0 0 300 360" role="img" aria-label="Illustration of a stylish short haircut">
+                <rect width="300" height="360" fill="#31413a"/>
+                <circle cx="150" cy="150" r="104" fill="#3d5147"/>
+                <ellipse cx="150" cy="152" rx="44" ry="54" fill="#e8b98a"/>
+                <path d="M104 150c-4-52 16-84 46-84 32 0 50 30 47 76-1 12-4 22-9 28 1-22-2-38-9-48-16 8-38 10-56 4-7-2-12-6-15-11-3 10-4 22-4 35Z" fill="#120d08"/>
+                <path d="M104 150c-2 16 1 28 6 36-10-4-17-16-18-30 0-10 4-16 12-6Z" fill="#120d08"/>
+                <path d="M126 158q7-5 15 0M159 158q7-5 15 0" stroke="#120d08" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+                <path d="M139 188q14 7 24-1-5 10-12 10t-12-9Z" fill="#b3543f"/>
+                <circle cx="108" cy="196" r="4" fill="#d9b878"/>
+                <path d="M112 292c3-36 17-54 38-54s35 18 38 54Z" fill="#d9b878"/>
+              </svg>
+              <figcaption>The Modern Bob</figcaption>
+            </figure>
+            <figure class="tile">
+              <svg viewBox="0 0 300 360" role="img" aria-label="Illustration of party glam makeup">
+                <rect width="300" height="360" fill="#1d1712"/>
+                <g fill="#d9b878">
+                  <circle cx="52" cy="70" r="2.6"/><circle cx="248" cy="52" r="2.6"/><circle cx="268" cy="150" r="2.2"/>
+                  <circle cx="36" cy="190" r="2.2"/><circle cx="90" cy="36" r="2"/><circle cx="210" cy="300" r="2.4"/>
+                  <path d="M66 300l2.2 5.4 5.4 2.2-5.4 2.2-2.2 5.4-2.2-5.4-5.4-2.2 5.4-2.2Z"/>
+                  <path d="M244 218l2.2 5.4 5.4 2.2-5.4 2.2-2.2 5.4-2.2-5.4-5.4-2.2 5.4-2.2Z"/>
+                </g>
+                <ellipse cx="150" cy="168" rx="58" ry="72" fill="#f0c49c"/>
+                <path d="M92 152c-2-50 22-84 58-84s60 34 58 84c-4-22-10-40-20-52-10 12-24 18-42 17-16-1-30-7-40-17-7 13-12 30-14 52Z" fill="#0d0906"/>
+                <path d="M116 160q12-9 26-2M158 158q14-7 26 2" stroke="#0d0906" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+                <path d="M114 166q13 8 28 1M158 167q15 7 28-1" stroke="#7a4b9e" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.85"/>
+                <path d="M134 208q16 11 32 0-4 13-16 13t-16-13Z" fill="#a4232c"/>
+                <circle cx="112" cy="192" r="11" fill="#e2704f" opacity="0.45"/>
+                <circle cx="188" cy="192" r="11" fill="#e2704f" opacity="0.45"/>
+                <path d="M106 316c4-40 20-60 44-60s40 20 44 60Z" fill="#5e2f52"/>
+                <path d="M132 262l18 14 18-14-18 30Z" fill="#d9b878"/>
+              </svg>
+              <figcaption>Party Glam</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TESTIMONIALS ============ -->
+      <section id="reviews">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="kicker">Client Love</span>
+            <h2>What Our Clients Say</h2>
+            <div class="rule"></div>
+          </div>
+          <div class="testi-grid">
+            <article class="testi">
+              <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+              <blockquote>“Got my bridal makeup done here and I couldn't have asked for better. The look stayed fresh from morning to midnight, and the team made me feel so calm on my big day.”</blockquote>
+              <footer>
+                <span class="avatar">P</span>
+                <div><strong>Priya Malhotra</strong><span>Bridal Makeup · Dwarka</span></div>
+              </footer>
+            </article>
+            <article class="testi">
+              <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+              <blockquote>“My hair was frizzy and unmanageable for years. After the keratin smoothening here, it's silky straight and so easy to style. Best salon experience in Sector 6!”</blockquote>
+              <footer>
+                <span class="avatar">S</span>
+                <div><strong>Simran Kaur</strong><span>Keratin Smoothening</span></div>
+              </footer>
+            </article>
+            <article class="testi">
+              <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+              <blockquote>“I come here every month for my haircut and facial. Staff is polite, the place is hygienic, and they genuinely suggest what suits you instead of overselling. Highly recommended.”</blockquote>
+              <footer>
+                <span class="avatar">R</span>
+                <div><strong>Ritu Sharma</strong><span>Haircut &amp; Facial · Regular Client</span></div>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ VISIT US ============ -->
+      <section id="visit" class="visit-band">
+        <div class="wrap visit-grid">
+          <div>
+            <h2>Visit us in <em>Sector 6, Dwarka</em></h2>
+            <p class="lead">
+              Walk-ins are welcome, or book ahead on call or WhatsApp to skip the wait —
+              especially on weekends and wedding season.
+            </p>
+            <div class="visit-ctas">
+              <a class="btn btn-gold" href="tel:+918743031186">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02l-2.2 2.2Z"/></svg>
+                Call the Salon
+              </a>
+              <a class="btn btn-wa" href="https://wa.me/918743031186" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.2L2.1 22l4.9-1.5A9.94 9.94 0 1 0 12.04 2Zm0 1.8a8.14 8.14 0 1 1-4.15 15.13l-.3-.18-3.04.93.97-2.96-.2-.31A8.13 8.13 0 0 1 12.04 3.8Zm-3.1 4.03c-.16 0-.42.06-.64.3-.22.25-.83.82-.83 2s.84 2.3.96 2.46c.12.17 1.7 2.83 4.22 3.84 2.1.84 2.53.68 2.99.57.46-.11 1.48-.6 1.69-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28l-1.6-.79c-.21-.1-.37-.16-.53.03-.16.2-.62.76-.76.94-.14.18-.28.2-.52.07-.24-.14-1.02-.38-1.94-1.2-.72-.64-1.2-1.42-1.34-1.66-.14-.24-.01-.37.11-.49.1-.1.25-.28.37-.42.12-.14.16-.25.25-.4.08-.17.04-.31-.02-.43-.07-.11-.62-1.5-.85-2.05-.2-.48-.43-.43-.59-.43Z"/></svg>
+                WhatsApp Us
+              </a>
+            </div>
+          </div>
+          <ul class="info-list">
+            <li>
+              <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+              <div>
+                <strong>Address</strong>
+                <p>Shop No 44, Sector 6 Dwarka,<br />near Post Office, Delhi</p>
+              </div>
+            </li>
+            <li>
+              <span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span>
+              <div>
+                <strong>Phone</strong>
+                <p><a href="tel:+918743031186">+91 87430 31186</a></p>
+              </div>
+            </li>
+            <li>
+              <span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+              <div>
+                <strong>Opening Hours</strong>
+                <p>Open Daily · 10:00 AM – 8:00 PM</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <p class="fname">Anand Hair Beauty Salon</p>
+        <p class="fsub">Shop No 44, Sector 6 Dwarka, near Post Office, Delhi · Open Daily 10:00 AM – 8:00 PM</p>
+        <span class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</span>
+      </div>
+    </footer>
+
+    <script>
+      // Live open/closed indicator based on salon hours (10:00 AM – 8:00 PM).
+      (function () {
+        var now = new Date();
+        var mins = now.getHours() * 60 + now.getMinutes();
+        var open = mins >= 600 && mins < 1200;
+        var dot = document.getElementById("openDot");
+        var text = document.getElementById("openText");
+        if (dot && text) {
+          if (open) {
+            text.textContent = "Open now · Closes 8:00 PM";
+          } else {
+            dot.classList.add("closed");
+            text.textContent = "Currently closed · Opens 10:00 AM";
+          }
+        }
+      })();
+    </script>
+  </body>
+</html>

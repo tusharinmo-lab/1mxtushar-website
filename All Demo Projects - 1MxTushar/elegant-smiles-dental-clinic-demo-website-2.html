@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Elegant Smiles Dental Clinic, Shahabad Daulatpur, Delhi — gentle, honest dentistry: cleaning, root canals, implants, braces, kids dentistry and whitening." />
+    <link rel="icon" href="data:," />
+    <title>Elegant Smiles Dental Clinic — Demo Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --teal:#0e7c7b;
+        --teal-dark:#0a5f5e;
+        --teal-soft:#e3f4f3;
+        --teal-mist:#f2faf9;
+        --navy:#0d2b45;
+        --navy-2:#123a5c;
+        --ink:#1c2b33;
+        --muted:#5a6d76;
+        --bg:#ffffff;
+        --surface:#ffffff;
+        --line:#dcebe9;
+        --gold:#f2b544;
+        --wa:#22b45e;
+        --shadow:0 10px 30px rgba(13,43,69,.08);
+        --shadow-lg:0 24px 50px rgba(13,43,69,.14);
+        --radius:20px;
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --teal:#2bb3a3;
+          --teal-dark:#7fd8cc;
+          --teal-soft:#123a3d;
+          --teal-mist:#0c2733;
+          --navy:#e8f2f5;
+          --navy-2:#cfe3ea;
+          --ink:#e6f0f3;
+          --muted:#9db4bd;
+          --bg:#081c2b;
+          --surface:#0d2a3f;
+          --line:#1d4258;
+          --shadow:0 10px 30px rgba(0,0,0,.35);
+          --shadow-lg:0 24px 50px rgba(0,0,0,.45);
+        }
+      }
+      *{box-sizing:border-box}
+      html{scroll-behavior:smooth;overflow-x:clip}
+      body{
+        margin:0;overflow-x:clip;max-width:100%;
+        font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+        background:var(--bg);color:var(--ink);line-height:1.6;
+        -webkit-font-smoothing:antialiased;
+      }
+      img,svg{max-width:100%}
+      a{color:var(--teal);text-decoration:none}
+      .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+      h1,h2,h3{color:var(--navy);line-height:1.18;margin:0}
+      .handwritten{font-family:"Caveat",cursive}
+
+      /* ---------- Sticky nav ---------- */
+      header{
+        position:sticky;top:0;z-index:60;
+        background:color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+        border-bottom:1px solid var(--line);
+      }
+      .nav{display:flex;align-items:center;gap:16px;padding:12px 0}
+      .brand{display:flex;align-items:center;gap:11px;color:var(--navy);font-weight:800;font-size:1.06rem;line-height:1.15}
+      .brand small{display:block;font-weight:600;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+      .brand .mark{flex:0 0 auto;width:42px;height:42px;border-radius:12px;background:linear-gradient(140deg,var(--teal),var(--teal-dark));display:grid;place-items:center;box-shadow:var(--shadow)}
+      .nav-links{display:flex;gap:26px;margin-left:auto;align-items:center}
+      .nav-links a{color:var(--ink);font-weight:600;font-size:.94rem}
+      .nav-links a:hover{color:var(--teal)}
+      .btn{
+        display:inline-flex;align-items:center;gap:9px;border:0;cursor:pointer;
+        font-family:inherit;font-weight:700;font-size:.95rem;
+        padding:12px 22px;border-radius:999px;transition:transform .15s ease, box-shadow .15s ease;
+      }
+      .btn:active{transform:scale(.98)}
+      .btn-teal{background:var(--teal);color:#fff;box-shadow:0 8px 20px rgba(14,124,123,.35)}
+      .btn-teal:hover{background:var(--teal-dark)}
+      .btn-wa{background:var(--wa);color:#fff;box-shadow:0 8px 20px rgba(34,180,94,.32)}
+      .btn-ghost{background:transparent;color:var(--navy);border:1.5px solid var(--line)}
+      .btn-ghost:hover{border-color:var(--teal);color:var(--teal)}
+      .nav .btn{padding:10px 18px}
+      .burger{display:none;margin-left:auto;background:none;border:0;cursor:pointer;padding:8px;color:var(--navy)}
+      .mobile-menu{display:none;border-top:1px solid var(--line);padding:10px 0 16px}
+      .mobile-menu.open{display:block}
+      .mobile-menu a{display:block;padding:10px 4px;font-weight:600;color:var(--ink)}
+      .mobile-menu .btn{margin-top:8px;width:100%;justify-content:center}
+
+      /* ---------- Hero ---------- */
+      .hero{position:relative;overflow:hidden;background:
+        radial-gradient(560px 340px at 88% -60px, var(--teal-soft), transparent 65%),
+        radial-gradient(480px 300px at -120px 90%, var(--teal-soft), transparent 60%),
+        var(--teal-mist);}
+      .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:64px 0 72px}
+      .pill{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);color:var(--teal-dark);font-weight:700;font-size:.8rem;padding:7px 14px;border-radius:999px;box-shadow:var(--shadow)}
+      .pill .dot{width:8px;height:8px;border-radius:50%;background:var(--wa)}
+      .hero h1{font-size:clamp(2.3rem,5.2vw,3.6rem);font-weight:800;letter-spacing:-.02em;margin:18px 0 6px}
+      .hero h1 .accent{color:var(--teal)}
+      .hero .tagline{font-size:clamp(1.35rem,2.6vw,1.7rem);color:var(--teal);margin:2px 0 14px}
+      .hero p.lede{color:var(--muted);font-size:1.05rem;max-width:34rem;margin:0 0 28px}
+      .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+      .hero-stats{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+      .stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 18px;box-shadow:var(--shadow);min-width:118px}
+      .stat b{display:block;font-size:1.25rem;color:var(--navy);line-height:1.1}
+      .stat span{font-size:.8rem;color:var(--muted);font-weight:600}
+      .stars{color:var(--gold);letter-spacing:2px;font-size:.95rem}
+
+      .hero-art{position:relative}
+      .art-card{background:var(--surface);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow-lg);padding:26px;position:relative;overflow:hidden}
+      .art-card::after{content:"";position:absolute;inset:auto -70px -90px auto;width:220px;height:220px;border-radius:50%;background:var(--teal-soft)}
+      .art-head{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1}
+      .art-head b{color:var(--navy)}
+      .art-head span{font-size:.78rem;font-weight:700;color:var(--teal-dark);background:var(--teal-soft);padding:5px 11px;border-radius:999px}
+      .art-tooth{display:grid;place-items:center;padding:18px 0 8px;position:relative;z-index:1}
+      .art-rows{position:relative;z-index:1;display:grid;gap:10px;margin-top:10px}
+      .art-row{display:flex;align-items:center;gap:11px;background:var(--teal-mist);border:1px solid var(--line);border-radius:14px;padding:11px 14px;font-size:.9rem;font-weight:600;color:var(--ink)}
+      .art-row svg{flex:0 0 auto}
+      .art-row small{margin-left:auto;color:var(--muted);font-weight:600}
+      .float-chip{position:absolute;display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:999px;padding:8px 15px;font-size:.82rem;font-weight:700;color:var(--navy);z-index:2}
+      .chip-1{top:22px;left:-14px}
+      .chip-2{bottom:26px;right:-10px}
+
+      /* ---------- Sections ---------- */
+      section{padding:78px 0}
+      .sec-head{max-width:640px;margin-bottom:40px}
+      .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+      .kicker{font-weight:800;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+      .sec-head h2{font-size:clamp(1.7rem,3.4vw,2.3rem);font-weight:800;letter-spacing:-.015em}
+      .sec-head p{color:var(--muted);margin:12px 0 0}
+
+      /* Treatments */
+      .treat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+      .treat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px}
+      .treat .icon{width:52px;height:52px;border-radius:15px;background:var(--teal-soft);display:grid;place-items:center;color:var(--teal)}
+      .treat h3{font-size:1.12rem}
+      .treat p{color:var(--muted);font-size:.93rem;margin:0;flex:1}
+      .treat .meta{display:flex;align-items:baseline;justify-content:space-between;border-top:1px dashed var(--line);padding-top:13px;margin-top:4px}
+      .price{font-weight:800;color:var(--navy);font-size:1.08rem}
+      .price small{display:block;font-weight:600;font-size:.72rem;color:var(--muted)}
+      .dur{font-size:.8rem;font-weight:700;color:var(--teal-dark);background:var(--teal-soft);padding:5px 11px;border-radius:999px;white-space:nowrap}
+      .treat.featured{border-color:var(--teal);background:linear-gradient(160deg,var(--teal-mist),var(--surface) 55%)}
+      .note{margin-top:22px;color:var(--muted);font-size:.88rem;text-align:center}
+
+      /* Gallery */
+      .gallery-sec{background:var(--teal-mist)}
+      .gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+      .gal{border-radius:var(--radius);min-height:190px;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+      .gal svg{position:absolute;opacity:.9}
+      .gal b{position:relative;z-index:1;font-size:1rem}
+      .gal span{position:relative;z-index:1;font-size:.82rem;opacity:.92}
+      .g1{background:linear-gradient(150deg,#0e7c7b,#0a4f5c)}
+      .g2{background:linear-gradient(150deg,#12808f,#0d2b45)}
+      .g3{background:linear-gradient(150deg,#17a398,#0e7c7b)}
+      .g4{background:linear-gradient(150deg,#0d2b45,#12506e)}
+      .g5{background:linear-gradient(150deg,#2bb3a3,#12808f)}
+      .g6{background:linear-gradient(150deg,#0a5f5e,#0d2b45)}
+      .g7{background:linear-gradient(150deg,#15968b,#0a4f5c)}
+      .g8{background:linear-gradient(150deg,#0d3a5f,#0e7c7b)}
+      .gal.wide{grid-column:span 2}
+
+      /* About */
+      .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+      .about-visual{background:linear-gradient(155deg,var(--teal),var(--navy-2));border-radius:28px;padding:34px;color:#fff;box-shadow:var(--shadow-lg);position:relative;overflow:hidden}
+      .about-visual::after{content:"";position:absolute;right:-60px;top:-60px;width:210px;height:210px;border-radius:50%;background:rgba(255,255,255,.09)}
+      .about-visual .big{font-size:2rem;font-weight:800;line-height:1.2;position:relative;z-index:1}
+      .about-visual p{opacity:.92;position:relative;z-index:1;margin:12px 0 0}
+      .about-visual .handwritten{font-size:1.5rem;color:#a9e6dd}
+      .about-copy h2{font-size:clamp(1.7rem,3.2vw,2.2rem);font-weight:800}
+      .about-copy p{color:var(--muted)}
+      .check-list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:13px}
+      .check-list li{display:flex;gap:12px;align-items:flex-start;font-weight:600;color:var(--ink)}
+      .check-list .tick{flex:0 0 auto;width:24px;height:24px;border-radius:8px;background:var(--teal-soft);color:var(--teal);display:grid;place-items:center;margin-top:1px}
+      .check-list small{display:block;color:var(--muted);font-weight:500}
+
+      /* Testimonials */
+      .testi-sec{background:var(--teal-mist)}
+      .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+      .testi{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:14px}
+      .testi p{margin:0;color:var(--ink);font-size:.97rem;flex:1}
+      .who{display:flex;align-items:center;gap:12px}
+      .avatar{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;font-size:.95rem;flex:0 0 auto}
+      .who b{color:var(--navy);display:block;line-height:1.25}
+      .who span{font-size:.8rem;color:var(--muted);font-weight:600}
+      .quote-mark{font-family:Georgia,serif;font-size:2.2rem;line-height:.6;color:var(--teal);opacity:.45}
+
+      /* Visit / booking */
+      .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+      .visit-card{background:var(--navy);border-radius:28px;padding:32px;color:#eaf4f6;box-shadow:var(--shadow-lg)}
+      @media (prefers-color-scheme: dark){.visit-card{background:#0d2a3f;border:1px solid var(--line)}}
+      .visit-card h3{color:#fff;font-size:1.35rem;margin-bottom:18px}
+      .vrow{display:flex;gap:13px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.13)}
+      .vrow:last-of-type{border-bottom:0}
+      .vrow svg{flex:0 0 auto;margin-top:3px;color:#7fd8cc}
+      .vrow b{display:block;color:#fff;font-size:.95rem}
+      .vrow span,.vrow a{color:#c6dde2;font-size:.93rem}
+      .vrow a:hover{color:#fff;text-decoration:underline}
+      .hours-table{width:100%;border-collapse:collapse;font-size:.93rem}
+      .hours-table td{padding:5px 0;color:#c6dde2}
+      .hours-table td:last-child{text-align:right;color:#fff;font-weight:600}
+      .visit-actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:22px}
+      .book-card{background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:32px;box-shadow:var(--shadow)}
+      .book-card h3{font-size:1.35rem;margin-bottom:6px}
+      .book-card>p{color:var(--muted);margin:0 0 20px;font-size:.94rem}
+      form{display:grid;gap:14px}
+      label{font-weight:700;font-size:.85rem;color:var(--navy);display:grid;gap:6px}
+      input,select,textarea{
+        font-family:inherit;font-size:.95rem;color:var(--ink);
+        background:var(--bg);border:1.5px solid var(--line);border-radius:12px;
+        padding:12px 14px;width:100%;outline:none;
+      }
+      input:focus,select:focus,textarea:focus{border-color:var(--teal)}
+      textarea{resize:vertical;min-height:74px}
+      .form-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+      .form-note{font-size:.82rem;color:var(--muted);margin:0}
+
+      /* Footer */
+      footer{background:var(--navy);color:#c6dde2;padding:44px 0 30px}
+      @media (prefers-color-scheme: dark){footer{background:#061623}}
+      .foot-grid{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:flex-start}
+      footer .brand{color:#fff}
+      footer .brand small{color:#7fd8cc}
+      footer p{font-size:.9rem;max-width:22rem;margin:10px 0 0}
+      .foot-links{display:grid;gap:8px;font-size:.92rem}
+      .foot-links a{color:#c6dde2}
+      .foot-links a:hover{color:#fff}
+      .foot-links b{color:#fff;margin-bottom:4px}
+      .badge{margin-top:30px;border-top:1px solid rgba(255,255,255,.14);padding-top:20px;text-align:center;font-size:.9rem;font-weight:600;color:#eaf4f6}
+      .badge .heart{color:#ff7d92}
+
+      /* Floating WhatsApp */
+      .wa-float{
+        position:fixed;right:18px;bottom:18px;z-index:70;width:56px;height:56px;border-radius:50%;
+        background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 26px rgba(34,180,94,.4);
+      }
+
+      @media (prefers-reduced-motion: reduce){
+        html{scroll-behavior:auto}
+        .btn{transition:none}
+      }
+
+      /* ---------- Responsive ---------- */
+      @media (max-width:960px){
+        .hero-grid{grid-template-columns:1fr;padding:48px 0 60px}
+        .hero-art{max-width:520px}
+        .treat-grid{grid-template-columns:repeat(2,1fr)}
+        .gal-grid{grid-template-columns:repeat(2,1fr)}
+        .about-grid{grid-template-columns:1fr;gap:30px}
+        .testi-grid{grid-template-columns:1fr}
+        .visit-grid{grid-template-columns:1fr}
+      }
+      @media (max-width:640px){
+        .nav-links{display:none}
+        .burger{display:block}
+        section{padding:58px 0}
+        .hero h1{font-size:clamp(1.9rem,8.6vw,2.3rem)}
+        .hero .tagline{font-size:1.3rem}
+        .treat-grid{grid-template-columns:1fr}
+        .gal.wide{grid-column:span 2}
+        .form-2{grid-template-columns:1fr}
+        .chip-1{left:2px}
+        .chip-2{right:2px}
+        .hero-stats{gap:10px}
+        .stat{min-width:calc(50% - 5px);flex:1}
+        .visit-card,.book-card{padding:24px}
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ============ NAV ============ -->
+    <header>
+      <div class="wrap">
+        <nav class="nav" aria-label="Main">
+          <a class="brand" href="#top" aria-label="Elegant Smiles Dental Clinic — home">
+            <span class="mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3.2c-1.5-1-3-1.5-4.6-1.2C4.9 2.5 3.4 4.3 3.6 6.9c.1 1.9.9 3.4 1.4 5.1.5 1.8.8 3.7 1.2 5.5.2 1 .5 2.3 1.6 2.4 1.3.1 1.5-1.4 1.9-2.5.3-.9.8-2.1 2.3-2.1s2 1.2 2.3 2.1c.4 1.1.6 2.6 1.9 2.5 1.1-.1 1.4-1.4 1.6-2.4.4-1.8.7-3.7 1.2-5.5.5-1.7 1.3-3.2 1.4-5.1.2-2.6-1.3-4.4-3.8-4.9-1.6-.3-3.1.2-4.6 1.2Z" fill="#fff"/></svg>
+            </span>
+            <span>Elegant Smiles<small>Dental Clinic · Delhi</small></span>
+          </a>
+          <div class="nav-links">
+            <a href="#treatments">Treatments</a>
+            <a href="#gallery">Clinic</a>
+            <a href="#about">About</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#visit">Visit Us</a>
+            <a class="btn btn-teal" href="#book">Book Appointment</a>
+          </div>
+          <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </nav>
+        <div class="mobile-menu" id="mobileMenu">
+          <a href="#treatments">Treatments</a>
+          <a href="#gallery">Clinic</a>
+          <a href="#about">About</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#visit">Visit Us</a>
+          <a class="btn btn-teal" href="#book">Book Appointment</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============ HERO ============ -->
+    <div class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="pill"><span class="dot"></span> Now accepting new patients in Shahabad Daulatpur</span>
+          <h1>Elegant Smiles <span class="accent">Dental Clinic</span></h1>
+          <p class="tagline handwritten">A healthy smile, without the fear.</p>
+          <p class="lede">Gentle, honest dentistry for the whole family — from painless root canals to complete smile makeovers. Clear prices, no unnecessary treatments, and a doctor who explains everything before we begin.</p>
+          <div class="hero-cta">
+            <a class="btn btn-teal" href="#book">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+              Book Appointment
+            </a>
+            <a class="btn btn-ghost" href="tel:+919711299956">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
+              +91 97112 99956
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><b>12+ years</b><span>of trusted dental care</span></div>
+            <div class="stat"><b>8,500+</b><span>happy smiles treated</span></div>
+            <div class="stat"><b><span class="stars" aria-hidden="true">★★★★★</span> 4.9</b><span>patient rating</span></div>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="float-chip chip-1">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Painless-first approach
+          </div>
+          <div class="art-card">
+            <div class="art-head"><b>Your smile check-up</b><span>₹499 only</span></div>
+            <div class="art-tooth">
+              <svg width="150" height="150" viewBox="0 0 24 24" fill="none">
+                <path d="M12 3.2c-1.5-1-3-1.5-4.6-1.2C4.9 2.5 3.4 4.3 3.6 6.9c.1 1.9.9 3.4 1.4 5.1.5 1.8.8 3.7 1.2 5.5.2 1 .5 2.3 1.6 2.4 1.3.1 1.5-1.4 1.9-2.5.3-.9.8-2.1 2.3-2.1s2 1.2 2.3 2.1c.4 1.1.6 2.6 1.9 2.5 1.1-.1 1.4-1.4 1.6-2.4.4-1.8.7-3.7 1.2-5.5.5-1.7 1.3-3.2 1.4-5.1.2-2.6-1.3-4.4-3.8-4.9-1.6-.3-3.1.2-4.6 1.2Z" fill="#e3f4f3" stroke="#0e7c7b" stroke-width=".7"/>
+                <path d="M8.2 9.2c1.2 1.1 2.4 1.6 3.8 1.6s2.6-.5 3.8-1.6" stroke="#0e7c7b" stroke-width="1.1" stroke-linecap="round"/>
+                <circle cx="9" cy="6.8" r=".75" fill="#0d2b45"/><circle cx="15" cy="6.8" r=".75" fill="#0d2b45"/>
+                <path d="M5.2 3.4l.5-1.2M18.8 3.4l-.5-1.2M12 1.6v1.4" stroke="#f2b544" stroke-width=".9" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="art-rows">
+              <div class="art-row">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                Complete oral examination <small>Included</small>
+              </div>
+              <div class="art-row">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                Digital X-ray, if needed <small>Included</small>
+              </div>
+              <div class="art-row">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c7b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                Personal treatment plan <small>No pressure</small>
+              </div>
+            </div>
+          </div>
+          <div class="float-chip chip-2">
+            <span class="stars" aria-hidden="true">★★★★★</span> Loved by families nearby
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ TREATMENTS ============ -->
+    <section id="treatments">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="kicker">Treatments &amp; Prices</p>
+          <h2>Honest pricing, explained upfront</h2>
+          <p>Every treatment starts with a consultation and a written estimate. The price we quote is the price you pay — no surprises at the billing desk.</p>
+        </div>
+        <div class="treat-grid">
+          <article class="treat reveal">
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg></div>
+            <h3>Cleaning &amp; Polishing</h3>
+            <p>Ultrasonic scaling removes plaque, tartar and tea–coffee stains, followed by a gentle polish for that smooth, fresh feeling.</p>
+            <div class="meta"><span class="price"><small>Starting at</small>₹799</span><span class="dur">30–40 min</span></div>
+          </article>
+
+          <article class="treat reveal">
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c-1.5-1-3-1.5-4.6-1.2C4.9 2.5 3.4 4.3 3.6 6.9c.1 1.9.9 3.4 1.4 5.1.5 1.8.8 3.7 1.2 5.5.2 1 .5 2.3 1.6 2.4 1.3.1 1.5-1.4 1.9-2.5.3-.9.8-2.1 2.3-2.1s2 1.2 2.3 2.1c.4 1.1.6 2.6 1.9 2.5 1.1-.1 1.4-1.4 1.6-2.4.4-1.8.7-3.7 1.2-5.5.5-1.7 1.3-3.2 1.4-5.1.2-2.6-1.3-4.4-3.8-4.9-1.6-.3-3.1.2-4.6 1.2Z"/><path d="M9 10.5h6" /></svg></div>
+            <h3>Tooth Filling</h3>
+            <p>Tooth-coloured composite fillings that blend invisibly with your natural tooth. Ideal for cavities, chips and worn edges.</p>
+            <div class="meta"><span class="price"><small>Starting at</small>₹1,200</span><span class="dur">Single visit</span></div>
+          </article>
+
+          <article class="treat featured reveal">
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c-1.5-1-3-1.5-4.6-1.2C4.9 2.5 3.4 4.3 3.6 6.9c.1 1.9.9 3.4 1.4 5.1.5 1.8.8 3.7 1.2 5.5.2 1 .5 2.3 1.6 2.4 1.3.1 1.5-1.4 1.9-2.5.3-.9.8-2.1 2.3-2.1s2 1.2 2.3 2.1c.4 1.1.6 2.6 1.9 2.5 1.1-.1 1.4-1.4 1.6-2.4.4-1.8.7-3.7 1.2-5.5.5-1.7 1.3-3.2 1.4-5.1.2-2.6-1.3-4.4-3.8-4.9-1.6-.3-3.1.2-4.6 1.2Z"/><path d="M12 7v6M10 20c.5-2.4 1-4 2-6 1 2 1.5 3.6 2 6"/></svg></div>
+            <h3>Root Canal Treatment</h3>
+            <p>Single-visit, rotary RCT with complete numbing — most patients feel nothing at all. Save your natural tooth, end the pain.</p>
+            <div class="meta"><span class="price"><small>Starting at</small>₹4,500</span><span class="dur">1–2 visits</span></div>
+          </article>
+
+          <article class="treat reveal">
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14c2.7 1.8 5.3 2.6 8 2.6s5.3-.8 8-2.6"/><path d="M6 12.5v3M10 13.6v3M14 13.6v3M18 12.5v3"/><rect x="4.8" y="11" width="2.4" height="5" rx=".6"/><rect x="16.8" y="11" width="2.4" height="5" rx=".6"/></svg></div>
+            <h3>Braces &amp; Aligners</h3>
+            <p>Metal, ceramic and nearly invisible clear aligners to straighten teeth at any age. Easy monthly plans available — ask us how.</p>
+            <div class="meta"><span class="price"><small>Starting at</small>₹28,000</span><span class="dur">Free consult</span></div>
+          </article>
+
+          <article class="treat reveal">
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l-.7 4H8.7L8 3Z"/><path d="M9 7l.5 3h5L15 7M9.8 10l.4 3h3.6l.4-3M10.4 13l.5 3.2c.1 1 .4 1.8 1.1 1.8s1-.8 1.1-1.8L13.6 13"/></svg></div>
+            <h3>Dental Implants</h3>
+            <p>Permanent, natural-feeling replacements for missing teeth — eat, speak and smile with full confidence. International-grade implants.</p>
+            <div class="meta"><span class="price"><small>Starting at</small>₹24,999</span><span class="dur">Per implant</span></div>
+          </article>
+
+          <article class="treat reveal">
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c1 1.2 2.2 1.8 3.5 1.8s2.5-.6 3.5-1.8"/><circle cx="9" cy="9.8" r=".4" fill="currentColor"/><circle cx="15" cy="9.8" r=".4" fill="currentColor"/><path d="M12 3v2"/></svg></div>
+            <h3>Kids Dentistry</h3>
+            <p>Friendly, fear-free care for little smiles — fluoride applications, sealants, fillings and habit counselling, all at a child's pace.</p>
+            <div class="meta"><span class="price"><small>Starting at</small>₹499</span><span class="dur">Gentle &amp; fun</span></div>
+          </article>
+
+          <article class="treat reveal">
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.7 4.3L18 9l-4.3 1.7L12 15l-1.7-4.3L6 9l4.3-1.7L12 3Z"/><path d="M19 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2Z"/></svg></div>
+            <h3>Teeth Whitening</h3>
+            <p>One-session professional whitening that lifts years of stains safely — visibly brighter teeth without damaging your enamel.</p>
+            <div class="meta"><span class="price"><small>Starting at</small>₹8,999</span><span class="dur">60 min</span></div>
+          </article>
+
+          <article class="treat reveal">
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.5 10.5h7M8.5 13.5h4"/></svg></div>
+            <h3>Not sure what you need?</h3>
+            <p>Tooth pain, bleeding gums, a broken tooth — describe your problem on WhatsApp and we'll tell you honestly what it likely needs and costs.</p>
+            <div class="meta"><span class="price"><small>Consultation</small>₹299</span><span class="dur">Same-day slots</span></div>
+          </article>
+
+          <article class="treat reveal">
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-9.5-9C1 8.5 2.8 5 6.2 5c2 0 3.4 1.1 4.3 2.4h3c.9-1.3 2.3-2.4 4.3-2.4C21.2 5 23 8.5 21.5 12c-2 4.4-9.5 9-9.5 9Z" stroke="none"/><path d="M4.5 12.5 9 12l2-4 3 7 2-2.5h3.5"/></svg></div>
+            <h3>Dental Emergency?</h3>
+            <p>Severe pain or a knocked-out tooth can't wait. Call us during clinic hours and we'll do our best to see you the very same day.</p>
+            <div class="meta"><span class="price"><small>Call now</small>97112 99956</span><span class="dur">Priority care</span></div>
+          </article>
+        </div>
+        <p class="note">Prices are starting estimates; your final quote is confirmed after examination and shared in writing before treatment begins. EMI options available on treatments above ₹10,000.</p>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="gallery-sec" id="gallery">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="kicker">Inside the Clinic</p>
+          <h2>A calm, spotless space to heal in</h2>
+          <p>Cleanliness isn't a feature here — it's the foundation. Take a look around.</p>
+        </div>
+        <div class="gal-grid">
+          <div class="gal g1 wide reveal">
+            <svg width="120" height="120" viewBox="0 0 24 24" fill="none" style="top:14px;right:16px" aria-hidden="true"><path d="M12 3.2c-1.5-1-3-1.5-4.6-1.2C4.9 2.5 3.4 4.3 3.6 6.9c.1 1.9.9 3.4 1.4 5.1.5 1.8.8 3.7 1.2 5.5.2 1 .5 2.3 1.6 2.4 1.3.1 1.5-1.4 1.9-2.5.3-.9.8-2.1 2.3-2.1s2 1.2 2.3 2.1c.4 1.1.6 2.6 1.9 2.5 1.1-.1 1.4-1.4 1.6-2.4.4-1.8.7-3.7 1.2-5.5.5-1.7 1.3-3.2 1.4-5.1.2-2.6-1.3-4.4-3.8-4.9-1.6-.3-3.1.2-4.6 1.2Z" fill="rgba(255,255,255,.16)"/></svg>
+            <b>Modern Treatment Suites</b><span>Ergonomic chairs &amp; soothing, natural light</span>
+          </div>
+          <div class="gal g2 reveal">
+            <svg width="86" height="86" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="1.5" style="top:16px;right:16px" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3Z"/><path d="M9 12l2 2 4-4"/></svg>
+            <b>4-Step Sterilisation</b><span>Sealed, autoclaved instruments</span>
+          </div>
+          <div class="gal g3 reveal">
+            <svg width="86" height="86" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="1.5" style="top:16px;right:16px" aria-hidden="true"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M8 21h8M12 18v3M7 12l3-2.5 2.5 3L15 9l2 1.5"/></svg>
+            <b>Digital X-Ray</b><span>90% less radiation, instant images</span>
+          </div>
+          <div class="gal g4 reveal">
+            <svg width="86" height="86" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="1.5" style="top:16px;right:16px" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c1 1.2 2.2 1.8 3.5 1.8s2.5-.6 3.5-1.8"/><circle cx="9" cy="9.8" r=".4" fill="rgba(255,255,255,.5)"/><circle cx="15" cy="9.8" r=".4" fill="rgba(255,255,255,.5)"/></svg>
+            <b>Kids' Corner</b><span>Stories, stickers &amp; zero fear</span>
+          </div>
+          <div class="gal g5 reveal">
+            <svg width="86" height="86" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="1.5" style="top:16px;right:16px" aria-hidden="true"><path d="M12 3l1.7 4.3L18 9l-4.3 1.7L12 15l-1.7-4.3L6 9l4.3-1.7L12 3Z"/><path d="M18.5 15l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7.7-1.8Z"/></svg>
+            <b>Smile Design Studio</b><span>Preview your new smile first</span>
+          </div>
+          <div class="gal g6 wide reveal">
+            <svg width="110" height="110" viewBox="0 0 24 24" fill="none" style="top:12px;right:18px" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="rgba(255,255,255,.14)"/><path d="M8.5 14.5c1 1.2 2.2 1.8 3.5 1.8s2.5-.6 3.5-1.8" stroke="rgba(255,255,255,.65)" stroke-width="1.4" stroke-linecap="round"/><circle cx="9" cy="9.8" r=".8" fill="rgba(255,255,255,.65)"/><circle cx="15" cy="9.8" r=".8" fill="rgba(255,255,255,.65)"/></svg>
+            <b>Comfortable Waiting Lounge</b><span>Short waits, honest appointment timings</span>
+          </div>
+          <div class="gal g7 reveal">
+            <svg width="86" height="86" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="1.5" style="top:16px;right:16px" aria-hidden="true"><path d="M6 3v7a6 6 0 0 0 12 0V3"/><path d="M6 6h12M12 16v3M8.5 21h7"/></svg>
+            <b>Advanced Equipment</b><span>Rotary endodontics &amp; apex locators</span>
+          </div>
+          <div class="gal g8 reveal">
+            <svg width="86" height="86" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="1.5" style="top:16px;right:16px" aria-hidden="true"><path d="M20 7 9 18l-5-5"/><path d="M14 5.5 5 14.5"/></svg>
+            <b>Certified Team</b><span>Trained, gentle &amp; experienced</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about">
+      <div class="wrap about-grid">
+        <div class="about-visual reveal">
+          <span class="handwritten">Our promise —</span>
+          <p class="big">"We treat the person first, and the tooth second."</p>
+          <p>If a tooth can be saved, we save it. If a problem can wait, we tell you. You'll never be sold a treatment you don't need.</p>
+        </div>
+        <div class="about-copy reveal">
+          <p class="kicker">About the Clinic</p>
+          <h2>Dentistry Shahabad Daulatpur trusts</h2>
+          <p>Tucked on Bawana Road in Shahabad Daulatpur, Elegant Smiles has quietly become the neighbourhood's go-to dental clinic — the one families recommend to each other. Patients come to us from Rohini, Narela, Bawana and across North-West Delhi for one simple reason: we take time to explain, we numb properly, and we charge fairly.</p>
+          <p>From a child's first check-up to a grandparent's dentures and implants, everything happens under one roof, with digital X-rays and strict sterilisation on every single case.</p>
+          <ul class="check-list">
+            <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Painless-first techniques<small>Proper numbing and a gentle hand — check on you throughout.</small></span></li>
+            <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Hospital-grade sterilisation<small>Instruments sealed in pouches and opened in front of you.</small></span></li>
+            <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Written estimates, always<small>Know the full cost before we start. No mid-treatment surprises.</small></span></li>
+            <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Evening hours for working families<small>Open till 9 PM, six days a week — plus Sunday mornings.</small></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="testi-sec" id="reviews">
+      <div class="wrap">
+        <div class="sec-head center reveal">
+          <p class="kicker">Patient Stories</p>
+          <h2>Smiles that speak for us</h2>
+          <p>Real experiences from patients in and around Shahabad Daulatpur.</p>
+        </div>
+        <div class="testi-grid">
+          <article class="testi reveal">
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <span class="stars" aria-label="Rated 5 out of 5">★★★★★</span>
+            <p>I had been putting off my root canal for months out of fear. Here it was finished in one sitting and I genuinely didn't feel the injection. The doctor explained the cost clearly before starting — no extra charges later. Best dental experience I've had in Delhi.</p>
+            <div class="who">
+              <span class="avatar" style="background:#0e7c7b">PS</span>
+              <span><b>Priya Sharma</b><span>Root Canal · Rohini</span></span>
+            </div>
+          </article>
+          <article class="testi reveal">
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <span class="stars" aria-label="Rated 5 out of 5">★★★★★</span>
+            <p>My 6-year-old used to cry at the mention of a dentist. The team here made her so comfortable that she now asks when her next visit is! Her filling was done gently and the charges were very reasonable. We have shifted our whole family to this clinic.</p>
+            <div class="who">
+              <span class="avatar" style="background:#123a5c">RV</span>
+              <span><b>Rahul Verma</b><span>Kids Dentistry · Bawana</span></span>
+            </div>
+          </article>
+          <article class="testi reveal">
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+            <span class="stars" aria-label="Rated 5 out of 5">★★★★★</span>
+            <p>Got my father's implant done here after two other clinics quoted almost double. Same implant brand, half the confusion, and they followed up on their own after the procedure. He eats comfortably now. Very honest and caring people.</p>
+            <div class="who">
+              <span class="avatar" style="background:#12808f">AG</span>
+              <span><b>Anjali Gupta</b><span>Dental Implant · Shahabad Daulatpur</span></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VISIT + BOOK ============ -->
+    <section id="visit">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="kicker">Visit Us</p>
+          <h2>Drop by, call, or book ahead</h2>
+          <p>Walk-ins are welcome, but booking ahead means zero waiting time.</p>
+        </div>
+        <div class="visit-grid">
+          <div class="visit-card reveal">
+            <h3>Clinic details</h3>
+            <div class="vrow">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div><b>Address</b><span>Elegant Smiles Dental Clinic,<br />332, Bawana Rd, Shahabad Daulatpur,<br />Delhi</span></div>
+            </div>
+            <div class="vrow">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
+              <div><b>Call us</b><a href="tel:+919711299956">+91 97112 99956</a></div>
+            </div>
+            <div class="vrow">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <div style="flex:1">
+                <b>Opening hours</b>
+                <table class="hours-table">
+                  <tr><td>Monday – Saturday</td><td>10:00 AM – 2:00 PM</td></tr>
+                  <tr><td></td><td>5:00 PM – 9:00 PM</td></tr>
+                  <tr><td>Sunday</td><td>10:00 AM – 2:00 PM only</td></tr>
+                </table>
+              </div>
+            </div>
+            <div class="visit-actions">
+              <a class="btn btn-wa" href="https://wa.me/919711299956" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2-1.42.25-.7.25-1.29.18-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 1 1 8.38 4.63Zm8.34-18.3A11.8 11.8 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41Z"/></svg>
+                Chat on WhatsApp
+              </a>
+              <a class="btn btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.35)" href="https://www.google.com/maps/search/?api=1&amp;query=Elegant+Smiles+Dental+Clinic+332+Bawana+Rd+Shahabad+Daulatpur+Delhi" target="_blank" rel="noopener">Get Directions</a>
+            </div>
+          </div>
+
+          <div class="book-card reveal" id="book">
+            <h3>Book an appointment</h3>
+            <p>Tell us what you need — we'll confirm your slot on WhatsApp within clinic hours.</p>
+            <form id="bookForm">
+              <div class="form-2">
+                <label>Your name
+                  <input type="text" id="fName" placeholder="e.g. Priya Sharma" required />
+                </label>
+                <label>Phone number
+                  <input type="tel" id="fPhone" placeholder="e.g. 98XXX XXXXX" required />
+                </label>
+              </div>
+              <div class="form-2">
+                <label>Treatment
+                  <select id="fTreat">
+                    <option>General check-up &amp; consultation</option>
+                    <option>Cleaning &amp; polishing</option>
+                    <option>Tooth filling</option>
+                    <option>Root canal treatment</option>
+                    <option>Braces / clear aligners</option>
+                    <option>Dental implant</option>
+                    <option>Kids dentistry</option>
+                    <option>Teeth whitening</option>
+                    <option>Tooth pain / emergency</option>
+                    <option>Something else</option>
+                  </select>
+                </label>
+                <label>Preferred time
+                  <select id="fTime">
+                    <option>Morning (10 AM – 2 PM)</option>
+                    <option>Evening (5 PM – 9 PM)</option>
+                    <option>Sunday morning</option>
+                    <option>Earliest available</option>
+                  </select>
+                </label>
+              </div>
+              <label>Anything we should know? <span style="font-weight:500;color:var(--muted)">(optional)</span>
+                <textarea id="fNote" placeholder="e.g. Pain in lower-left molar since 2 days"></textarea>
+              </label>
+              <button type="submit" class="btn btn-teal" style="justify-content:center">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2-1.42.25-.7.25-1.29.18-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 1 1 8.38 4.63Zm8.34-18.3A11.8 11.8 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41Z"/></svg>
+                Confirm via WhatsApp
+              </button>
+              <p class="form-note">This opens WhatsApp with your details pre-filled — just press send. Prefer talking? Call <a href="tel:+919711299956">+91 97112 99956</a>.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="#top">
+              <span class="mark" aria-hidden="true" style="width:42px;height:42px;border-radius:12px;background:linear-gradient(140deg,#0e7c7b,#0a5f5e);display:grid;place-items:center">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3.2c-1.5-1-3-1.5-4.6-1.2C4.9 2.5 3.4 4.3 3.6 6.9c.1 1.9.9 3.4 1.4 5.1.5 1.8.8 3.7 1.2 5.5.2 1 .5 2.3 1.6 2.4 1.3.1 1.5-1.4 1.9-2.5.3-.9.8-2.1 2.3-2.1s2 1.2 2.3 2.1c.4 1.1.6 2.6 1.9 2.5 1.1-.1 1.4-1.4 1.6-2.4.4-1.8.7-3.7 1.2-5.5.5-1.7 1.3-3.2 1.4-5.1.2-2.6-1.3-4.4-3.8-4.9-1.6-.3-3.1.2-4.6 1.2Z" fill="#fff"/></svg>
+              </span>
+              <span>Elegant Smiles<small>Dental Clinic · Delhi</small></span>
+            </a>
+            <p>Gentle, honest dentistry for the whole family — Bawana Road, Shahabad Daulatpur, Delhi.</p>
+          </div>
+          <div class="foot-links">
+            <b>Quick links</b>
+            <a href="#treatments">Treatments &amp; prices</a>
+            <a href="#gallery">Inside the clinic</a>
+            <a href="#reviews">Patient stories</a>
+            <a href="#book">Book appointment</a>
+          </div>
+          <div class="foot-links">
+            <b>Contact</b>
+            <a href="tel:+919711299956">+91 97112 99956</a>
+            <a href="https://wa.me/919711299956" target="_blank" rel="noopener">WhatsApp us</a>
+            <span>Mon–Sat: 10–2 &amp; 5–9 · Sun: 10–2</span>
+          </div>
+        </div>
+        <div class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a class="wa-float" href="https://wa.me/919711299956" target="_blank" rel="noopener" aria-label="Chat with Elegant Smiles Dental Clinic on WhatsApp">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2-1.42.25-.7.25-1.29.18-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 1 1 8.38 4.63Zm8.34-18.3A11.8 11.8 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41Z"/></svg>
+    </a>
+
+    <script>
+      (function () {
+        // Mobile menu
+        var burger = document.getElementById('burger');
+        var menu = document.getElementById('mobileMenu');
+        burger.addEventListener('click', function () {
+          var open = menu.classList.toggle('open');
+          burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        menu.querySelectorAll('a').forEach(function (a) {
+          a.addEventListener('click', function () {
+            menu.classList.remove('open');
+            burger.setAttribute('aria-expanded', 'false');
+          });
+        });
+
+        // Booking form -> WhatsApp with pre-filled message
+        document.getElementById('bookForm').addEventListener('submit', function (ev) {
+          ev.preventDefault();
+          var name = document.getElementById('fName').value.trim();
+          var phone = document.getElementById('fPhone').value.trim();
+          var treat = document.getElementById('fTreat').value;
+          var time = document.getElementById('fTime').value;
+          var note = document.getElementById('fNote').value.trim();
+          var lines = [
+            'Hello Elegant Smiles Dental Clinic, I would like to book an appointment.',
+            '',
+            'Name: ' + name,
+            'Phone: ' + phone,
+            'Treatment: ' + treat,
+            'Preferred time: ' + time
+          ];
+          if (note) lines.push('Note: ' + note);
+          window.open('https://wa.me/919711299956?text=' + encodeURIComponent(lines.join('\n')), '_blank');
+        });
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Brewtilla Artisan Cafe — slow-brewed coffee, fresh bakes and a cosy corner in Old Rajendra Nagar, Delhi. Open daily 11 AM – 11 PM." />
+    <link rel="icon" href="data:," />
+    <title>Brewtilla Artisan Cafe — Old Rajendra Nagar, Delhi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #faf5ec;
+        --bg-alt: #f3ead9;
+        --surface: #fffdf8;
+        --ink: #2b1d12;
+        --ink-soft: #5d4a36;
+        --line: #e2d4bd;
+        --accent: #b4551f;      /* terracotta */
+        --accent-deep: #8a3d12;
+        --espresso: #241610;    /* dark section bg */
+        --espresso-2: #33200f;
+        --cream-on-dark: #f4e9d6;
+        --cream-soft: #cbb693;
+        --gold: #c99a3f;
+        --wa: #1faa55;
+        --wa-deep: #128c46;
+        --shadow: 0 18px 40px -18px rgba(59, 36, 16, .35);
+        --radius: 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #191008;
+          --bg-alt: #211509;
+          --surface: #261910;
+          --ink: #f2e7d3;
+          --ink-soft: #c9b28f;
+          --line: #3d2a18;
+          --accent: #e07f3e;
+          --accent-deep: #f09a5a;
+          --espresso: #120b05;
+          --espresso-2: #1d1108;
+          --shadow: 0 18px 40px -18px rgba(0, 0, 0, .7);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      html, body { overflow-x: hidden; overflow-x: clip; max-width: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Karla", system-ui, -apple-system, sans-serif;
+        font-size: 17px;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      img, svg { max-width: 100%; }
+      h1, h2, h3 { font-family: "Playfair Display", Georgia, serif; line-height: 1.15; margin: 0; }
+      a { color: var(--accent); }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+
+      /* ---------- Nav ---------- */
+      header {
+        position: sticky; top: 0; z-index: 50;
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 13px 0; }
+      .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; color: var(--ink); }
+      .brand-mark {
+        width: 40px; height: 40px; flex: none; border-radius: 50%;
+        background: var(--espresso); color: var(--cream-on-dark);
+        display: grid; place-items: center;
+        font-family: "Playfair Display", serif; font-weight: 700; font-size: 21px;
+        border: 2px solid var(--gold);
+      }
+      .brand-name { font-family: "Playfair Display", serif; font-size: 23px; font-weight: 700; letter-spacing: .2px; line-height: 1; }
+      .brand-sub { display: block; font-family: "Karla", sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: 3.2px; text-transform: uppercase; color: var(--accent); margin-top: 3px; }
+      .nav-links { display: flex; gap: 26px; align-items: center; }
+      .nav-links a { color: var(--ink-soft); text-decoration: none; font-weight: 600; font-size: 15.5px; }
+      .nav-links a:hover { color: var(--accent); }
+      .nav-cta {
+        background: var(--accent); color: #fff !important; padding: 9px 18px; border-radius: 999px;
+        font-weight: 700;
+      }
+      .nav-cta:hover { background: var(--accent-deep); }
+      @media (max-width: 640px) { .nav-links a:not(.nav-cta) { display: none; } }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background:
+          radial-gradient(620px 340px at 88% -60px, rgba(201,154,63,.28), transparent 65%),
+          radial-gradient(520px 300px at -80px 110%, rgba(180,85,31,.20), transparent 60%),
+          var(--bg-alt);
+        border-bottom: 1px solid var(--line);
+      }
+      .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 48px; align-items: center; padding: 72px 0 84px; }
+      .hero-eyebrow {
+        display: inline-flex; align-items: center; gap: 9px;
+        font-size: 12.5px; font-weight: 700; letter-spacing: 2.6px; text-transform: uppercase; color: var(--accent-deep);
+      }
+      .hero-eyebrow::before { content: ""; width: 34px; height: 2px; background: var(--accent); }
+      .hero h1 { font-size: clamp(42px, 6.4vw, 68px); font-weight: 700; margin: 18px 0 20px; }
+      .hero h1 em { font-style: italic; color: var(--accent); }
+      .hero p.lede { font-size: 19px; color: var(--ink-soft); max-width: 52ch; margin: 0 0 30px; }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+      .btn {
+        display: inline-flex; align-items: center; gap: 9px;
+        padding: 13px 24px; border-radius: 999px; font-weight: 700; font-size: 16px;
+        text-decoration: none; border: 2px solid transparent; transition: transform .15s ease, background .15s ease;
+      }
+      .btn:active { transform: scale(.97); }
+      .btn-primary { background: var(--accent); color: #fff; }
+      .btn-primary:hover { background: var(--accent-deep); }
+      .btn-ghost { border-color: var(--ink); color: var(--ink); background: transparent; }
+      .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+      .hero-meta { display: flex; flex-wrap: wrap; gap: 10px 30px; margin-top: 34px; color: var(--ink-soft); font-size: 15px; font-weight: 600; }
+      .hero-meta span { display: inline-flex; align-items: center; gap: 8px; }
+      .hero-meta svg { color: var(--accent); flex: none; }
+
+      .hero-art {
+        background: var(--espresso);
+        border-radius: 26px;
+        padding: 34px 30px 26px;
+        box-shadow: var(--shadow);
+        position: relative;
+        overflow: hidden;
+      }
+      .hero-art::after {
+        content: ""; position: absolute; inset: 0; pointer-events: none;
+        background: radial-gradient(300px 200px at 80% 0%, rgba(201,154,63,.25), transparent 70%);
+      }
+      .hero-art svg { display: block; width: 100%; height: auto; }
+      .hero-art figcaption {
+        color: var(--cream-soft); font-size: 14px; text-align: center; margin-top: 14px;
+        font-style: italic; font-family: "Playfair Display", serif; font-size: 16.5px;
+      }
+      @media (max-width: 860px) {
+        .hero-grid { grid-template-columns: 1fr; padding: 48px 0 60px; gap: 36px; }
+      }
+
+      /* ---------- Marquee strip ---------- */
+      .strip { background: var(--espresso); color: var(--cream-on-dark); overflow: hidden; padding: 13px 0; }
+      .strip-track { display: flex; gap: 0; width: max-content; animation: slide 30s linear infinite; }
+      .strip-track span { font-family: "Playfair Display", serif; font-style: italic; font-size: 16.5px; padding: 0 22px; white-space: nowrap; }
+      .strip-track b { color: var(--gold); font-style: normal; padding-right: 4px; }
+      @keyframes slide { to { transform: translateX(-50%); } }
+      @media (prefers-reduced-motion: reduce) { .strip-track { animation: none; } html { scroll-behavior: auto; } }
+
+      /* ---------- Sections ---------- */
+      section { padding: 84px 0; }
+      .sec-head { max-width: 640px; margin-bottom: 44px; }
+      .sec-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+      .kicker { font-size: 12.5px; font-weight: 700; letter-spacing: 2.8px; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+      .sec-head h2 { font-size: clamp(30px, 4.4vw, 42px); font-weight: 700; }
+      .sec-head p { color: var(--ink-soft); margin: 14px 0 0; font-size: 17.5px; }
+
+      /* About / pillars */
+      .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+      .pillar {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 30px 28px;
+      }
+      .pillar .icon {
+        width: 52px; height: 52px; border-radius: 14px; background: var(--bg-alt);
+        display: grid; place-items: center; color: var(--accent); margin-bottom: 18px;
+      }
+      .pillar h3 { font-size: 21px; margin-bottom: 9px; }
+      .pillar p { margin: 0; color: var(--ink-soft); font-size: 16px; }
+      @media (max-width: 820px) { .pillars { grid-template-columns: 1fr; } }
+
+      /* ---------- Menu ---------- */
+      .menu-sec { background: var(--bg-alt); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .menu-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 34px; }
+      .tab {
+        font: inherit; font-weight: 700; font-size: 15.5px; cursor: pointer;
+        padding: 10px 22px; border-radius: 999px;
+        border: 1.5px solid var(--line); background: var(--surface); color: var(--ink-soft);
+      }
+      .tab[aria-selected="true"] { background: var(--espresso); color: var(--cream-on-dark); border-color: var(--espresso); }
+      .menu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 44px; }
+      .dish { display: flex; gap: 16px; padding: 18px 4px; border-bottom: 1px dashed var(--line); align-items: flex-start; }
+      .dish:last-child { border-bottom: none; }
+      .dish-thumb {
+        width: 58px; height: 58px; flex: none; border-radius: 14px;
+        background: var(--surface); border: 1px solid var(--line);
+        display: grid; place-items: center; color: var(--accent);
+      }
+      .dish h3 { font-size: 19.5px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+      .tag {
+        font-family: "Karla", sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase;
+        color: var(--accent-deep); background: color-mix(in srgb, var(--accent) 13%, transparent);
+        padding: 3px 9px; border-radius: 999px;
+      }
+      .dish p { margin: 5px 0 0; color: var(--ink-soft); font-size: 15.5px; }
+      .menu-note { margin-top: 30px; color: var(--ink-soft); font-size: 14.5px; font-style: italic; }
+      @media (max-width: 760px) { .menu-grid { grid-template-columns: 1fr; } }
+
+      /* ---------- Gallery ---------- */
+      .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+      .tile {
+        border-radius: var(--radius); overflow: hidden; position: relative;
+        aspect-ratio: 1 / 1.08; display: flex; align-items: flex-end;
+      }
+      .tile svg.art { position: absolute; inset: 0; width: 100%; height: 100%; }
+      .tile .cap {
+        position: relative; z-index: 2; width: 100%;
+        padding: 30px 16px 13px; color: #fdf6e9; font-weight: 700; font-size: 15.5px;
+        background: linear-gradient(transparent, rgba(20, 10, 3, .72));
+        font-family: "Playfair Display", serif; font-style: italic; font-weight: 500;
+      }
+      .tile.wide { grid-column: span 2; aspect-ratio: auto; }
+      @media (max-width: 860px) { .gallery { grid-template-columns: repeat(2, 1fr); } .tile.wide { grid-column: span 2; min-height: 190px; } }
+      @media (max-width: 420px) { .gallery { grid-template-columns: 1fr 1fr; gap: 12px; } }
+
+      /* ---------- Testimonials ---------- */
+      .quotes-sec { background: var(--espresso); color: var(--cream-on-dark); }
+      .quotes-sec .kicker { color: var(--gold); }
+      .quotes-sec .sec-head p { color: var(--cream-soft); }
+      .quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+      .quote {
+        background: var(--espresso-2); border: 1px solid rgba(201,154,63,.28); border-radius: var(--radius);
+        padding: 30px 28px; display: flex; flex-direction: column; gap: 16px;
+      }
+      .stars { color: var(--gold); letter-spacing: 3px; font-size: 15px; }
+      .quote p { margin: 0; font-size: 16.5px; line-height: 1.6; color: var(--cream-on-dark); }
+      .quote footer { margin-top: auto; }
+      .quote .who { font-family: "Playfair Display", serif; font-size: 17.5px; }
+      .quote .role { color: var(--cream-soft); font-size: 13.5px; }
+      @media (max-width: 860px) { .quotes { grid-template-columns: 1fr; } }
+
+      /* ---------- Visit ---------- */
+      .visit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; align-items: stretch; }
+      .visit-card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 22px;
+        padding: 36px 34px; box-shadow: var(--shadow);
+      }
+      .visit-card h3 { font-size: 24px; margin-bottom: 20px; }
+      .info-row { display: flex; gap: 14px; padding: 13px 0; border-bottom: 1px dashed var(--line); }
+      .info-row:last-of-type { border-bottom: none; }
+      .info-row svg { color: var(--accent); flex: none; margin-top: 3px; }
+      .info-row .lbl { font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--ink-soft); }
+      .info-row .val { font-weight: 600; font-size: 17px; margin-top: 2px; }
+      .info-row a { color: var(--ink); text-decoration: none; }
+      .info-row a:hover { color: var(--accent); }
+      .open-pill {
+        display: inline-block; margin-left: 9px; font-size: 12px; font-weight: 700; letter-spacing: .6px;
+        color: var(--wa-deep); background: color-mix(in srgb, var(--wa) 14%, transparent);
+        padding: 2px 10px; border-radius: 999px; vertical-align: 2px;
+      }
+      .visit-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+      .btn-call { background: var(--espresso); color: var(--cream-on-dark); }
+      .btn-call:hover { background: var(--espresso-2); }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { background: var(--wa-deep); }
+      .map-card {
+        border-radius: 22px; overflow: hidden; position: relative; min-height: 320px;
+        background: var(--espresso);
+      }
+      .map-card svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+      .map-pin-card {
+        position: absolute; left: 50%; top: 54%; transform: translate(-50%, -100%);
+        background: var(--surface); color: var(--ink); border-radius: 12px; padding: 10px 16px;
+        font-size: 14px; font-weight: 700; box-shadow: var(--shadow); text-align: center; white-space: nowrap;
+      }
+      .map-pin-card small { display: block; font-weight: 500; color: var(--ink-soft); font-size: 12.5px; }
+      @media (max-width: 820px) { .visit-grid { grid-template-columns: 1fr; } }
+
+      /* ---------- Footer ---------- */
+      footer.site { background: var(--espresso); color: var(--cream-soft); padding: 54px 0 34px; }
+      .foot-grid { display: flex; flex-wrap: wrap; gap: 34px; justify-content: space-between; align-items: flex-start; }
+      footer.site .brand-name { color: var(--cream-on-dark); }
+      footer.site p { max-width: 38ch; font-size: 15px; margin: 12px 0 0; }
+      .foot-col h4 { font-family: "Playfair Display", serif; color: var(--cream-on-dark); margin: 0 0 12px; font-size: 17px; }
+      .foot-col a { color: var(--cream-soft); text-decoration: none; display: block; padding: 3px 0; font-size: 15px; }
+      .foot-col a:hover { color: var(--gold); }
+      .badge {
+        margin-top: 42px; padding-top: 24px; border-top: 1px solid rgba(203,182,147,.22);
+        text-align: center; font-size: 14.5px; color: var(--cream-soft);
+      }
+      .badge b { color: var(--gold); font-weight: 700; }
+
+      /* Sections render fully visible at all times — no scroll-gated
+         hiding, so content is never blank in any viewer or capture. */
+      .reveal { }
+      @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+    </style>
+  </head>
+  <body>
+
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="#top" aria-label="Brewtilla Artisan Cafe — home">
+          <span class="brand-mark">B</span>
+          <span>
+            <span class="brand-name">Brewtilla</span>
+            <span class="brand-sub">Artisan Cafe</span>
+          </span>
+        </a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="#about">Our Story</a>
+          <a href="#menu">Menu</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#reviews">Reviews</a>
+          <a class="nav-cta" href="#visit">Visit Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+
+      <!-- ============ HERO ============ -->
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <span class="hero-eyebrow">Old Rajendra Nagar · Delhi</span>
+            <h1>Coffee, brewed <em>slowly</em> &amp; served with love.</h1>
+            <p class="lede">Brewtilla is your neighbourhood artisan cafe — small-batch beans, hand-finished brews, bakes fresh out of the oven, and a corner that always feels like yours.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#menu">Explore the Menu</a>
+              <a class="btn btn-ghost" href="https://wa.me/919006101266" target="_blank" rel="noopener">Order on WhatsApp</a>
+            </div>
+            <div class="hero-meta">
+              <span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                Open daily · 11 AM – 11 PM
+              </span>
+              <span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.3-7-11a7 7 0 1 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                Old Rajendra Nagar, Delhi
+              </span>
+              <span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
+                Loved by locals &amp; students alike
+              </span>
+            </div>
+          </div>
+
+          <figure class="hero-art" style="margin:0">
+            <!-- Hand-drawn style pour-over illustration, pure SVG -->
+            <svg viewBox="0 0 460 340" role="img" aria-label="Illustration of a pour-over coffee dripper brewing into a glass carafe">
+              <defs>
+                <linearGradient id="steam" x1="0" y1="1" x2="0" y2="0">
+                  <stop offset="0" stop-color="#c99a3f" stop-opacity="0"/>
+                  <stop offset="1" stop-color="#c99a3f" stop-opacity=".85"/>
+                </linearGradient>
+              </defs>
+              <!-- steam -->
+              <path d="M196 62 q-10 -18 0 -34 q10 -16 2 -32" stroke="url(#steam)" stroke-width="5" fill="none" stroke-linecap="round" transform="translate(30,26)"/>
+              <path d="M246 66 q-10 -18 0 -34 q10 -16 2 -32" stroke="url(#steam)" stroke-width="5" fill="none" stroke-linecap="round" transform="translate(30,22)"/>
+              <!-- kettle -->
+              <path d="M96 96 q-34 6 -38 34 q-2 16 12 22 l44 10 q10 2 12 -8 l4 -34 q1 -12 -10 -15 z" fill="#c99a3f"/>
+              <path d="M126 108 q34 -16 52 6" stroke="#c99a3f" stroke-width="9" fill="none" stroke-linecap="round"/>
+              <path d="M176 118 q26 10 30 34" stroke="#e8c987" stroke-width="6" fill="none" stroke-linecap="round"/>
+              <path d="M88 92 q10 -14 26 -12" stroke="#8a5a1d" stroke-width="7" fill="none" stroke-linecap="round"/>
+              <!-- drip stream -->
+              <path d="M208 152 q2 26 -4 44" stroke="#e8c987" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="2 9"/>
+              <!-- dripper cone -->
+              <path d="M196 128 L292 128 L262 196 L226 196 Z" fill="#f4e9d6"/>
+              <path d="M196 128 L292 128 L286 148 L202 148 Z" fill="#e07f3e"/>
+              <ellipse cx="244" cy="126" rx="50" ry="9" fill="#5d3a1a"/>
+              <ellipse cx="244" cy="124" rx="42" ry="6" fill="#3a2410"/>
+              <!-- carafe -->
+              <path d="M212 200 h64 l14 66 q3 16 -12 24 q-34 14 -68 0 q-15 -8 -12 -24 z" fill="#f4e9d6" opacity=".92"/>
+              <path d="M203 244 h82 l5 22 q2 12 -9 18 q-37 13 -74 0 q-11 -6 -9 -18z" fill="#b4551f"/>
+              <path d="M290 214 q26 4 22 26 q-3 18 -24 20" stroke="#f4e9d6" stroke-width="8" fill="none" stroke-linecap="round"/>
+              <!-- saucer / table line -->
+              <ellipse cx="244" cy="302" rx="96" ry="10" fill="#c99a3f" opacity=".5"/>
+              <!-- beans -->
+              <g fill="#8a5a1d">
+                <ellipse cx="128" cy="286" rx="13" ry="9" transform="rotate(-24 128 286)"/>
+                <ellipse cx="156" cy="298" rx="13" ry="9" transform="rotate(18 156 298)"/>
+                <ellipse cx="342" cy="292" rx="13" ry="9" transform="rotate(30 342 292)"/>
+              </g>
+              <g stroke="#5d3a1a" stroke-width="2.4" fill="none" stroke-linecap="round">
+                <path d="M119 281 q9 5 18 9"/>
+                <path d="M148 293 q8 5 17 9" />
+                <path d="M334 286 q8 6 17 10"/>
+              </g>
+              <!-- sparkle stars -->
+              <g fill="#e8c987">
+                <path d="M356 84 l3.4 8.6 8.6 3.4 -8.6 3.4 -3.4 8.6 -3.4 -8.6 -8.6 -3.4 8.6 -3.4z"/>
+                <path d="M84 200 l2.6 6.6 6.6 2.6 -6.6 2.6 -2.6 6.6 -2.6 -6.6 -6.6 -2.6 6.6 -2.6z"/>
+              </g>
+            </svg>
+            <figcaption>Every cup, poured by hand — never rushed.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- ============ STRIP ============ -->
+      <div class="strip" aria-hidden="true">
+        <div class="strip-track" id="stripTrack">
+          <span><b>✦</b> Freshly ground beans</span>
+          <span><b>✦</b> Bakes out of the oven, daily</span>
+          <span><b>✦</b> Slow pour-overs &amp; signature lattes</span>
+          <span><b>✦</b> Hand-poured, every single time</span>
+          <span><b>✦</b> Open till 11 PM, every day</span>
+        </div>
+      </div>
+
+      <!-- ============ ABOUT ============ -->
+      <section id="about">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <div class="kicker">Our Story</div>
+            <h2>A small cafe with a big heart</h2>
+            <p>Tucked into a leafy lane of Old Rajendra Nagar, Brewtilla began with one simple idea — coffee tastes better when nobody is in a hurry. Students cramming for exams, friends catching up, neighbours on their evening stroll: everyone finds a seat here.</p>
+          </div>
+          <div class="pillars">
+            <article class="pillar reveal">
+              <div class="icon">
+                <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13v6a5 5 0 0 1-5 5h-3a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M7 5.5c0-1 .8-1 .8-2M11 5.5c0-1 .8-1 .8-2"/></svg>
+              </div>
+              <h3>Crafted, cup by cup</h3>
+              <p>Beans ground to order, milk steamed to silk, and brews finished by hand. No shortcuts, no pre-mixes — just honest craft in every cup.</p>
+            </article>
+            <article class="pillar reveal">
+              <div class="icon">
+                <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4.5-3.2-8-6.6-8-10.5A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 8 3.5C20 14.4 16.5 17.8 12 21z" transform="scale(.92) translate(1,1)"/></svg>
+              </div>
+              <h3>Baked fresh, daily</h3>
+              <p>From flaky croissants to gooey brownies, our bakes come out of the oven through the day — so something warm is always waiting for you.</p>
+            </article>
+            <article class="pillar reveal">
+              <div class="icon">
+                <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V8.5A2.5 2.5 0 0 1 6.5 6H20v13"/><path d="M4 19a2.5 2.5 0 0 1 2.5-2.5H20V19"/><path d="M9 10h7"/></svg>
+              </div>
+              <h3>A corner to call yours</h3>
+              <p>Comfy seating, soft music and books on the shelf — settle in for a quick break or a long, lazy afternoon with your favourite people.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ MENU ============ -->
+      <section id="menu" class="menu-sec">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <div class="kicker">The Menu</div>
+            <h2>Favourites from the counter</h2>
+            <p>A peek at what we pour and plate through the day — from slow brews and signature lattes to fresh bakes and cafe classics.</p>
+          </div>
+
+          <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+            <button class="tab" role="tab" aria-selected="true" data-cat="coffee">Coffee &amp; Brews</button>
+            <button class="tab" role="tab" aria-selected="false" data-cat="bakes">Bakes &amp; Bites</button>
+            <button class="tab" role="tab" aria-selected="false" data-cat="sips">Coolers &amp; More</button>
+          </div>
+
+          <div class="menu-grid" id="menuGrid"></div>
+
+          <p class="menu-note">Sample menu shown for illustration — ask our counter for today's specials and seasonal pours.</p>
+        </div>
+      </section>
+
+      <!-- ============ GALLERY ============ -->
+      <section id="gallery">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <div class="kicker">Gallery</div>
+            <h2>Little moments at Brewtilla</h2>
+            <p>Steam, crumb and golden light — the everyday scenes that make this corner of Rajendra Nagar smell so good.</p>
+          </div>
+
+          <div class="gallery">
+            <div class="tile wide reveal">
+              <svg class="art" viewBox="0 0 400 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="400" height="210" fill="#33200f"/>
+                <circle cx="330" cy="46" r="60" fill="#c99a3f" opacity=".25"/>
+                <rect x="30" y="128" width="340" height="8" rx="4" fill="#c99a3f"/>
+                <g fill="#f4e9d6">
+                  <path d="M70 84h64v22a14 14 0 0 1-14 14H84a14 14 0 0 1-14-14z"/>
+                  <path d="M190 84h64v22a14 14 0 0 1-14 14h-36a14 14 0 0 1-14-14z"/>
+                </g>
+                <path d="M134 92h8a10 10 0 0 1 0 20h-9M254 92h8a10 10 0 0 1 0 20h-9" stroke="#f4e9d6" stroke-width="6" fill="none"/>
+                <path d="M88 72 q-5 -10 0 -18 M112 72 q-5 -10 0 -18 M208 72 q-5 -10 0 -18 M232 72 q-5 -10 0 -18" stroke="#e07f3e" stroke-width="4" fill="none" stroke-linecap="round"/>
+                <path d="M292 118 q26 -34 62 -30 q-4 32 -34 44 q-18 6 -28 -14z" fill="#7a9a4d"/>
+                <path d="M300 122 q22 -22 46 -26" stroke="#5c7838" stroke-width="3" fill="none"/>
+              </svg>
+              <span class="cap">The morning counter</span>
+            </div>
+
+            <div class="tile reveal">
+              <svg class="art" viewBox="0 0 200 216" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="200" height="216" fill="#b4551f"/>
+                <circle cx="100" cy="96" r="52" fill="#f4e9d6"/>
+                <path d="M62 84h64v20a16 16 0 0 1-16 16H78a16 16 0 0 1-16-16z" fill="#33200f"/>
+                <path d="M126 90h7a11 11 0 0 1 0 22h-8" stroke="#33200f" stroke-width="6" fill="none"/>
+                <ellipse cx="94" cy="86" rx="24" ry="5" fill="#8a5a1d"/>
+                <path d="M82 66 q-5 -10 0 -18 M102 66 q-5 -10 0 -18" stroke="#f4e9d6" stroke-width="4" fill="none" stroke-linecap="round"/>
+                <ellipse cx="100" cy="152" rx="46" ry="7" fill="#8a3d12"/>
+              </svg>
+              <span class="cap">Signature latte art</span>
+            </div>
+
+            <div class="tile reveal">
+              <svg class="art" viewBox="0 0 200 216" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="200" height="216" fill="#7a9a4d"/>
+                <path d="M38 138 q10 -52 62 -52 q52 0 62 52 q-62 16 -124 0z" fill="#e8b04b"/>
+                <path d="M52 118 q48 -22 96 0 M60 100 q40 -16 80 0" stroke="#c07f24" stroke-width="5" fill="none" stroke-linecap="round"/>
+                <path d="M70 66 q30 -18 60 0 q-8 14 -30 14 q-22 0 -30 -14z" fill="#f4e9d6"/>
+                <ellipse cx="100" cy="152" rx="70" ry="8" fill="#5c7838"/>
+              </svg>
+              <span class="cap">Croissants, still warm</span>
+            </div>
+
+            <div class="tile reveal">
+              <svg class="art" viewBox="0 0 200 216" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="200" height="216" fill="#241610"/>
+                <g fill="#8a5a1d">
+                  <ellipse cx="66" cy="80" rx="24" ry="17" transform="rotate(-24 66 80)"/>
+                  <ellipse cx="128" cy="66" rx="24" ry="17" transform="rotate(20 128 66)"/>
+                  <ellipse cx="98" cy="118" rx="24" ry="17" transform="rotate(-8 98 118)"/>
+                  <ellipse cx="150" cy="122" rx="24" ry="17" transform="rotate(34 150 122)"/>
+                  <ellipse cx="48" cy="140" rx="24" ry="17" transform="rotate(12 48 140)"/>
+                </g>
+                <g stroke="#4a2c0e" stroke-width="3.4" fill="none" stroke-linecap="round">
+                  <path d="M52 72 q14 8 28 15"/><path d="M114 58 q14 8 28 15"/><path d="M84 110 q14 8 28 15"/><path d="M136 114 q14 8 28 15"/><path d="M34 132 q14 8 28 15"/>
+                </g>
+              </svg>
+              <span class="cap">Beans, roasted small-batch</span>
+            </div>
+
+            <div class="tile reveal">
+              <svg class="art" viewBox="0 0 200 216" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="200" height="216" fill="#e8c987"/>
+                <path d="M44 150 L100 74 L156 150 Z" fill="#fffdf8"/>
+                <path d="M44 150 L100 74 L156 150" fill="none" stroke="#b4551f" stroke-width="5" stroke-linejoin="round"/>
+                <path d="M62 126 h76 M76 104 h48" stroke="#e07f3e" stroke-width="5" stroke-linecap="round"/>
+                <circle cx="100" cy="62" r="10" fill="#b4551f"/>
+                <path d="M100 52 q2 -12 12 -14" stroke="#7a9a4d" stroke-width="4" fill="none" stroke-linecap="round"/>
+                <ellipse cx="100" cy="158" rx="66" ry="7" fill="#c99a3f"/>
+              </svg>
+              <span class="cap">Cakes for slow evenings</span>
+            </div>
+
+            <div class="tile wide reveal">
+              <svg class="art" viewBox="0 0 400 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="400" height="210" fill="#4a2c17"/>
+                <rect x="36" y="34" width="150" height="110" rx="10" fill="#f4e9d6"/>
+                <rect x="48" y="46" width="126" height="86" rx="6" fill="#a8c3cf"/>
+                <circle cx="140" cy="66" r="13" fill="#e8b04b"/>
+                <path d="M48 132 L96 88 L126 112 L150 92 L174 132 Z" fill="#7a9a4d"/>
+                <rect x="36" y="86" width="150" height="7" fill="#f4e9d6"/>
+                <rect x="106" y="34" width="7" height="110" fill="#f4e9d6"/>
+                <rect x="216" y="52" width="148" height="10" rx="5" fill="#c99a3f"/>
+                <rect x="228" y="70" width="16" height="34" rx="3" fill="#b4551f"/>
+                <rect x="252" y="70" width="16" height="34" rx="3" fill="#7a9a4d"/>
+                <rect x="276" y="70" width="16" height="34" rx="3" fill="#e8b04b"/>
+                <rect x="300" y="70" width="16" height="34" rx="3" fill="#8a5a1d"/>
+                <rect x="324" y="70" width="16" height="34" rx="3" fill="#a34d68"/>
+                <rect x="216" y="126" width="148" height="10" rx="5" fill="#c99a3f"/>
+                <path d="M238 160 h104 M252 172 h76" stroke="#f4e9d6" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+              </svg>
+              <span class="cap">The reading corner</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TESTIMONIALS ============ -->
+      <section id="reviews" class="quotes-sec">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <div class="kicker">Word of Mouth</div>
+            <h2>What our regulars say</h2>
+            <p>The best part of our day is hearing yours. A few kind words from the people who keep coming back.</p>
+          </div>
+          <div class="quotes">
+            <article class="quote reveal">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>"My go-to spot before morning lectures. The cold brew is consistently excellent, and the staff actually remember my usual order. It feels less like a cafe and more like a ritual now."</p>
+              <footer>
+                <div class="who">Ananya S.</div>
+                <div class="role">UPSC aspirant &amp; regular since day one</div>
+              </footer>
+            </article>
+            <article class="quote reveal">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>"Brought my parents here on a Sunday evening and they haven't stopped talking about the croissants. Warm lighting, unhurried vibe, and coffee that tastes properly crafted. Rare find in this part of Delhi."</p>
+              <footer>
+                <div class="who">Rohan M.</div>
+                <div class="role">Weekend visitor, Karol Bagh</div>
+              </footer>
+            </article>
+            <article class="quote reveal">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>"I write from the corner table almost every day. Quiet corners, great coffee, and nobody rushes you out. The banana bread with a cappuccino is my deadline survival kit."</p>
+              <footer>
+                <div class="who">Kabir T.</div>
+                <div class="role">Freelance writer &amp; corner-table loyalist</div>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ VISIT ============ -->
+      <section id="visit">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <div class="kicker">Visit Us</div>
+            <h2>Drop by, say hello</h2>
+            <p>We're in the heart of Old Rajendra Nagar — easy to reach, hard to leave. Walk in, call ahead, or ping us on WhatsApp to reserve your corner.</p>
+          </div>
+
+          <div class="visit-grid">
+            <div class="visit-card reveal">
+              <h3>Brewtilla Artisan Cafe</h3>
+
+              <div class="info-row">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.3-7-11a7 7 0 1 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                <div>
+                  <div class="lbl">Address</div>
+                  <div class="val">4d, 13, Old Rajendra Nagar Ln, Delhi</div>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                <div>
+                  <div class="lbl">Opening Hours</div>
+                  <div class="val">Open Daily · 11:00 AM – 11:00 PM <span class="open-pill" id="openPill">Checking…</span></div>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+                <div>
+                  <div class="lbl">Call Us</div>
+                  <div class="val"><a href="tel:+919006101266">+91 90061 01266</a></div>
+                </div>
+              </div>
+
+              <div class="visit-actions">
+                <a class="btn btn-call" href="tel:+919006101266">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+                  Call the Cafe
+                </a>
+                <a class="btn btn-wa" href="https://wa.me/919006101266" target="_blank" rel="noopener">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.1.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.3.3.1.5.1.6-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+                  WhatsApp Us
+                </a>
+                <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Brewtilla+Artisan+Cafe+Old+Rajendra+Nagar+Delhi" target="_blank" rel="noopener">Get Directions</a>
+              </div>
+            </div>
+
+            <div class="map-card reveal" role="img" aria-label="Stylised map showing Brewtilla Artisan Cafe in Old Rajendra Nagar, Delhi">
+              <svg viewBox="0 0 520 380" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="520" height="380" fill="#2b1a0e"/>
+                <g stroke="#54402a" stroke-width="14" stroke-linecap="round">
+                  <path d="M-10 90 C120 70 240 120 530 84"/>
+                  <path d="M-10 250 C140 230 300 280 530 238"/>
+                  <path d="M110 -10 C130 120 96 260 128 390"/>
+                  <path d="M330 -10 C310 130 356 250 338 390"/>
+                </g>
+                <g stroke="#6b5136" stroke-width="6" stroke-linecap="round">
+                  <path d="M-10 168 C160 150 330 190 530 160"/>
+                  <path d="M214 -10 C226 120 206 260 224 390"/>
+                  <path d="M428 -10 C414 110 440 250 424 390"/>
+                  <path d="M-10 322 C170 306 340 336 530 312"/>
+                </g>
+                <g fill="#3d5a2a">
+                  <circle cx="66" cy="200" r="26"/><circle cx="452" cy="120" r="30"/><circle cx="392" cy="330" r="22"/><circle cx="160" cy="346" r="18"/>
+                </g>
+                <g fill="#c99a3f" font-family="Karla, sans-serif" font-size="13" font-weight="700" letter-spacing="1">
+                  <text x="30" y="66">SHANKAR ROAD</text>
+                  <text x="352" y="222">OLD RAJENDRA NAGAR</text>
+                  <text x="26" y="300" transform="rotate(-2 26 300)">PUSA ROAD</text>
+                </g>
+                <g>
+                  <circle cx="262" cy="196" r="30" fill="#b4551f" opacity=".25"/>
+                  <circle cx="262" cy="196" r="17" fill="#b4551f" opacity=".35"/>
+                  <path d="M262 210 c-9 -11 -13 -17 -13 -24 a13 13 0 1 1 26 0 c0 7 -4 13 -13 24z" fill="#e07f3e"/>
+                  <circle cx="262" cy="186" r="5.5" fill="#fff7ea"/>
+                </g>
+              </svg>
+              <div class="map-pin-card">Brewtilla Artisan Cafe<small>Old Rajendra Nagar Ln, Delhi</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="site">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="#top" style="color:inherit;text-decoration:none">
+              <span class="brand-mark">B</span>
+              <span>
+                <span class="brand-name">Brewtilla</span>
+                <span class="brand-sub">Artisan Cafe</span>
+              </span>
+            </a>
+            <p>Slow coffee, fresh bakes and a cosy corner in Old Rajendra Nagar, Delhi. Open every day, 11 AM to 11 PM.</p>
+          </div>
+          <div class="foot-col">
+            <h4>Explore</h4>
+            <a href="#about">Our Story</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reviews">Reviews</a>
+          </div>
+          <div class="foot-col">
+            <h4>Reach Us</h4>
+            <a href="tel:+919006101266">Call +91 90061 01266</a>
+            <a href="https://wa.me/919006101266" target="_blank" rel="noopener">WhatsApp the cafe</a>
+            <a href="#visit">4d, 13, Old Rajendra Nagar Ln, Delhi</a>
+          </div>
+        </div>
+        <div class="badge">Demo website crafted by <b>Tushar Sharma</b> • @1mxtushar</div>
+      </div>
+    </footer>
+
+    <script>
+      // ---- Marquee: duplicate track content for a seamless loop ----
+      (function () {
+        var track = document.getElementById('stripTrack');
+        track.innerHTML += track.innerHTML;
+      })();
+
+      // ---- Menu data (sample items, no prices) ----
+      var ICONS = {
+        cup: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13v6a5 5 0 0 1-5 5h-3a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M7 5.5c0-1 .8-1 .8-2M11 5.5c0-1 .8-1 .8-2"/></svg>',
+        bean: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><ellipse cx="12" cy="12" rx="7" ry="9" transform="rotate(24 12 12)"/><path d="M9.5 4.5c3 4.5 2 10.5 5 15"/></svg>',
+        cold: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l-1.2 18H7.2z"/><path d="M6.8 10h10.4M13 3l2-2" /><path d="M9 15h6"/></svg>',
+        bake: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15c1-6 4.5-9 9-9s8 3 9 9c-6 2-12 2-18 0z"/><path d="M6 11c4-2 8-2 12 0M8 8c2.5-1 5.5-1 8 0"/></svg>',
+        cake: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21h16M5 21v-6h14v6M5 15c2 1.5 4-1.5 7 0s5-1.5 7 0M12 11V8"/><circle cx="12" cy="6" r="1.6"/></svg>',
+        leaf: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 12 4 20 4c0 8-5 15-14 15"/><path d="M5 19c2-6 6-10 11-12"/></svg>'
+      };
+
+      var MENU = {
+        coffee: [
+          { icon: 'cup',  name: 'Classic Cappuccino', tag: 'Bestseller', desc: 'Double shot under a cloud of steamed-milk foam, dusted with cocoa.' },
+          { icon: 'cup',  name: 'Signature Brewtilla Latte', tag: 'House Special', desc: 'Our own roast, silky milk and a whisper of jaggery caramel.' },
+          { icon: 'bean', name: 'Slow Pour-Over', tag: 'Hand Brew', desc: 'Single-origin beans brewed by hand — bright, clean and aromatic.' },
+          { icon: 'bean', name: 'Espresso', tag: '', desc: 'Short, intense and honest. The way coffee purists like it.' },
+          { icon: 'cold', name: 'Cold Brew Tonic', tag: 'Refreshing', desc: '18-hour steeped cold brew over ice with tonic and an orange twist.' },
+          { icon: 'cold', name: 'Iced Caramel Macchiato', tag: '', desc: 'Layered espresso, cold milk and house caramel over plenty of ice.' }
+        ],
+        bakes: [
+          { icon: 'bake', name: 'Butter Croissant', tag: 'Baked Fresh', desc: 'Flaky, golden and unapologetically buttery — out of the oven daily.' },
+          { icon: 'cake', name: 'Basque Cheesecake', tag: 'Must Try', desc: 'Caramelised top, creamy centre. Our most-requested slice.' },
+          { icon: 'cake', name: 'Fudgy Chocolate Brownie', tag: '', desc: 'Dense, dark and gooey in the middle. Warm it up, thank us later.' },
+          { icon: 'bake', name: 'Banana Walnut Loaf', tag: '', desc: 'Moist banana bread studded with toasted walnuts — perfect with a latte.' },
+          { icon: 'bake', name: 'Peri-Peri Paneer Sandwich', tag: 'Cafe Classic', desc: 'Grilled sourdough, spiced paneer and mint mayo. Filling, in a good way.' },
+          { icon: 'bake', name: 'Garlic Butter Croissant Bites', tag: 'New', desc: 'Mini croissants tossed in garlic-herb butter. Dangerously snackable.' }
+        ],
+        sips: [
+          { icon: 'cold', name: 'Virgin Mint Mojito Cooler', tag: 'Refreshing', desc: 'Crushed mint, lime and soda — the afternoon reset you needed.' },
+          { icon: 'leaf', name: 'Masala Chai', tag: 'Desi Favourite', desc: 'Slow-simmered with ginger, cardamom and lemongrass. Pure comfort.' },
+          { icon: 'leaf', name: 'Matcha Latte', tag: '', desc: 'Stone-ground matcha whisked into warm milk, lightly sweetened.' },
+          { icon: 'cold', name: 'Mango Berry Smoothie', tag: 'Seasonal', desc: 'Alphonso mangoes blended with mixed berries and creamy yogurt.' },
+          { icon: 'cup',  name: 'Classic Hot Chocolate', tag: '', desc: 'Thick, dark and topped with a torched marshmallow cloud.' },
+          { icon: 'cold', name: 'Watermelon Mint Cooler', tag: 'Summer Pick', desc: 'Fresh-pressed watermelon with mint and a squeeze of lime.' }
+        ]
+      };
+
+      var grid = document.getElementById('menuGrid');
+      function renderMenu(cat) {
+        grid.innerHTML = MENU[cat].map(function (d) {
+          return '<article class="dish">' +
+            '<div class="dish-thumb">' + ICONS[d.icon] + '</div>' +
+            '<div><h3>' + d.name + (d.tag ? ' <span class="tag">' + d.tag + '</span>' : '') + '</h3>' +
+            '<p>' + d.desc + '</p></div></article>';
+        }).join('');
+      }
+      renderMenu('coffee');
+
+      document.querySelectorAll('.tab').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.tab').forEach(function (b) { b.setAttribute('aria-selected', 'false'); });
+          btn.setAttribute('aria-selected', 'true');
+          renderMenu(btn.getAttribute('data-cat'));
+        });
+      });
+
+      // ---- Open-now pill (cafe hours: 11:00 – 23:00 local) ----
+      (function () {
+        var pill = document.getElementById('openPill');
+        var now = new Date();
+        var mins = now.getHours() * 60 + now.getMinutes();
+        var open = mins >= 11 * 60 && mins < 23 * 60;
+        pill.textContent = open ? 'Open now' : 'Opens 11:00 AM';
+        if (!open) { pill.style.color = 'var(--accent-deep)'; }
+      })();
+
+    </script>
+  </body>
+</html>

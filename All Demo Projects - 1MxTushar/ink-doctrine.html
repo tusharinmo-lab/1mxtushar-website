@@ -1,0 +1,193 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ink Doctrine | Tattoo Studio in Delhi</title>
+<meta name="description" content="Tattoo studio site with artist portfolios and consultation booking.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f4ec;--ink:#241f1a;--accent:#9a6b2f;--accent2:#c99e5f;
+--soft:#ece1cd;--card:#fffdf8;--fd:'Fraunces',serif;--fb:'Inter',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+img,svg{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--fd);line-height:1.18;font-weight:600;letter-spacing:-.01em}
+section{padding:84px 0}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.sec-title{font-size:clamp(1.7rem,3.4vw,2.6rem);margin-bottom:10px}
+.sec-sub{max-width:640px;opacity:.78;margin-bottom:40px}
+/* nav */
+.nav{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(0,0,0,.07)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;padding-top:0;padding-bottom:0}
+.brand{font-family:var(--fd);font-size:1.35rem;font-weight:700;text-decoration:none;color:var(--ink)}
+.brand span{color:var(--accent)}
+.nav-links{display:flex;gap:26px;list-style:none;align-items:center}
+.nav-links a{text-decoration:none;color:var(--ink);font-size:.95rem;font-weight:500;opacity:.85}
+.nav-links a:hover{opacity:1;color:var(--accent)}
+.nav-cta{background:var(--accent);color:#fff!important;padding:10px 20px;border-radius:999px;opacity:1!important}
+.burger{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--ink)}
+/* buttons */
+.btn{display:inline-block;padding:14px 30px;border-radius:999px;font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer;border:0;transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.14)}
+.btn-o{background:transparent;color:var(--ink);border:1.5px solid var(--ink);margin-left:12px}
+.btn-wa{background:#1faa55;color:#fff}
+.hero-ctas{margin-top:30px}
+/* heroes */
+.hero-full{min-height:calc(100vh - 68px);display:flex;align-items:center;color:#fff;position:relative;overflow:hidden;padding:90px 0}
+.hero-full .blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;pointer-events:none}
+.hero-full h1{font-size:clamp(2.4rem,6vw,4.2rem);margin:12px 0 18px}
+.hero-full .lead{font-size:1.12rem;max-width:560px;opacity:.92}
+.hero-full .eyebrow{color:var(--accent2)}
+.hero-full .btn-o{color:#fff;border-color:#fff}
+.scrollcue{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-size:.8rem;letter-spacing:.25em;opacity:.7;animation:float 2.4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,10px)}}
+.hero-split{padding:80px 0}
+.hero-split .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero-split h1{font-size:clamp(2.2rem,5vw,3.6rem);margin:12px 0 16px}
+.hero-split .lead{font-size:1.08rem;opacity:.8;max-width:480px}
+.artpanel{position:relative;border-radius:28px;min-height:420px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.12)}
+.artpanel .blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.65}
+.fcard{position:absolute;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-radius:18px;padding:14px 18px;box-shadow:0 14px 30px rgba(0,0,0,.12);font-size:.9rem}
+.fcard b{display:block;font-family:var(--fd);font-size:1.05rem}
+.fcard .em{font-size:1.7rem}
+.hero-center{text-align:center;padding:110px 0 90px;position:relative;overflow:hidden}
+.hero-center h1{font-size:clamp(2.3rem,5.4vw,4rem);margin:14px auto 18px;max-width:800px}
+.hero-center .lead{max-width:620px;margin:0 auto;font-size:1.1rem;opacity:.8}
+.hero-center .hero-ctas{margin-top:34px}
+.hero-band{position:absolute;inset:0;z-index:-1}
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.card{background:var(--card);border-radius:22px;padding:30px 26px;box-shadow:0 12px 32px rgba(0,0,0,.06)}
+.card .ic{font-size:2rem;margin-bottom:14px}
+.card h3{font-size:1.22rem;margin-bottom:8px}
+.card p{font-size:.95rem;opacity:.78}
+.card .price{display:inline-block;margin-top:14px;font-weight:700;color:var(--accent);font-size:1.05rem}
+.cards-line .card{border:1.5px solid rgba(0,0,0,.1);box-shadow:none;border-radius:16px}
+.cards-lift .card{border-radius:26px;box-shadow:0 20px 44px rgba(0,0,0,.1);border-top:5px solid var(--accent)}
+.cards-duo .card{position:relative;overflow:hidden;border-radius:20px}
+.cards-duo .card::before{content:"";position:absolute;top:0;left:0;right:0;height:8px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+/* menu list */
+.menurow{display:flex;justify-content:space-between;gap:18px;align-items:baseline;padding:20px 4px;border-bottom:1px dashed rgba(0,0,0,.18)}
+.menurow .nm{font-family:var(--fd);font-size:1.15rem}
+.menurow .ds{font-size:.9rem;opacity:.7;max-width:520px}
+.menurow .pr{font-weight:700;color:var(--accent);white-space:nowrap;font-size:1.1rem}
+.menurow .dur{font-size:.8rem;opacity:.6;white-space:nowrap}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;background:var(--soft);color:var(--accent);border-radius:999px;padding:3px 12px;margin-left:10px;vertical-align:middle}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.stat{background:var(--card);border-radius:18px;padding:20px;text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.06)}
+.stat b{font-family:var(--fd);font-size:1.7rem;color:var(--accent);display:block}
+.stat span{font-size:.85rem;opacity:.7}
+.checks{list-style:none;margin-top:18px}
+.checks li{margin:10px 0;font-size:.98rem}
+.checks li::before{content:"✓";color:var(--accent);font-weight:700;margin-right:10px}
+/* testimonials */
+.tst{background:var(--soft);border-radius:22px;padding:30px 26px;position:relative}
+.tst .q{font-size:2.4rem;color:var(--accent);line-height:1;font-family:var(--fd)}
+.tst p{font-size:.97rem;margin:6px 0 16px}
+.tst .who b{display:block}
+.tst .who span{font-size:.85rem;opacity:.65}
+.stars{color:var(--accent);letter-spacing:2px;font-size:.9rem}
+/* plans */
+.plan{background:var(--card);border-radius:24px;padding:36px 30px;text-align:center;box-shadow:0 14px 36px rgba(0,0,0,.07);position:relative;display:flex;flex-direction:column}
+.plan.feat{border:2.5px solid var(--accent);transform:scale(1.04)}
+.plan .pname{font-family:var(--fd);font-size:1.3rem;margin-bottom:6px}
+.plan .pprice{font-family:var(--fd);font-size:2.3rem;color:var(--accent);margin:8px 0}
+.plan .pprice small{font-size:.95rem;color:var(--ink);opacity:.6;font-family:var(--fb)}
+.plan ul{list-style:none;margin:20px 0 28px;text-align:left;flex:1}
+.plan ul li{margin:9px 0;font-size:.94rem}
+.plan ul li::before{content:"✓";color:var(--accent);font-weight:700;margin-right:9px}
+/* artists */
+.artist{text-align:center}
+.artist .av{width:110px;height:110px;border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;font-size:3rem;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 14px 28px rgba(0,0,0,.14)}
+.artist .role{color:var(--accent);font-weight:600;font-size:.9rem;margin:4px 0 8px}
+.artist .sty{font-size:.85rem;opacity:.7}
+/* timings table */
+.ttable{width:100%;border-collapse:collapse;background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.06)}
+.ttable th{background:var(--accent);color:#fff;padding:14px;font-family:var(--fd);font-weight:600;text-align:left}
+.ttable td{padding:14px;border-bottom:1px solid rgba(0,0,0,.07);font-size:.95rem}
+.ttable tr:last-child td{border-bottom:0}
+/* forms */
+.formcard{background:var(--card);border-radius:26px;padding:40px 34px;box-shadow:0 20px 50px rgba(0,0,0,.1);max-width:640px;margin:0 auto}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{margin-bottom:16px}
+.field.full{grid-column:1/-1}
+.field label{display:block;font-size:.86rem;font-weight:600;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:13px 15px;border:1.5px solid rgba(0,0,0,.14);border-radius:12px;font-size:.97rem;font-family:var(--fb);background:var(--bg);color:var(--ink)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+.success{display:none;text-align:center;padding:34px 10px}
+.success .big{font-size:3rem}
+.success h3{font-size:1.5rem;margin:10px 0}
+/* quiz / wod */
+.quizq{background:var(--card);border-radius:20px;padding:28px;margin-bottom:18px;box-shadow:0 10px 26px rgba(0,0,0,.06)}
+.quizq h3{margin-bottom:14px;font-size:1.15rem}
+.opt{display:block;width:100%;text-align:left;padding:13px 16px;margin:8px 0;border:1.5px solid rgba(0,0,0,.12);border-radius:12px;background:var(--bg);cursor:pointer;font-size:.96rem;font-family:var(--fb);color:var(--ink)}
+.opt:hover{border-color:var(--accent)}
+.opt.sel{border-color:var(--accent);background:var(--soft);font-weight:600}
+.wodboard{background:var(--ink);color:#fff;border-radius:26px;padding:44px 36px;box-shadow:0 24px 60px rgba(0,0,0,.25);position:relative;overflow:hidden}
+.wodboard h2{color:#fff}
+.wodboard .date{color:var(--accent2);font-weight:700;letter-spacing:.15em;font-size:.85rem;text-transform:uppercase}
+.wodmove{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px dashed rgba(255,255,255,.2);font-size:1.02rem}
+.wodmove:last-child{border:0}
+.wodmove .rx{color:var(--accent2);font-weight:700}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.cinfo{font-size:1rem}
+.cinfo p{margin:10px 0}
+.cinfo a{color:var(--accent);font-weight:600;text-decoration:none}
+.cbtns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.cbtns .btn{margin:0}
+footer{background:var(--ink);color:#fff;padding:44px 0 30px;margin-top:20px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer a{color:#fff;opacity:.75;text-decoration:none;font-size:.9rem;margin-right:16px}
+.badge{margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);text-align:center;font-size:.85rem;opacity:.75;width:100%}
+@media(max-width:900px){.hero-split .grid,.about-grid,.contact-grid{grid-template-columns:1fr}.artpanel{min-height:340px}}
+@media(max-width:720px){.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);flex-direction:column;padding:18px;gap:14px;border-bottom:1px solid rgba(0,0,0,.1)}.nav-links.open{display:flex}.burger{display:block}section{padding:60px 0}.frow{grid-template-columns:1fr}.plan.feat{transform:none}}
+</style></head><body><nav class="nav"><div class="wrap"><a class="brand" href="#top">Ink <span>Doctrine</span></a>
+<ul class="nav-links" id="nlinks"><li><a href="#artists">Artists</a></li><li><a href="#styles">Styles</a></li><li><a href="#about">Studio</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li><li><a class="nav-cta" href="#book">Book Now</a></li></ul>
+<button class="burger" id="burger" aria-label="Menu">☰</button></div></nav><header class="hero-full" id="top" style="background:linear-gradient(135deg,#211b14,#4a3823)">
+<div class="blob" style="width:480px;height:480px;background:#9a6b2f;top:-120px;right:-100px"></div>
+<div class="blob" style="width:380px;height:380px;background:#c99e5f;bottom:-140px;left:-80px"></div>
+<div class="wrap" style="position:relative"><span class="eyebrow">Hauz Khas Village · New Delhi</span>
+<h1>Ink with <em style='color:#e8c37a'>intention</em>.</h1><p class="lead">A calm, appointment-only studio where every piece is designed around you — single-use needles, vegan inks, and artists who listen first.</p>
+<div class="hero-ctas"><a class="btn btn-p" href="#book">Book a Consultation</a><a class="btn btn-o" href="#artists">Meet the Artists</a></div></div>
+<div class="scrollcue">SCROLL</div></header><section id="artists"><div class="wrap"><span class="eyebrow">Resident Artists</span>
+<h2 class="sec-title">Hands you can trust</h2><p class="sec-sub">Three senior artists, three distinct visual languages. Browse their worlds, then book the one that feels like yours.</p>
+<div class="grid3 cards-lift"><div class="card artist"><div class="av">🖋️</div><h3>Arjun Mehta</h3><div class="role">Fine-Line Specialist</div><p class="sty">Minimal, delicate linework · 9 yrs · 3,200+ pieces</p></div><div class="card artist"><div class="av">🎨</div><h3>Sara D’Souza</h3><div class="role">Neo-Traditional</div><p class="sty">Bold colour, florals &amp; folklore · 7 yrs · 2,100+ pieces</p></div><div class="card artist"><div class="av">🌑</div><h3>Kabir Anand</h3><div class="role">Blackwork &amp; Dotwork</div><p class="sty">Geometric, ornamental, sacred geometry · 8 yrs · 2,800+ pieces</p></div></div></div></section><section id="styles"><div class="wrap"><span class="eyebrow">Styles &amp; Pricing</span>
+<h2 class="sec-title">What a session looks like</h2><p class="sec-sub">Transparent per-session pricing. Final quote always confirmed in your free consultation — no surprises on the chair.</p>
+<div class="grid3 cards-lift"><div class="card"><div class="ic">✒️</div><h3>Fine-Line Minimalism</h3><p>Delicate single-needle work — script, symbols, micro florals.</p><span class="price">from ₹3,500 / session</span></div><div class="card"><div class="ic">🌺</div><h3>Neo-Traditional Colour</h3><p>Saturated colour pieces with bold, timeless outlines.</p><span class="price">from ₹8,000 / session</span></div><div class="card"><div class="ic">⬢</div><h3>Blackwork &amp; Dotwork</h3><p>Ornamental geometry and stippled shading, built to age well.</p><span class="price">from ₹5,500 / session</span></div><div class="card"><div class="ic">🔄</div><h3>Cover-Ups &amp; Rework</h3><p>We redesign old or faded tattoos into pieces you love again.</p><span class="price">free consult</span></div></div></div></section><section id="about" style="background:var(--soft)"><div class="wrap"><div class="about-grid">
+<div><span class="eyebrow">The Studio</span><h2 class="sec-title">A quiet room for loud art</h2>
+<p style="opacity:.8">Ink Doctrine is an appointment-only studio tucked into Hauz Khas Village. No walk-in chaos, no rushed flash — just one artist, one client, one piece at a time. Every consultation is free, every design is drawn from scratch, and hygiene is non-negotiable.</p><ul class="checks"><li>100% single-use needles &amp; fresh ink caps</li><li>Vegan, cruelty-free inks</li><li>Free touch-up within 60 days</li><li>Private rooms · appointment-only calm</li></ul></div>
+<div><div class="artpanel" style="background:linear-gradient(135deg,#9a6b2f22,#c99e5f55);min-height:360px">
+<div class="blob" style="width:260px;height:260px;background:#9a6b2f;top:-50px;left:-50px"></div>
+<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:5rem">🪷</div></div>
+<div class="stats"><div class="stat"><b>12+</b><span>years inking</span></div><div class="stat"><b>8,000+</b><span>tattoos healed</span></div><div class="stat"><b>4.9★</b><span>Google rating</span></div></div></div></div></div></section><section id="reviews"><div class="wrap"><span class="eyebrow">Healed &amp; Happy</span>
+<h2 class="sec-title">Skin stories</h2><p class="sec-sub">Real clients, healed work.</p>
+<div class="grid3"><div class="tst"><div class="q">“</div><div class="stars">★★★★★</div><p>Arjun sketched my idea three times until it felt exactly right. Six months healed and the lines are still razor sharp.</p><div class="who"><b>Ritika Malhotra</b><span>Hauz Khas, Delhi</span></div></div><div class="tst"><div class="q">“</div><div class="stars">★★★★★</div><p>I was nervous about my first tattoo. The studio is so calm and Sara explained everything. Zero pain panic, all joy.</p><div class="who"><b>Devansh Kapoor</b><span>Saket, Delhi</span></div></div><div class="tst"><div class="q">“</div><div class="stars">★★★★★</div><p>They turned a faded 2016 tattoo into a full blackwork sleeve. People stop me on the street to ask where I got it done.</p><div class="who"><b>Simran Kaur</b><span>Dwarka, Delhi</span></div></div></div></div></section><section id="book" style="background:linear-gradient(180deg,var(--bg),var(--soft))"><div class="wrap">
+<div style="text-align:center;max-width:640px;margin:0 auto 36px"><span class="eyebrow">Free Consultation</span>
+<h2 class="sec-title">Start with a conversation</h2><p style="opacity:.78">Tell us your idea — we reply with a sketch direction, honest pricing and the right artist for you.</p></div>
+<div class="formcard"><form id="bk0"><div class="flds"><div class="frow"><div class="field"><label>Your name</label><input type="text" placeholder="Aarav Sharma" required></div><div class="field"><label>Phone</label><input type="tel" placeholder="+91 …" required></div><div class="field full"><label>Tattoo idea</label><textarea rows="3" placeholder="Describe your idea, references, placement…"></textarea></div><div class="field"><label>Size</label><select required><option value="" disabled selected>Select…</option><option>Small (under 3 in)</option><option>Medium (3–6 in)</option><option>Large (half sleeve+)</option><option>Full sleeve / back piece</option></select></div><div class="field"><label>Preferred artist</label><select required><option value="" disabled selected>Select…</option><option>Arjun Mehta — fine line</option><option>Sara D’Souza — colour</option><option>Kabir Anand — blackwork</option><option>No preference</option></select></div></div>
+<button class="btn btn-p" type="submit" style="width:100%;margin-top:8px">Request Consultation</button>
+<p style="font-size:.82rem;opacity:.6;text-align:center;margin-top:12px">We confirm every booking on call/WhatsApp within 30 minutes.</p></div>
+<div class="success"><div class="big">🌿</div><h3>Request received!</h3><p style="opacity:.75">Thanks! Your artist will call you within a day to talk through your idea and fix a slot.</p></div></form></div></div></section>
+<script>document.addEventListener('DOMContentLoaded',function(){wireForm('bk0');});</script><section id="contact"><div class="wrap"><span class="eyebrow">Visit Us</span>
+<h2 class="sec-title">Say hello, Delhi</h2><p class="sec-sub">Walk-ins welcome · Appointments preferred</p>
+<div class="contact-grid"><div class="cinfo">
+<p>📍 <b>Ink Doctrine</b><br>14, Hauz Khas Village, New Delhi 110016</p>
+<p>📞 <a href="tel:+919811045236">+91 98110 45236</a></p>
+<p>🕒 Tue–Sun · 11 AM – 8 PM (Mondays closed)</p>
+<div class="cbtns"><a class="btn btn-p" href="tel:+919811045236">Call Now</a><a class="btn btn-wa" href="https://wa.me/917060398511">WhatsApp Us</a></div></div>
+<div class="artpanel" style="min-height:280px;background:linear-gradient(135deg,#ece1cd,#c99e5f44)">
+<div class="blob" style="width:220px;height:220px;background:#9a6b2f;bottom:-60px;right:-40px"></div>
+<div style="position:absolute;inset:0;display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center">
+<div style="font-size:3rem">📍</div><div style="font-weight:700;font-family:var(--fd);font-size:1.2rem">Ink Doctrine</div>
+<div style="opacity:.7;font-size:.9rem">14, Hauz Khas Village, New Delhi 110016</div></div></div></div></div></section><footer><div class="wrap"><div><div style="font-family:var(--fd);font-size:1.3rem;font-weight:700;margin-bottom:8px">Ink Doctrine</div>
+<div><a href="#artists">Artists</a><a href="#styles">Styles</a><a href="#about">Studio</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></div></div><div style="font-size:.9rem;opacity:.7">14, Hauz Khas Village, New Delhi 110016<br>Tue–Sun · 11 AM – 8 PM (Mondays closed)</div>
+<div class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</div></div></footer><script>
+document.getElementById('burger').addEventListener('click',function(){document.getElementById('nlinks').classList.toggle('open')});
+document.querySelectorAll('#nlinks a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('nlinks').classList.remove('open')})});
+function wireForm(id,ok){var f=document.getElementById(id);if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.flds').style.display='none';var s=f.querySelector('.success');s.style.display='block';s.scrollIntoView({behavior:'smooth',block:'center'});});}
+document.getElementById('yr')&&(document.getElementById('yr').textContent=new Date().getFullYear());
+</script></body></html>

@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Hetika Dental Villa — dental clinic in Janakpuri, New Delhi. Implants, root canal, cosmetic dentistry, orthodontics and gentle family dental care." />
+<link rel="icon" href="data:," />
+<title>Hetika Dental Villa — Dental Clinic in Janakpuri, New Delhi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --navy:#0a2a4a;
+    --navy-2:#0e3a63;
+    --navy-deep:#071e36;
+    --sky:#7ec8e3;
+    --sky-soft:#e8f4fa;
+    --sky-mid:#cfeaf6;
+    --ink:#12283d;
+    --muted:#4b6478;
+    --bg:#ffffff;
+    --bg-soft:#f4f9fc;
+    --card:#ffffff;
+    --line:#dbe9f1;
+    --green:#1f9d63;
+    --green-dark:#147a4b;
+    --gold:#e8a33d;
+    --radius:18px;
+    --shadow:0 18px 40px rgba(10,42,74,.12);
+    --shadow-sm:0 8px 24px rgba(10,42,74,.08);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --navy:#0d3358;
+      --navy-2:#123f6b;
+      --navy-deep:#081c31;
+      --sky:#8fd3ee;
+      --sky-soft:#102f4c;
+      --sky-mid:#173d60;
+      --ink:#eaf3f9;
+      --muted:#a9c2d4;
+      --bg:#081826;
+      --bg-soft:#0b2238;
+      --card:#0e2a44;
+      --line:#1d425f;
+      --shadow:0 18px 40px rgba(0,0,0,.35);
+      --shadow-sm:0 8px 24px rgba(0,0,0,.28);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+  }
+  body{
+    margin:0;
+    font-family:"Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+  @media (max-width:560px){.wrap{width:calc(100% - 32px)}}
+
+  /* ---------- Nav ---------- */
+  .nav{
+    position:sticky;top:0;z-index:50;
+    background:color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-in{display:flex;align-items:center;gap:20px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+  .brand-mark{
+    width:44px;height:44px;flex:0 0 44px;border-radius:13px;
+    background:var(--navy);display:grid;place-items:center;
+  }
+  .brand-name{font-family:"DM Serif Display",serif;font-size:1.28rem;line-height:1.05;color:var(--ink);white-space:nowrap}
+  .brand-sub{font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .nav-links{display:flex;gap:4px;margin-left:auto}
+  .nav-links a{
+    text-decoration:none;font-weight:600;font-size:.92rem;color:var(--muted);
+    padding:10px 12px;border-radius:10px;min-height:40px;display:inline-flex;align-items:center;
+  }
+  .nav-links a:hover{color:var(--ink);background:var(--sky-soft)}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    text-decoration:none;font-weight:700;font-size:.95rem;
+    padding:12px 20px;border-radius:999px;min-height:48px;
+    border:1.5px solid transparent;cursor:pointer;transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-call{background:var(--navy);color:#fff}
+  .btn-call:hover{background:var(--navy-2)}
+  .btn-wa{background:var(--green);color:#fff}
+  .btn-wa:hover{background:var(--green-dark)}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--sky);background:var(--sky-soft)}
+  .btn-light{background:#fff;color:var(--navy)}
+  .btn-outline-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+  .nav-call{margin-left:8px;padding:10px 18px;min-height:44px}
+  .menu-btn{
+    display:none;margin-left:auto;width:44px;height:44px;border-radius:11px;
+    border:1px solid var(--line);background:var(--card);cursor:pointer;
+    align-items:center;justify-content:center;
+  }
+  @media (max-width:900px){
+    .nav-links{display:none}
+    .nav-call{display:none}
+    .menu-btn{display:inline-flex}
+    .nav-links.open{
+      display:flex;flex-direction:column;align-items:stretch;gap:2px;
+      position:absolute;left:16px;right:16px;top:calc(100% + 8px);
+      background:var(--card);border:1px solid var(--line);border-radius:16px;
+      padding:10px;box-shadow:var(--shadow);
+    }
+    .nav-links.open a{padding:12px 14px}
+    .nav{position:sticky}
+    .nav-in{position:relative}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:
+      radial-gradient(700px 380px at 88% -60px, rgba(126,200,227,.35), transparent 65%),
+      linear-gradient(180deg, var(--sky-soft), var(--bg) 78%);
+    padding:56px 0 64px;
+    overflow:hidden;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--navy-2);background:var(--card);border:1px solid var(--line);
+    padding:7px 14px;border-radius:999px;
+  }
+  @media (prefers-color-scheme: dark){.eyebrow{color:var(--sky)}}
+  .eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--green)}
+  h1{
+    font-family:"DM Serif Display",serif;font-weight:400;
+    font-size:clamp(2.5rem,5.4vw,3.9rem);line-height:1.06;
+    margin:20px 0 16px;letter-spacing:-.01em;
+  }
+  h1 em{font-style:italic;color:var(--navy-2)}
+  @media (prefers-color-scheme: dark){h1 em{color:var(--sky)}}
+  .hero-lede{font-size:1.1rem;color:var(--muted);max-width:34rem;margin:0 0 26px}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-points{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;padding:0;list-style:none}
+  .hero-points li{display:flex;align-items:center;gap:8px;font-size:.92rem;font-weight:600;color:var(--muted)}
+  .hero-points svg{flex:0 0 auto}
+  .hero-art{position:relative}
+  .hero-card{
+    background:var(--navy);border-radius:26px;padding:28px;
+    box-shadow:var(--shadow);position:relative;overflow:hidden;
+  }
+  .hero-card::after{
+    content:"";position:absolute;right:-70px;top:-70px;width:230px;height:230px;border-radius:50%;
+    background:rgba(126,200,227,.18);
+  }
+  .hero-card .hc-label{color:var(--sky);font-size:.75rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+  .hero-card .hc-title{font-family:"DM Serif Display",serif;color:#fff;font-size:1.7rem;line-height:1.2;margin:8px 0 4px;position:relative;z-index:1}
+  .hero-card .hc-sub{color:#c6ddef;font-size:.95rem;margin:0 0 10px;position:relative;z-index:1}
+  .hero-tooth{margin:6px auto 0;position:relative;z-index:1}
+  .float-card{
+    position:absolute;left:-18px;bottom:26px;z-index:2;
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    box-shadow:var(--shadow-sm);padding:12px 16px;max-width:250px;
+  }
+  .float-card strong{display:block;font-size:.92rem}
+  .float-card span{font-size:.82rem;color:var(--muted)}
+  @media (max-width:900px){
+    .hero{padding:38px 0 52px}
+    .hero-grid{grid-template-columns:1fr;gap:36px}
+    .float-card{left:8px;bottom:14px}
+  }
+
+  /* ---------- Philosophy strip ---------- */
+  .strip{background:var(--navy);color:#fff}
+  .strip-in{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:30px 0}
+  .strip .big{font-family:"DM Serif Display",serif;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2;margin:0}
+  .strip p{color:#c6ddef;margin:0;max-width:36rem}
+  .strip .mark{width:56px;height:56px;border-radius:16px;background:rgba(126,200,227,.16);display:grid;place-items:center;flex:0 0 auto}
+  @media (max-width:820px){.strip-in{grid-template-columns:1fr}.strip .mark{display:none}}
+
+  /* ---------- Sections ---------- */
+  section{padding:72px 0}
+  section.alt{background:var(--bg-soft)}
+  .sec-head{max-width:44rem;margin-bottom:36px}
+  .sec-head.center{margin-inline:auto;text-align:center}
+  .kicker{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--navy-2)}
+  @media (prefers-color-scheme: dark){.kicker{color:var(--sky)}}
+  h2{font-family:"DM Serif Display",serif;font-weight:400;font-size:clamp(1.9rem,3.6vw,2.6rem);line-height:1.12;margin:10px 0 12px}
+  .sec-head p{color:var(--muted);margin:0;font-size:1.02rem}
+
+  /* Services */
+  .svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  @media (max-width:1000px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:520px){.svc-grid{grid-template-columns:1fr}}
+  .svc{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:24px 22px;transition:border-color .15s ease, transform .15s ease;
+  }
+  .svc:hover{border-color:var(--sky);transform:translateY(-3px)}
+  .svc-icon{width:50px;height:50px;border-radius:14px;background:var(--sky-soft);display:grid;place-items:center;margin-bottom:16px}
+  .svc h3{font-size:1.05rem;margin:0 0 8px;line-height:1.3}
+  .svc p{font-size:.92rem;color:var(--muted);margin:0}
+
+  /* Care steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media (max-width:820px){.steps{grid-template-columns:1fr}}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
+  .step .num{
+    font-family:"DM Serif Display",serif;font-size:2rem;color:var(--sky);
+    line-height:1;display:block;margin-bottom:12px;
+  }
+  .step h3{margin:0 0 8px;font-size:1.05rem}
+  .step p{margin:0;color:var(--muted);font-size:.94rem}
+
+  /* Doctors */
+  .doc-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media (max-width:820px){.doc-grid{grid-template-columns:1fr}}
+  .doc{
+    background:var(--card);border:1px solid var(--line);border-radius:22px;
+    padding:30px;display:flex;gap:22px;align-items:flex-start;
+  }
+  @media (max-width:480px){.doc{flex-direction:column}}
+  .doc-avatar{
+    width:84px;height:84px;flex:0 0 84px;border-radius:22px;
+    background:linear-gradient(145deg, var(--navy-2), var(--navy));
+    display:grid;place-items:center;color:#fff;
+    font-family:"DM Serif Display",serif;font-size:1.7rem;
+  }
+  .doc h3{font-family:"DM Serif Display",serif;font-weight:400;font-size:1.45rem;margin:0 0 4px;line-height:1.2}
+  .doc .quals{font-weight:700;color:var(--navy-2);font-size:.9rem;margin:0 0 10px}
+  @media (prefers-color-scheme: dark){.doc .quals{color:var(--sky)}}
+  .doc p{color:var(--muted);font-size:.95rem;margin:0 0 14px}
+  .tag{
+    display:inline-block;font-size:.78rem;font-weight:700;
+    background:var(--sky-soft);color:var(--navy-2);
+    border:1px solid var(--line);border-radius:999px;padding:5px 12px;
+  }
+  @media (prefers-color-scheme: dark){.tag{color:var(--sky)}}
+
+  /* Gallery */
+  .gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  @media (max-width:1000px){.gal-grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:520px){.gal-grid{grid-template-columns:1fr}}
+  .gal{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--card)}
+  .gal figure{margin:0}
+  .gal .art{aspect-ratio:4/3;display:grid;place-items:center}
+  .gal figcaption{padding:14px 16px}
+  .gal figcaption strong{display:block;font-size:.95rem}
+  .gal figcaption span{font-size:.85rem;color:var(--muted)}
+  .art-a{background:linear-gradient(150deg,#0e3a63,#0a2a4a)}
+  .art-b{background:linear-gradient(150deg,#dff1fa,#bfe3f3)}
+  .art-c{background:linear-gradient(150deg,#fdf3e3,#fbe7c6)}
+  .art-d{background:linear-gradient(150deg,#e7f7ee,#cdeedd)}
+
+  /* Testimonials */
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media (max-width:900px){.testi-grid{grid-template-columns:1fr}}
+  .testi{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 24px;display:flex;flex-direction:column;gap:14px;
+  }
+  .testi .qmark{font-family:"DM Serif Display",serif;font-size:2.4rem;line-height:.6;color:var(--sky)}
+  .testi blockquote{margin:0;font-size:1rem}
+  .testi footer{font-size:.85rem;color:var(--muted);font-weight:600;margin-top:auto}
+  .testi-note{text-align:center;color:var(--muted);font-size:.88rem;margin:22px auto 0;max-width:36rem}
+
+  /* Visit */
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+  @media (max-width:860px){.visit-grid{grid-template-columns:1fr}}
+  .visit-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px}
+  .visit-card h3{font-family:"DM Serif Display",serif;font-weight:400;font-size:1.4rem;margin:0 0 18px}
+  .vrow{display:flex;gap:14px;padding:13px 0;border-top:1px solid var(--line)}
+  .vrow:first-of-type{border-top:none;padding-top:0}
+  .vrow .vic{width:42px;height:42px;flex:0 0 42px;border-radius:12px;background:var(--sky-soft);display:grid;place-items:center}
+  .vrow strong{display:block;font-size:.95rem}
+  .vrow span,.vrow a.val{color:var(--muted);font-size:.94rem}
+  .vrow a.val{font-weight:700;color:var(--navy-2);text-decoration:none}
+  @media (prefers-color-scheme: dark){.vrow a.val{color:var(--sky)}}
+  .visit-cta{
+    background:var(--navy);border-radius:22px;padding:32px;color:#fff;
+    display:flex;flex-direction:column;justify-content:center;gap:6px;position:relative;overflow:hidden;
+  }
+  .visit-cta::after{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;background:rgba(126,200,227,.16)}
+  .visit-cta h3{font-family:"DM Serif Display",serif;font-weight:400;font-size:1.6rem;margin:0;position:relative;z-index:1}
+  .visit-cta p{color:#c6ddef;margin:0 0 16px;position:relative;z-index:1}
+  .visit-cta .row{display:flex;flex-wrap:wrap;gap:12px;position:relative;z-index:1}
+  .phone-big{font-size:1.35rem;font-weight:800;letter-spacing:.01em;color:#fff;text-decoration:none;position:relative;z-index:1}
+
+  /* FAQ */
+  .faq{max-width:760px;margin-inline:auto}
+  details{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;
+  }
+  summary{
+    cursor:pointer;font-weight:700;font-size:.98rem;padding:16px 20px;min-height:52px;
+    display:flex;align-items:center;list-style:none;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";margin-left:auto;font-size:1.3rem;color:var(--navy-2);font-weight:400}
+  @media (prefers-color-scheme: dark){summary::after{color:var(--sky)}}
+  details[open ] summary::after{content:"–"}
+  details p{margin:0;padding:0 20px 18px;color:var(--muted);font-size:.94rem}
+
+  /* Footer */
+  footer.site{background:var(--navy-deep);color:#c6ddef;padding:44px 0 34px}
+  .foot-grid{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:flex-start}
+  .foot-grid .fname{font-family:"DM Serif Display",serif;color:#fff;font-size:1.3rem}
+  .foot-grid p{margin:6px 0 0;font-size:.9rem;max-width:22rem}
+  .foot-links{display:flex;flex-direction:column;gap:8px}
+  .foot-links a{color:#c6ddef;text-decoration:none;font-size:.92rem;font-weight:600;padding:4px 0;min-height:32px;display:inline-flex;align-items:center}
+  .foot-links a:hover{color:#fff}
+  .badge{
+    margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);
+    text-align:center;font-size:.88rem;font-weight:600;color:#eaf3f9;
+  }
+
+  /* Floating call bar (mobile) */
+  .mobile-bar{
+    display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;gap:10px;
+    transform:translateY(140%);transition:transform .3s ease;
+  }
+  .mobile-bar a{flex:1;box-shadow:var(--shadow)}
+  .mobile-bar.show{transform:none}
+  @media (max-width:700px){
+    .mobile-bar{display:flex}
+    body{padding-bottom:76px}
+  }
+  @media (prefers-reduced-motion: reduce){.mobile-bar{transition:none}}
+
+  /* No scroll-reveal hiding: every section renders fully at all times. */
+  .reveal{opacity:1}
+</style>
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Hetika Dental Villa — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.2c-1.5-1.3-3.2-2-5-2C3.9 1.2 2 3.4 2 6.4c0 2 .8 3.7 1.4 5.7.5 1.8.9 4 1.3 5.9.3 1.4.8 2.8 1.9 2.8 1.4 0 1.5-2.1 2-3.9.3-1.2.8-2.3 3.4-2.3s3.1 1.1 3.4 2.3c.5 1.8.6 3.9 2 3.9 1.1 0 1.6-1.4 1.9-2.8.4-1.9.8-4.1 1.3-5.9.6-2 1.4-3.7 1.4-5.7 0-3-1.9-5.2-5-5.2-1.8 0-3.5.7-5 2Z" fill="#7ec8e3"/></svg>
+      </span>
+      <span>
+        <span class="brand-name">Hetika Dental Villa</span><br />
+        <span class="brand-sub">Janakpuri · New Delhi</span>
+      </span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#gallery">Clinic</a>
+      <a href="#stories">Patient Words</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+    <a class="btn btn-call nav-call" href="tel:+919555047954">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
+      +91 95550 47954
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ===================== HERO ===================== -->
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot" aria-hidden="true"></span> Dental Clinic · Janakpuri, New Delhi</span>
+      <h1>Your smile is<br />our <em>priority.</em></h1>
+      <p class="hero-lede">From painless root canals that save your natural tooth to implants, braces and complete smile makeovers — Hetika Dental Villa brings careful, modern dentistry to families across West Delhi.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-call" href="tel:+919555047954">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
+          Call the Clinic
+        </a>
+        <a class="btn btn-wa" href="https://wa.me/919555047954" target="_blank" rel="noopener">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+          WhatsApp Us
+        </a>
+      </div>
+      <ul class="hero-points">
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1f9d63" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Implants &amp; root canal specialists</li>
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1f9d63" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Gentle care for kids &amp; seniors</li>
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1f9d63" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Braces &amp; smile designing</li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="hero-card">
+        <span class="hc-label">Our promise</span>
+        <p class="hc-title">“Save your natural tooth — whenever it can be saved.”</p>
+        <p class="hc-sub">Honest advice first. Treatment only where it is truly needed.</p>
+        <svg class="hero-tooth" width="230" height="190" viewBox="0 0 230 190" fill="none" aria-hidden="true">
+          <circle cx="115" cy="92" r="82" fill="rgba(126,200,227,.14)"/>
+          <circle cx="115" cy="92" r="62" fill="rgba(126,200,227,.12)"/>
+          <path d="M115 42c-9.5-8-20-12.5-31.5-12.5C64 29.5 52 43 52 61.5c0 12.3 5 22.8 8.7 35 3.2 11 5.5 24.5 8 36.2 1.8 8.6 5 17.3 11.8 17.3 8.7 0 9.3-13 12.4-24.2 2-7.4 5-14.3 21.1-14.3s19.1 6.9 21.1 14.3c3.1 11.2 3.7 24.2 12.4 24.2 6.8 0 10-8.7 11.8-17.3 2.5-11.7 4.8-25.2 8-36.2 3.7-12.2 8.7-22.7 8.7-35 0-18.5-12-32-31.5-32C135 29.5 124.5 34 115 42Z" fill="#ffffff"/>
+          <path d="M78 62c4-9 12-15 21-16" stroke="#bfe3f3" stroke-width="6" stroke-linecap="round"/>
+          <path d="M52 160h126" stroke="#7ec8e3" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14"/>
+        </svg>
+      </div>
+      <div class="float-card">
+        <strong>Tooth pain today?</strong>
+        <span>Call us — we will guide you on the next step right away.</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== PHILOSOPHY STRIP ===================== -->
+<div class="strip">
+  <div class="wrap strip-in">
+    <span class="mark" aria-hidden="true">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.2c-1.5-1.3-3.2-2-5-2C3.9 1.2 2 3.4 2 6.4c0 2 .8 3.7 1.4 5.7.5 1.8.9 4 1.3 5.9.3 1.4.8 2.8 1.9 2.8 1.4 0 1.5-2.1 2-3.9.3-1.2.8-2.3 3.4-2.3s3.1 1.1 3.4 2.3c.5 1.8.6 3.9 2 3.9 1.1 0 1.6-1.4 1.9-2.8.4-1.9.8-4.1 1.3-5.9.6-2 1.4-3.7 1.4-5.7 0-3-1.9-5.2-5-5.2-1.8 0-3.5.7-5 2Z" fill="#7ec8e3"/></svg>
+    </span>
+    <div>
+      <p class="big">Save Your Natural Tooth</p>
+      <p>Extraction is the last resort at Hetika Dental Villa. With modern root canal treatment and restorative care, most damaged or infected teeth can be treated, strengthened and kept for years.</p>
+    </div>
+    <a class="btn btn-light" href="#services">See Treatments</a>
+  </div>
+</div>
+
+<!-- ===================== SERVICES ===================== -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Treatments</span>
+      <h2>Complete dental care, under one roof</h2>
+      <p>Every treatment begins with a clear examination and an honest explanation of your options — in simple language, with no pressure.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <span class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0e3a63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M8 6h8M10 6v5a2 2 0 0 0 4 0V6M9 15.5 7.5 22M15 15.5 16.5 22M8.5 18h7"/></svg></span>
+        <h3>Dental Implants</h3>
+        <p>Permanent, natural-feeling replacements for missing teeth — so you can eat, speak and smile with confidence again.</p>
+      </article>
+      <article class="svc reveal">
+        <span class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0e3a63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2c-1.5-1.3-3.2-2-5-2C3.9 1.2 2 3.4 2 6.4c0 2 .8 3.7 1.4 5.7.5 1.8.9 4 1.3 5.9.3 1.4.8 2.8 1.9 2.8 1.4 0 1.5-2.1 2-3.9.3-1.2.8-2.3 3.4-2.3s3.1 1.1 3.4 2.3c.5 1.8.6 3.9 2 3.9 1.1 0 1.6-1.4 1.9-2.8.4-1.9.8-4.1 1.3-5.9.6-2 1.4-3.7 1.4-5.7 0-3-1.9-5.2-5-5.2-1.8 0-3.5.7-5 2Z"/><path d="M12 8v9M9.5 11.5h5"/></svg></span>
+        <h3>Root Canal Treatment</h3>
+        <p>Gentle, modern RCT that removes infection and relieves pain — while saving your natural tooth instead of removing it.</p>
+      </article>
+      <article class="svc reveal">
+        <span class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0e3a63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15c2.5 3.5 5.2 5 8 5s5.5-1.5 8-5"/><path d="M6 9l1.5 2M12 7v3M18 9l-1.5 2"/><path d="M12 2l.7 1.8L14.5 4.5l-1.8.7L12 7l-.7-1.8L9.5 4.5l1.8-.7L12 2Z" fill="#0e3a63" stroke="none"/></svg></span>
+        <h3>Cosmetic Dentistry</h3>
+        <p>Smile designing, veneers and aesthetic corrections planned around your face — for a smile that looks natural, not done-up.</p>
+      </article>
+      <article class="svc reveal">
+        <span class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0e3a63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></span>
+        <h3>Teeth Whitening</h3>
+        <p>Safe, enamel-friendly whitening that lifts stains from tea, coffee and everyday life — for a visibly brighter smile.</p>
+      </article>
+      <article class="svc reveal">
+        <span class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0e3a63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2c-1.5-1.3-3.2-2-5-2C3.9 1.2 2 3.4 2 6.4c0 2 .8 3.7 1.4 5.7.5 1.8.9 4 1.3 5.9.3 1.4.8 2.8 1.9 2.8 1.4 0 1.5-2.1 2-3.9.3-1.2.8-2.3 3.4-2.3s3.1 1.1 3.4 2.3c.5 1.8.6 3.9 2 3.9 1.1 0 1.6-1.4 1.9-2.8.4-1.9.8-4.1 1.3-5.9.6-2 1.4-3.7 1.4-5.7 0-3-1.9-5.2-5-5.2-1.8 0-3.5.7-5 2Z"/><path d="M8.5 8.5c1.5-1 4-1 5.5.5" /></svg></span>
+        <h3>Dental Fillings</h3>
+        <p>Tooth-coloured fillings that repair cavities early, blend in seamlessly and stop small problems from becoming big ones.</p>
+      </article>
+      <article class="svc reveal">
+        <span class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0e3a63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10c3 2 6 3 9 3s6-1 9-3"/><path d="M6 10v4M12 13v4M18 10v4"/><rect x="4.5" y="8.5" width="3" height="3" rx=".8"/><rect x="10.5" y="11" width="3" height="3" rx=".8"/><rect x="16.5" y="8.5" width="3" height="3" rx=".8"/></svg></span>
+        <h3>Orthodontic Treatment</h3>
+        <p>Braces and aligner-based correction for teens and adults — straighter teeth, a healthier bite and easier cleaning.</p>
+      </article>
+      <article class="svc reveal">
+        <span class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0e3a63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 21c.8-3.8 3.6-5.5 7-5.5s6.2 1.7 7 5.5"/><path d="M9.8 8h.01M14.2 8h.01" stroke-width="2.6"/></svg></span>
+        <h3>Pediatric Dentistry</h3>
+        <p>Patient, friendly dental care for children — first check-ups, cavity care and habits that keep young smiles healthy.</p>
+      </article>
+      <article class="svc reveal">
+        <span class="svc-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0e3a63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <h3>Preventive Dental Care</h3>
+        <p>Regular check-ups, professional cleaning and early screening — the simplest way to avoid pain, expense and surprises.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HOW CARE WORKS ===================== -->
+<section class="alt" style="padding-top:56px;padding-bottom:56px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">How your visit works</span>
+      <h2>Simple, unhurried, clearly explained</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <span class="num">01</span>
+        <h3>Call or WhatsApp</h3>
+        <p>Reach us on <strong>+91 95550 47954</strong>. Tell us what is troubling you — pain, a broken tooth, or just a long-overdue check-up.</p>
+      </div>
+      <div class="step reveal">
+        <span class="num">02</span>
+        <h3>Examination &amp; honest advice</h3>
+        <p>Your dentist examines the problem, explains what is happening and lays out your options — including the option of saving the natural tooth.</p>
+      </div>
+      <div class="step reveal">
+        <span class="num">03</span>
+        <h3>Treatment &amp; aftercare</h3>
+        <p>Treatment is carried out gently, with clear aftercare guidance so healing is smooth and you know exactly what to expect at home.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DOCTORS ===================== -->
+<section id="doctors">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Meet your dentists</span>
+      <h2>Experienced hands, a reassuring chair-side manner</h2>
+      <p>Hetika Dental Villa is led by two dentists whose careers span some of India’s most demanding institutions.</p>
+    </div>
+    <div class="doc-grid">
+      <article class="doc reveal">
+        <span class="doc-avatar" aria-hidden="true">SM</span>
+        <div>
+          <h3>Dr. Smriti Mishra</h3>
+          <p class="quals">BDS</p>
+          <p>Dr. Mishra brings disciplined, thorough clinical experience from her time at Central Jail Tihar, where dependable, no-nonsense dental care mattered every single day. Patients value her calm explanations and gentle approach.</p>
+          <span class="tag">Formerly · Central Jail Tihar</span>
+        </div>
+      </article>
+      <article class="doc reveal">
+        <span class="doc-avatar" aria-hidden="true">AT</span>
+        <div>
+          <h3>Dr. Ajay Kumar Tiwari</h3>
+          <p class="quals">BDS, MHA</p>
+          <p>With a background at Tata Memorial Centre — India’s leading cancer-care institution — and a Master’s in Hospital Administration, Dr. Tiwari combines clinical depth with well-run, patient-first practice systems.</p>
+          <span class="tag">Formerly · Tata Memorial Centre</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GALLERY ===================== -->
+<section id="gallery" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Inside the villa</span>
+      <h2>A calmer kind of dental visit</h2>
+      <p>A glimpse of the spaces and details designed to make every visit feel less like a clinic — and more like care.</p>
+    </div>
+    <div class="gal-grid">
+      <div class="gal reveal">
+        <figure>
+          <div class="art art-a">
+            <svg width="150" height="110" viewBox="0 0 150 110" fill="none" aria-hidden="true">
+              <rect x="18" y="58" width="114" height="10" rx="4" fill="#7ec8e3" opacity=".55"/>
+              <rect x="30" y="30" width="40" height="28" rx="5" fill="#ffffff" opacity=".92"/>
+              <rect x="80" y="30" width="40" height="28" rx="5" fill="#7ec8e3" opacity=".75"/>
+              <circle cx="50" cy="44" r="5" fill="#0e3a63"/><circle cx="100" cy="44" r="5" fill="#0e3a63"/>
+              <path d="M38 82h74M50 92h50" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+            </svg>
+          </div>
+          <figcaption><strong>A welcoming reception</strong><span>Easy check-in and a team that knows you by name.</span></figcaption>
+        </figure>
+      </div>
+      <div class="gal reveal">
+        <figure>
+          <div class="art art-b">
+            <svg width="150" height="110" viewBox="0 0 150 110" fill="none" aria-hidden="true">
+              <path d="M28 78c14-4 24-14 28-28l10 3c-3 13-11 24-22 30l-16-5Z" fill="#0e3a63"/>
+              <rect x="52" y="38" width="34" height="14" rx="7" fill="#0a2a4a"/>
+              <path d="M84 42l26-14" stroke="#0a2a4a" stroke-width="6" stroke-linecap="round"/>
+              <circle cx="114" cy="26" r="9" fill="#e8a33d"/>
+              <path d="M20 92h110" stroke="#0e3a63" stroke-width="4" stroke-linecap="round" opacity=".35"/>
+            </svg>
+          </div>
+          <figcaption><strong>Modern treatment rooms</strong><span>Comfortable chairs and up-to-date equipment.</span></figcaption>
+        </figure>
+      </div>
+      <div class="gal reveal">
+        <figure>
+          <div class="art art-c">
+            <svg width="150" height="110" viewBox="0 0 150 110" fill="none" aria-hidden="true">
+              <path d="M75 22c-5.5-4.7-11.7-7.3-18.4-7.3C45 14.7 38 22.5 38 33.3c0 7.2 2.9 13.3 5.1 20.4 1.9 6.4 3.2 14.3 4.7 21.1 1 5 2.9 10.1 6.9 10.1 5 0 5.4-7.6 7.2-14.1 1.2-4.3 2.9-8.3 12.3-8.3s11.1 4 12.3 8.3c1.8 6.5 2.2 14.1 7.2 14.1 4 0 5.9-5.1 6.9-10.1 1.5-6.8 2.8-14.7 4.7-21.1 2.2-7.1 5.1-13.2 5.1-20.4 0-10.8-7-18.6-18.6-18.6-6.7 0-12.9 2.6-18.4 7.3Z" fill="#ffffff" stroke="#e8a33d" stroke-width="2.5"/>
+              <path d="M58 36c2.4-5 7-8.4 12-9.2" stroke="#f3c987" stroke-width="4" stroke-linecap="round"/>
+              <path d="M118 78l3.5 7 7 1-5 5 1.2 7-6.7-3.5L111.3 98 112.5 91l-5-5 7-1L118 78Z" fill="#e8a33d"/>
+            </svg>
+          </div>
+          <figcaption><strong>Care in the details</strong><span>Sterile instruments and a gentle touch, every time.</span></figcaption>
+        </figure>
+      </div>
+      <div class="gal reveal">
+        <figure>
+          <div class="art art-d">
+            <svg width="150" height="110" viewBox="0 0 150 110" fill="none" aria-hidden="true">
+              <circle cx="75" cy="52" r="30" fill="#ffffff"/>
+              <path d="M58 52c4.5 6.5 10.3 9.5 17 9.5S87.5 58.5 92 52" stroke="#147a4b" stroke-width="4.5" stroke-linecap="round"/>
+              <circle cx="64" cy="44" r="3" fill="#12283d"/><circle cx="86" cy="44" r="3" fill="#12283d"/>
+              <path d="M34 24l4 8M116 24l-4 8M75 12v10" stroke="#1f9d63" stroke-width="4" stroke-linecap="round"/>
+              <path d="M28 92h94" stroke="#147a4b" stroke-width="4" stroke-linecap="round" opacity=".3"/>
+            </svg>
+          </div>
+          <figcaption><strong>Smiles that leave happy</strong><span>Healthy teeth, honest advice, zero judgement.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section id="stories">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="kicker">Patient words</span>
+      <h2>What a visit here feels like</h2>
+      <p>In the words patients most often use to describe their experience at clinics like ours.</p>
+    </div>
+    <div class="testi-grid">
+      <article class="testi reveal">
+        <span class="qmark" aria-hidden="true">&ldquo;</span>
+        <blockquote>I had been putting off my root canal for months out of fear. The doctor explained everything first, and the treatment itself was far more comfortable than I expected. My natural tooth was saved.</blockquote>
+        <footer>Root canal patient</footer>
+      </article>
+      <article class="testi reveal">
+        <span class="qmark" aria-hidden="true">&ldquo;</span>
+        <blockquote>What I liked most was the honesty. I was told clearly what needed treatment now and what could safely wait. No unnecessary procedures were pushed on me.</blockquote>
+        <footer>General check-up patient</footer>
+      </article>
+      <article class="testi reveal">
+        <span class="qmark" aria-hidden="true">&ldquo;</span>
+        <blockquote>My daughter used to be scared of dentists. Here she was spoken to patiently, at her level, and now she actually looks forward to her check-ups.</blockquote>
+        <footer>Parent of a young patient</footer>
+      </article>
+    </div>
+    <p class="testi-note">Shared in the spirit of the care we aim to give every patient, every day.</p>
+  </div>
+</section>
+
+<!-- ===================== VISIT ===================== -->
+<section id="visit" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Visit us</span>
+      <h2>Find us in Janakpuri</h2>
+      <p>We are easy to reach from across West Delhi — Janakpuri, Tilak Nagar, Vikaspuri, Uttam Nagar and nearby areas.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card reveal">
+        <h3>Clinic details</h3>
+        <div class="vrow">
+          <span class="vic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0e3a63" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+          <div><strong>Address</strong><span>Hetika Dental Villa, Janakpuri, New Delhi</span></div>
+        </div>
+        <div class="vrow">
+          <span class="vic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#0e3a63"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg></span>
+          <div><strong>Phone</strong><a class="val" href="tel:+919555047954">+91 95550 47954</a></div>
+        </div>
+        <div class="vrow">
+          <span class="vic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0e3a63" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+          <div><strong>Clinic hours</strong><span>Mon–Sat: 10:00 AM – 8:00 PM <em>(indicative)</em><br />Sunday: Call for timings</span></div>
+        </div>
+        <div class="vrow">
+          <span class="vic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0e3a63" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
+          <div><strong>Good to know</strong><span>Calling ahead helps us keep your waiting time short, especially on weekends.</span></div>
+        </div>
+      </div>
+      <div class="visit-cta reveal">
+        <h3>Book your visit</h3>
+        <p>Tooth pain, a cleaning that is overdue, or a smile you want to improve — one call is all it takes to get started.</p>
+        <a class="phone-big" href="tel:+919555047954">+91 95550 47954</a>
+        <div class="row">
+          <a class="btn btn-light" href="tel:+919555047954">Call Now</a>
+          <a class="btn btn-wa" href="https://wa.me/919555047954" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section style="padding-top:56px">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="kicker">Common questions</span>
+      <h2>Before you visit</h2>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>Can a badly damaged tooth really be saved?</summary>
+        <p>Very often, yes. With root canal treatment followed by a crown, even deeply infected or broken-down teeth can frequently be restored. That is why our guiding line is “Save Your Natural Tooth” — extraction is considered only when a tooth genuinely cannot be repaired.</p>
+      </details>
+      <details>
+        <summary>Do you treat children?</summary>
+        <p>Yes. Pediatric dentistry is part of our everyday practice — from a child’s first dental visit to cavity care and guidance on brushing and habits, all handled patiently and at the child’s pace.</p>
+      </details>
+      <details>
+        <summary>How do I book an appointment?</summary>
+        <p>Simply call or WhatsApp us on <strong>+91 95550 47954</strong>. Tell us briefly what the concern is, and we will help you find a suitable time. Clinic hours shown on this page are indicative — please confirm your slot when you call.</p>
+      </details>
+      <details>
+        <summary>I am nervous about dental treatment. Can you help?</summary>
+        <p>You are not alone — dental anxiety is very common. We begin with a conversation and a gentle examination, explain each step before it happens, and proceed only when you are comfortable.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="fname">Hetika Dental Villa</span>
+        <p>Dental clinic in Janakpuri, New Delhi — implants, root canal treatment, cosmetic dentistry, orthodontics and gentle family dental care.</p>
+        <p style="font-style:italic">“Your Smile is Our Priority”</p>
+      </div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="#services">Services</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#visit">Visit Us</a>
+        <a href="tel:+919555047954">Call +91 95550 47954</a>
+        <a href="https://wa.me/919555047954" target="_blank" rel="noopener">WhatsApp the Clinic</a>
+      </nav>
+    </div>
+    <p class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</p>
+  </div>
+</footer>
+
+<!-- Mobile quick actions -->
+<div class="mobile-bar" aria-hidden="false">
+  <a class="btn btn-call" href="tel:+919555047954">Call Clinic</a>
+  <a class="btn btn-wa" href="https://wa.me/919555047954" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<script>
+  (function () {
+    var btn = document.getElementById('menuBtn');
+    var links = document.getElementById('navLinks');
+    if (btn && links) {
+      btn.addEventListener('click', function () {
+        var open = links.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      });
+      links.addEventListener('click', function (e) {
+        if (e.target.tagName === 'A') {
+          links.classList.remove('open');
+          btn.setAttribute('aria-expanded', 'false');
+          btn.setAttribute('aria-label', 'Open menu');
+        }
+      });
+    }
+    // Mobile quick-action bar appears only after scrolling past the hero,
+    // so it never covers the opening content.
+    var bar = document.querySelector('.mobile-bar');
+    if (bar) {
+      var onScroll = function () {
+        bar.classList.toggle('show', window.scrollY > 480);
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    }
+  })();
+</script>
+</body>
+</html>

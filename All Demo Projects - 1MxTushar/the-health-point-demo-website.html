@@ -1,0 +1,1256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="The Health Point — gym near DTU, Delhi. Strength training, cardio, Zumba, personal training and diet guidance. Punjab National Bank Basement, near DTU college, Delhi." />
+    <link rel="icon" href="data:," />
+    <script>document.documentElement.classList.add('js');</script>
+    <title>The Health Point — Demo Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #131518;
+        --bg-deep: #0d0e10;
+        --surface: #1b1e23;
+        --surface-2: #23262d;
+        --line: #2e323b;
+        --ink: #f4f5f0;
+        --ink-dim: #b9bdc4;
+        --ink-faint: #82868f;
+        --lime: #b8f53d;
+        --lime-deep: #8fd41f;
+        --lime-ink: #1c2a05;
+        --orange: #ff7a29;
+        --orange-deep: #e85d0c;
+        --wa: #25d366;
+        --header-bg: rgba(19, 21, 24, 0.92);
+        --shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+        --stripe: rgba(184, 245, 61, 0.06);
+      }
+      * { box-sizing: border-box; }
+      html {
+        scroll-behavior: smooth;
+        overflow-x: hidden;
+        overflow-x: clip;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Barlow", system-ui, sans-serif;
+        font-size: 17px;
+        line-height: 1.55;
+        overflow-x: hidden;
+        overflow-x: clip;
+        max-width: 100%;
+      }
+      img, svg, video, canvas { max-width: 100%; }
+      ::selection { background: var(--lime); color: var(--lime-ink); }
+
+      h1, h2, h3, .display {
+        font-family: "Anton", "Barlow Condensed", sans-serif;
+        font-weight: 400;
+        letter-spacing: 0.01em;
+        text-transform: uppercase;
+        margin: 0;
+        line-height: 0.98;
+      }
+      .cond { font-family: "Barlow Condensed", sans-serif; }
+      p { margin: 0; }
+      a { color: inherit; }
+
+      .wrap {
+        width: min(1180px, 100% - 2.5rem);
+        margin-inline: auto;
+      }
+
+      /* ---------- header ---------- */
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: var(--header-bg);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+        transition: box-shadow 0.25s ease;
+      }
+      header.scrolled { box-shadow: 0 10px 30px rgba(0,0,0,0.35); }
+      .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.7rem 0;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 0.65rem;
+        text-decoration: none;
+      }
+      .brand-mark {
+        width: 42px; height: 42px;
+        flex: none;
+        display: grid;
+        place-items: center;
+        background: var(--lime);
+        border-radius: 9px;
+        transform: skewX(-8deg);
+      }
+      .brand-mark svg { width: 28px; height: 28px; }
+      .brand-name {
+        font-family: "Anton", sans-serif;
+        font-size: 1.28rem;
+        letter-spacing: 0.02em;
+        line-height: 1;
+        text-transform: uppercase;
+      }
+      .brand-name em { font-style: normal; color: var(--lime); }
+      .brand-sub {
+        display: block;
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 0.78rem;
+        letter-spacing: 0.22em;
+        color: var(--ink-faint);
+        text-transform: uppercase;
+        margin-top: 0.15rem;
+      }
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 1.9rem;
+        list-style: none;
+        margin: 0; padding: 0;
+      }
+      .nav-links a {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 1.05rem;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        text-decoration: none;
+        color: var(--ink-dim);
+        transition: color 0.2s ease;
+      }
+      .nav-links a:hover { color: var(--lime); }
+      .nav-cta {
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        font-size: 1.02rem;
+        background: var(--orange);
+        color: #fff;
+        padding: 0.55rem 1.25rem;
+        border-radius: 7px;
+        text-decoration: none;
+        transform: skewX(-8deg);
+        transition: background 0.2s ease, transform 0.2s ease;
+      }
+      .nav-cta span { display: inline-block; transform: skewX(8deg); }
+      .nav-cta:hover { background: var(--orange-deep); }
+      .menu-btn {
+        display: none;
+        background: var(--surface-2);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        width: 44px; height: 44px;
+        cursor: pointer;
+        padding: 10px;
+      }
+      .menu-btn svg { width: 100%; height: 100%; stroke: var(--ink); }
+
+      /* ---------- buttons ---------- */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.55rem;
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        font-size: 1.18rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        text-decoration: none;
+        padding: 0.85rem 1.7rem;
+        border-radius: 8px;
+        border: 2px solid transparent;
+        transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+        cursor: pointer;
+      }
+      .btn svg { width: 20px; height: 20px; flex: none; }
+      .btn-lime { background: var(--lime); color: var(--lime-ink); }
+      .btn-lime:hover { background: var(--lime-deep); transform: translateY(-2px); }
+      .btn-wa { background: var(--wa); color: #0b2413; }
+      .btn-wa:hover { background: #1eb856; transform: translateY(-2px); }
+      .btn-ghost {
+        background: transparent;
+        color: var(--ink);
+        border-color: var(--line);
+      }
+      .btn-ghost:hover { border-color: var(--lime); color: var(--lime); transform: translateY(-2px); }
+      .btn-orange { background: var(--orange); color: #fff; }
+      .btn-orange:hover { background: var(--orange-deep); transform: translateY(-2px); }
+
+      /* ---------- hero ---------- */
+      .hero {
+        position: relative;
+        background:
+          repeating-linear-gradient(-45deg, var(--stripe) 0 2px, transparent 2px 26px),
+          var(--bg-deep);
+        border-bottom: 3px solid var(--lime);
+        overflow: hidden;
+      }
+      .hero-inner {
+        display: grid;
+        grid-template-columns: 1.08fr 0.92fr;
+        gap: 3rem;
+        align-items: center;
+        padding: 4.2rem 0 4.6rem;
+      }
+      .hero-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 600;
+        letter-spacing: 0.24em;
+        text-transform: uppercase;
+        font-size: 0.95rem;
+        color: var(--lime);
+        border: 1px solid var(--lime);
+        border-radius: 999px;
+        padding: 0.32rem 0.95rem;
+        margin-bottom: 1.4rem;
+      }
+      .hero-tag .dot {
+        width: 8px; height: 8px; border-radius: 50%;
+        background: var(--lime);
+        animation: pulse 1.8s ease-in-out infinite;
+      }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+      .hero h1 {
+        font-size: clamp(3.2rem, 8.5vw, 6.4rem);
+        color: var(--ink);
+      }
+      .hero h1 .hl { color: var(--lime); }
+      .hero h1 .hl-o { color: var(--orange); }
+      .hero-name {
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        font-size: clamp(1.3rem, 2.6vw, 1.7rem);
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        color: var(--ink);
+        margin-top: 1.1rem;
+      }
+      .hero-name span { color: var(--orange); }
+      .hero-sub {
+        color: var(--ink-dim);
+        font-size: 1.13rem;
+        max-width: 34rem;
+        margin-top: 0.9rem;
+      }
+      .hero-ctas {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.85rem;
+        margin-top: 2rem;
+      }
+      .hero-join {
+        margin-top: 1.15rem;
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 1.08rem;
+        letter-spacing: 0.06em;
+        color: var(--ink-dim);
+      }
+      .hero-join a {
+        color: var(--lime);
+        font-weight: 700;
+        text-transform: uppercase;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+      .hero-stats {
+        display: flex;
+        gap: 2.4rem;
+        margin-top: 2.6rem;
+        padding-top: 1.6rem;
+        border-top: 1px solid var(--line);
+        flex-wrap: wrap;
+      }
+      .stat b {
+        display: block;
+        font-family: "Anton", sans-serif;
+        font-size: 1.9rem;
+        color: var(--ink);
+        line-height: 1;
+      }
+      .stat b i { font-style: normal; color: var(--lime); }
+      .stat span {
+        font-family: "Barlow Condensed", sans-serif;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        font-size: 0.88rem;
+        color: var(--ink-faint);
+      }
+      .hero-art {
+        position: relative;
+      }
+      .hero-art .frame {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        box-shadow: var(--shadow);
+        overflow: hidden;
+      }
+      .hero-art svg { display: block; width: 100%; height: auto; }
+      .hero-chip {
+        position: absolute;
+        right: -0.6rem;
+        bottom: 1.6rem;
+        background: var(--orange);
+        color: #fff;
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        font-size: 1rem;
+        padding: 0.6rem 1.1rem;
+        border-radius: 8px;
+        transform: rotate(-3deg);
+        box-shadow: var(--shadow);
+      }
+
+      /* ---------- marquee ---------- */
+      .marquee {
+        background: var(--lime);
+        color: var(--lime-ink);
+        overflow: hidden;
+        max-width: 100%;
+        padding: 0.55rem 0;
+      }
+      .marquee-track {
+        display: flex;
+        gap: 0;
+        width: max-content;
+        animation: marquee 26s linear infinite;
+      }
+      .marquee-track span {
+        font-family: "Anton", sans-serif;
+        font-size: 1.15rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        padding-right: 2.6rem;
+        white-space: nowrap;
+      }
+      .marquee-track span::after {
+        content: "✦";
+        padding-left: 2.6rem;
+        color: var(--orange-deep);
+      }
+      @keyframes marquee { to { transform: translateX(-50%); } }
+
+      /* ---------- sections ---------- */
+      section { padding: 4.6rem 0; }
+      .sec-head { max-width: 44rem; margin-bottom: 2.6rem; }
+      .sec-head .kick {
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        font-size: 0.95rem;
+        color: var(--orange);
+        display: block;
+        margin-bottom: 0.7rem;
+      }
+      .sec-head h2 { font-size: clamp(2.1rem, 5vw, 3.2rem); }
+      .sec-head h2 .hl { color: var(--lime); }
+      .sec-head p { color: var(--ink-dim); margin-top: 0.8rem; font-size: 1.06rem; }
+
+      /* programs */
+      .programs-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+        gap: 1.1rem;
+      }
+      .program {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 1.7rem 1.4rem 1.5rem;
+        transition: transform 0.2s ease, border-color 0.2s ease;
+      }
+      .program:hover { transform: translateY(-5px); border-color: var(--lime); }
+      .program .icon {
+        width: 56px; height: 56px;
+        border-radius: 12px;
+        background: var(--surface-2);
+        display: grid;
+        place-items: center;
+        margin-bottom: 1.1rem;
+      }
+      .program .icon svg { width: 32px; height: 32px; }
+      .program h3 { font-size: 1.45rem; margin-bottom: 0.5rem; }
+      .program p { color: var(--ink-dim); font-size: 0.98rem; }
+      .program .timing {
+        display: inline-block;
+        margin-top: 0.9rem;
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        color: var(--lime);
+      }
+
+      /* plans */
+      .plans-section { background: var(--bg-deep); border-block: 1px solid var(--line); }
+      .plans-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 1.2rem;
+        align-items: stretch;
+      }
+      .plan {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 2rem 1.7rem;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+      }
+      .plan.featured {
+        border: 2px solid var(--lime);
+        box-shadow: var(--shadow);
+      }
+      .plan .badge {
+        position: absolute;
+        top: -0.85rem;
+        left: 1.7rem;
+        background: var(--lime);
+        color: var(--lime-ink);
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        padding: 0.28rem 0.8rem;
+        border-radius: 6px;
+      }
+      .plan h3 {
+        font-size: 1.5rem;
+        color: var(--ink-dim);
+        letter-spacing: 0.04em;
+      }
+      .plan .price {
+        font-family: "Anton", sans-serif;
+        font-size: 3.1rem;
+        line-height: 1;
+        margin: 0.9rem 0 0.2rem;
+      }
+      .plan .price small {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 1rem;
+        color: var(--ink-faint);
+        letter-spacing: 0.08em;
+      }
+      .plan .per-note { color: var(--ink-faint); font-size: 0.95rem; margin-bottom: 1.3rem; }
+      .plan ul {
+        list-style: none;
+        margin: 0 0 1.8rem;
+        padding: 0;
+        display: grid;
+        gap: 0.6rem;
+        color: var(--ink-dim);
+        font-size: 1rem;
+      }
+      .plan ul li { display: flex; gap: 0.6rem; align-items: baseline; }
+      .plan ul li::before {
+        content: "";
+        width: 9px; height: 9px;
+        flex: none;
+        background: var(--lime);
+        border-radius: 2px;
+        transform: rotate(45deg) translateY(-1px);
+      }
+      .plan .btn { margin-top: auto; width: 100%; }
+      .plans-note {
+        margin-top: 1.6rem;
+        color: var(--ink-dim);
+        text-align: center;
+        font-size: 1rem;
+      }
+      .plans-note strong { color: var(--orange); }
+
+      /* gallery */
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 1.1rem;
+      }
+      .g-card {
+        border-radius: 14px;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        background: var(--surface);
+        position: relative;
+      }
+      .g-card svg { display: block; width: 100%; height: 100%; }
+      .g-wide { grid-column: span 7; }
+      .g-narrow { grid-column: span 5; }
+      .g-half { grid-column: span 6; }
+      .g-label {
+        position: absolute;
+        left: 1rem; bottom: 1rem;
+        background: rgba(10, 11, 13, 0.82);
+        color: #f4f5f0;
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        font-size: 0.95rem;
+        padding: 0.35rem 0.8rem;
+        border-radius: 6px;
+        border-left: 4px solid var(--lime);
+      }
+
+      /* testimonials */
+      .stories-section { background: var(--bg-deep); border-block: 1px solid var(--line); }
+      .stories-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.2rem;
+      }
+      .story {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 1.9rem 1.7rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+      .story .stars { color: var(--orange); font-size: 1.05rem; letter-spacing: 0.3em; }
+      .story blockquote {
+        margin: 0;
+        font-size: 1.12rem;
+        line-height: 1.5;
+        color: var(--ink);
+      }
+      .story .who {
+        margin-top: auto;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        row-gap: 0.6rem;
+        gap: 0.85rem;
+      }
+      .story .who > div { min-width: 0; }
+      .avatar {
+        width: 46px; height: 46px;
+        border-radius: 50%;
+        background: var(--lime);
+        color: var(--lime-ink);
+        display: grid;
+        place-items: center;
+        font-family: "Anton", sans-serif;
+        font-size: 1.05rem;
+        flex: none;
+      }
+      .who b { display: block; font-size: 1rem; }
+      .who span { color: var(--ink-faint); font-size: 0.92rem; }
+      .result-chip {
+        margin-left: auto;
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        background: var(--surface-2);
+        border: 1px solid var(--lime);
+        color: var(--lime);
+        border-radius: 999px;
+        padding: 0.3rem 0.75rem;
+        font-size: 0.92rem;
+        white-space: nowrap;
+      }
+
+      /* visit */
+      .visit-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.2rem;
+        align-items: stretch;
+      }
+      .visit-card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 2rem 1.8rem;
+      }
+      .visit-card h3 { font-size: 1.5rem; margin-bottom: 1.1rem; }
+      .visit-card h3 .hl { color: var(--lime); }
+      .address {
+        font-size: 1.2rem;
+        font-weight: 600;
+        line-height: 1.45;
+      }
+      .landmark { color: var(--ink-dim); margin-top: 0.5rem; }
+      .open-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-top: 1.3rem;
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        font-size: 0.95rem;
+        padding: 0.4rem 0.9rem;
+        border-radius: 999px;
+        border: 1px solid var(--line);
+        color: var(--ink-dim);
+      }
+      .open-badge .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--ink-faint); }
+      .open-badge.open { border-color: var(--lime); color: var(--lime); }
+      .open-badge.open .dot { background: var(--lime); animation: pulse 1.8s ease-in-out infinite; }
+      .hours { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+      .hours li {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.85rem 0;
+        border-bottom: 1px dashed var(--line);
+        font-size: 1.05rem;
+      }
+      .hours li:last-child { border-bottom: none; }
+      .hours .day {
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+      .hours .time { color: var(--ink-dim); font-variant-numeric: tabular-nums; }
+      .hours li.today .day, .hours li.today .time { color: var(--lime); }
+      .visit-ctas { display: flex; flex-wrap: wrap; gap: 0.85rem; margin-top: 1.6rem; }
+
+      /* footer */
+      footer {
+        background: var(--bg-deep);
+        border-top: 3px solid var(--lime);
+        padding: 2.6rem 0 6.5rem;
+      }
+      .foot-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.6rem 3rem;
+        justify-content: space-between;
+        align-items: flex-start;
+      }
+      .foot-grid p { color: var(--ink-faint); font-size: 0.98rem; max-width: 22rem; }
+      .foot-links { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.45rem; }
+      .foot-links a {
+        color: var(--ink-dim);
+        text-decoration: none;
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+      .foot-links a:hover { color: var(--lime); }
+      .badge-line {
+        margin-top: 2.2rem;
+        padding-top: 1.4rem;
+        border-top: 1px solid var(--line);
+        text-align: center;
+        font-family: "Barlow Condensed", sans-serif;
+        letter-spacing: 0.1em;
+        font-size: 1rem;
+        color: var(--ink-dim);
+      }
+      .badge-line b { color: var(--lime); font-weight: 700; }
+
+      /* sticky mobile CTA */
+      .mobile-cta {
+        display: none;
+        position: fixed;
+        left: 0; right: 0; bottom: 0;
+        z-index: 60;
+        background: var(--header-bg);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-top: 1px solid var(--line);
+        padding: 0.6rem 0.8rem calc(0.6rem + env(safe-area-inset-bottom));
+        gap: 0.6rem;
+      }
+      .mobile-cta .btn { flex: 1; padding: 0.75rem 0.5rem; font-size: 1.05rem; }
+
+      /* reveal (hidden state only when JS is available to reveal it again) */
+      .reveal { transition: opacity 0.6s ease, transform 0.6s ease; }
+      html.js .reveal { opacity: 0; transform: translateY(22px); }
+      html.js .reveal.in { opacity: 1; transform: none; }
+
+      /* ---------- responsive ---------- */
+      @media (max-width: 900px) {
+        .hero-inner { grid-template-columns: 1fr; gap: 2.2rem; padding: 3rem 0 3.4rem; }
+        .hero-chip { right: 0.4rem; }
+        .visit-grid { grid-template-columns: 1fr; }
+        .g-wide, .g-narrow, .g-half { grid-column: span 12; }
+      }
+      @media (max-width: 720px) {
+        .nav-links {
+          display: none;
+          position: absolute;
+          top: 100%; left: 0; right: 0;
+          background: var(--bg);
+          border-bottom: 1px solid var(--line);
+          flex-direction: column;
+          align-items: stretch;
+          gap: 0;
+          padding: 0.5rem 1.25rem 1rem;
+        }
+        .nav-links.open { display: flex; }
+        .nav-links li { border-bottom: 1px solid var(--line); }
+        .nav-links li:last-child { border-bottom: none; }
+        .nav-links a { display: block; padding: 0.85rem 0; font-size: 1.15rem; }
+        .menu-btn { display: block; }
+        .nav-cta { display: none; }
+        header .nav { position: relative; }
+        .mobile-cta { display: flex; }
+        footer { padding-bottom: 7.5rem; }
+        section { padding: 3.4rem 0; }
+        .hero-stats { gap: 1.6rem; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .marquee-track { animation: none; }
+        .hero-tag .dot, .open-badge.open .dot { animation: none; }
+        html.js .reveal { opacity: 1; transform: none; transition: none; }
+        * { transition-duration: 0.01ms !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <header id="top">
+      <div class="wrap nav">
+        <a class="brand" href="#top" aria-label="The Health Point — home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M6.5 6.5v11M3.5 9v6M17.5 6.5v11M20.5 9v6M6.5 12h11" stroke="#1c2a05" stroke-width="2.6" stroke-linecap="round"/></svg>
+          </span>
+          <span>
+            <span class="brand-name">The Health <em>Point</em></span>
+            <span class="brand-sub">Gym • Near DTU, Delhi</span>
+          </span>
+        </a>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#plans">Plans</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#stories">Stories</a></li>
+          <li><a href="#visit">Visit Us</a></li>
+        </ul>
+        <a class="nav-cta" href="#plans"><span>Join Now</span></a>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ HERO ============ -->
+      <div class="hero">
+        <div class="wrap hero-inner">
+          <div>
+            <span class="hero-tag"><span class="dot"></span> Admissions Open — Near DTU, Delhi</span>
+            <h1>Train Hard.<br />Stay <span class="hl">Humble.</span><br />Get <span class="hl-o">Results.</span></h1>
+            <p class="hero-name">The Health <span>Point</span></p>
+            <p class="hero-sub">Delhi's no-nonsense neighbourhood gym in the Punjab National Bank basement, minutes from DTU. Real equipment, real coaching, and a floor full of people who show up and put in the work.</p>
+            <div class="hero-ctas">
+              <a class="btn btn-lime" href="tel:+918920501836">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Call Now
+              </a>
+              <a class="btn btn-wa" href="https://wa.me/918920501836" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                WhatsApp Us
+              </a>
+            </div>
+            <p class="hero-join">New here? <a href="#plans">Join Now</a> — walk in for a free trial session, no appointment needed.</p>
+            <div class="hero-stats">
+              <div class="stat"><b>500<i>+</i></b><span>Active Members</span></div>
+              <div class="stat"><b>8<i>+</i></b><span>Certified Trainers</span></div>
+              <div class="stat"><b>5<i> AM</i></b><span>Doors Open Mon–Sat</span></div>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="frame">
+              <svg viewBox="0 0 520 420" role="img" aria-label="Illustration of a lifter performing a deadlift with a loaded barbell">
+                <rect width="520" height="420" fill="#1b1e23"/>
+                <rect x="0" y="330" width="520" height="90" fill="#14161a"/>
+                <g stroke="#2e323b" stroke-width="2">
+                  <path d="M0 356h520M0 384h520"/>
+                </g>
+                <g fill="#b8f53d" opacity="0.1">
+                  <path d="M40 0h26L26 420H0zM470 0h26l-40 420h-26z"/>
+                </g>
+                <circle cx="260" cy="120" r="86" fill="#b8f53d" opacity="0.08"/>
+                <!-- barbell -->
+                <g>
+                  <rect x="52" y="238" width="416" height="9" rx="4" fill="#9aa0a8"/>
+                  <rect x="86" y="196" width="16" height="94" rx="5" fill="#ff7a29"/>
+                  <rect x="108" y="206" width="12" height="74" rx="5" fill="#c75108"/>
+                  <rect x="418" y="196" width="16" height="94" rx="5" fill="#ff7a29"/>
+                  <rect x="400" y="206" width="12" height="74" rx="5" fill="#c75108"/>
+                  <rect x="70" y="230" width="10" height="26" rx="3" fill="#6b7078"/>
+                  <rect x="440" y="230" width="10" height="26" rx="3" fill="#6b7078"/>
+                </g>
+                <!-- lifter silhouette -->
+                <g fill="#0d0e10" stroke="#3a3e46" stroke-width="2">
+                  <circle cx="262" cy="128" r="17"/>
+                  <path d="M250 146c-14 4-26 16-30 34l-9 44c-1 7 3 12 9 13l10 1c6 1 11-3 12-9l6-34c1-6 4-10 8-13l4 52c0 4-1 8-3 11l-16 30c-3 6 0 13 6 15l8 2c5 2 11-1 13-6l17-34c2-4 3-9 3-14l-2-56c0-5-2-10-5-14l-13-16c-4-5-12-7-18-6z"/>
+                  <path d="M282 150c12 6 20 16 23 30l6 40c1 7-3 13-10 14l-9 1c-6 1-12-3-13-9l-5-32c-1-6-3-10-7-14z"/>
+                  <path d="M288 236l4 14 20 32c3 5 1 12-4 14l-8 3c-5 2-11 0-14-5l-20-34c-2-4-3-8-3-12v-12z"/>
+                </g>
+                <g font-family="Anton, sans-serif" fill="#b8f53d">
+                  <text x="36" y="66" font-size="30" letter-spacing="2">NO SHORTCUTS</text>
+                  <text x="36" y="98" font-size="19" fill="#82868f" letter-spacing="4">JUST REPS • SWEAT • RESULTS</text>
+                </g>
+                <rect x="392" y="36" width="96" height="34" rx="6" fill="#ff7a29"/>
+                <text x="440" y="59" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-weight="700" font-size="17" fill="#ffffff" letter-spacing="1">EST. FLOOR 1</text>
+              </svg>
+            </div>
+            <div class="hero-chip">Free Trial Session</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============ MARQUEE ============ -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track" id="marqueeTrack">
+          <span>Strength Training</span><span>Cardio</span><span>Zumba</span><span>Personal Training</span><span>Diet Guidance</span><span>Weight Loss</span><span>Muscle Gain</span>
+        </div>
+      </div>
+
+      <!-- ============ PROGRAMS ============ -->
+      <section id="programs">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <span class="kick">What We Train</span>
+            <h2>Programs Built For <span class="hl">Every Goal</span></h2>
+            <p>Whether it's your first day in a gym or you're chasing a new personal record, there's a floor plan and a coach waiting for you at The Health Point.</p>
+          </div>
+          <div class="programs-grid">
+            <article class="program reveal">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#b8f53d" stroke-width="2" stroke-linecap="round"><path d="M6.5 6.5v11M3.5 9v6M17.5 6.5v11M20.5 9v6M6.5 12h11"/></svg>
+              </div>
+              <h3>Strength Training</h3>
+              <p>Free weights, squat racks and plate-loaded machines with a progressive plan that adds kilos to your lifts, safely.</p>
+              <span class="timing">All Day • Floor Access</span>
+            </article>
+            <article class="program reveal">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#ff7a29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 12.57 12 20l-7.5-7.43A5 5 0 1 1 12 6.01a5 5 0 1 1 7.5 6.56z"/><path d="M3.5 12h4l1.5-3 3 6 1.5-3h7" stroke="#b8f53d"/></svg>
+              </div>
+              <h3>Cardio</h3>
+              <p>Treadmills, spin bikes, cross trainers and battle ropes to build stamina, torch calories and keep your heart strong.</p>
+              <span class="timing">All Day • Cardio Zone</span>
+            </article>
+            <article class="program reveal">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#b8f53d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+              </div>
+              <h3>Zumba</h3>
+              <p>High-energy dance fitness on Bollywood and Latin beats. Burn up to 600 calories a session without it feeling like work.</p>
+              <span class="timing">Mon–Sat • 7 AM &amp; 6 PM</span>
+            </article>
+            <article class="program reveal">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#ff7a29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3.2"/><path d="M5 21v-1.5C5 15.9 8.1 13.5 12 13.5s7 2.4 7 6V21"/></svg>
+              </div>
+              <h3>Personal Training</h3>
+              <p>One-on-one coaching with a dedicated trainer — custom workouts, form correction and weekly progress tracking.</p>
+              <span class="timing">By Slot • 1-on-1</span>
+            </article>
+            <article class="program reveal">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#b8f53d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7.5c1.2-2.4 3.8-3.4 5.5-2.6.6 2-0.6 4.3-2.6 5.1"/><path d="M12 7.5C10.6 5.3 8 4.6 6.2 5.6c-.4 2.1.9 4.2 3 4.9"/><path d="M12 7.5v13"/></svg>
+              </div>
+              <h3>Diet Guidance</h3>
+              <p>Simple, desi-friendly meal plans for fat loss or muscle gain — built around your routine, budget and food habits.</p>
+              <span class="timing">Included • With Plans</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PLANS ============ -->
+      <section class="plans-section" id="plans">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <span class="kick">Membership</span>
+            <h2>Honest Plans, <span class="hl">No Hidden Charges</span></h2>
+            <p>Pick the plan that fits your routine. Every membership includes full floor access, cardio zone, locker and diet guidance.</p>
+          </div>
+          <div class="plans-grid">
+            <article class="plan reveal">
+              <h3>Monthly</h3>
+              <p class="price">₹1,000 <small>/ month</small></p>
+              <p class="per-note">Perfect for trying us out or short stays near DTU.</p>
+              <ul>
+                <li>Full gym floor access</li>
+                <li>Cardio zone included</li>
+                <li>Group Zumba sessions</li>
+                <li>Basic diet guidance</li>
+                <li>Locker facility</li>
+              </ul>
+              <a class="btn btn-ghost" href="https://wa.me/918920501836?text=Hi%2C%20I%20want%20to%20join%20The%20Health%20Point%20with%20the%20Monthly%20plan%20(%E2%82%B91%2C000)." target="_blank" rel="noopener">Join Now</a>
+            </article>
+            <article class="plan featured reveal">
+              <span class="badge">Most Popular</span>
+              <h3>Quarterly</h3>
+              <p class="price">₹2,500 <small>/ 3 months</small></p>
+              <p class="per-note">Just ₹833 a month — the sweet spot for real transformation.</p>
+              <ul>
+                <li>Everything in Monthly</li>
+                <li>Personalised workout split</li>
+                <li>Monthly body-composition check</li>
+                <li>Custom diet chart</li>
+                <li>1 guest pass</li>
+              </ul>
+              <a class="btn btn-lime" href="https://wa.me/918920501836?text=Hi%2C%20I%20want%20to%20join%20The%20Health%20Point%20with%20the%20Quarterly%20plan%20(%E2%82%B92%2C500)." target="_blank" rel="noopener">Join Now</a>
+            </article>
+            <article class="plan reveal">
+              <h3>Yearly</h3>
+              <p class="price">₹8,000 <small>/ 12 months</small></p>
+              <p class="per-note">₹667 a month — our best value for committed members.</p>
+              <ul>
+                <li>Everything in Quarterly</li>
+                <li>2 weeks of personal training free</li>
+                <li>Plan freeze up to 15 days</li>
+                <li>Priority peak-hour support</li>
+                <li>3 guest passes</li>
+              </ul>
+              <a class="btn btn-ghost" href="https://wa.me/918920501836?text=Hi%2C%20I%20want%20to%20join%20The%20Health%20Point%20with%20the%20Yearly%20plan%20(%E2%82%B98%2C000)." target="_blank" rel="noopener">Join Now</a>
+            </article>
+          </div>
+          <p class="plans-note reveal">Add <strong>Personal Training at ₹5,000/month</strong> to any plan. Couples and DTU students get extra discounts — ask at the front desk or on WhatsApp.</p>
+        </div>
+      </section>
+
+      <!-- ============ GALLERY ============ -->
+      <section id="gallery">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <span class="kick">Inside The Gym</span>
+            <h2>The Floor Where <span class="hl">Delhi Trains</span></h2>
+            <p>A full basement floor of iron, machines and music — racks, cardio and space to move, right below Punjab National Bank.</p>
+          </div>
+          <div class="gallery-grid">
+            <figure class="g-card g-wide reveal" style="margin:0">
+              <svg viewBox="0 0 640 300" role="img" aria-label="Illustration of the gym floor with rows of equipment" preserveAspectRatio="xMidYMid slice">
+                <rect width="640" height="300" fill="#1b1e23"/>
+                <rect y="228" width="640" height="72" fill="#121317"/>
+                <g stroke="#2e323b" stroke-width="2"><path d="M0 252h640M0 274h640"/></g>
+                <rect x="0" y="0" width="640" height="10" fill="#b8f53d"/>
+                <g fill="#23262d" stroke="#3a3e46" stroke-width="2">
+                  <rect x="30" y="90" width="120" height="140" rx="8"/>
+                  <rect x="170" y="90" width="120" height="140" rx="8"/>
+                  <rect x="490" y="90" width="120" height="140" rx="8"/>
+                </g>
+                <g fill="#b8f53d" opacity="0.85">
+                  <rect x="52" y="112" width="76" height="8" rx="4"/>
+                  <rect x="192" y="112" width="76" height="8" rx="4"/>
+                  <rect x="512" y="112" width="76" height="8" rx="4"/>
+                </g>
+                <g fill="#0d0e10">
+                  <circle cx="90" cy="168" r="24"/><circle cx="230" cy="168" r="24"/><circle cx="550" cy="168" r="24"/>
+                </g>
+                <g fill="#ff7a29" font-family="Anton, sans-serif" font-size="26" text-anchor="middle">
+                  <text x="90" y="177">THP</text><text x="230" y="177">THP</text><text x="550" y="177">THP</text>
+                </g>
+                <!-- bench + barbell centre -->
+                <g stroke="#9aa0a8" stroke-width="6" stroke-linecap="round">
+                  <path d="M330 128h110"/>
+                </g>
+                <g fill="#ff7a29">
+                  <rect x="322" y="104" width="14" height="52" rx="5"/>
+                  <rect x="434" y="104" width="14" height="52" rx="5"/>
+                </g>
+                <rect x="352" y="186" width="66" height="12" rx="5" fill="#3a3e46"/>
+                <path d="M362 198v30M408 198v30" stroke="#3a3e46" stroke-width="7"/>
+                <text x="320" y="62" font-family="Anton, sans-serif" font-size="30" fill="#f4f5f0" letter-spacing="3">THE TRAINING FLOOR</text>
+              </svg>
+              <figcaption class="g-label">Main Training Floor</figcaption>
+            </figure>
+            <figure class="g-card g-narrow reveal" style="margin:0">
+              <svg viewBox="0 0 440 300" role="img" aria-label="Illustration of a loaded barbell" preserveAspectRatio="xMidYMid slice">
+                <rect width="440" height="300" fill="#1b1e23"/>
+                <rect y="232" width="440" height="68" fill="#121317"/>
+                <circle cx="220" cy="140" r="105" fill="#b8f53d" opacity="0.07"/>
+                <g>
+                  <rect x="30" y="146" width="380" height="10" rx="5" fill="#9aa0a8"/>
+                  <rect x="66" y="92" width="20" height="118" rx="6" fill="#ff7a29"/>
+                  <rect x="92" y="104" width="15" height="94" rx="6" fill="#c75108"/>
+                  <rect x="112" y="114" width="11" height="74" rx="5" fill="#6b7078"/>
+                  <rect x="354" y="92" width="20" height="118" rx="6" fill="#ff7a29"/>
+                  <rect x="333" y="104" width="15" height="94" rx="6" fill="#c75108"/>
+                  <rect x="317" y="114" width="11" height="74" rx="5" fill="#6b7078"/>
+                </g>
+                <text x="220" y="58" text-anchor="middle" font-family="Anton, sans-serif" font-size="27" fill="#b8f53d" letter-spacing="2">DEADLIFT ZONE</text>
+                <text x="220" y="272" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="16" fill="#82868f" letter-spacing="3">PLATES FROM 2.5 KG TO 25 KG</text>
+              </svg>
+              <figcaption class="g-label">Barbell &amp; Deadlift Zone</figcaption>
+            </figure>
+            <figure class="g-card g-half reveal" style="margin:0">
+              <svg viewBox="0 0 520 280" role="img" aria-label="Illustration of a dumbbell rack" preserveAspectRatio="xMidYMid slice">
+                <rect width="520" height="280" fill="#1b1e23"/>
+                <rect y="216" width="520" height="64" fill="#121317"/>
+                <path d="M40 120h440M40 176h440" stroke="#3a3e46" stroke-width="8" stroke-linecap="round"/>
+                <path d="M52 96v128M468 96v128" stroke="#3a3e46" stroke-width="8" stroke-linecap="round"/>
+                <g fill="#0d0e10" stroke="#565b64" stroke-width="2">
+                  <g><rect x="72" y="94" width="14" height="34" rx="4"/><rect x="104" y="94" width="14" height="34" rx="4"/><rect x="84" y="106" width="24" height="9"/></g>
+                  <g><rect x="142" y="90" width="16" height="42" rx="4"/><rect x="178" y="90" width="16" height="42" rx="4"/><rect x="156" y="106" width="24" height="9"/></g>
+                  <g><rect x="218" y="86" width="18" height="50" rx="4"/><rect x="258" y="86" width="18" height="50" rx="4"/><rect x="234" y="106" width="26" height="9"/></g>
+                  <g><rect x="298" y="84" width="20" height="54" rx="4"/><rect x="342" y="84" width="20" height="54" rx="4"/><rect x="316" y="106" width="28" height="9"/></g>
+                  <g><rect x="382" y="82" width="22" height="58" rx="4"/><rect x="430" y="82" width="22" height="58" rx="4"/><rect x="402" y="106" width="30" height="9"/></g>
+                  <g><rect x="82" y="152" width="15" height="38" rx="4"/><rect x="116" y="152" width="15" height="38" rx="4"/><rect x="96" y="166" width="22" height="9"/></g>
+                  <g><rect x="176" y="150" width="17" height="42" rx="4"/><rect x="214" y="150" width="17" height="42" rx="4"/><rect x="191" y="166" width="24" height="9"/></g>
+                  <g><rect x="272" y="148" width="19" height="46" rx="4"/><rect x="314" y="148" width="19" height="46" rx="4"/><rect x="289" y="166" width="26" height="9"/></g>
+                  <g><rect x="372" y="146" width="21" height="50" rx="4"/><rect x="418" y="146" width="21" height="50" rx="4"/><rect x="391" y="166" width="28" height="9"/></g>
+                </g>
+                <text x="260" y="52" text-anchor="middle" font-family="Anton, sans-serif" font-size="26" fill="#f4f5f0" letter-spacing="2">DUMBBELL RACK • 2.5–40 KG</text>
+              </svg>
+              <figcaption class="g-label">Free Weights Rack</figcaption>
+            </figure>
+            <figure class="g-card g-half reveal" style="margin:0">
+              <svg viewBox="0 0 520 280" role="img" aria-label="Illustration of treadmills in the cardio zone" preserveAspectRatio="xMidYMid slice">
+                <rect width="520" height="280" fill="#1b1e23"/>
+                <rect y="216" width="520" height="64" fill="#121317"/>
+                <g stroke="#b8f53d" stroke-width="3" opacity="0.5"><path d="M30 40h120M30 58h80"/></g>
+                <g>
+                  <!-- treadmill 1 -->
+                  <g transform="translate(56,60)">
+                    <path d="M10 150 L96 118 L150 118 L150 134 L104 134 L26 162 Z" fill="#2b2f36"/>
+                    <rect x="140" y="30" width="12" height="92" rx="5" fill="#3a3e46"/>
+                    <rect x="118" y="18" width="56" height="26" rx="7" fill="#23262d" stroke="#565b64" stroke-width="2"/>
+                    <rect x="128" y="26" width="26" height="6" rx="3" fill="#b8f53d"/>
+                    <path d="M146 44 L104 116" stroke="#3a3e46" stroke-width="7" stroke-linecap="round"/>
+                    <circle cx="86" cy="96" r="10" fill="#0d0e10"/>
+                    <path d="M86 106 L70 132 L48 140 M86 106 L104 126 L126 122 M84 112 L64 122" stroke="#0d0e10" stroke-width="9" stroke-linecap="round" fill="none"/>
+                  </g>
+                  <!-- treadmill 2 -->
+                  <g transform="translate(286,60)" opacity="0.92">
+                    <path d="M10 150 L96 118 L150 118 L150 134 L104 134 L26 162 Z" fill="#2b2f36"/>
+                    <rect x="140" y="30" width="12" height="92" rx="5" fill="#3a3e46"/>
+                    <rect x="118" y="18" width="56" height="26" rx="7" fill="#23262d" stroke="#565b64" stroke-width="2"/>
+                    <rect x="128" y="26" width="26" height="6" rx="3" fill="#ff7a29"/>
+                    <path d="M146 44 L104 116" stroke="#3a3e46" stroke-width="7" stroke-linecap="round"/>
+                    <circle cx="88" cy="94" r="10" fill="#0d0e10"/>
+                    <path d="M88 104 L106 128 L128 124 M88 104 L68 130 L46 136 M86 110 L110 118" stroke="#0d0e10" stroke-width="9" stroke-linecap="round" fill="none"/>
+                  </g>
+                </g>
+                <text x="260" y="256" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="16" fill="#82868f" letter-spacing="3">TREADMILLS • SPIN BIKES • CROSS TRAINERS</text>
+              </svg>
+              <figcaption class="g-label">Cardio Zone</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TESTIMONIALS ============ -->
+      <section class="stories-section" id="stories">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <span class="kick">Member Stories</span>
+            <h2>Real People. <span class="hl">Real Transformations.</span></h2>
+            <p>Students, working professionals and first-timers from around DTU and Rohini who trusted the process at The Health Point.</p>
+          </div>
+          <div class="stories-grid">
+            <article class="story reveal">
+              <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+              <blockquote>"I joined for the Quarterly plan just to lose my hostel weight. The trainers fixed my diet around mess food and I dropped 9 kilos in three months — my stamina for morning runs is on another level now."</blockquote>
+              <div class="who">
+                <span class="avatar" aria-hidden="true">RS</span>
+                <div><b>Rohit Sharma</b><span>DTU Student, 21</span></div>
+                <span class="result-chip">−9 kg • 3 months</span>
+              </div>
+            </article>
+            <article class="story reveal">
+              <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+              <blockquote>"The Zumba batches are the highlight of my day. I came in shy and out of shape — six months later I'm 12 kilos lighter, my knees don't hurt on stairs, and I've made a whole group of workout friends here."</blockquote>
+              <div class="who">
+                <span class="avatar" aria-hidden="true">PG</span>
+                <div><b>Priya Gupta</b><span>School Teacher, 34</span></div>
+                <span class="result-chip">−12 kg • 6 months</span>
+              </div>
+            </article>
+            <article class="story reveal">
+              <div class="stars" aria-label="Rated 5 out of 5">★★★★★</div>
+              <blockquote>"I'd been skinny my whole life and thought gaining muscle wasn't for me. With personal training and a proper diet chart, I put on 7 kilos of muscle in five months and finally deadlift more than double my bodyweight."</blockquote>
+              <div class="who">
+                <span class="avatar" aria-hidden="true">AV</span>
+                <div><b>Aman Verma</b><span>Software Engineer, 26</span></div>
+                <span class="result-chip">+7 kg muscle • 5 months</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ VISIT US ============ -->
+      <section id="visit">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <span class="kick">Find Us</span>
+            <h2>Visit <span class="hl">The Health Point</span></h2>
+            <p>Drop by for a tour of the floor and a free trial session. We're in the basement — follow the music and the sound of plates.</p>
+          </div>
+          <div class="visit-grid">
+            <div class="visit-card reveal">
+              <h3>Our <span class="hl">Address</span></h3>
+              <p class="address">The Health Point Gym,<br />Punjab National Bank Basement,<br />near DTU college, Delhi</p>
+              <p class="landmark">Easy to reach from the DTU main gate and the Bawana Road side — parking available nearby for bikes and cars.</p>
+              <span class="open-badge" id="openBadge"><span class="dot"></span><span id="openBadgeText">Check today's hours</span></span>
+              <div class="visit-ctas">
+                <a class="btn btn-lime" href="tel:+918920501836">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  Call Now
+                </a>
+                <a class="btn btn-wa" href="https://wa.me/918920501836" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                  WhatsApp Us
+                </a>
+              </div>
+            </div>
+            <div class="visit-card reveal">
+              <h3>Opening <span class="hl">Hours</span></h3>
+              <ul class="hours">
+                <li data-days="1,2,3,4,5,6"><span class="day">Monday – Saturday</span><span class="time">5:00 AM – 10:00 PM</span></li>
+                <li data-days="0"><span class="day">Sunday</span><span class="time">7:00 AM – 12:00 PM</span></li>
+              </ul>
+              <p class="landmark" style="margin-top:1.2rem">Peak hours are 6–9 AM and 5–8 PM. Early mornings before 7 AM are the quietest time to train — perfect before college or office.</p>
+              <p class="landmark">Trainers are on the floor throughout opening hours, and the front desk can help you pick a plan in under five minutes.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <a class="brand" href="#top" style="margin-bottom:0.8rem">
+              <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M6.5 6.5v11M3.5 9v6M17.5 6.5v11M20.5 9v6M6.5 12h11" stroke="#1c2a05" stroke-width="2.6" stroke-linecap="round"/></svg>
+              </span>
+              <span>
+                <span class="brand-name">The Health <em>Point</em></span>
+                <span class="brand-sub">Gym • Near DTU, Delhi</span>
+              </span>
+            </a>
+            <p>Strength, cardio, Zumba, personal training and diet guidance — under one roof at Punjab National Bank Basement, near DTU college, Delhi.</p>
+          </div>
+          <ul class="foot-links">
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#plans">Membership Plans</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#stories">Member Stories</a></li>
+            <li><a href="#visit">Visit Us</a></li>
+          </ul>
+          <ul class="foot-links">
+            <li><a href="tel:+918920501836">Call: +91 89205 01836</a></li>
+            <li><a href="https://wa.me/918920501836" target="_blank" rel="noopener">WhatsApp Us</a></li>
+            <li><a href="#visit">Mon–Sat: 5 AM – 10 PM</a></li>
+            <li><a href="#visit">Sunday: 7 AM – 12 PM</a></li>
+          </ul>
+        </div>
+        <p class="badge-line">Demo website crafted by <b>Tushar Sharma</b> • @1mxtushar</p>
+      </div>
+    </footer>
+
+    <!-- sticky mobile call bar -->
+    <div class="mobile-cta">
+      <a class="btn btn-lime" href="tel:+918920501836">Call Now</a>
+      <a class="btn btn-wa" href="https://wa.me/918920501836" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+
+    <script>
+      (function () {
+        // duplicate marquee content for a seamless loop
+        var track = document.getElementById('marqueeTrack');
+        if (track) { track.innerHTML += track.innerHTML; }
+
+        // header shadow on scroll
+        var header = document.querySelector('header');
+        function onScroll() { header.classList.toggle('scrolled', window.scrollY > 8); }
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+
+        // mobile menu
+        var btn = document.getElementById('menuBtn');
+        var links = document.getElementById('navLinks');
+        btn.addEventListener('click', function () {
+          var open = links.classList.toggle('open');
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        });
+        links.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A') {
+            links.classList.remove('open');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+
+        // scroll reveal
+        var revealEls = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('in');
+                io.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.12 });
+          revealEls.forEach(function (el) { io.observe(el); });
+        } else {
+          revealEls.forEach(function (el) { el.classList.add('in'); });
+        }
+        // safety net: never leave a section hidden
+        setTimeout(function () {
+          revealEls.forEach(function (el) { el.classList.add('in'); });
+        }, 2000);
+
+        // open-now badge + today's hours highlight, based on the visitor's clock
+        var now = new Date();
+        var day = now.getDay(); // 0 = Sunday
+        var mins = now.getHours() * 60 + now.getMinutes();
+        var open, close, label;
+        if (day === 0) { open = 7 * 60; close = 12 * 60; label = '7:00 AM – 12:00 PM'; }
+        else { open = 5 * 60; close = 22 * 60; label = '5:00 AM – 10:00 PM'; }
+        var badge = document.getElementById('openBadge');
+        var badgeText = document.getElementById('openBadgeText');
+        var isOpen = mins >= open && mins < close;
+        if (isOpen) {
+          badge.classList.add('open');
+          badgeText.textContent = 'Open now • Today ' + label;
+        } else {
+          badgeText.textContent = 'Closed right now • Today ' + label;
+        }
+        document.querySelectorAll('.hours li').forEach(function (li) {
+          var days = li.getAttribute('data-days').split(',').map(Number);
+          if (days.indexOf(day) !== -1) { li.classList.add('today'); }
+        });
+      })();
+    </script>
+  </body>
+</html>

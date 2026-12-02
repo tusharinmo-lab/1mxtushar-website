@@ -1,0 +1,199 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iron Yodha CrossFit | CrossFit in Delhi</title>
+<meta name="description" content="CrossFit box site with WOD board and trial class booking.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf5ef;--ink:#33261c;--accent:#b8542a;--accent2:#8a7a5c;
+--soft:#f0e3d2;--card:#fffdf9;--fd:'Bitter',serif;--fb:'Work Sans',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+img,svg{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--fd);line-height:1.18;font-weight:600;letter-spacing:-.01em}
+section{padding:84px 0}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.sec-title{font-size:clamp(1.7rem,3.4vw,2.6rem);margin-bottom:10px}
+.sec-sub{max-width:640px;opacity:.78;margin-bottom:40px}
+/* nav */
+.nav{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(0,0,0,.07)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;padding-top:0;padding-bottom:0}
+.brand{font-family:var(--fd);font-size:1.35rem;font-weight:700;text-decoration:none;color:var(--ink)}
+.brand span{color:var(--accent)}
+.nav-links{display:flex;gap:26px;list-style:none;align-items:center}
+.nav-links a{text-decoration:none;color:var(--ink);font-size:.95rem;font-weight:500;opacity:.85}
+.nav-links a:hover{opacity:1;color:var(--accent)}
+.nav-cta{background:var(--accent);color:#fff!important;padding:10px 20px;border-radius:999px;opacity:1!important}
+.burger{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--ink)}
+/* buttons */
+.btn{display:inline-block;padding:14px 30px;border-radius:999px;font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer;border:0;transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.14)}
+.btn-o{background:transparent;color:var(--ink);border:1.5px solid var(--ink);margin-left:12px}
+.btn-wa{background:#1faa55;color:#fff}
+.hero-ctas{margin-top:30px}
+/* heroes */
+.hero-full{min-height:calc(100vh - 68px);display:flex;align-items:center;color:#fff;position:relative;overflow:hidden;padding:90px 0}
+.hero-full .blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;pointer-events:none}
+.hero-full h1{font-size:clamp(2.4rem,6vw,4.2rem);margin:12px 0 18px}
+.hero-full .lead{font-size:1.12rem;max-width:560px;opacity:.92}
+.hero-full .eyebrow{color:var(--accent2)}
+.hero-full .btn-o{color:#fff;border-color:#fff}
+.scrollcue{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-size:.8rem;letter-spacing:.25em;opacity:.7;animation:float 2.4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,10px)}}
+.hero-split{padding:80px 0}
+.hero-split .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero-split h1{font-size:clamp(2.2rem,5vw,3.6rem);margin:12px 0 16px}
+.hero-split .lead{font-size:1.08rem;opacity:.8;max-width:480px}
+.artpanel{position:relative;border-radius:28px;min-height:420px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.12)}
+.artpanel .blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.65}
+.fcard{position:absolute;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-radius:18px;padding:14px 18px;box-shadow:0 14px 30px rgba(0,0,0,.12);font-size:.9rem}
+.fcard b{display:block;font-family:var(--fd);font-size:1.05rem}
+.fcard .em{font-size:1.7rem}
+.hero-center{text-align:center;padding:110px 0 90px;position:relative;overflow:hidden}
+.hero-center h1{font-size:clamp(2.3rem,5.4vw,4rem);margin:14px auto 18px;max-width:800px}
+.hero-center .lead{max-width:620px;margin:0 auto;font-size:1.1rem;opacity:.8}
+.hero-center .hero-ctas{margin-top:34px}
+.hero-band{position:absolute;inset:0;z-index:-1}
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.card{background:var(--card);border-radius:22px;padding:30px 26px;box-shadow:0 12px 32px rgba(0,0,0,.06)}
+.card .ic{font-size:2rem;margin-bottom:14px}
+.card h3{font-size:1.22rem;margin-bottom:8px}
+.card p{font-size:.95rem;opacity:.78}
+.card .price{display:inline-block;margin-top:14px;font-weight:700;color:var(--accent);font-size:1.05rem}
+.cards-line .card{border:1.5px solid rgba(0,0,0,.1);box-shadow:none;border-radius:16px}
+.cards-lift .card{border-radius:26px;box-shadow:0 20px 44px rgba(0,0,0,.1);border-top:5px solid var(--accent)}
+.cards-duo .card{position:relative;overflow:hidden;border-radius:20px}
+.cards-duo .card::before{content:"";position:absolute;top:0;left:0;right:0;height:8px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+/* menu list */
+.menurow{display:flex;justify-content:space-between;gap:18px;align-items:baseline;padding:20px 4px;border-bottom:1px dashed rgba(0,0,0,.18)}
+.menurow .nm{font-family:var(--fd);font-size:1.15rem}
+.menurow .ds{font-size:.9rem;opacity:.7;max-width:520px}
+.menurow .pr{font-weight:700;color:var(--accent);white-space:nowrap;font-size:1.1rem}
+.menurow .dur{font-size:.8rem;opacity:.6;white-space:nowrap}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;background:var(--soft);color:var(--accent);border-radius:999px;padding:3px 12px;margin-left:10px;vertical-align:middle}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.stat{background:var(--card);border-radius:18px;padding:20px;text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.06)}
+.stat b{font-family:var(--fd);font-size:1.7rem;color:var(--accent);display:block}
+.stat span{font-size:.85rem;opacity:.7}
+.checks{list-style:none;margin-top:18px}
+.checks li{margin:10px 0;font-size:.98rem}
+.checks li::before{content:"✓";color:var(--accent);font-weight:700;margin-right:10px}
+/* testimonials */
+.tst{background:var(--soft);border-radius:22px;padding:30px 26px;position:relative}
+.tst .q{font-size:2.4rem;color:var(--accent);line-height:1;font-family:var(--fd)}
+.tst p{font-size:.97rem;margin:6px 0 16px}
+.tst .who b{display:block}
+.tst .who span{font-size:.85rem;opacity:.65}
+.stars{color:var(--accent);letter-spacing:2px;font-size:.9rem}
+/* plans */
+.plan{background:var(--card);border-radius:24px;padding:36px 30px;text-align:center;box-shadow:0 14px 36px rgba(0,0,0,.07);position:relative;display:flex;flex-direction:column}
+.plan.feat{border:2.5px solid var(--accent);transform:scale(1.04)}
+.plan .pname{font-family:var(--fd);font-size:1.3rem;margin-bottom:6px}
+.plan .pprice{font-family:var(--fd);font-size:2.3rem;color:var(--accent);margin:8px 0}
+.plan .pprice small{font-size:.95rem;color:var(--ink);opacity:.6;font-family:var(--fb)}
+.plan ul{list-style:none;margin:20px 0 28px;text-align:left;flex:1}
+.plan ul li{margin:9px 0;font-size:.94rem}
+.plan ul li::before{content:"✓";color:var(--accent);font-weight:700;margin-right:9px}
+/* artists */
+.artist{text-align:center}
+.artist .av{width:110px;height:110px;border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;font-size:3rem;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 14px 28px rgba(0,0,0,.14)}
+.artist .role{color:var(--accent);font-weight:600;font-size:.9rem;margin:4px 0 8px}
+.artist .sty{font-size:.85rem;opacity:.7}
+/* timings table */
+.ttable{width:100%;border-collapse:collapse;background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.06)}
+.ttable th{background:var(--accent);color:#fff;padding:14px;font-family:var(--fd);font-weight:600;text-align:left}
+.ttable td{padding:14px;border-bottom:1px solid rgba(0,0,0,.07);font-size:.95rem}
+.ttable tr:last-child td{border-bottom:0}
+/* forms */
+.formcard{background:var(--card);border-radius:26px;padding:40px 34px;box-shadow:0 20px 50px rgba(0,0,0,.1);max-width:640px;margin:0 auto}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{margin-bottom:16px}
+.field.full{grid-column:1/-1}
+.field label{display:block;font-size:.86rem;font-weight:600;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:13px 15px;border:1.5px solid rgba(0,0,0,.14);border-radius:12px;font-size:.97rem;font-family:var(--fb);background:var(--bg);color:var(--ink)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+.success{display:none;text-align:center;padding:34px 10px}
+.success .big{font-size:3rem}
+.success h3{font-size:1.5rem;margin:10px 0}
+/* quiz / wod */
+.quizq{background:var(--card);border-radius:20px;padding:28px;margin-bottom:18px;box-shadow:0 10px 26px rgba(0,0,0,.06)}
+.quizq h3{margin-bottom:14px;font-size:1.15rem}
+.opt{display:block;width:100%;text-align:left;padding:13px 16px;margin:8px 0;border:1.5px solid rgba(0,0,0,.12);border-radius:12px;background:var(--bg);cursor:pointer;font-size:.96rem;font-family:var(--fb);color:var(--ink)}
+.opt:hover{border-color:var(--accent)}
+.opt.sel{border-color:var(--accent);background:var(--soft);font-weight:600}
+.wodboard{background:var(--ink);color:#fff;border-radius:26px;padding:44px 36px;box-shadow:0 24px 60px rgba(0,0,0,.25);position:relative;overflow:hidden}
+.wodboard h2{color:#fff}
+.wodboard .date{color:var(--accent2);font-weight:700;letter-spacing:.15em;font-size:.85rem;text-transform:uppercase}
+.wodmove{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px dashed rgba(255,255,255,.2);font-size:1.02rem}
+.wodmove:last-child{border:0}
+.wodmove .rx{color:var(--accent2);font-weight:700}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.cinfo{font-size:1rem}
+.cinfo p{margin:10px 0}
+.cinfo a{color:var(--accent);font-weight:600;text-decoration:none}
+.cbtns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.cbtns .btn{margin:0}
+footer{background:var(--ink);color:#fff;padding:44px 0 30px;margin-top:20px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer a{color:#fff;opacity:.75;text-decoration:none;font-size:.9rem;margin-right:16px}
+.badge{margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);text-align:center;font-size:.85rem;opacity:.75;width:100%}
+@media(max-width:900px){.hero-split .grid,.about-grid,.contact-grid{grid-template-columns:1fr}.artpanel{min-height:340px}}
+@media(max-width:720px){.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);flex-direction:column;padding:18px;gap:14px;border-bottom:1px solid rgba(0,0,0,.1)}.nav-links.open{display:flex}.burger{display:block}section{padding:60px 0}.frow{grid-template-columns:1fr}.plan.feat{transform:none}}
+</style></head><body><nav class="nav"><div class="wrap"><a class="brand" href="#top">Iron <span>Yodha CrossFit</span></a>
+<ul class="nav-links" id="nlinks"><li><a href="#wod">WOD Board</a></li><li><a href="#coaches">Coaches</a></li><li><a href="#plans">Membership</a></li><li><a href="#reviews">Athletes</a></li><li><a href="#contact">Contact</a></li><li><a class="nav-cta" href="#book">Book Now</a></li></ul>
+<button class="burger" id="burger" aria-label="Menu">☰</button></div></nav><header class="hero-full" id="top" style="background:linear-gradient(135deg,#2b1d12,#6e3a1c)">
+<div class="blob" style="width:480px;height:480px;background:#b8542a;top:-120px;right:-100px"></div>
+<div class="blob" style="width:380px;height:380px;background:#8a7a5c;bottom:-140px;left:-80px"></div>
+<div class="wrap" style="position:relative"><span class="eyebrow">Affiliated CrossFit Box · Okhla, Delhi</span>
+<h1>Forge the <em style='color:#f0a35e'>yodha</em> within.</h1><p class="lead">Barbells, ropes and relentless coaching in a 6,000 sq ft box — programmed WODs, Olympic lifting and a community that never lets you quit.</p>
+<div class="hero-ctas"><a class="btn btn-p" href="#book">Book Free Trial</a><a class="btn btn-o" href="#wod">Today’s WOD</a></div></div>
+<div class="scrollcue">SCROLL</div></header><section id="wod"><div class="wrap"><div style="text-align:center;margin-bottom:30px">
+<span class="eyebrow" style="color:#fff">Workout of the Day</span><h2 class="sec-title" style="color:#fff">Today’s battle plan</h2>
+<p style="opacity:.7;color:#fff;max-width:560px;margin:0 auto">New WOD programmed daily by our head coach. Scale everything — the workout meets you where you are.</p></div>
+<div class="wodboard" style="max-width:760px;margin:0 auto"><div class="date" id="woddate"></div>
+<h2 id="wodname" style="margin:8px 0 18px;font-size:1.9rem"></h2><div id="wodmoves"></div>
+<div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-p" href="#book">Book Free Trial Class</a></div></div></div></section>
+<script>
+(function(){var wods=[{"name": "\u201cDilli Dash\u201d \u2014 AMRAP 20", "coach": "Arjun", "moves": [["400m Run", "Buy-in"], ["12 Kettlebell Swings", "24/16 kg"], ["10 Box Jumps", "24/20 in"], ["8 Toes-to-Bar", "Scaled: knee raises"]]}, {"name": "\u201cYodha Strength\u201d \u2014 5\u00d75", "coach": "Arjun", "moves": [["Back Squat", "5\u00d75 @ 75%"], ["Strict Press", "5\u00d75"], ["Then: 3 RFT", "15 wall balls \u00b7 10 burpees"]]}, {"name": "\u201cMonsoon Murph (Half)\u201d", "coach": "Kavita", "moves": [["800m Run", "For time"], ["50 Pull-ups", "Partitioned"], ["100 Push-ups", "Partitioned"], ["150 Air Squats", "Partitioned"], ["800m Run", "Finish strong"]]}, {"name": "\u201cEngine Room\u201d \u2014 EMOM 24", "coach": "Kavita", "moves": [["Min 1: 15 cal Row", "\u2014"], ["Min 2: 12 DB Snatch", "22.5/15 kg"], ["Min 3: 40s Plank Hold", "\u2014"], ["Min 4: Rest", "Breathe"]]}, {"name": "\u201cLadakh Chipper\u201d", "coach": "Arjun", "moves": [["50 Double-unders", "Scaled: 100 singles"], ["40 Deadlifts", "80/55 kg"], ["30 Hang Cleans", "60/40 kg"], ["20 Shoulder-to-Overhead", "60/40 kg"], ["10 Bar Muscle-ups", "Scaled: C2B"]]}];var day=new Date().getDay();var w=wods[day%wods.length];
+var dstr=new Date().toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long'});
+document.getElementById('woddate').textContent=dstr+' · Coach '+w.coach;
+document.getElementById('wodname').textContent=w.name;
+document.getElementById('wodmoves').innerHTML=w.moves.map(function(m){return '<div class="wodmove"><span>'+m[0]+'</span><span class="rx">'+m[1]+'</span></div>'}).join('');})();
+</script><section id="coaches"><div class="wrap"><span class="eyebrow">Coaching</span>
+<h2 class="sec-title">Coached, always</h2><p class="sec-sub">Every class is coach-led with warm-up, skill work, WOD and cool-down. No unsupervised open-gym chaos during class hours.</p>
+<div class="grid3 cards-lift"><div class="card"><div class="ic">🏋️</div><h3>CrossFit Classes</h3><p>60-min coached sessions — strength + conditioning, scaled to your level.</p><span class="price">12 classes / day</span></div><div class="card"><div class="ic">🥇</div><h3>Olympic Lifting Club</h3><p>Snatch &amp; clean-and-jerk technique blocks with video review.</p><span class="price">Tue / Thu / Sat</span></div><div class="card"><div class="ic">🧒</div><h3>Yodha Kids (8–14)</h3><p>Fun, safe functional fitness that builds young athletes.</p><span class="price">evenings</span></div><div class="card"><div class="ic">🥗</div><h3>Nutrition Coaching</h3><p>Indian-kitchen-friendly macros, not crash diets. Monthly check-ins.</p><span class="price">add-on ₹2,000/mo</span></div></div></div></section><section id="plans" style="background:var(--soft)"><div class="wrap"><span class="eyebrow">Membership</span>
+<h2 class="sec-title">Train without contracts</h2><p class="sec-sub">No lock-ins, no joining fees. Pause anytime — your fitness, your terms.</p>
+<div class="grid3"><div class="plan"><div class="pname">Off-Peak</div><div class="pprice">₹3,500 <small>/ month</small></div><p style="font-size:.9rem;opacity:.7">Train 9 AM – 4 PM</p><ul><li>Unlimited off-peak classes</li><li>Open gym access</li><li>1 InBody scan / month</li></ul><a class="btn btn-o" style="margin:0" href="#book">Start Trial Week</a></div><div class="plan feat"><span class="tag" style="margin:0 0 8px">MOST LOVED</span><br><div class="pname">Unlimited</div><div class="pprice">₹5,000 <small>/ month</small></div><p style="font-size:.9rem;opacity:.7">The full yodha life</p><ul><li>All 12 daily classes</li><li>Open gym all hours</li><li>Monthly InBody + goal review</li><li>Yodha Kids discount 20%</li></ul><a class="btn btn-p" style="margin:0" href="#book">Start Trial Week</a></div><div class="plan"><div class="pname">Quarterly Forge</div><div class="pprice">₹13,000 <small>/ 3 months</small></div><p style="font-size:.9rem;opacity:.7">Commit &amp; save</p><ul><li>Everything in Unlimited</li><li>Free nutrition consult</li><li>Box tee on joining</li><li>Guest passes × 2</li></ul><a class="btn btn-o" style="margin:0" href="#book">Start Trial Week</a></div></div></div></section><section id="reviews"><div class="wrap"><span class="eyebrow">Athlete Words</span>
+<h2 class="sec-title">Forged here</h2><p class="sec-sub">Members who became yodhas.</p>
+<div class="grid3"><div class="tst"><div class="q">“</div><div class="stars">★★★★★</div><p>Couldn’t do one pull-up in January. Did Murph in October. The coaches scale everything — I never felt out of place, only challenged.</p><div class="who"><b>Nikhil Rathi</b><span>Okhla, Delhi</span></div></div><div class="tst"><div class="q">“</div><div class="stars">★★★★★</div><p>Lost 14 kg in 8 months without a single crash diet. The nutrition coaching works around dal-roti, not against it.</p><div class="who"><b>Sana Mirza</b><span>Sarita Vihar, Delhi</span></div></div><div class="tst"><div class="q">“</div><div class="stars">★★★★★</div><p>As a 41-year-old desk worker I feared CrossFit. The foundations course taught me every lift safely. I’m stronger than at 25.</p><div class="who"><b>Rajesh Khanna</b><span>Nehru Place, Delhi</span></div></div></div></div></section><section id="book" style="background:linear-gradient(180deg,var(--bg),var(--soft))"><div class="wrap">
+<div style="text-align:center;max-width:640px;margin:0 auto 36px"><span class="eyebrow">Free Trial</span>
+<h2 class="sec-title">Book your free trial class</h2><p style="opacity:.78">One full coached class + movement assessment. Beginners start with our Saturday foundations batch.</p></div>
+<div class="formcard"><form id="bk8"><div class="flds"><div class="frow"><div class="field"><label>Your name</label><input type="text" placeholder="Nikhil Rathi" required></div><div class="field"><label>Phone</label><input type="tel" placeholder="+91 …" required></div><div class="field"><label>Training experience</label><select required><option value="" disabled selected>Select…</option><option>Complete beginner</option><option>Some gym experience</option><option>Ex-CrossFitter</option><option>Athlete / sportsperson</option></select></div><div class="field"><label>Preferred day</label><select required><option value="" disabled selected>Select…</option><option>Saturday (foundations)</option><option>Weekday morning</option><option>Weekday evening</option></select></div></div>
+<button class="btn btn-p" type="submit" style="width:100%;margin-top:8px">Claim Free Trial</button>
+<p style="font-size:.82rem;opacity:.6;text-align:center;margin-top:12px">We confirm every booking on call/WhatsApp within 30 minutes.</p></div>
+<div class="success"><div class="big">🌿</div><h3>Request received!</h3><p style="opacity:.75">Trial booked! Coach Arjun will call to slot you into the right class for your level.</p></div></form></div></div></section>
+<script>document.addEventListener('DOMContentLoaded',function(){wireForm('bk8');});</script><section id="contact"><div class="wrap"><span class="eyebrow">Visit Us</span>
+<h2 class="sec-title">Say hello, Delhi</h2><p class="sec-sub">Walk-ins welcome · Appointments preferred</p>
+<div class="contact-grid"><div class="cinfo">
+<p>📍 <b>Iron Yodha CrossFit</b><br>Plot 9, Okhla Industrial Estate Phase III, New Delhi 110020</p>
+<p>📞 <a href="tel:+919810355667">+91 98103 55667</a></p>
+<p>🕒 Mon–Sat · 5:30 AM – 9:30 PM</p>
+<div class="cbtns"><a class="btn btn-p" href="tel:+919810355667">Call Now</a><a class="btn btn-wa" href="https://wa.me/917060398511">WhatsApp Us</a></div></div>
+<div class="artpanel" style="min-height:280px;background:linear-gradient(135deg,#f0e3d2,#8a7a5c44)">
+<div class="blob" style="width:220px;height:220px;background:#b8542a;bottom:-60px;right:-40px"></div>
+<div style="position:absolute;inset:0;display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center">
+<div style="font-size:3rem">📍</div><div style="font-weight:700;font-family:var(--fd);font-size:1.2rem">Iron Yodha CrossFit</div>
+<div style="opacity:.7;font-size:.9rem">Plot 9, Okhla Industrial Estate Phase III, New Delhi 110020</div></div></div></div></div></section><footer><div class="wrap"><div><div style="font-family:var(--fd);font-size:1.3rem;font-weight:700;margin-bottom:8px">Iron Yodha CrossFit</div>
+<div><a href="#wod">WOD Board</a><a href="#coaches">Coaches</a><a href="#plans">Membership</a><a href="#reviews">Athletes</a><a href="#contact">Contact</a></div></div><div style="font-size:.9rem;opacity:.7">Plot 9, Okhla Industrial Estate Phase III, New Delhi 110020<br>Mon–Sat · 5:30 AM – 9:30 PM</div>
+<div class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</div></div></footer><script>
+document.getElementById('burger').addEventListener('click',function(){document.getElementById('nlinks').classList.toggle('open')});
+document.querySelectorAll('#nlinks a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('nlinks').classList.remove('open')})});
+function wireForm(id,ok){var f=document.getElementById(id);if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.flds').style.display='none';var s=f.querySelector('.success');s.style.display='block';s.scrollIntoView({behavior:'smooth',block:'center'});});}
+document.getElementById('yr')&&(document.getElementById('yr').textContent=new Date().getFullYear());
+</script></body></html>

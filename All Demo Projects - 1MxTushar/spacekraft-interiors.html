@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SpaceKraft Interiors — Interior Design Studio in Noida | Luxury Home Interiors</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#211d18;--bg2:#2b2620;--brass:#c9a227;--cream:#f4ede1;--mut:#a89f8f}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--cream);line-height:1.7}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif}
+nav{position:sticky;top:0;z-index:50;background:rgba(33,29,24,.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(201,162,39,.25);display:flex;align-items:center;justify-content:space-between;padding:16px 5%}
+.logo{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;letter-spacing:3px;color:var(--cream)}
+.logo span{color:var(--brass)}
+nav ul{display:flex;gap:28px;list-style:none}
+nav a{text-decoration:none;color:var(--cream);font-size:.92rem;letter-spacing:1px}
+nav a:hover{color:var(--brass)}
+.btn{display:inline-block;background:var(--brass);color:#1c1712;padding:13px 30px;border-radius:2px;text-decoration:none;font-weight:600;letter-spacing:1px;border:none;cursor:pointer;transition:.3s;font-size:.92rem}
+.btn:hover{background:#e0bc3d;transform:translateY(-2px)}
+.btn-o{background:transparent;border:1px solid var(--brass);color:var(--brass)}
+.hero{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:80px 5%;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 120%,#4a3d28 0%,var(--bg) 65%)}
+.hero::before{content:'◆';position:absolute;font-size:26rem;color:rgba(201,162,39,.05);top:50%;left:50%;transform:translate(-50%,-50%)}
+.hero-in{position:relative;z-index:2;max-width:780px}
+.hero-in .rule{width:70px;height:2px;background:var(--brass);margin:0 auto 24px}
+.hero-in .eyebrow{letter-spacing:5px;font-size:.8rem;color:var(--brass);margin-bottom:18px}
+.hero-in h1{font-size:3.6rem;font-weight:600;line-height:1.15}
+.hero-in h1 em{font-style:italic;color:var(--brass)}
+.hero-in p{color:var(--mut);margin:22px auto 34px;max-width:560px;font-size:1.05rem}
+.hero-cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+section{padding:85px 5%}
+h2.sec{font-size:2.6rem;text-align:center;font-weight:600}
+p.sub{text-align:center;color:var(--mut);margin:10px auto 48px;max-width:620px;letter-spacing:1px}
+.filters{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:36px}
+.filters button{background:transparent;border:1px solid #4a4238;color:var(--cream);padding:9px 22px;border-radius:30px;cursor:pointer;font-family:inherit;letter-spacing:1px;font-size:.85rem;transition:.25s}
+.filters button.on,.filters button:hover{background:var(--brass);border-color:var(--brass);color:#1c1712}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;max-width:1150px;margin:0 auto}
+.proj{border-radius:4px;overflow:hidden;position:relative;height:340px;display:flex;align-items:flex-end;transition:.3s}
+.proj:hover{transform:scale(1.015)}
+.proj .cap{width:100%;padding:24px;background:linear-gradient(transparent,rgba(10,8,6,.92))}
+.proj .cap .k{color:var(--brass);font-size:.78rem;letter-spacing:3px}
+.proj .cap h3{font-size:1.6rem;margin:6px 0 2px}
+.proj .cap p{color:#d8cfbf;font-size:.9rem}
+.proj.hide{display:none}
+.srvs{background:var(--bg2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px;max-width:1100px;margin:0 auto}
+.srv{border:1px solid rgba(201,162,39,.25);padding:36px 28px;text-align:center;transition:.3s}
+.srv:hover{border-color:var(--brass);background:rgba(201,162,39,.05)}
+.srv .ic{font-size:2.2rem}.srv h3{font-size:1.5rem;margin:14px 0 8px}.srv p{color:var(--mut);font-size:.93rem}
+.process{max-width:900px;margin:0 auto}
+.pstep{display:flex;gap:24px;margin-bottom:34px;align-items:flex-start}
+.pstep .n{font-family:'Cormorant Garamond',serif;font-size:2.6rem;color:var(--brass);min-width:70px;line-height:1}
+.pstep h3{font-size:1.4rem}.pstep p{color:var(--mut)}
+.consult{background:linear-gradient(135deg,#2b2620,#3a2f1d);border-top:1px solid rgba(201,162,39,.3);border-bottom:1px solid rgba(201,162,39,.3)}
+.consult .wrap{max-width:680px;margin:0 auto;text-align:center}
+.consult form{display:grid;gap:14px;margin-top:34px;text-align:left}
+.consult input,.consult select,.consult textarea{padding:14px 16px;background:rgba(255,255,255,.05);border:1px solid #4a4238;color:var(--cream);border-radius:2px;font-family:inherit;font-size:1rem}
+.consult input::placeholder,.consult textarea::placeholder{color:#7d7466}
+.consult .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.testis{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:1100px;margin:0 auto}
+.testi{background:var(--bg2);border:1px solid rgba(201,162,39,.2);padding:30px;font-style:italic;color:#d8cfbf}
+.testi .who{font-style:normal;margin-top:16px;color:var(--brass);letter-spacing:1px;font-size:.9rem}
+.contact{text-align:center}
+.cbtns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.cbtns .btn-w{background:#25d366;color:#062b16}
+footer{background:#14110d;color:#7d7466;text-align:center;padding:28px;font-size:.9rem}
+footer .badge{display:inline-block;margin-top:10px;border:1px solid rgba(201,162,39,.4);padding:6px 18px;border-radius:20px;font-size:.8rem;color:var(--brass)}
+#ok{display:none;color:var(--brass);text-align:center;font-weight:600;margin-top:8px}
+@media(max-width:768px){nav ul{display:none}.hero-in h1{font-size:2.4rem}.consult .row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">SPACE<span>KRAFT</span></div>
+<ul><li><a href="#work">PORTFOLIO</a></li><li><a href="#services">SERVICES</a></li><li><a href="#process">PROCESS</a></li><li><a href="#reviews">CLIENTS</a></li><li><a href="#consult">CONSULT</a></li></ul>
+<a class="btn" href="#consult">Free Consultation</a>
+</nav>
+
+<header class="hero">
+<div class="hero-in">
+<div class="rule"></div>
+<div class="eyebrow">INTERIOR DESIGN STUDIO • NOIDA</div>
+<h1>Spaces that feel like <em>art</em>, built for real life</h1>
+<p>Full-home interiors, modular kitchens & office spaces — designed in 3D, delivered in 45 days, backed by a 10-year warranty.</p>
+<div class="hero-cta">
+<a class="btn" href="#work">View Portfolio</a>
+<a class="btn btn-o" href="#consult">Book Free Design Consult</a>
+</div>
+</div>
+</header>
+
+<section id="work">
+<h2 class="sec">Selected Projects</h2>
+<p class="sub">120+ HOMES DESIGNED ACROSS NOIDA & DELHI</p>
+<div class="filters">
+<button class="on" data-f="all">All</button><button data-f="res">Residential</button><button data-f="kit">Kitchens</button><button data-f="com">Commercial</button>
+</div>
+<div class="gallery" id="gal">
+<div class="proj" data-f="res" style="background:linear-gradient(150deg,#5a4a3a,#2e2620)"><div class="cap"><div class="k">3BHK • SECTOR 150, NOIDA</div><h3>Modern Minimal Manor</h3><p>Walnut veneer, brass inlays, 1,650 sq.ft • ₹18.5 L</p></div></div>
+<div class="proj" data-f="kit" style="background:linear-gradient(150deg,#6b5b3e,#33291c)"><div class="cap"><div class="k">MODULAR KITCHEN • SECTOR 62</div><h3>Chef's Brass Kitchen</h3><p>Island counter, tall storage, Hettich fittings • ₹4.2 L</p></div></div>
+<div class="proj" data-f="com" style="background:linear-gradient(150deg,#4a4a55,#23232b)"><div class="cap"><div class="k">OFFICE • OKHLA, DELHI</div><h3>Atelier Workspace</h3><p>40-seater studio, acoustic pods, biophilic wall • ₹32 L</p></div></div>
+<div class="proj" data-f="res" style="background:linear-gradient(150deg,#54423a,#2a211c)"><div class="cap"><div class="k">4BHK VILLA • SECTOR 44</div><h3>Heritage Contemporary</h3><p>Jaali partitions, double-height living, courtyard • ₹46 L</p></div></div>
+<div class="proj" data-f="kit" style="background:linear-gradient(150deg,#3e4a52,#1d2329)"><div class="cap"><div class="k">KITCHEN + DINING • GK-II, DELHI</div><h3>Slate & Oak Kitchen</h3><p>Handleless shutters, breakfast ledge • ₹5.8 L</p></div></div>
+<div class="proj" data-f="res" style="background:linear-gradient(150deg,#5c5145,#2c2620)"><div class="cap"><div class="k">2BHK • SECTOR 137, NOIDA</div><h3>Compact Luxe</h3><p>Space-saving furniture, warm lighting, 1,050 sq.ft • ₹9.7 L</p></div></div>
+</div>
+</section>
+
+<section id="services" class="srvs">
+<h2 class="sec">What We Design</h2>
+<p class="sub">TURNKEY EXECUTION • ONE CONTRACT • ONE TEAM</p>
+<div class="grid">
+<div class="srv"><div class="ic">🛋️</div><h3>Full Home Interiors</h3><p>Complete 2/3/4 BHK design & execution from ₹1,450/sq.ft with 3D views before we begin.</p></div>
+<div class="srv"><div class="ic">🍳</div><h3>Modular Kitchens</h3><p>German hardware, 10-year warranty kitchens starting ₹2.1 L, installed in 21 days.</p></div>
+<div class="srv"><div class="ic">🚿</div><h3>Bathrooms & Wardrobes</h3><p>Spa-like bathrooms and floor-to-ceiling wardrobes with soft-close everything.</p></div>
+<div class="srv"><div class="ic">🏢</div><h3>Offices & Retail</h3><p>Workspaces and stores designed for brand impact, delivered with zero business downtime.</p></div>
+</div>
+</section>
+
+<section id="process">
+<h2 class="sec">Our Process</h2>
+<p class="sub">TRANSPARENT • MILESTONE-BASED PAYMENTS • NO HIDDEN COSTS</p>
+<div class="process">
+<div class="pstep"><div class="n">01</div><div><h3>Discover</h3><p>Free site visit & lifestyle consultation. We listen first — your routines shape the design.</p></div></div>
+<div class="pstep"><div class="n">02</div><div><h3>Design in 3D</h3><p>Photorealistic 3D views and material palettes. Revise until you love it — unlimited iterations.</p></div></div>
+<div class="pstep"><div class="n">03</div><div><h3>Build</h3><p>Our own carpenters & site team execute in 45 days with weekly photo updates on WhatsApp.</p></div></div>
+<div class="pstep"><div class="n">04</div><div><h3>Handover & Care</h3><p>Deep-cleaned handover, 10-year warranty and free 1-year maintenance visits.</p></div></div>
+</div>
+</section>
+
+<section id="reviews">
+<h2 class="sec">Client Words</h2>
+<p class="sub">4.9 RATED ACROSS 200+ GOOGLE REVIEWS</p>
+<div class="testis">
+<div class="testi">"The 3D views matched the final home almost exactly. They finished our Sector 150 flat 5 days early — unheard of in this industry."<div class="who">— NEHA & VIKRAM MEHTA, SECTOR 150</div></div>
+<div class="testi">"Worth every rupee. The kitchen they built gets compliments from every guest. Their site supervisor sent daily progress videos."<div class="who">— RAJESH KHANNA, SECTOR 62</div></div>
+<div class="testi">"Professional billing, no 'extra work' surprises. Our office was ready over one long weekend — the team worked nights."<div class="who">— POOJA SINGHANIA, OKHLA</div></div>
+</div>
+</section>
+
+<section id="consult" class="consult">
+<div class="wrap">
+<h2 class="sec">Book a Free Design Consultation</h2>
+<p class="sub">WORTH ₹5,000 • FREE THIS MONTH — SITE VISIT + 3D CONCEPT SKETCH</p>
+<form id="cf">
+<div class="row"><input required placeholder="Full name"><input required pattern="[0-9+ ]{10,15}" placeholder="Mobile number"></div>
+<select required><option value="">What do you want designed?</option><option>Full home interior</option><option>Modular kitchen</option><option>Single room makeover</option><option>Office / commercial space</option></select>
+<div class="row"><input placeholder="City / Sector (e.g. Sector 137, Noida)"><input placeholder="Approx. budget (e.g. ₹12 L)"></div>
+<textarea rows="3" placeholder="Tell us about your space & style you love…"></textarea>
+<button class="btn" type="submit" style="width:100%">Request Callback →</button>
+<div id="ok">Thank you! Our design consultant will call you within 2 working hours.</div>
+</form>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="sec">Visit Our Experience Centre</h2>
+<p class="sub">A-42, Sector 63, Noida • Open Tue–Sun, 11 AM – 8 PM</p>
+<div class="cbtns">
+<a class="btn btn-w" href="https://wa.me/917060398511?text=Hi%20SpaceKraft!%20I%20want%20a%20free%20design%20consultation." target="_blank">📲 WhatsApp Studio</a>
+<a class="btn btn-o" href="tel:+919876543210">📞 +91 98765 43210</a>
+</div>
+</section>
+
+<footer>
+SpaceKraft Interiors • Crafted spaces, honest pricing
+<div class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</div>
+</footer>
+
+<script>
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
+document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+const f=b.dataset.f;document.querySelectorAll('.proj').forEach(p=>p.classList.toggle('hide',f!=='all'&&p.dataset.f!==f));}));
+document.getElementById('cf').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block';e.target.querySelector('button').disabled=true;});
+</script>
+</body>
+</html>

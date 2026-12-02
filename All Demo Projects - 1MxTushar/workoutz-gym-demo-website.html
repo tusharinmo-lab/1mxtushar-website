@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Workoutz Gym, Noida — strength training, cardio, personal training and diet guidance. Open Mon–Sat, 6 AM – 10 PM." />
+    <link rel="icon" href="data:," />
+    <title>Workoutz Gym — Noida | Train Hard. Stay Strong.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f6f3ee;
+        --bg-2: #efe9df;
+        --surface: #ffffff;
+        --surface-2: #fbf8f3;
+        --ink: #171310;
+        --ink-soft: #4c443c;
+        --ink-faint: #7d7367;
+        --line: #e2d9cc;
+        --accent: #e8490f;
+        --accent-ink: #c53a08;
+        --accent-soft: #fdeee6;
+        --dark-band: #16130f;
+        --dark-band-2: #211c16;
+        --on-dark: #f5efe6;
+        --on-dark-soft: #c9beb0;
+        --wa: #1faa55;
+        --wa-dark: #128c46;
+        --shadow: 0 18px 40px -18px rgba(23, 19, 16, 0.28);
+        --radius: 14px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #12100d;
+          --bg-2: #181511;
+          --surface: #1d1a16;
+          --surface-2: #23201b;
+          --ink: #f4eee4;
+          --ink-soft: #cfc4b4;
+          --ink-faint: #9c9182;
+          --line: #322c24;
+          --accent: #ff6a2a;
+          --accent-ink: #ff8a52;
+          --accent-soft: #2c1c12;
+          --dark-band: #0c0a08;
+          --dark-band-2: #171410;
+          --on-dark: #f5efe6;
+          --on-dark-soft: #c9beb0;
+          --shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.65);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      html, body { overflow-x: clip; max-width: 100%; }
+      body {
+        margin: 0;
+        font-family: "Barlow", system-ui, -apple-system, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        font-size: 17px;
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+      }
+      img, svg { max-width: 100%; }
+      h1, h2, h3, .cond {
+        font-family: "Barlow Condensed", "Barlow", sans-serif;
+        text-transform: uppercase;
+        letter-spacing: 0.015em;
+        line-height: 1.02;
+        margin: 0;
+      }
+      a { color: var(--accent-ink); }
+      .wrap { width: min(1140px, 100% - 2.5rem); margin-inline: auto; }
+
+      /* ---------- Nav ---------- */
+      header.site {
+        position: sticky; top: 0; z-index: 50;
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav {
+        display: flex; align-items: center; gap: 1rem;
+        padding: 0.7rem 0;
+      }
+      .brand { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--ink); }
+      .brand-mark {
+        width: 38px; height: 38px; flex: none;
+        background: var(--accent); color: #fff;
+        display: grid; place-items: center;
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1.35rem;
+        clip-path: polygon(0 0, 100% 0, 100% 72%, 72% 100%, 0 100%);
+      }
+      .brand-name { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1.45rem; letter-spacing: 0.04em; text-transform: uppercase; line-height: 1; }
+      .brand-name em { font-style: normal; color: var(--accent); }
+      .brand-sub { display: block; font-family: "Barlow", sans-serif; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-faint); margin-top: 2px; }
+      nav.links { margin-left: auto; display: flex; align-items: center; gap: 1.4rem; }
+      nav.links a { color: var(--ink-soft); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+      nav.links a:hover { color: var(--accent-ink); }
+      .btn {
+        display: inline-flex; align-items: center; gap: 0.5rem;
+        font-weight: 700; text-decoration: none; cursor: pointer;
+        padding: 0.72rem 1.35rem; border: 0; font-size: 1rem;
+        clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%);
+        transition: transform 0.15s ease, background 0.15s ease;
+      }
+      .btn:active { transform: translateY(1px); }
+      .btn-accent { background: var(--accent); color: #fff; }
+      .btn-accent:hover { background: var(--accent-ink); }
+      .btn-ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+      .btn-ghost:hover { box-shadow: inset 0 0 0 2px var(--accent); color: var(--accent-ink); }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { background: var(--wa-dark); }
+      .btn-call { padding: 0.55rem 1.05rem; font-size: 0.95rem; }
+      .nav-toggle {
+        display: none; margin-left: auto;
+        background: none; border: 1px solid var(--line); border-radius: 8px;
+        width: 42px; height: 42px; cursor: pointer; color: var(--ink);
+        align-items: center; justify-content: center;
+      }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background: var(--dark-band); color: var(--on-dark);
+        position: relative; overflow: hidden;
+      }
+      .hero::before {
+        content: ""; position: absolute; inset: 0;
+        background:
+          repeating-linear-gradient(-45deg, transparent 0 46px, rgba(255,255,255,0.025) 46px 47px);
+        pointer-events: none;
+      }
+      .hero-grid {
+        position: relative;
+        display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 3rem;
+        padding: 4.2rem 0 3.6rem; align-items: center;
+      }
+      .hero-tag {
+        display: inline-flex; align-items: center; gap: 0.55rem;
+        border: 1px solid rgba(245, 239, 230, 0.3); color: var(--on-dark);
+        padding: 0.32rem 0.8rem; font-size: 0.82rem; font-weight: 600;
+        letter-spacing: 0.14em; text-transform: uppercase;
+      }
+      .hero-tag .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+      .hero h1 { font-size: clamp(3rem, 7.5vw, 5.4rem); font-weight: 700; margin: 1.1rem 0 0.9rem; }
+      .hero h1 .hl { color: var(--accent); }
+      .hero p.lede { font-size: 1.16rem; color: var(--on-dark-soft); max-width: 34rem; margin: 0 0 1.8rem; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+      .hero-stats {
+        display: flex; flex-wrap: wrap; gap: 0; margin-top: 2.6rem;
+        border-top: 1px solid rgba(245, 239, 230, 0.16);
+      }
+      .hero-stats div { padding: 1rem 1.6rem 0 0; margin-right: 1.6rem; }
+      .hero-stats b {
+        display: block; font-family: "Barlow Condensed", sans-serif;
+        font-size: 2rem; font-weight: 700; line-height: 1; color: var(--on-dark);
+      }
+      .hero-stats span { font-size: 0.85rem; color: var(--on-dark-soft); text-transform: uppercase; letter-spacing: 0.1em; }
+      .hero-art { position: relative; }
+      .hero-art svg { display: block; width: 100%; height: auto; }
+      .hero-card {
+        position: absolute; left: -8px; bottom: 14px;
+        background: var(--accent); color: #fff;
+        padding: 0.7rem 1rem; max-width: 230px;
+        clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%);
+      }
+      .hero-card b { display: block; font-family: "Barlow Condensed", sans-serif; font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.03em; line-height: 1.05; }
+      .hero-card span { font-size: 0.85rem; opacity: 0.92; }
+
+      /* ---------- Sections ---------- */
+      section { padding: 4.2rem 0; }
+      .sec-head { max-width: 44rem; margin-bottom: 2.4rem; }
+      .sec-head .kicker {
+        color: var(--accent-ink); font-weight: 700; font-size: 0.85rem;
+        letter-spacing: 0.2em; text-transform: uppercase; margin: 0 0 0.5rem;
+      }
+      .sec-head h2 { font-size: clamp(2.1rem, 4.5vw, 3rem); font-weight: 700; }
+      .sec-head p { color: var(--ink-soft); margin: 0.7rem 0 0; font-size: 1.05rem; }
+
+      /* Programs */
+      .programs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.1rem; }
+      .program {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: var(--radius); padding: 1.7rem 1.7rem 1.5rem;
+        display: flex; gap: 1.2rem; box-shadow: var(--shadow);
+      }
+      .program .icon {
+        flex: none; width: 58px; height: 58px; border-radius: 12px;
+        background: var(--accent-soft); color: var(--accent-ink);
+        display: grid; place-items: center;
+      }
+      .program h3 { font-size: 1.55rem; font-weight: 600; margin-bottom: 0.35rem; }
+      .program p { margin: 0 0 0.8rem; color: var(--ink-soft); font-size: 0.98rem; }
+      .program ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+      .program li {
+        font-size: 0.83rem; font-weight: 600; color: var(--ink-soft);
+        border: 1px solid var(--line); border-radius: 999px; padding: 0.22rem 0.7rem;
+        background: var(--surface-2);
+      }
+
+      /* Why strip */
+      .why { background: var(--bg-2); }
+      .why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; }
+      .why-item { border-top: 3px solid var(--accent); padding-top: 1rem; }
+      .why-item b { font-family: "Barlow Condensed", sans-serif; font-size: 1.9rem; font-weight: 700; display: block; line-height: 1; }
+      .why-item h3 { font-size: 1.25rem; font-weight: 600; margin: 0.5rem 0 0.3rem; }
+      .why-item p { margin: 0; color: var(--ink-soft); font-size: 0.95rem; }
+
+      /* Gallery */
+      .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+      figure.tile {
+        margin: 0; border-radius: var(--radius); overflow: hidden;
+        border: 1px solid var(--line); background: #16130f; box-shadow: var(--shadow);
+      }
+      figure.tile svg { display: block; width: 100%; height: auto; }
+      figure.tile figcaption {
+        display: flex; justify-content: space-between; align-items: baseline; gap: 0.6rem;
+        padding: 0.75rem 1rem; background: var(--surface);
+        font-family: "Barlow Condensed", sans-serif; font-size: 1.15rem; font-weight: 600;
+        text-transform: uppercase; letter-spacing: 0.03em; color: var(--ink);
+      }
+      figure.tile figcaption span { font-family: "Barlow", sans-serif; font-size: 0.8rem; font-weight: 600; color: var(--accent-ink); letter-spacing: 0.08em; }
+
+      /* Testimonials */
+      .stories { background: var(--dark-band); color: var(--on-dark); }
+      .stories .sec-head h2 { color: var(--on-dark); }
+      .stories .sec-head p { color: var(--on-dark-soft); }
+      .quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+      blockquote.quote {
+        margin: 0; background: var(--dark-band-2);
+        border: 1px solid rgba(245, 239, 230, 0.12);
+        border-radius: var(--radius); padding: 1.6rem;
+        display: flex; flex-direction: column; gap: 1rem;
+      }
+      .stars { color: var(--accent); display: flex; gap: 2px; }
+      blockquote.quote p { margin: 0; font-size: 1.02rem; color: var(--on-dark); }
+      .who { display: flex; align-items: center; gap: 0.75rem; margin-top: auto; }
+      .avatar {
+        width: 44px; height: 44px; border-radius: 50%; flex: none;
+        background: var(--accent); color: #fff;
+        display: grid; place-items: center;
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1.05rem;
+      }
+      .who b { display: block; font-size: 0.98rem; line-height: 1.2; }
+      .who span { font-size: 0.85rem; color: var(--on-dark-soft); }
+
+      /* BMI */
+      .bmi {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        box-shadow: var(--shadow); padding: 2rem;
+        display: grid; grid-template-columns: 1fr 1fr; gap: 2.2rem; align-items: center;
+      }
+      .bmi h2 { font-size: clamp(1.9rem, 4vw, 2.5rem); font-weight: 700; }
+      .bmi p { color: var(--ink-soft); margin: 0.6rem 0 0; }
+      .bmi-form { display: grid; gap: 0.9rem; }
+      .bmi-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
+      .bmi label { display: block; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 0.3rem; }
+      .bmi input {
+        width: 100%; font: inherit; padding: 0.65rem 0.8rem;
+        border: 1px solid var(--line); border-radius: 9px;
+        background: var(--surface-2); color: var(--ink);
+      }
+      .bmi input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+      .bmi-result { font-size: 1.02rem; min-height: 1.6em; }
+      .bmi-result b { font-family: "Barlow Condensed", sans-serif; font-size: 1.5rem; }
+
+      /* Visit */
+      .visit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; align-items: stretch; }
+      .visit-card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        box-shadow: var(--shadow); padding: 1.8rem;
+      }
+      .visit-card h3 { font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem; }
+      .fact { display: flex; gap: 0.9rem; padding: 0.75rem 0; border-bottom: 1px dashed var(--line); }
+      .fact:last-of-type { border-bottom: 0; }
+      .fact .fic { flex: none; width: 38px; height: 38px; border-radius: 9px; background: var(--accent-soft); color: var(--accent-ink); display: grid; place-items: center; }
+      .fact b { display: block; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-faint); }
+      .fact p { margin: 0.1rem 0 0; font-weight: 600; }
+      .fact a { font-weight: 700; }
+      .hours-table { width: 100%; border-collapse: collapse; }
+      .hours-table td { padding: 0.55rem 0; border-bottom: 1px dashed var(--line); }
+      .hours-table tr:last-child td { border-bottom: 0; }
+      .hours-table td:last-child { text-align: right; font-weight: 700; }
+      .open-pill {
+        display: inline-block; background: var(--accent-soft); color: var(--accent-ink);
+        font-weight: 700; font-size: 0.85rem; border-radius: 999px; padding: 0.25rem 0.8rem; margin-top: 0.9rem;
+      }
+      .visit-ctas { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.4rem; }
+
+      /* Footer */
+      footer {
+        background: var(--dark-band); color: var(--on-dark-soft);
+        padding: 2.6rem 0 2rem; margin-top: 0;
+      }
+      .foot-grid { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: space-between; align-items: flex-start; }
+      footer .brand-name { color: var(--on-dark); }
+      footer .brand-sub { color: var(--on-dark-soft); }
+      footer nav { display: flex; gap: 1.3rem; flex-wrap: wrap; }
+      footer nav a { color: var(--on-dark-soft); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+      footer nav a:hover { color: var(--accent); }
+      .badge {
+        margin-top: 2rem; padding-top: 1.4rem;
+        border-top: 1px solid rgba(245, 239, 230, 0.14);
+        text-align: center; font-size: 0.95rem; color: var(--on-dark);
+      }
+
+      /* Floating WhatsApp */
+      .wa-float {
+        position: fixed; right: 18px; bottom: 18px; z-index: 60;
+        width: 56px; height: 56px; border-radius: 50%;
+        background: var(--wa); color: #fff; display: grid; place-items: center;
+        box-shadow: 0 10px 26px -8px rgba(0, 0, 0, 0.45);
+        text-decoration: none;
+      }
+      .wa-float:hover { background: var(--wa-dark); }
+
+      /* Reveal animation */
+      .reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.55s ease, transform 0.55s ease; }
+      .reveal.in { opacity: 1; transform: none; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .reveal { opacity: 1; transform: none; transition: none; }
+        .btn { transition: none; }
+      }
+
+      /* ---------- Responsive ---------- */
+      @media (max-width: 900px) {
+        .hero-grid { grid-template-columns: 1fr; gap: 2rem; padding: 3rem 0 2.8rem; }
+        .hero-art { max-width: 460px; }
+        .why-grid { grid-template-columns: repeat(2, 1fr); }
+        .gallery { grid-template-columns: repeat(2, 1fr); }
+        .quotes { grid-template-columns: 1fr; }
+        .bmi { grid-template-columns: 1fr; gap: 1.4rem; }
+        .visit-grid { grid-template-columns: 1fr; }
+      }
+      @media (max-width: 640px) {
+        section { padding: 3.2rem 0; }
+        .programs { grid-template-columns: 1fr; }
+        .gallery { grid-template-columns: 1fr; }
+        .program { padding: 1.4rem; }
+        nav.links {
+          display: none; position: absolute; top: 100%; left: 0; right: 0;
+          background: var(--bg); border-bottom: 1px solid var(--line);
+          flex-direction: column; align-items: stretch; gap: 0; padding: 0.5rem 1.25rem 1rem;
+        }
+        nav.links.open { display: flex; }
+        nav.links a { padding: 0.65rem 0; border-bottom: 1px dashed var(--line); }
+        nav.links .btn { margin-top: 0.8rem; justify-content: center; }
+        .nav-toggle { display: inline-flex; }
+        .hero-stats div { margin-right: 1.1rem; padding-right: 0.4rem; }
+        .bmi-row { grid-template-columns: 1fr 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site">
+      <div class="wrap nav">
+        <a class="brand" href="#top" aria-label="Workoutz Gym — home">
+          <span class="brand-mark">W</span>
+          <span>
+            <span class="brand-name">Workout<em>z</em></span>
+            <span class="brand-sub">Gym · Noida</span>
+          </span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <nav class="links" id="navLinks" aria-label="Main">
+          <a href="#programs">Programs</a>
+          <a href="#gallery">The Floor</a>
+          <a href="#stories">Member Stories</a>
+          <a href="#visit">Visit Us</a>
+          <a class="btn btn-accent btn-call" href="tel:+919999039975">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2Z"/></svg>
+            +91 99990 39975
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ============ HERO ============ -->
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <span class="hero-tag"><span class="dot"></span> Now enrolling · Noida</span>
+            <h1>Train hard.<br />Stay <span class="hl">strong.</span><br />No excuses.</h1>
+            <p class="lede">Workoutz Gym is your neighbourhood strength &amp; fitness floor in Noida — serious equipment, certified coaches, and a community that shows up every single day.</p>
+            <div class="hero-ctas">
+              <a class="btn btn-accent" href="#visit">Start Your Trial</a>
+              <a class="btn btn-wa" href="https://wa.me/919999039975" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2Zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.81-1.19.35-.6.35-1.1.24-1.21-.1-.1-.23-.16-.48-.28Z"/></svg>
+                WhatsApp Us
+              </a>
+            </div>
+            <div class="hero-stats">
+              <div><b>500+</b><span>Active members</span></div>
+              <div><b>15+</b><span>Expert trainers</span></div>
+              <div><b>16 hrs</b><span>Open Mon–Sat</span></div>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <svg viewBox="0 0 440 380" role="img" aria-label="Illustration of a lifter raising a barbell overhead">
+              <circle cx="330" cy="70" r="46" fill="#e8490f" opacity="0.16" />
+              <circle cx="330" cy="70" r="30" fill="#e8490f" opacity="0.22" />
+              <rect x="30" y="330" width="380" height="6" rx="3" fill="#3a332a" />
+              <!-- barbell -->
+              <rect x="52" y="86" width="336" height="10" rx="5" fill="#f5efe6" />
+              <rect x="66" y="58" width="16" height="66" rx="4" fill="#e8490f" />
+              <rect x="88" y="66" width="12" height="50" rx="4" fill="#8a7f6f" />
+              <rect x="358" y="58" width="16" height="66" rx="4" fill="#e8490f" />
+              <rect x="340" y="66" width="12" height="50" rx="4" fill="#8a7f6f" />
+              <!-- lifter -->
+              <circle cx="220" cy="128" r="17" fill="#f5efe6" />
+              <path d="M206 118 L128 92" stroke="#f5efe6" stroke-width="11" stroke-linecap="round" />
+              <path d="M234 118 L312 92" stroke="#f5efe6" stroke-width="11" stroke-linecap="round" />
+              <path d="M220 145 L220 224" stroke="#f5efe6" stroke-width="15" stroke-linecap="round" />
+              <path d="M220 224 L186 330" stroke="#e8490f" stroke-width="13" stroke-linecap="round" />
+              <path d="M220 224 L258 330" stroke="#e8490f" stroke-width="13" stroke-linecap="round" />
+              <rect x="168" y="326" width="34" height="9" rx="4" fill="#f5efe6" />
+              <rect x="242" y="326" width="34" height="9" rx="4" fill="#f5efe6" />
+              <!-- kettlebell accent -->
+              <circle cx="66" cy="306" r="17" fill="#e8490f" />
+              <path d="M54 296 a12 12 0 0 1 24 0" fill="none" stroke="#e8490f" stroke-width="6" />
+              <rect x="356" y="298" width="30" height="30" rx="5" fill="none" stroke="#8a7f6f" stroke-width="5" />
+              <rect x="364" y="290" width="14" height="10" rx="3" fill="#8a7f6f" />
+            </svg>
+            <div class="hero-card">
+              <b>First workout free</b>
+              <span>Walk in for a trial session — no commitment needed.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============ PROGRAMS ============ -->
+      <section id="programs">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <p class="kicker">Programs</p>
+            <h2>Everything you need to get results</h2>
+            <p>Four focused programs, one goal — a stronger, fitter you. Every membership includes access to all training zones and group warm-ups.</p>
+          </div>
+          <div class="programs">
+            <article class="program reveal">
+              <div class="icon">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.57 14.24 18 12V9.5a1.5 1.5 0 0 0-3 0V12h-6V9.5a1.5 1.5 0 0 0-3 0V12l-2.57 2.24A1.5 1.5 0 0 0 2 15.38V17a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1.5h14V17a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1.62a1.5 1.5 0 0 0-.93-1.14ZM7.5 6A1.5 1.5 0 0 1 9 7.5v4H6v-4A1.5 1.5 0 0 1 7.5 6Zm9 0A1.5 1.5 0 0 1 18 7.5v4h-3v-4A1.5 1.5 0 0 1 16.5 6Z" opacity="0"/><path d="M4 9v6H2.5A.5.5 0 0 1 2 14.5v-5A.5.5 0 0 1 2.5 9H4Zm3-1.5v9H5.5a.5.5 0 0 1-.5-.5V8a.5.5 0 0 1 .5-.5H7Zm10 0h1.5a.5.5 0 0 1 .5.5v8a.5.5 0 0 1-.5.5H17v-9Zm3 1.5h1.5a.5.5 0 0 1 .5.5v5a.5.5 0 0 1-.5.5H20V9ZM8 11h8v2H8v-2Z"/></svg>
+              </div>
+              <div>
+                <h3>Strength Training</h3>
+                <p>Free weights, plate-loaded machines and squat racks with progressive programs for muscle gain and raw power.</p>
+                <ul><li>Free weights zone</li><li>Power racks</li><li>Progress tracking</li></ul>
+              </div>
+            </article>
+            <article class="program reveal">
+              <div class="icon">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.49 5.48c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2Zm-3.6 13.9 1-4.4 2.1 2v6h2v-7.5l-2.1-2 .6-3c1.3 1.5 3.3 2.5 5.5 2.5v-2c-1.9 0-3.5-1-4.3-2.4l-1-1.6c-.4-.6-1-1-1.7-1-.3 0-.5.1-.8.1l-5.2 2.2v4.7h2v-3.4l1.8-.7-1.6 8.1-2.9-1.4-.9 1.8 4.4 2.1c.5.2 1 .1 1.4-.1.4-.3.7-.7.8-1.1ZM6.2 10.5l-2.3.8-2-1-1 1.8 3 1.5c.3.2.7.2 1 .1l2.3-.7-.9-2.5Z"/></svg>
+              </div>
+              <div>
+                <h3>Cardio &amp; Conditioning</h3>
+                <p>Treadmills, cycles, cross-trainers and HIIT circuits that torch calories and build stamina that lasts all day.</p>
+                <ul><li>HIIT circuits</li><li>Spin bikes</li><li>Fat-loss plans</li></ul>
+              </div>
+            </article>
+            <article class="program reveal">
+              <div class="icon">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12.75c1.63 0 3.15.39 4.5 1.09V5.5A2.5 2.5 0 0 0 14 3H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3.16c-1.35.7-2.87 1.09-4.5 1.09Zm0 2c3.31 0 6-1.34 6-3s-2.69-3-6-3-6 1.34-6 3 2.69 3 6 3Zm8.2 2.55-1.45 1.45c.4.54.62 1.18.62 1.84a3.63 3.63 0 0 1-7.25 0c0-.66.22-1.3.62-1.84L11.3 16.75a5.12 5.12 0 0 0-1.8 3.87A5.13 5.13 0 0 0 14.63 25.75a5.13 5.13 0 0 0 5.12-5.13c0-1.46-.6-2.83-1.55-3.87Z" opacity="0"/><path d="M16 11c1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.48.1.7A5.47 5.47 0 0 1 12 4C9.5 4 7.4 5.61 6.62 7.85A4.5 4.5 0 0 0 6 9.5C6 10.05 6.08 10.58 6.24 11H5c-1.66 0-3 1.34-3 3v6h2v-6c0-.55.45-1 1-1h2.18A5.99 5.99 0 0 0 12 17c1.66 0 3.16-.67 4.24-1.76.25-.24.48-.51.68-.8A3.98 3.98 0 0 0 20 11h-4Zm-4 4a4 4 0 0 1-4-4c0-.61.14-1.19.38-1.7A3.96 3.96 0 0 1 12 7a3.97 3.97 0 0 1 3.62 2.3c.29.51.38 1.09.38 1.7a4 4 0 0 1-4 4Z" opacity="0"/><path d="M12 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm0 9.5c3.5 0 10 1.68 10 5v2.75c0 .41-.34.75-.75.75H2.75a.75.75 0 0 1-.75-.75V18.5c0-3.32 6.5-5 10-5Zm0 2c-3.16 0-8 1.42-8 3v1.5h16V18.5c0-1.58-4.84-3-8-3Z" transform="scale(0.92) translate(1,0)"/></svg>
+              </div>
+              <div>
+                <h3>Personal Training</h3>
+                <p>One-on-one coaching with a certified trainer — custom workouts, form correction and weekly check-ins on your progress.</p>
+                <ul><li>1-on-1 coaching</li><li>Custom plans</li><li>Weekly reviews</li></ul>
+              </div>
+            </article>
+            <article class="program reveal">
+              <div class="icon">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.5 2.5a.9.9 0 0 1 1.8.2c.05.4-.16.93-.6 1.3.75-.18 1.7-.02 2.36.52 1.03.84 1.41 2.2.9 3.55-.17.45-.54.84-1.05 1.05 1.68-.1 3.14.83 3.8 2.33.67 1.52.3 3.36-.94 4.83-1.05 1.24-2.47 1.98-3.95 1.98-.3 0-.57-.04-.84-.1a4.17 4.17 0 0 1-1.28 0c-.27.06-.54.1-.84.1-1.48 0-2.9-.74-3.95-1.98-1.24-1.47-1.61-3.31-.94-4.83.66-1.5 2.12-2.43 3.8-2.33-.51-.21-.88-.6-1.05-1.05-.51-1.35-.13-2.71.9-3.55.66-.54 1.61-.7 2.36-.52-.44-.37-.65-.9-.6-1.3a.9.9 0 0 1 .76-.68Zm-.5 5.6c-.43.83-1.1 1.5-1.93 1.94a5.06 5.06 0 0 0-1.44.98c.53 1.5 1.83 2.6 3.37 2.85V8.1Zm2.9 6.72c-.55.55-1.2.97-1.9 1.22v-6.1c.46.9 1.1 1.68 1.9 2.28v2.6Z" opacity="0"/><path d="M11 2v2.26C9.81 3.5 8.5 3.5 7.3 4.22 4.9 5.64 4 9.05 5.36 12.4c1.06 2.62 3.04 5.05 5.64 5.98V20a1 1 0 0 0 2 0v-1.62c2.6-.93 4.58-3.36 5.64-5.98C20 9.05 19.1 5.64 16.7 4.22A5.34 5.34 0 0 0 13 4.26V2h-2Zm1 5c.7 0 1.37.2 1.95.57.22.14.27.44.1.63l-1.7 1.78c-.2.2-.5.2-.7 0L9.95 8.2a.47.47 0 0 1 .1-.63A3.7 3.7 0 0 1 12 7Z" opacity="0"/><path d="M17.7 4.3c-1.2-1.5-3.1-2-4.9-1.6C12.6 1.5 11.9.5 10.9.1c-.3-.1-.6.1-.7.4-.1.3.1.6.4.7.6.3 1.1.9 1.2 1.6-1.6.2-3.2 1-4.3 2.3C5.7 7.2 5.4 10 6.3 12.7c.8 2.4 2.5 4.7 4.7 5.6V21a1 1 0 1 0 2 0v-2.7c2.2-.9 3.9-3.2 4.7-5.6.9-2.7.6-5.5-1.2-7.6-.2-.3-.5-.6-.8-.8Zm-5.7 4.2c-.6 0-1.2-.2-1.7-.5-.2-.1-.5-.1-.6.2-.1.2 0 .5.2.6.6.4 1.3.6 2.1.6s1.5-.2 2.1-.6c.2-.1.3-.4.2-.6-.1-.3-.4-.3-.6-.2-.5.3-1.1.5-1.7.5Z" opacity="0"/><path d="M12 22a1 1 0 0 1-1-1v-2.5c-2.9-.9-5.2-3.5-6.2-6.4C3.7 8.9 4.2 5.5 6.2 3.6 7.5 2.4 9.3 2 11 2.4V1a1 1 0 0 1 2 0v1.4c1.7-.4 3.5 0 4.8 1.2 2 1.9 2.5 5.3 1.4 8.5-1 2.9-3.3 5.5-6.2 6.4V21a1 1 0 0 1-1 1Zm-3.6-13.3c-.3-.2-.4-.6-.2-.9.2-.3.6-.4.9-.2.9.6 1.9.9 2.9.9s2-.3 2.9-.9c.3-.2.7-.1.9.2.2.3.1.7-.2.9-1.1.7-2.3 1.1-3.6 1.1s-2.5-.4-3.6-1.1Z" opacity="0"/><path d="M11.5 2.2c.1-.6.9-.8 1.2-.3.5.7.8 1.5.9 2.3 1.6-.3 3.3.2 4.5 1.4 1.9 1.9 2.3 5.1 1.3 8-1 2.7-3.1 5.1-5.9 6v2.6c0 .6-.4 1-1 1s-1-.4-1-1v-2.6c-2.8-.9-4.9-3.3-5.9-6-1-2.9-.6-6.1 1.3-8 1.2-1.2 2.9-1.7 4.5-1.4.1-.6.1-1.2.1-2Zm.5 6.3c1 0 2-.3 2.9-.9.3-.2.7-.1.9.2.2.3.1.7-.2.9-1.1.7-2.3 1-3.6 1s-2.5-.3-3.6-1c-.3-.2-.4-.6-.2-.9.2-.3.6-.4.9-.2.9.6 1.9.9 2.9.9Z" transform="scale(0.94) translate(0.7,0.5)"/></svg>
+              </div>
+              <div>
+                <h3>Diet Guidance</h3>
+                <p>Practical Indian meal plans built around your goal — veg and non-veg options, protein targets and simple weekly check-ins.</p>
+                <ul><li>Custom meal plans</li><li>Veg &amp; non-veg</li><li>Supplement advice</li></ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ WHY ============ -->
+      <section class="why" style="padding-top:3.4rem;padding-bottom:3.4rem;">
+        <div class="wrap">
+          <div class="why-grid">
+            <div class="why-item reveal"><b>6 AM – 10 PM</b><h3>Long hours</h3><p>Train before office or after — the floor is open 16 hours, six days a week.</p></div>
+            <div class="why-item reveal"><b>Certified</b><h3>Expert coaches</h3><p>Trainers who correct your form, plan your splits and track your numbers.</p></div>
+            <div class="why-item reveal"><b>All levels</b><h3>Beginner friendly</h3><p>First time lifting? Start with a guided induction and a plan that grows with you.</p></div>
+            <div class="why-item reveal"><b>Noida</b><h3>Easy to reach</h3><p>Right near Indo Gulf Hospital — easy parking and a quick walk from nearby sectors.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ GALLERY ============ -->
+      <section id="gallery">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <p class="kicker">Inside Workoutz</p>
+            <h2>Take a look at the floor</h2>
+            <p>Separate zones for heavy lifting, cardio and functional work — so your workout never waits for equipment.</p>
+          </div>
+          <div class="gallery">
+            <figure class="tile reveal">
+              <svg viewBox="0 0 400 300" role="img" aria-label="Illustration of the free weights zone with a dumbbell rack">
+                <rect width="400" height="300" fill="#1d1915"/>
+                <rect y="238" width="400" height="62" fill="#14110d"/>
+                <rect x="0" y="234" width="400" height="4" fill="#e8490f"/>
+                <circle cx="342" cy="52" r="30" fill="#e8490f" opacity="0.25"/>
+                <!-- rack -->
+                <path d="M50 238 L86 128 H314 L350 238" fill="none" stroke="#4c443c" stroke-width="9"/>
+                <line x1="66" y1="196" x2="334" y2="196" stroke="#4c443c" stroke-width="7"/>
+                <!-- dumbbells top row -->
+                <g fill="#f5efe6">
+                  <rect x="112" y="106" width="10" height="26" rx="3"/><rect x="100" y="112" width="34" height="7" rx="3.5"/><rect x="126" y="106" width="10" height="26" rx="3"/>
+                  <rect x="182" y="106" width="10" height="26" rx="3"/><rect x="170" y="112" width="34" height="7" rx="3.5"/><rect x="196" y="106" width="10" height="26" rx="3"/>
+                  <rect x="252" y="106" width="10" height="26" rx="3"/><rect x="240" y="112" width="34" height="7" rx="3.5"/><rect x="266" y="106" width="10" height="26" rx="3"/>
+                </g>
+                <!-- dumbbells bottom row -->
+                <g fill="#e8490f">
+                  <rect x="132" y="168" width="12" height="32" rx="3"/><rect x="118" y="176" width="40" height="8" rx="4"/><rect x="150" y="168" width="12" height="32" rx="3"/>
+                  <rect x="232" y="168" width="12" height="32" rx="3"/><rect x="218" y="176" width="40" height="8" rx="4"/><rect x="250" y="168" width="12" height="32" rx="3"/>
+                </g>
+                <text x="30" y="52" font-family="Barlow Condensed, sans-serif" font-size="30" font-weight="700" fill="#f5efe6" letter-spacing="2">FREE WEIGHTS</text>
+              </svg>
+              <figcaption>Free Weights Zone <span>5 – 50 kg</span></figcaption>
+            </figure>
+            <figure class="tile reveal">
+              <svg viewBox="0 0 400 300" role="img" aria-label="Illustration of the cardio zone with treadmills">
+                <rect width="400" height="300" fill="#1d1915"/>
+                <rect y="238" width="400" height="62" fill="#14110d"/>
+                <rect x="0" y="234" width="400" height="4" fill="#e8490f"/>
+                <rect x="28" y="34" width="120" height="8" rx="4" fill="#e8490f" opacity="0.5"/>
+                <rect x="252" y="34" width="120" height="8" rx="4" fill="#e8490f" opacity="0.5"/>
+                <!-- treadmill 1 -->
+                <g>
+                  <path d="M70 238 L96 148 H120 L104 238 Z" fill="#2c2620"/>
+                  <rect x="88" y="118" width="52" height="34" rx="6" fill="#3a332a"/>
+                  <rect x="96" y="126" width="36" height="12" rx="3" fill="#e8490f"/>
+                  <rect x="60" y="232" width="130" height="10" rx="5" fill="#4c443c"/>
+                  <path d="M128 152 L186 232" stroke="#3a332a" stroke-width="7"/>
+                </g>
+                <!-- treadmill 2 -->
+                <g>
+                  <path d="M236 238 L262 148 H286 L270 238 Z" fill="#2c2620"/>
+                  <rect x="254" y="118" width="52" height="34" rx="6" fill="#3a332a"/>
+                  <rect x="262" y="126" width="36" height="12" rx="3" fill="#f5efe6"/>
+                  <rect x="226" y="232" width="130" height="10" rx="5" fill="#4c443c"/>
+                  <path d="M294 152 L352 232" stroke="#3a332a" stroke-width="7"/>
+                </g>
+                <text x="30" y="80" font-family="Barlow Condensed, sans-serif" font-size="30" font-weight="700" fill="#f5efe6" letter-spacing="2">CARDIO DECK</text>
+              </svg>
+              <figcaption>Cardio Deck <span>Treadmills · Bikes</span></figcaption>
+            </figure>
+            <figure class="tile reveal">
+              <svg viewBox="0 0 400 300" role="img" aria-label="Illustration of a squat rack with a loaded barbell">
+                <rect width="400" height="300" fill="#1d1915"/>
+                <rect y="238" width="400" height="62" fill="#14110d"/>
+                <rect x="0" y="234" width="400" height="4" fill="#e8490f"/>
+                <!-- uprights -->
+                <rect x="96" y="70" width="12" height="168" fill="#4c443c"/>
+                <rect x="292" y="70" width="12" height="168" fill="#4c443c"/>
+                <g fill="#14110d"><circle cx="102" cy="92" r="3"/><circle cx="102" cy="116" r="3"/><circle cx="102" cy="140" r="3"/><circle cx="298" cy="92" r="3"/><circle cx="298" cy="116" r="3"/><circle cx="298" cy="140" r="3"/></g>
+                <!-- barbell -->
+                <rect x="52" y="104" width="296" height="9" rx="4.5" fill="#f5efe6"/>
+                <rect x="112" y="76" width="15" height="66" rx="4" fill="#e8490f"/>
+                <rect x="131" y="84" width="11" height="50" rx="4" fill="#8a7f6f"/>
+                <rect x="273" y="76" width="15" height="66" rx="4" fill="#e8490f"/>
+                <rect x="258" y="84" width="11" height="50" rx="4" fill="#8a7f6f"/>
+                <!-- plates on floor -->
+                <circle cx="70" cy="212" r="24" fill="none" stroke="#e8490f" stroke-width="8"/>
+                <circle cx="330" cy="212" r="24" fill="none" stroke="#4c443c" stroke-width="8"/>
+                <text x="30" y="52" font-family="Barlow Condensed, sans-serif" font-size="30" font-weight="700" fill="#f5efe6" letter-spacing="2">POWER RACKS</text>
+              </svg>
+              <figcaption>Power Racks <span>Squat · Bench · Deadlift</span></figcaption>
+            </figure>
+            <figure class="tile reveal">
+              <svg viewBox="0 0 400 300" role="img" aria-label="Illustration of the functional training zone with battle ropes and kettlebells">
+                <rect width="400" height="300" fill="#1d1915"/>
+                <rect y="238" width="400" height="62" fill="#14110d"/>
+                <rect x="0" y="234" width="400" height="4" fill="#e8490f"/>
+                <!-- battle ropes -->
+                <path d="M40 120 C 110 80, 150 170, 220 128 S 330 90, 368 130" fill="none" stroke="#e8490f" stroke-width="9" stroke-linecap="round"/>
+                <path d="M40 156 C 110 116, 150 206, 220 164 S 330 126, 368 166" fill="none" stroke="#8a7f6f" stroke-width="9" stroke-linecap="round"/>
+                <!-- kettlebells -->
+                <g>
+                  <circle cx="86" cy="216" r="20" fill="#f5efe6"/>
+                  <path d="M72 204 a14 14 0 0 1 28 0" fill="none" stroke="#f5efe6" stroke-width="7"/>
+                  <circle cx="150" cy="220" r="16" fill="#e8490f"/>
+                  <path d="M139 210 a11 11 0 0 1 22 0" fill="none" stroke="#e8490f" stroke-width="6"/>
+                  <circle cx="316" cy="218" r="18" fill="#4c443c"/>
+                  <path d="M303 207 a13 13 0 0 1 26 0" fill="none" stroke="#4c443c" stroke-width="6"/>
+                </g>
+                <text x="30" y="52" font-family="Barlow Condensed, sans-serif" font-size="30" font-weight="700" fill="#f5efe6" letter-spacing="2">FUNCTIONAL ZONE</text>
+              </svg>
+              <figcaption>Functional Zone <span>Ropes · Kettlebells</span></figcaption>
+            </figure>
+            <figure class="tile reveal">
+              <svg viewBox="0 0 400 300" role="img" aria-label="Illustration of strength machines row">
+                <rect width="400" height="300" fill="#1d1915"/>
+                <rect y="238" width="400" height="62" fill="#14110d"/>
+                <rect x="0" y="234" width="400" height="4" fill="#e8490f"/>
+                <!-- cable machine -->
+                <rect x="70" y="66" width="10" height="172" fill="#4c443c"/>
+                <rect x="150" y="66" width="10" height="172" fill="#4c443c"/>
+                <rect x="62" y="58" width="106" height="10" rx="4" fill="#4c443c"/>
+                <line x1="86" y1="68" x2="86" y2="150" stroke="#8a7f6f" stroke-width="3"/>
+                <line x1="144" y1="68" x2="144" y2="150" stroke="#8a7f6f" stroke-width="3"/>
+                <rect x="76" y="150" width="20" height="10" rx="4" fill="#e8490f"/>
+                <rect x="134" y="150" width="20" height="10" rx="4" fill="#e8490f"/>
+                <rect x="96" y="196" width="38" height="12" rx="5" fill="#2c2620"/>
+                <rect x="108" y="150" width="14" height="48" fill="#2c2620"/>
+                <!-- leg press silhouette -->
+                <path d="M238 238 L262 150 L330 118 L344 140 L284 168 L272 238 Z" fill="#2c2620"/>
+                <rect x="300" y="96" width="52" height="40" rx="8" fill="#3a332a" transform="rotate(24 326 116)"/>
+                <rect x="312" y="104" width="30" height="10" rx="4" fill="#e8490f" transform="rotate(24 326 116)"/>
+                <text x="30" y="42" font-family="Barlow Condensed, sans-serif" font-size="30" font-weight="700" fill="#f5efe6" letter-spacing="2">MACHINES ROW</text>
+              </svg>
+              <figcaption>Machines Row <span>Cable · Leg Press</span></figcaption>
+            </figure>
+            <figure class="tile reveal">
+              <svg viewBox="0 0 400 300" role="img" aria-label="Illustration of the personal training studio with a coach and member">
+                <rect width="400" height="300" fill="#1d1915"/>
+                <rect y="238" width="400" height="62" fill="#14110d"/>
+                <rect x="0" y="234" width="400" height="4" fill="#e8490f"/>
+                <circle cx="330" cy="56" r="24" fill="#e8490f" opacity="0.25"/>
+                <!-- member doing push-up -->
+                <circle cx="118" cy="168" r="13" fill="#f5efe6"/>
+                <path d="M128 178 L196 202 L196 226" fill="none" stroke="#f5efe6" stroke-width="11" stroke-linecap="round"/>
+                <path d="M132 182 L118 226" stroke="#f5efe6" stroke-width="10" stroke-linecap="round"/>
+                <path d="M196 202 L252 190" stroke="#e8490f" stroke-width="11" stroke-linecap="round"/>
+                <!-- coach standing -->
+                <circle cx="300" cy="120" r="14" fill="#e8490f"/>
+                <path d="M300 134 L300 192" stroke="#e8490f" stroke-width="13" stroke-linecap="round"/>
+                <path d="M300 150 L268 172" stroke="#e8490f" stroke-width="10" stroke-linecap="round"/>
+                <path d="M300 150 L330 138" stroke="#e8490f" stroke-width="10" stroke-linecap="round"/>
+                <path d="M300 192 L284 236 M300 192 L318 236" stroke="#e8490f" stroke-width="11" stroke-linecap="round"/>
+                <rect x="258" y="86" width="34" height="24" rx="4" fill="#3a332a"/>
+                <rect x="264" y="93" width="22" height="4" rx="2" fill="#f5efe6"/>
+                <rect x="264" y="100" width="16" height="4" rx="2" fill="#8a7f6f"/>
+                <text x="30" y="52" font-family="Barlow Condensed, sans-serif" font-size="30" font-weight="700" fill="#f5efe6" letter-spacing="2">PT STUDIO</text>
+              </svg>
+              <figcaption>PT Studio <span>1-on-1 Coaching</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TESTIMONIALS ============ -->
+      <section class="stories" id="stories">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <p class="kicker">Member Stories</p>
+            <h2>Real people. Real progress.</h2>
+            <p>Members join for the equipment — they stay for the coaches and the community.</p>
+          </div>
+          <div class="quotes">
+            <blockquote class="quote reveal">
+              <div class="stars" aria-label="Rated 5 out of 5">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+              </div>
+              <p>“I joined for weight loss and lost 12 kg in five months. The trainers actually track your progress every week — that accountability changed everything for me.”</p>
+              <div class="who"><span class="avatar">RS</span><div><b>Rohit Sharma</b><span>Member since 2023 · Lost 12 kg</span></div></div>
+            </blockquote>
+            <blockquote class="quote reveal">
+              <div class="stars" aria-label="Rated 5 out of 5">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+              </div>
+              <p>“As a beginner I was nervous about the weights section, but the induction session and the diet plan made starting easy. Now I deadlift more than my bodyweight.”</p>
+              <div class="who"><span class="avatar">AP</span><div><b>Anjali Priya</b><span>Member since 2024 · Strength program</span></div></div>
+            </blockquote>
+            <blockquote class="quote reveal">
+              <div class="stars" aria-label="Rated 5 out of 5">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8Z"/></svg>
+              </div>
+              <p>“I train at 6 AM before office and the floor is never overcrowded. Clean equipment, good music, and coaches who genuinely correct your form. Best gym in this part of Noida.”</p>
+              <div class="who"><span class="avatar">VK</span><div><b>Vikram Khanna</b><span>Member since 2022 · Personal training</span></div></div>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ BMI ============ -->
+      <section>
+        <div class="wrap">
+          <div class="bmi reveal">
+            <div>
+              <h2>Know your starting point</h2>
+              <p>Check your Body Mass Index in seconds. Bring the number to your free trial session and our trainers will map out your first four weeks.</p>
+            </div>
+            <form class="bmi-form" id="bmiForm">
+              <div class="bmi-row">
+                <div>
+                  <label for="bmiHeight">Height (cm)</label>
+                  <input id="bmiHeight" type="number" inputmode="decimal" min="100" max="250" placeholder="e.g. 172" required />
+                </div>
+                <div>
+                  <label for="bmiWeight">Weight (kg)</label>
+                  <input id="bmiWeight" type="number" inputmode="decimal" min="25" max="300" placeholder="e.g. 68" required />
+                </div>
+              </div>
+              <button class="btn btn-accent" type="submit" style="justify-content:center;">Calculate BMI</button>
+              <p class="bmi-result" id="bmiResult" role="status" aria-live="polite">Your result will appear here.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ VISIT ============ -->
+      <section id="visit" style="padding-top:0.5rem;">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <p class="kicker">Visit Us</p>
+            <h2>Drop by for a free trial</h2>
+            <p>Walk in any time during opening hours, or reach out first — we will keep a trainer free for your first session.</p>
+          </div>
+          <div class="visit-grid">
+            <div class="visit-card reveal">
+              <h3>Find the gym</h3>
+              <div class="fact">
+                <span class="fic"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z"/></svg></span>
+                <div><b>Address</b><p>B-499, near Indo Gulf Hospital, Noida</p></div>
+              </div>
+              <div class="fact">
+                <span class="fic"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2Z"/></svg></span>
+                <div><b>Call us</b><p><a href="tel:+919999039975">+91 99990 39975</a></p></div>
+              </div>
+              <div class="fact">
+                <span class="fic"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3Z"/></svg></span>
+                <div><b>Opening hours</b><p>Mon – Sat · 6:00 AM – 10:00 PM</p></div>
+              </div>
+              <div class="visit-ctas">
+                <a class="btn btn-wa" href="https://wa.me/919999039975" target="_blank" rel="noopener">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2Zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.81-1.19.35-.6.35-1.1.24-1.21-.1-.1-.23-.16-.48-.28Z"/></svg>
+                  Chat on WhatsApp
+                </a>
+                <a class="btn btn-ghost" href="tel:+919999039975">Call the Gym</a>
+              </div>
+            </div>
+            <div class="visit-card reveal">
+              <h3>Opening hours</h3>
+              <table class="hours-table">
+                <tr><td>Monday</td><td>6:00 AM – 10:00 PM</td></tr>
+                <tr><td>Tuesday</td><td>6:00 AM – 10:00 PM</td></tr>
+                <tr><td>Wednesday</td><td>6:00 AM – 10:00 PM</td></tr>
+                <tr><td>Thursday</td><td>6:00 AM – 10:00 PM</td></tr>
+                <tr><td>Friday</td><td>6:00 AM – 10:00 PM</td></tr>
+                <tr><td>Saturday</td><td>6:00 AM – 10:00 PM</td></tr>
+                <tr><td>Sunday</td><td>Closed</td></tr>
+              </table>
+              <span class="open-pill" id="openStatus">Open Mon–Sat · 6 AM – 10 PM</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="foot-grid">
+          <a class="brand" href="#top" style="text-decoration:none;">
+            <span class="brand-mark">W</span>
+            <span>
+              <span class="brand-name">Workout<em style="font-style:normal;color:var(--accent);">z</em></span>
+              <span class="brand-sub">Gym · Noida</span>
+            </span>
+          </a>
+          <nav aria-label="Footer">
+            <a href="#programs">Programs</a>
+            <a href="#gallery">The Floor</a>
+            <a href="#stories">Member Stories</a>
+            <a href="#visit">Visit Us</a>
+            <a href="tel:+919999039975">+91 99990 39975</a>
+          </nav>
+        </div>
+        <p class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</p>
+      </div>
+    </footer>
+
+    <a class="wa-float" href="https://wa.me/919999039975" target="_blank" rel="noopener" aria-label="Chat with Workoutz Gym on WhatsApp">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2Zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.81-1.19.35-.6.35-1.1.24-1.21-.1-.1-.23-.16-.48-.28Z"/></svg>
+    </a>
+
+    <script>
+      (function () {
+        // Mobile nav
+        var toggle = document.getElementById('navToggle');
+        var links = document.getElementById('navLinks');
+        toggle.addEventListener('click', function () {
+          var open = links.classList.toggle('open');
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        links.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A') {
+            links.classList.remove('open');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+
+        // Scroll reveal
+        var revealEls = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (en) {
+              if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+            });
+          }, { threshold: 0.12 });
+          revealEls.forEach(function (el) { io.observe(el); });
+          // Safety net: never leave content hidden if observation stalls.
+          setTimeout(function () {
+            revealEls.forEach(function (el) { el.classList.add('in'); });
+          }, 2500);
+        } else {
+          revealEls.forEach(function (el) { el.classList.add('in'); });
+        }
+
+        // Open-now status (Mon–Sat, 06:00–22:00 local time)
+        var status = document.getElementById('openStatus');
+        var now = new Date();
+        var day = now.getDay(); // 0 = Sunday
+        var mins = now.getHours() * 60 + now.getMinutes();
+        var open = day >= 1 && day <= 6 && mins >= 360 && mins < 1320;
+        if (open) {
+          status.textContent = '● Open now — closes 10:00 PM';
+        } else if (day === 0) {
+          status.textContent = 'Closed today (Sunday) — see you Monday 6 AM';
+        } else if (mins < 360) {
+          status.textContent = 'Opens today at 6:00 AM';
+        } else {
+          status.textContent = 'Closed now — opens 6:00 AM';
+        }
+
+        // BMI calculator
+        var form = document.getElementById('bmiForm');
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var h = parseFloat(document.getElementById('bmiHeight').value);
+          var w = parseFloat(document.getElementById('bmiWeight').value);
+          var out = document.getElementById('bmiResult');
+          if (!h || !w || h < 100 || h > 250 || w < 25 || w > 300) {
+            out.textContent = 'Please enter a valid height (100–250 cm) and weight (25–300 kg).';
+            return;
+          }
+          var bmi = w / Math.pow(h / 100, 2);
+          var cat, tip;
+          if (bmi < 18.5) { cat = 'Underweight'; tip = 'A strength program with a calorie-surplus meal plan is the way up.'; }
+          else if (bmi < 25) { cat = 'Healthy range'; tip = 'Great base — now build strength and muscle with progressive training.'; }
+          else if (bmi < 30) { cat = 'Overweight'; tip = 'A mix of strength training and cardio with a guided diet plan works best.'; }
+          else { cat = 'Obese range'; tip = 'Start with low-impact cardio and coach-led sessions — we will build up gradually.'; }
+          out.innerHTML = 'Your BMI is <b>' + bmi.toFixed(1) + '</b> — ' + cat + '. ' + tip;
+        });
+      })();
+    </script>
+  </body>
+</html>

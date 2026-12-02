@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lenswala Photography — Wedding & Portrait Photographer in Noida</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--red:#e63946;--ink:#111;--grey:#1c1c1e;--mut:#8e8e93;--paper:#f7f7f8}
+html{scroll-behavior:smooth}
+body{font-family:'Archivo',sans-serif;background:#0d0d0f;color:#f2f2f3;line-height:1.65}
+nav{position:sticky;top:0;z-index:50;background:rgba(13,13,15,.92);backdrop-filter:blur(10px);border-bottom:1px solid #262628;display:flex;align-items:center;justify-content:space-between;padding:15px 5%}
+.logo{font-weight:900;font-size:1.3rem;letter-spacing:1px}
+.logo span{color:var(--red)}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a{text-decoration:none;color:#d6d6d8;font-size:.92rem;font-weight:500}
+nav a:hover{color:var(--red)}
+.btn{display:inline-block;background:var(--red);color:#fff;padding:13px 30px;border-radius:4px;text-decoration:none;font-weight:700;border:none;cursor:pointer;transition:.25s;letter-spacing:.5px}
+.btn:hover{background:#c92f3c;transform:translateY(-2px)}
+.btn-o{background:transparent;border:2px solid #fff;color:#fff}
+.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;padding:70px 5%;position:relative;overflow:hidden;background:linear-gradient(115deg,#0d0d0f 45%,#3d0a0e 75%,#6b1016 100%)}
+.hero::before{content:'◉';position:absolute;right:-4rem;top:50%;transform:translateY(-50%);font-size:34rem;color:rgba(230,57,70,.12);line-height:1}
+.hero-in{position:relative;z-index:2;max-width:760px}
+.hero-in .eyebrow{color:var(--red);font-weight:800;letter-spacing:4px;font-size:.82rem;margin-bottom:16px}
+.hero-in h1{font-size:3.4rem;font-weight:900;line-height:1.08;letter-spacing:-1px}
+.hero-in h1 span{color:var(--red)}
+.hero-in p{color:#b9b9bd;margin:20px 0 30px;max-width:540px;font-size:1.05rem}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-badges{display:flex;gap:28px;margin-top:36px;flex-wrap:wrap}
+.hero-badges div strong{font-size:1.4rem;color:#fff}
+.hero-badges div small{color:var(--mut)}
+section{padding:80px 5%}
+h2.sec{font-size:2.2rem;font-weight:800;text-align:center;letter-spacing:-.5px}
+h2.sec span{color:var(--red)}
+p.sub{text-align:center;color:var(--mut);margin:10px auto 44px;max-width:620px}
+.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;max-width:1150px;margin:0 auto}
+.shot{height:300px;border-radius:8px;display:flex;align-items:flex-end;overflow:hidden;position:relative;transition:.3s}
+.shot:hover{transform:scale(1.02)}
+.shot .cap{width:100%;padding:20px;background:linear-gradient(transparent,rgba(0,0,0,.88))}
+.shot .cap .k{color:var(--red);font-size:.75rem;font-weight:800;letter-spacing:2px}
+.shot .cap h3{font-size:1.2rem}
+.pkgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px;max-width:1100px;margin:0 auto}
+.pkg{background:var(--grey);border:1px solid #2c2c2e;border-radius:12px;padding:36px 30px;position:relative;transition:.3s}
+.pkg:hover{border-color:var(--red)}
+.pkg.hot{border:2px solid var(--red)}
+.pkg .flag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--red);color:#fff;font-size:.75rem;font-weight:800;padding:5px 18px;border-radius:20px;letter-spacing:1px}
+.pkg h3{font-size:1.3rem;margin-bottom:6px}.pkg .pr{font-size:2.2rem;font-weight:900;color:var(--red);margin:10px 0}
+.pkg ul{list-style:none;margin:18px 0 26px}
+.pkg li{padding:8px 0;color:#c9c9cd;font-size:.94rem;border-bottom:1px solid #2c2c2e}
+.pkg li::before{content:'✓ ';color:var(--red);font-weight:800}
+.avail{background:var(--grey);border-top:1px solid #2c2c2e;border-bottom:1px solid #2c2c2e}
+.avail .box{max-width:620px;margin:0 auto;text-align:center;background:#0d0d0f;border:1px solid #2c2c2e;border-radius:14px;padding:40px}
+.avail input[type=date]{padding:14px 18px;border-radius:6px;border:1px solid #3a3a3c;background:#1c1c1e;color:#fff;font-family:inherit;font-size:1.05rem;margin:18px 10px 18px 0}
+#ares{margin-top:18px;font-size:1.05rem;font-weight:600}
+.srvs{background:#0d0d0f}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;max-width:1100px;margin:0 auto}
+.srv{background:var(--grey);border-radius:10px;padding:28px;text-align:center}
+.srv .ic{font-size:2.2rem}.srv h3{margin:12px 0 6px}.srv p{color:var(--mut);font-size:.92rem}
+.testis{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;max-width:1100px;margin:0 auto}
+.testi{background:#151517;border-radius:10px;padding:28px;border-left:4px solid var(--red)}
+.testi p{color:#d0d0d4;font-style:italic}.testi strong{display:block;margin-top:12px}.testi small{color:var(--mut)}
+.contact{background:linear-gradient(120deg,#1a0507,#3d0a0e);text-align:center}
+.cbtns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.cbtns .btn-w{background:#25d366}
+footer{background:#08080a;color:#6e6e72;text-align:center;padding:26px;font-size:.9rem}
+footer .badge{display:inline-block;margin-top:8px;border:1px solid #333;padding:6px 18px;border-radius:20px;font-size:.8rem;color:var(--red)}
+@media(max-width:768px){nav ul{display:none}.hero-in h1{font-size:2.3rem}}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">📷 LENS<span>WALA</span></div>
+<ul><li><a href="#work">Portfolio</a></li><li><a href="#packages">Packages</a></li><li><a href="#avail">Check Dates</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li></ul>
+<a class="btn" href="#avail">Check Availability</a>
+</nav>
+
+<header class="hero">
+<div class="hero-in">
+<div class="eyebrow">WEDDING • PRE-WEDDING • PORTRAITS • NOIDA</div>
+<h1>Moments fade.<br><span>Photographs don't.</span></h1>
+<p>Candid wedding stories, cinematic pre-weddings and striking portraits — shot on Sony Alpha & Canon R5, delivered in a premium album + online gallery.</p>
+<div class="hero-cta">
+<a class="btn" href="#avail">Check Your Date</a>
+<a class="btn btn-o" href="#work">See My Work</a>
+</div>
+<div class="hero-badges">
+<div><strong>350+</strong><br><small>Weddings shot</small></div>
+<div><strong>9 yrs</strong><br><small>Behind the lens</small></div>
+<div><strong>4.9★</strong><br><small>320 reviews</small></div>
+</div>
+</div>
+</header>
+
+<section id="work">
+<h2 class="sec">Selected <span>Work</span></h2>
+<p class="sub">Every frame below is from a real Lenswala shoot</p>
+<div class="work">
+<div class="shot" style="background:linear-gradient(150deg,#3a3a3e,#151517)"><div class="cap"><div class="k">WEDDING</div><h3>Varmala under fairy lights — Chattarpur</h3></div></div>
+<div class="shot" style="background:linear-gradient(150deg,#5c2126,#20090b)"><div class="cap"><div class="k">PRE-WEDDING</div><h3>Desert romance — Jaipur dunes</h3></div></div>
+<div class="shot" style="background:linear-gradient(150deg,#2b2b30,#101012)"><div class="cap"><div class="k">PORTRAIT</div><h3>Monsoon muse — Lodhi Gardens</h3></div></div>
+<div class="shot" style="background:linear-gradient(150deg,#46262a,#1a0b0d)"><div class="cap"><div class="k">WEDDING</div><h3>Pheras at dawn — Rishikesh</h3></div></div>
+<div class="shot" style="background:linear-gradient(150deg,#333338,#121214)"><div class="cap"><div class="k">COUPLE</div><h3>City lights love — Gurgaon skyline</h3></div></div>
+<div class="shot" style="background:linear-gradient(150deg,#54282d,#1c0a0c)"><div class="cap"><div class="k">FAMILY</div><h3>Three generations — Noida home</h3></div></div>
+</div>
+</section>
+
+<section id="packages" style="background:#0d0d0f">
+<h2 class="sec">Shooting <span>Packages</span></h2>
+<p class="sub">Transparent pricing. No hidden "editing charges" later.</p>
+<div class="pkgs">
+<div class="pkg"><h3>Essential</h3><p style="color:var(--mut)">1-day coverage</p><div class="pr">₹24,999</div>
+<ul><li>1 photographer + 1 videographer</li><li>300+ edited photos</li><li>2-min teaser reel</li><li>Online gallery (1 year)</li><li>Delivery in 21 days</li></ul>
+<a class="btn btn-o" style="width:100%;text-align:center" href="https://wa.me/917060398511?text=Hi%20Lenswala!%20Interested%20in%20the%20Essential%20package.">Book Essential</a></div>
+<div class="pkg hot"><div class="flag">MOST BOOKED</div><h3>Signature</h3><p style="color:var(--mut)">2-day wedding coverage</p><div class="pr">₹54,999</div>
+<ul><li>2 photographers + 2 cinematographers</li><li>600+ edited photos</li><li>Cinematic wedding film (8–10 min)</li><li>Premium 40-page album</li><li>Drone coverage</li><li>Delivery in 30 days</li></ul>
+<a class="btn" style="width:100%;text-align:center" href="https://wa.me/917060398511?text=Hi%20Lenswala!%20Interested%20in%20the%20Signature%20package.">Book Signature</a></div>
+<div class="pkg"><h3>Royal Saga</h3><p style="color:var(--mut)">Multi-day + pre-wedding</p><div class="pr">₹99,999</div>
+<ul><li>Full team (4 shooters)</li><li>Pre-wedding shoot (2 locations)</li><li>1000+ edited photos</li><li>Feature-length wedding film</li><li>2 luxury albums + parents' albums</li><li>Same-day edit on wedding day</li></ul>
+<a class="btn btn-o" style="width:100%;text-align:center" href="https://wa.me/917060398511?text=Hi%20Lenswala!%20Interested%20in%20the%20Royal%20Saga%20package.">Book Royal Saga</a></div>
+</div>
+</section>
+
+<section id="avail" class="avail">
+<h2 class="sec">Check <span>Date Availability</span></h2>
+<p class="sub">Wedding season fills fast — November to February books out 3 months ahead</p>
+<div class="box">
+<p style="color:#c9c9cd">Pick your event date and see instantly if we're free:</p>
+<input type="date" id="d"><button class="btn" onclick="check()">Check →</button>
+<div id="ares"></div>
+</div>
+</section>
+
+<section id="services" class="srvs">
+<h2 class="sec">Also <span>Available</span></h2>
+<p class="sub">Beyond weddings</p>
+<div class="grid">
+<div class="srv"><div class="ic">💑</div><h3>Pre-Wedding</h3><p>2-location cinematic shoots from ₹14,999 incl. styling guidance.</p></div>
+<div class="srv"><div class="ic">👶</div><h3>Maternity & Newborn</h3><p>Gentle, natural-light sessions from ₹7,999 at your home.</p></div>
+<div class="srv"><div class="ic">🎂</div><h3>Events & Parties</h3><p>Birthdays, corporate events & concerts from ₹9,999/day.</p></div>
+<div class="srv"><div class="ic">👔</div><h3>Portfolios</h3><p>Model & actor portfolios with studio lighting from ₹6,999.</p></div>
+</div>
+</section>
+
+<section id="reviews">
+<h2 class="sec">Client <span>Love</span></h2>
+<p class="sub">320+ five-star reviews and counting</p>
+<div class="testis">
+<div class="testi"><p>"He caught my father's tears during vidaai when even I missed it. The album made my mother cry again. Worth 10x the price."</p><strong>Shreya & Kunal Bansal</strong><small>Wedding, Nov 2025 — Noida</small></div>
+<div class="testi"><p>"Our pre-wedding in Jaipur looks like a film poster. Professional, punctual, and so easy to be around — zero awkwardness."</p><strong>Divya & Arpit Saxena</strong><small>Pre-wedding, Jan 2026 — Jaipur</small></div>
+<div class="testi"><p>"Delivered 700 photos in 25 days, every single one usable. The drone shots of our baraat are insane."</p><strong>Nikhil & Tanvi Rao</strong><small>Wedding, Dec 2025 — Delhi</small></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="sec">Let's Shoot Your Story</h2>
+<p style="color:#c9a3a6">Studio: B-17, Sector 63, Noida • Available for travel across India</p>
+<div class="cbtns">
+<a class="btn btn-w" href="https://wa.me/917060398511?text=Hi%20Lenswala!%20I%20want%20to%20discuss%20a%20shoot." target="_blank">📲 WhatsApp</a>
+<a class="btn btn-o" href="tel:+919818787654">📞 +91 98187 87654</a>
+</div>
+</section>
+
+<footer>
+Lenswala Photography • Noida • Capturing stories since 2017
+<div class="badge">Demo website crafted by Tushar Sharma • @1mxtushar</div>
+</footer>
+
+<script>
+function check(){const d=document.getElementById('d').value,r=document.getElementById('ares');
+if(!d){r.innerHTML='<span style="color:#ffb703">Please pick a date first.</span>';return;}
+let h=0;for(const c of d)h=(h*31+c.charCodeAt(0))%100;
+const dt=new Date(d).toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});
+if(h<62){r.innerHTML='✅ <span style="color:#25d366">Great news!</span> We are <b>available</b> on '+dt+'. <a style="color:#e63946" href="https://wa.me/917060398511?text=Hi%20Lenswala!%20Please%20block%20'+encodeURIComponent(dt)+'%20for%20my%20event.">Block this date →</a>';}
+else{r.innerHTML='❌ Sorry, <b>'+dt+'</b> is already booked. Try nearby dates — or <a style="color:#e63946" href="https://wa.me/917060398511">ask us on WhatsApp</a>, cancellations happen!';}}
+document.getElementById('d').min=new Date().toISOString().split('T')[0];
+</script>
+</body>
+</html>
