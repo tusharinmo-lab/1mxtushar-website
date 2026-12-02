@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
 import { ToolIcon } from "@/components/ToolIcon";
+import { ToolIllustration } from "@/components/ToolIllustration";
 import { ToolWorkspace } from "@/components/ToolWorkspace";
 import { site } from "@/lib/site";
 import { getToolBySlug, tools, toolUrl } from "@/lib/tools";
@@ -126,13 +127,13 @@ export default async function ToolDetailPage({ params }: { params: Promise<{ slu
               <div className="tools-grid">
                 {related.map((r) => (
                   <Link key={r.slug} href={toolUrl(r.slug)} className="tool-card">
-                    <div className="tool-card-top">
-                      <ToolIcon category={r.category} size="sm" />
+                    <ToolIllustration tool={r} />
+                    <div className="tool-card-body">
                       <span className="tool-cat-badge">{r.category}</span>
+                      <h3>{r.name}</h3>
+                      <p>{r.description}</p>
+                      <span className="tool-open">Open Tool →</span>
                     </div>
-                    <h3>{r.name}</h3>
-                    <p>{r.description}</p>
-                    <span className="tool-open">Open Tool →</span>
                   </Link>
                 ))}
               </div>

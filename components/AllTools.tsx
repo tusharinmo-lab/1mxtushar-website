@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { ToolIcon } from "@/components/ToolIcon";
+import { ToolIllustration } from "@/components/ToolIllustration";
 import { toolCategories, toolCount, tools, toolUrl } from "@/lib/tools";
 
 export function AllTools() {
@@ -84,13 +84,13 @@ export function AllTools() {
           <div className="tools-grid">
             {visible.map((tool) => (
               <Link key={tool.slug} href={toolUrl(tool.slug)} className="tool-card">
-                <div className="tool-card-top">
-                  <ToolIcon category={tool.category} />
+                <ToolIllustration tool={tool} />
+                <div className="tool-card-body">
                   <span className="tool-cat-badge">{tool.category}</span>
+                  <h2>{tool.name}</h2>
+                  <p>{tool.description}</p>
+                  <span className="tool-open">Open Tool →</span>
                 </div>
-                <h2>{tool.name}</h2>
-                <p>{tool.description}</p>
-                <span className="tool-open">Open Tool →</span>
               </Link>
             ))}
           </div>

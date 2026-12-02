@@ -6,6 +6,7 @@ import { QuickBriefCard } from "@/components/QuickBriefCard";
 import { ServiceIcon, type ServiceIconKind } from "@/components/ServiceIcon";
 import { SolutionsShowcase } from "@/components/SolutionsShowcase";
 import { ToolIcon } from "@/components/ToolIcon";
+import { ToolIllustration } from "@/components/ToolIllustration";
 import { demoCount, nicheCount } from "@/lib/demos";
 import { site, whatsappLink } from "@/lib/site";
 import { toolCategories, toolCount, tools, toolUrl } from "@/lib/tools";
@@ -300,13 +301,13 @@ export default function HomePage() {
               .filter((t): t is NonNullable<typeof t> => Boolean(t))
               .map((tool) => (
                 <Link key={tool.slug} href={toolUrl(tool.slug)} className="tool-card">
-                  <div className="tool-card-top">
-                    <ToolIcon category={tool.category} />
+                  <ToolIllustration tool={tool} />
+                  <div className="tool-card-body">
                     <span className="tool-cat-badge">{tool.category}</span>
+                    <h3>{tool.name}</h3>
+                    <p>{tool.description}</p>
+                    <span className="tool-open">Open Tool →</span>
                   </div>
-                  <h3>{tool.name}</h3>
-                  <p>{tool.description}</p>
-                  <span className="tool-open">Open Tool →</span>
                 </Link>
               ))}
           </div>
